@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#100b1d"><link rel="icon" href="icon-192.png"><title>Pogne le mic!</title><style>*{box-sizing:border-box}body{background:#100b1d;color:#fff;font:18px system-ui;margin:0}main{max-width:760px;margin:auto;padding:20px}h1{text-align:center;color:#ff52cf;font-size:clamp(32px,7vw,64px);margin:12px 0;text-shadow:0 0 24px #e32b9c}header{text-align:center;letter-spacing:4px;color:#59e8ff}section{background:#251a39;border:1px solid #493461;border-radius:20px;padding:20px;margin:16px 0}button,select,input{font:inherit;border-radius:12px;padding:12px;border:1px solid #75568e;background:#342449;color:white}button{cursor:pointer}button:hover{filter:brightness(1.3)}button:disabled{opacity:.4} .primary{background:#ed3cb5;color:#100b1d;font-weight:900;width:100%;font-size:23px}#word{font-size:clamp(45px,12vw,100px);font-weight:900;overflow-wrap:anywhere;margin:20px 0}#play{text-align:center}#kind,#clock{color:#59e8ff;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}a{color:#59e8ff}small{color:#c5b5d8}.team{display:flex;gap:8px;align-items:center;margin:8px 0}.team input{width:40%;min-width:0}.team strong{flex:1;text-align:center;font-size:26px}summary{cursor:pointer}label{display:block;margin:8px 0}#answers{text-align:left}#answers p{border-top:1px solid #59456c;padding-top:12px}#word.pop{animation:pop .45s ease-out}@keyframes pop{0%{transform:scale(.65);opacity:0}100%{transform:scale(1);opacity:1}}button:focus-visible{outline:3px solid #59e8ff} @media(prefers-reduced-motion:reduce){#word.pop{animation:none}} .tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.tools button{font-size:14px} #play[data-points="2"]{border-color:#ff52cf;box-shadow:0 0 20px #ff52cf33}#play[data-points="3"]{border-color:#ffd45b;box-shadow:0 0 20px #ffd45b44}</style><main><header>LE PARTY MUSICAL • V6.0</header><h1>🎤 POGNE LE MIC!</h1><div class="tools"><button id="sound">🔊 Son</button><button id="full">⛶ Plein écran</button><button id="install" hidden>Installer</button></div><section><details><summary>Paramètres de partie</summary><label>Langue <select id="lang"><option value="both">Mixte</option><option value="fr">Français</option><option value="en">Anglais</option></select></label><label>Répertoire <select id="theme"><option value="all">Tous les succès</option><option value="christmas">Noël</option><option value="qc">Artistes québécois (sélection)</option></select></label><label>Difficulté <select id="difficulty"><option value="all">Tous</option><option value="easy">Facile</option><option value="medium">Intermédiaire</option><option value="hard">Difficile</option></select></label><label>Chronomètre <select id="duration"><option value="0">Sans limite</option><option>5</option><option>10</option><option selected>20</option><option>30</option><option>60</option></select> secondes</label><label><input type="checkbox" id="double" checked> Défis doubles <select id="doubleRate"><option>10</option><option selected>25</option><option>40</option></select> %</label><label><input type="checkbox" id="triple" checked> Défis triples <select id="tripleRate"><option>2</option><option selected>5</option><option>10</option></select> %</label><label><input type="checkbox" id="replyEnabled" checked> Droit de réplique (10 secondes)</label><button onclick="resetGame()">Nouvelle partie</button></details></section><section id="play"><div id="kind">À VOS MICROS</div><div id="word">PRÊTS?</div><div id="mission">Pigez votre premier mot.</div><h2 id="clock">—</h2><div class="row"><button onclick="startTimer()">▶ Chrono</button><button onclick="stopTimer()">Ⅱ Arrêt</button></div><p><button class="primary" onclick="draw()">⤨ NOUVELLE PIGE</button></p><div class="row"><button onclick="hint()">💡 Indice</button><button onclick="reveal()">🐱 Langue au chat</button></div><div id="replyBox" hidden><h3>⚡ Droit de réplique</h3><label>Équipe qui a échoué <select id="failedTeam"></select></label><label>Équipe adverse <select id="replyTeam"></select></label><button id="launchReply" onclick="launchReply()">Lancer la réplique</button></div><p id="replyStatus" aria-live="polite"></p><button id="replyButton" onclick="openReply()" disabled>⚡ Droit de réplique</button><div id="answers"></div><p><small id="remaining"></small></p></section><section><h2>Pointage</h2><div id="teams"></div><button onclick="addTeam()">+ Équipe</button></section><section><details><summary>Historique des piges</summary><p id="history"></p></details></section><small>Édition prototype : associations proposées principalement à partir des titres, non vérifiées dans les paroles. Les liens ouvrent des recherches ciblées. Internet requis pour écouter les chansons.</small></main><script>
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#100b1d"><link rel="icon" href="icon-192.png"><title>Pogne le mic!</title><style>*{box-sizing:border-box}body{background:#100b1d;color:#fff;font:18px system-ui;margin:0}main{max-width:760px;margin:auto;padding:20px}h1{text-align:center;color:#ff52cf;font-size:clamp(32px,7vw,64px);margin:12px 0;text-shadow:0 0 24px #e32b9c}header{text-align:center;letter-spacing:4px;color:#59e8ff}section{background:#251a39;border:1px solid #493461;border-radius:20px;padding:20px;margin:16px 0}button,select,input{font:inherit;border-radius:12px;padding:12px;border:1px solid #75568e;background:#342449;color:white}button{cursor:pointer}button:hover{filter:brightness(1.3)}button:disabled{opacity:.4} .primary{background:#ed3cb5;color:#100b1d;font-weight:900;width:100%;font-size:23px}#word{font-size:clamp(45px,12vw,100px);font-weight:900;overflow-wrap:anywhere;margin:20px 0}#play{text-align:center}#kind,#clock{color:#59e8ff;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}a{color:#59e8ff}small{color:#c5b5d8}.team{display:flex;gap:8px;align-items:center;margin:8px 0}.team input{width:40%;min-width:0}.team strong{flex:1;text-align:center;font-size:26px}summary{cursor:pointer}label{display:block;margin:8px 0}#answers{text-align:left}#answers p{border-top:1px solid #59456c;padding-top:12px}#word.pop{animation:pop .45s ease-out}@keyframes pop{0%{transform:scale(.65);opacity:0}100%{transform:scale(1);opacity:1}}button:focus-visible{outline:3px solid #59e8ff} @media(prefers-reduced-motion:reduce){#word.pop{animation:none}} .tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.tools button{font-size:14px} #play[data-points="2"]{border-color:#ff52cf;box-shadow:0 0 20px #ff52cf33}#play[data-points="3"]{border-color:#ffd45b;box-shadow:0 0 20px #ffd45b44}</style><main><header>LE PARTY MUSICAL • V7.0</header><h1>🎤 POGNE LE MIC!</h1><div class="tools"><button id="sound">🔊 Son</button><button id="full">⛶ Plein écran</button><button id="install" hidden>Installer</button></div><section><details><summary>Paramètres de partie</summary><label>Langue <select id="lang"><option value="both">Mixte</option><option value="fr">Français</option><option value="en">Anglais</option></select></label><label>Répertoire <select id="theme"><option value="all">Tous les succès</option><option value="christmas">Noël</option><option value="qc">Artistes québécois (sélection)</option></select></label><label>Difficulté <select id="difficulty"><option value="all">Tous</option><option value="easy">Facile</option><option value="medium">Intermédiaire</option><option value="hard">Difficile</option></select></label><label>Chronomètre <select id="duration"><option value="0">Sans limite</option><option>5</option><option>10</option><option selected>20</option><option>30</option><option>60</option></select> secondes</label><label><input type="checkbox" id="double" checked> Défis doubles <select id="doubleRate"><option>10</option><option selected>25</option><option>40</option></select> %</label><label><input type="checkbox" id="triple" checked> Défis triples <select id="tripleRate"><option>2</option><option selected>5</option><option>10</option></select> %</label><label><input type="checkbox" id="replyEnabled" checked> Droit de réplique (10 secondes)</label><button onclick="resetGame()">Nouvelle partie</button></details></section><section id="play"><div id="kind">À VOS MICROS</div><div id="word">PRÊTS?</div><div id="mission">Pigez votre premier mot.</div><h2 id="clock">—</h2><div class="row"><button onclick="startTimer()">▶ Chrono</button><button onclick="stopTimer()">Ⅱ Arrêt</button></div><p><button class="primary" onclick="draw()">⤨ NOUVELLE PIGE</button></p><div class="row"><button onclick="hint()">💡 Indice</button><button onclick="reveal()">🐱 Langue au chat</button></div><div id="replyBox" hidden><h3>⚡ Droit de réplique</h3><label>Équipe qui a échoué <select id="failedTeam"></select></label><label>Équipe adverse <select id="replyTeam"></select></label><button id="launchReply" onclick="launchReply()">Lancer la réplique</button></div><p id="replyStatus" aria-live="polite"></p><button id="replyButton" onclick="openReply()" disabled>⚡ Droit de réplique</button><div id="answers"></div><p><small id="remaining"></small></p></section><section><h2>Pointage</h2><div id="teams"></div><button onclick="addTeam()">+ Équipe</button></section><section><details><summary>Historique des piges</summary><p id="history"></p></details></section><small>Édition prototype : associations proposées principalement à partir des titres, non vérifiées dans les paroles. Les liens ouvrent des recherches ciblées. Internet requis pour écouter les chansons.</small></main><script>
 const raw=`fr|Amour|L’amour existe encore~Céline Dion;Quand on n’a que l’amour~Jacques Brel;L’amour est sans pitié~Jean Leloup
 fr|Nuit|Nuit de folie~Début de soirée;Une nuit à Paris~Les Rita Mitsouko
 fr|Soleil|Le soleil donne~Laurent Voulzy;Au soleil~Jenifer
@@ -498,7 +498,257 @@ en|Sweetest|Sweetest Thing~U2
 en|Thing|Sweetest Thing~U2;Crazy Little Thing Called Love~Queen
 en|Elevation|Elevation~U2
 en|Vertigo|Vertigo~U2
-en|Viva|Viva la Vida~Coldplay`;
+en|Viva|Viva la Vida~Coldplay
+fr|Aime|Je l’aime à mourir~Francis Cabrel;J’aime ta grand-mère~Les Trois Accords;J’t’aime comme un fou~Robert Charlebois
+fr|Grand|Grand champion~Les Trois Accords;J’aime ta grand-mère~Les Trois Accords;Un beau grand slow~Éric Lapointe
+fr|Ira|On ira~Jean-Jacques Goldman;On ira~Zaz
+fr|Tête|Diego libre dans sa tête~Michel Berger;La tête haute~Les Cowboys Fringants
+fr|Sous|Sous le vent~Céline Dion;Sous le vent~Garou
+fr|Vole|Vole~Céline Dion;Je vole~Michel Sardou
+fr|Fous|Fous n’importe où~Daniel Bélanger;Les temps fous~Daniel Bélanger
+fr|Ange|Les ailes d’un ange~Robert Charlebois;Mon ange~Éric Lapointe
+fr|Haute|La dame de Haute-Savoie~Francis Cabrel;La tête haute~Les Cowboys Fringants
+fr|Terre|Piscine hors terre~Les Trois Accords;Terre promise~Éric Lapointe
+fr|Faire|Il y a tant à faire~Daniel Bélanger;Qu’est-ce que ça peut ben faire~Éric Lapointe
+fr|Avant|Avant de partir~Roch Voisine;Comme avant~Marie-Mai
+fr|Femme|Être une femme~Michel Sardou;Femme de rêve~Claude Dubois
+fr|Nuits|Trois nuits par semaine~Indochine;Les nuits parisiennes~Louise Attaque
+fr|Mourir|Je l’aime à mourir~Francis Cabrel;Mourir d’aimer~Charles Aznavour
+fr|Autres|Un garçon pas comme les autres~Céline Dion;Un musicien parmi tant d’autres~Harmonium
+fr|France|Le roi de France~Jean Leloup;Le France~Michel Sardou
+fr|Corrida|La corrida~Francis Cabrel;La corrida de la Corriveau~Mes Aïeux
+fr|Automne|Toune d’automne~Les Cowboys Fringants;Depuis l’automne~Harmonium
+fr|Importe|Fous n’importe où~Daniel Bélanger;N’importe quoi~Éric Lapointe
+fr|Pourtant|Pourtant~Roch Voisine;Et pourtant~Charles Aznavour
+fr|Formidable|For me formidable~Charles Aznavour;Formidable~Stromae
+fr|Eux|Chanter pour ceux qui sont loin de chez eux~Michel Berger
+fr|Fin|La fin du show~Les Cowboys Fringants
+fr|Cul|Ti-cul~Les Cowboys Fringants
+fr|Vol|Vol à l’étalage~Les Trois Accords
+fr|Roi|Le roi de France~Jean Leloup
+fr|Hui|Aujourd’hui je dis bonjour à la vie~Harmonium
+fr|Dis|Aujourd’hui je dis bonjour à la vie~Harmonium
+fr|Moé|Passe-moé la puck~Les Colocs
+fr|Gun|Loadé comme un gun~Éric Lapointe
+fr|Ben|Qu’est-ce que ça peut ben faire~Éric Lapointe
+fr|Pis|Tant pis~Roch Voisine
+fr|Ils|Comme ils disent~Charles Aznavour
+fr|Bay|Canary Bay~Indochine
+fr|Boy|College Boy~Indochine
+fr|Léa|Léa~Louise Attaque
+fr|Qué|Qué vendrá~Zaz
+fr|Ave|Ave Cesaria~Stromae
+fr|Mal|La forêt des mal-aimés~Pierre Lapointe
+fr|Nom|Au nom des cieux galvanisés~Pierre Lapointe
+fr|Peu|Un peu plus haut un peu plus loin~Ginette Reno
+fr|Pain|Le petit pain au chocolat~Joe Dassin
+fr|Fois|Il était une fois nous deux~Joe Dassin
+fr|Murs|Les murs de poussière~Francis Cabrel
+fr|Dame|La dame de Haute-Savoie~Francis Cabrel
+fr|Bout|Au bout de mes rêves~Jean-Jacques Goldman
+fr|Pars|Puisque tu pars~Jean-Jacques Goldman
+fr|Cire|Poupée de cire poupée de son~France Gall
+fr|Ceux|Chanter pour ceux qui sont loin de chez eux~Michel Berger
+fr|Chez|Chanter pour ceux qui sont loin de chez eux~Michel Berger
+fr|Sais|Je sais pas~Céline Dion
+fr|Irai|J’irai où tu iras~Céline Dion
+fr|Iras|J’irai où tu iras~Céline Dion
+fr|Show|La fin du show~Les Cowboys Fringants
+fr|Gars|Le gars de la compagnie~Les Cowboys Fringants
+fr|Mère|J’aime ta grand-mère~Les Trois Accords
+fr|Hors|Piscine hors terre~Les Trois Accords
+fr|Lost|I Lost My Baby~Jean Leloup
+fr|Baby|I Lost My Baby~Jean Leloup
+fr|Dôme|Le dôme~Jean Leloup
+fr|Joue|Je joue de la guitare~Jean Leloup
+fr|Jack|Jack Monoloy~Gilles Vigneault
+fr|Doux|Le doux chagrin~Gilles Vigneault
+fr|Vert|Vert~Harmonium
+fr|Tite|Juste une p’tite nuite~Les Colocs
+fr|Dédé|Dédé~Les Colocs
+fr|Puck|Passe-moé la puck~Les Colocs
+fr|Aura|Tant qu’il y aura des enfants~Marjo
+fr|Quoi|N’importe quoi~Éric Lapointe
+fr|Beau|Un beau grand slow~Éric Lapointe
+fr|Slow|Un beau grand slow~Éric Lapointe
+fr|Peut|Qu’est-ce que ça peut ben faire~Éric Lapointe
+fr|Lacs|Les lacs du Connemara~Michel Sardou
+fr|Être|Être une femme~Michel Sardou
+fr|Vais|Je vais t’aimer~Michel Sardou
+fr|Bals|Les bals populaires~Michel Sardou
+fr|Rire|Le rire du sergent~Michel Sardou
+fr|Hier|Hier encore~Charles Aznavour
+fr|June|Alice et June~Indochine
+fr|Soit|Ainsi soit je~Mylène Farmer
+fr|Veux|Je veux~Zaz
+fr|Faut|Il faut que tu t’en ailles~Marie-Mai
+fr|Trop|Jamais trop tard~Marie-Mai
+fr|Tard|Jamais trop tard~Marie-Mai
+fr|Déni|Le déni de l’évidence~Mes Aïeux
+fr|Oies|Les oies sauvages~Mes Aïeux
+fr|Dieu|Si Dieu existe~Claude Dubois
+fr|Haut|Un peu plus haut un peu plus loin~Ginette Reno
+fr|Suis|Je ne suis qu’une chanson~Ginette Reno
+fr|Salut|Salut les amoureux~Joe Dassin
+fr|Petit|Le petit pain au chocolat~Joe Dassin
+fr|Était|Il était une fois nous deux~Joe Dassin
+fr|Marie|Petite Marie~Francis Cabrel
+fr|Encre|L’encre de tes yeux~Francis Cabrel
+fr|Écrit|C’est écrit~Francis Cabrel
+fr|Quand|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Bonne|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Donne|Je te donne~Jean-Jacques Goldman
+fr|Signe|Il suffira d’un signe~Jean-Jacques Goldman
+fr|Rêves|Au bout de mes rêves~Jean-Jacques Goldman
+fr|Sache|Sache que je~Jean-Jacques Goldman
+fr|Diego|Diego libre dans sa tête~Michel Berger
+fr|Libre|Diego libre dans sa tête~Michel Berger
+fr|Seras|Seras-tu là~Michel Berger
+fr|Ziggy|Ziggy~Céline Dion
+fr|Reine|La reine~Les Cowboys Fringants
+fr|Shack|Le shack à Hector~Les Cowboys Fringants
+fr|Berne|En berne~Les Cowboys Fringants
+fr|Corps|Dans mon corps~Les Trois Accords
+fr|Laide|La vie est laide~Jean Leloup
+fr|Opium|Opium~Daniel Bélanger
+fr|Ailes|Les ailes d’un ange~Robert Charlebois
+fr|Saint|La danse à Saint-Dilon~Gilles Vigneault
+fr|Dilon|La danse à Saint-Dilon~Gilles Vigneault
+fr|Parmi|Un musicien parmi tant d’autres~Harmonium
+fr|Dixie|Dixie~Harmonium
+fr|Juste|Juste une p’tite nuite~Les Colocs
+fr|Nuite|Juste une p’tite nuite~Les Colocs
+fr|Passe|Passe-moé la puck~Les Colocs
+fr|Celle|Celle qui va~Marjo
+fr|Loadé|Loadé comme un gun~Éric Lapointe
+fr|Motel|Motel 117~Éric Lapointe
+fr|Serai|Je te serai fidèle~Roch Voisine
+fr|Vieux|Les vieux mariés~Michel Sardou
+en|Like|Cuts Like a Knife~Bryan Adams;Man I Feel Like a Woman~Shania Twain;Like a Virgin~Madonna;Like a Prayer~Madonna;Someone Like You~Adele
+en|Take|Take a Chance on Me~ABBA;Take a Bow~Rihanna;Take It Easy~Eagles;Every Breath You Take~The Police
+en|Back|We Are Never Ever Getting Back Together~Taylor Swift;I Won’t Hold You Back~Toto;Don’t Look Back in Anger~Oasis;Back in Black~AC/DC
+en|New|New Kid in Town~Eagles;New York State of Mind~Billy Joel;New Year’s Day~U2
+en|Come|Come Together~The Beatles;When I Come Around~Green Day;Come as You Are~Nirvana
+en|True|True Blue~Madonna;True Colors~Cyndi Lauper;Sad but True~Metallica
+en|Easy|Easy on Me~Adele;Take It Easy~Eagles;Peaceful Easy Feeling~Eagles
+en|Gimme|Gimme Gimme Gimme~ABBA;Gimme More~Britney Spears;Gimme Shelter~The Rolling Stones
+en|Bed|Bed of Roses~Bon Jovi;Whose Bed Have Your Boots Been Under~Shania Twain
+en|Any|Any Man of Mine~Shania Twain;Any Way You Want It~Journey
+en|Got|The One That Got Away~Katy Perry;Janie’s Got a Gun~Aerosmith
+en|Say|Say You’ll Be There~Spice Girls;Some Might Say~Oasis
+en|Know|Does Your Mother Know~ABBA;How Will I Know~Whitney Houston
+en|Much|That Don’t Impress Me Much~Shania Twain;Too Much~Spice Girls
+en|Mine|Any Man of Mine~Shania Twain;Sweet Child o’ Mine~Guns N’ Roses
+en|Make|The Way You Make Me Feel~Michael Jackson;Make You Feel My Love~Adele
+en|Open|Open Your Heart~Madonna;Open Arms~Journey
+en|Live|Live to Tell~Madonna;Live Forever~Oasis
+en|Look|Look What You Made Me Do~Taylor Swift;Don’t Look Back in Anger~Oasis
+en|Were|I Knew You Were Trouble~Taylor Swift;When We Were Young~Adele
+en|More|Baby One More Time~Britney Spears;Gimme More~Britney Spears
+en|Long|As Long as You Love Me~Backstreet Boys;You Shook Me All Night Long~AC/DC
+en|Ways|Separate Ways~Journey;Mysterious Ways~U2
+en|Girls|Fat Bottomed Girls~Queen;Girls Just Want to Have Fun~Cyndi Lauper
+en|Woman|Have You Ever Really Loved a Woman~Bryan Adams;Man I Feel Like a Woman~Shania Twain
+en|Still|You’re Still the One~Shania Twain;I Still Haven’t Found What I’m Looking For~U2
+en|Wanna|Wanna Be Startin’ Somethin’~Michael Jackson;I Wanna Dance with Somebody~Whitney Houston
+en|Found|We Found Love~Rihanna;I Still Haven’t Found What I’m Looking For~U2
+en|Start|We Didn’t Start the Fire~Billy Joel;Start Me Up~The Rolling Stones
+en|Every|Every Breath You Take~The Police;Every Little Thing She Does Is Magic~The Police
+en|Stand|Don’t Stand So Close to Me~The Police;Stand by Me~Oasis
+en|Around|Wrapped Around Your Finger~The Police;When I Come Around~Green Day
+en|Trouble|I Knew You Were Trouble~Taylor Swift;Trouble~Coldplay
+en|Mia|Mamma Mia~ABBA
+en|Now|Don’t Stop Me Now~Queen
+en|Fat|Fat Bottomed Girls~Queen
+en|Ray|Ray of Light~Madonna
+en|Set|Set Fire to the Rain~Adele
+en|Bow|Take a Bow~Rihanna
+en|Won|I Won’t Hold You Back~Toto
+en|Own|Go Your Own Way~Fleetwood Mac
+en|Kid|New Kid in Town~Eagles
+en|Usa|Born in the USA~Bruce Springsteen
+en|Die|Only the Good Die Young~Billy Joel
+en|Fun|Girls Just Want to Have Fun~Cyndi Lauper
+en|Bop|She Bop~Cyndi Lauper
+en|Fix|Fix You~Coldplay
+en|Box|Heart-Shaped Box~Nirvana
+en|Gun|Janie’s Got a Gun~Aerosmith
+en|War|Civil War~Guns N’ Roses
+en|Sad|Sad but True~Metallica
+en|But|Sad but True~Metallica
+en|Get|You Can’t Always Get What You Want~The Rolling Stones
+en|Kind|A Kind of Magic~Queen
+en|Give|You Give Love a Bad Name~Bon Jovi
+en|Dead|Wanted Dead or Alive~Bon Jovi
+en|Keep|Keep the Faith~Bon Jovi
+en|Cuts|Cuts Like a Knife~Bryan Adams
+en|Gone|When You’re Gone~Bryan Adams
+en|Jean|Billie Jean~Michael Jackson
+en|Heal|Heal the World~Michael Jackson
+en|Tiny|Tiny Dancer~Elton John
+en|Jets|Bennie and the Jets~Elton John
+en|Need|All You Need Is Love~The Beatles
+en|Papa|Papa Don’t Preach~Madonna
+en|Isla|La Isla Bonita~Madonna
+en|Tell|Live to Tell~Madonna
+en|Anti|Anti-Hero~Taylor Swift
+en|Made|Look What You Made Me Do~Taylor Swift
+en|Knew|I Knew You Were Trouble~Taylor Swift
+en|Deep|Rolling in the Deep~Adele
+en|Rude|Rude Boy~Rihanna
+en|Oops|Oops I Did It Again~Britney Spears
+en|Quit|Quit Playing Games with My Heart~Backstreet Boys
+en|Call|The Call~Backstreet Boys
+en|Arms|Open Arms~Journey
+en|Line|Hold the Line~Toto
+en|Lies|Little Lies~Fleetwood Mac
+en|Sara|Sara~Fleetwood Mac
+en|Fast|Life in the Fast Lane~Eagles
+en|Town|New Kid in Town~Eagles
+en|Days|Glory Days~Bruce Springsteen
+en|Didn|We Didn’t Start the Fire~Billy Joel
+en|York|New York State of Mind~Billy Joel
+en|Mind|New York State of Mind~Billy Joel
+en|Vida|Viva la Vida~Coldplay
+en|Full|A Sky Full of Stars~Coldplay
+en|Hymn|Hymn for the Weekend~Coldplay
+en|Year|New Year’s Day~U2
+en|Case|Basket Case~Green Day
+en|Ends|Wake Me Up When September Ends~Green Day
+en|Guns|21 Guns~Green Day
+en|Some|Some Might Say~Oasis
+en|Teen|Smells Like Teen Spirit~Nirvana
+en|Miss|I Don’t Want to Miss a Thing~Aerosmith
+en|Door|Knockin’ on Heaven’s Door~Guns N’ Roses
+en|Done|Dirty Deeds Done Dirt Cheap~AC/DC
+en|Dirt|Dirty Deeds Done Dirt Cheap~AC/DC
+en|Else|Nothing Else Matters~Metallica
+en|Fade|Fade to Black~Metallica
+en|Fuel|Fuel~Metallica
+en|Seek|Seek and Destroy~Metallica
+en|Jack|Jumpin’ Jack Flash~The Rolling Stones
+en|Mamma|Mamma Mia~ABBA
+en|Takes|The Winner Takes It All~ABBA
+en|Super|Super Trouper~ABBA
+en|Livin|Livin’ on a Prayer~Bon Jovi
+en|Alive|Wanted Dead or Alive~Bon Jovi
+en|Roses|Bed of Roses~Bon Jovi
+en|Knife|Cuts Like a Knife~Bryan Adams
+en|Loved|Have You Ever Really Loved a Woman~Bryan Adams
+en|Whose|Whose Bed Have Your Boots Been Under~Shania Twain
+en|Boots|Whose Bed Have Your Boots Been Under~Shania Twain
+en|Human|Human Nature~Michael Jackson
+en|Brick|Goodbye Yellow Brick Road~Elton John
+en|Rigby|Eleanor Rigby~The Beatles
+en|While|While My Guitar Gently Weeps~The Beatles
+en|Weeps|While My Guitar Gently Weeps~The Beatles
+en|Blank|Blank Space~Taylor Swift
+en|Space|Blank Space~Taylor Swift
+en|Story|Love Story~Taylor Swift
+en|Cruel|Cruel Summer~Taylor Swift
+en|Style|Style~Taylor Swift
+en|Gurls|California Gurls~Katy Perry
+en|Brain|Love on the Brain~Rihanna`;
 const bank=raw.split('\n').map(l=>{let [lang,word,s]=l.split('|');return {lang,word,songs:s.split(';').map(x=>x.split('~'))}});const $=id=>document.getElementById(id);let reply=null;let used=[],current=null,points=1,closed=false,awarded=false,timer=null,teams=[{name:'Équipe 1',score:0},{name:'Équipe 2',score:0}];const doubles=['Chante deux extraits sans reprendre le même artiste.','Chante 15 secondes sans hésiter.','Chante un extrait et fais deviner l’artiste à ton équipe.','Chante un extrait en alternant avec un partenaire.','Chante un extrait puis donne un autre titre du même artiste.','Chante deux chansons différentes contenant le mot.','Chante 20 secondes consécutives, avec le mot.','Chante un extrait et nomme le titre et l’artiste.','Chante un extrait en duo.','Chante un extrait avec une imitation de l’artiste.','Chante deux extraits de styles différents.','Chante un extrait puis fais chanter le refrain à ton équipe.','Chante un extrait contenant le mot deux fois.','Chante un extrait de 25 secondes.'];const triples=['Chante deux chansons et nomme leurs deux artistes.','Chante trois extraits avec ton équipe, chacun à son tour.','Chante deux extraits de décennies différentes et nomme les décennies.','Trouve trois chansons différentes contenant le mot.','Chante 30 secondes avec une chorégraphie improvisée.','Trouve trois chansons de trois artistes différents.','Chante trois extraits et nomme leurs titres.','Chante deux extraits contenant le mot et identifie leurs artistes sans aide.'];const random=a=>a[Math.floor(Math.random()*a.length)];const christmas=new Set("noël,neige,minuit,père,papa,sapin,cloche,renne,cadeaux,blanche,joyeux,douce,vent,christmas,snow,winter,silver,bell,santa,claus,jingle,merry,bright,silent,holy,little,drummer,wonderland,frosty,snowman,rudolph,reindeer,sleigh,last,tree".split(","));const qc=/Céline Dion|Cowboys Fringants|Trois Accords|Colocs|Jean Leloup|Daniel Bélanger|Marie-Mai|Marjo|Corbeau|La Chicane|Richard Desjardins|Claude Dubois|Mes Aïeux|Ginette Reno|Éric Lapointe|Roch Voisine|Robert Charlebois|Gilles Vigneault|Michel Rivard|Harmonium|Pierre Lapointe|Bruno Pelletier|Garou/i;const easyWords=new Set("amour nuit soleil cœur vie monde route yeux pluie mer neige fille danser temps bonheur fou belle maman chanson lune feu main encore jamais rêve demain bleu rose aimer toi moi love baby fire night heart rain dance dream time life world girl boy crazy happy home road sky sun moon stars light blue red music party kiss eyes cry hello stay run free water wind stop go you me".split(" "));function difficulty(x){return easyWords.has(x.word.toLowerCase())?"easy":x.word.length>=9?"hard":"medium"}function pool(){return bank.filter(x=>($('theme').value==='all'||($('theme').value==='christmas'&&christmas.has(x.word.toLowerCase()))||($('theme').value==='qc'&&x.songs.some(a=>qc.test(a[1]))))&&($('difficulty').value==='all'||difficulty(x)===$('difficulty').value)&&($('lang').value==='both'||x.lang===$('lang').value)&&!used.includes(x))}function update(){ $('remaining').textContent=pool().length+' mots disponibles • '+bank.length+' dans la banque';$('history').textContent=used.map(x=>x.word).join(' • ')}function draw(){stopTimer();let p=pool();if(!p.length){alert('Banque épuisée pour cette langue. Lancez une nouvelle partie.');return}reply=null;current=random(p);used.push(current);let r=Math.random()*100;let tr=$('triple').checked?Number($('tripleRate').value):0;let dr=$('double').checked?Number($('doubleRate').value):0;points=r<tr?3:r<tr+dr?2:1;closed=false;awarded=false;$('word').textContent=current.word.toUpperCase();$('kind').textContent=points===1?'PIGE CLASSIQUE • 1 POINT':points===2?'🔥 COMPTE DOUBLE • 2 POINTS':'⚡ COMPTE TRIPLE • 3 POINTS';$('mission').textContent=points===1?'Chante un extrait contenant ce mot.':random(points===2?doubles:triples);$('answers').replaceChildren();$('clock').textContent=$('duration').value==='0'?'—':$('duration').value+' s';update();renderTeams()}function stopTimer(){clearInterval(timer);timer=null}function startTimer(){if(reply)return;stopTimer();if(!current||closed||awarded)return;let n=Number($('duration').value);if(!n)return;$('clock').textContent=n+' s';timer=setInterval(()=>{n--;$('clock').textContent=n>0?n+' s':'TEMPS ÉCOULÉ!';if(!n){stopTimer();beep(220)}},1000)}function hint(){if(!current||closed||reply)return;$('answers').textContent='Indice : '+current.songs[0][1]}function reveal(){if(!current)return;if(reply)reply.active=false;stopTimer();closed=true;let a=$('answers');a.replaceChildren();let h=document.createElement('h3');h.textContent='Réponses proposées';a.append(h);current.songs.forEach(([title,artist])=>{let p=document.createElement('p');p.textContent=title+' — '+artist+' ';for(let [label,url] of [['YouTube','https://www.youtube.com/results?search_query='],['Spotify','https://open.spotify.com/search/']]){let link=document.createElement('a');link.href=url+encodeURIComponent(title+' '+artist);link.target='_blank';link.rel='noopener';link.textContent=label;p.append(link,document.createTextNode('  '))}a.append(p)});let s=document.createElement('small');s.textContent='Pistes à vérifier dans les paroles. Aucun nouveau point pour cette pige.';a.append(s);renderTeams()}function renderTeams(){let root=$('teams');root.replaceChildren();teams.forEach((t,i)=>{let d=document.createElement('div');d.className='team';let input=document.createElement('input');input.value=t.name;input.setAttribute('aria-label','Nom équipe');input.oninput=()=>t.name=input.value;let score=document.createElement('strong');score.textContent=t.score;let minus=document.createElement('button');minus.textContent='−1';minus.onclick=()=>{t.score=Math.max(0,t.score-1);renderTeams()};let plus=document.createElement('button');plus.textContent='+'+points;plus.disabled=!current||closed||awarded||(reply!==null&&(!reply.active||reply.team!==i));plus.onclick=()=>{t.score+=points;awarded=true;if(reply)reply.active=false;stopTimer();renderTeams()};d.append(input,score,minus,plus);root.append(d)})}function addTeam(){if(teams.length>=10)return;teams.push({name:'Équipe '+(teams.length+1),score:0});renderTeams()}function resetGame(){if(!confirm('Réinitialiser les piges et les scores?'))return;stopTimer();reply=null;used=[];current=null;points=1;closed=false;awarded=false;teams.forEach(t=>t.score=0);$('play').dataset.points=1;$('word').textContent='PRÊTS?';$('kind').textContent='À VOS MICROS';$('mission').textContent='Pigez votre premier mot.';$('clock').textContent='—';$('answers').replaceChildren();update();renderTeams()}$('lang').onchange=update;$('theme').onchange=update;$('difficulty').onchange=update;update();renderTeams();
 const key='pogne-v3';let sound=true, audio, installEvent;
 function beep(freq=440){if(!sound)return;try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();let o=audio.createOscillator(),g=audio.createGain();o.frequency.value=freq;g.gain.setValueAtTime(.08,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.22);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.23)}catch(e){}}
