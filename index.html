@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#100b1d"><link rel="icon" href="icon-192.png"><title>Pogne le mic!</title><style>*{box-sizing:border-box}body{background:#100b1d;color:#fff;font:18px system-ui;margin:0}main{max-width:760px;margin:auto;padding:20px}h1{text-align:center;color:#ff52cf;font-size:clamp(32px,7vw,64px);margin:12px 0;text-shadow:0 0 24px #e32b9c}header{text-align:center;letter-spacing:4px;color:#59e8ff}section{background:#251a39;border:1px solid #493461;border-radius:20px;padding:20px;margin:16px 0}button,select,input{font:inherit;border-radius:12px;padding:12px;border:1px solid #75568e;background:#342449;color:white}button{cursor:pointer}button:hover{filter:brightness(1.3)}button:disabled{opacity:.4} .primary{background:#ed3cb5;color:#100b1d;font-weight:900;width:100%;font-size:23px}#word{font-size:clamp(45px,12vw,100px);font-weight:900;overflow-wrap:anywhere;margin:20px 0}#play{text-align:center}#kind,#clock{color:#59e8ff;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}a{color:#59e8ff}small{color:#c5b5d8}.team{display:flex;gap:8px;align-items:center;margin:8px 0}.team input{width:40%;min-width:0}.team strong{flex:1;text-align:center;font-size:26px}summary{cursor:pointer}label{display:block;margin:8px 0}#answers{text-align:left}#answers p{border-top:1px solid #59456c;padding-top:12px}#word.pop{animation:pop .45s ease-out}@keyframes pop{0%{transform:scale(.65);opacity:0}100%{transform:scale(1);opacity:1}}button:focus-visible{outline:3px solid #59e8ff} @media(prefers-reduced-motion:reduce){#word.pop{animation:none}} .tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.tools button{font-size:14px} #play[data-points="2"]{border-color:#ff52cf;box-shadow:0 0 20px #ff52cf33}#play[data-points="3"]{border-color:#ffd45b;box-shadow:0 0 20px #ffd45b44}</style><main><header>LE PARTY MUSICAL • V4.0</header><h1>🎤 POGNE LE MIC!</h1><div class="tools"><button id="sound">🔊 Son</button><button id="full">⛶ Plein écran</button><button id="install" hidden>Installer</button></div><section><details><summary>Paramètres de partie</summary><label>Langue <select id="lang"><option value="both">Mixte</option><option value="fr">Français</option><option value="en">Anglais</option></select></label><label>Répertoire <select id="theme"><option value="all">Tous les succès</option><option value="christmas">Noël</option></select></label><label>Chronomètre <select id="duration"><option value="0">Sans limite</option><option>5</option><option>10</option><option selected>20</option><option>30</option><option>60</option></select> secondes</label><label><input type="checkbox" id="double" checked> Défis doubles (25 %)</label><label><input type="checkbox" id="triple" checked> Défis triples (5 %)</label><button onclick="resetGame()">Nouvelle partie</button></details></section><section id="play"><div id="kind">À VOS MICROS</div><div id="word">PRÊTS?</div><div id="mission">Pigez votre premier mot.</div><h2 id="clock">—</h2><div class="row"><button onclick="startTimer()">▶ Chrono</button><button onclick="stopTimer()">Ⅱ Arrêt</button></div><p><button class="primary" onclick="draw()">⤨ NOUVELLE PIGE</button></p><div class="row"><button onclick="hint()">💡 Indice</button><button onclick="reveal()">🐱 Langue au chat</button></div><div id="answers"></div><p><small id="remaining"></small></p></section><section><h2>Pointage</h2><div id="teams"></div><button onclick="addTeam()">+ Équipe</button></section><section><details><summary>Historique des piges</summary><p id="history"></p></details></section><small>Édition prototype : associations proposées principalement à partir des titres, non vérifiées dans les paroles. Les liens ouvrent des recherches ciblées. Internet requis pour écouter les chansons.</small></main><script>
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#100b1d"><link rel="icon" href="icon-192.png"><title>Pogne le mic!</title><style>*{box-sizing:border-box}body{background:#100b1d;color:#fff;font:18px system-ui;margin:0}main{max-width:760px;margin:auto;padding:20px}h1{text-align:center;color:#ff52cf;font-size:clamp(32px,7vw,64px);margin:12px 0;text-shadow:0 0 24px #e32b9c}header{text-align:center;letter-spacing:4px;color:#59e8ff}section{background:#251a39;border:1px solid #493461;border-radius:20px;padding:20px;margin:16px 0}button,select,input{font:inherit;border-radius:12px;padding:12px;border:1px solid #75568e;background:#342449;color:white}button{cursor:pointer}button:hover{filter:brightness(1.3)}button:disabled{opacity:.4} .primary{background:#ed3cb5;color:#100b1d;font-weight:900;width:100%;font-size:23px}#word{font-size:clamp(45px,12vw,100px);font-weight:900;overflow-wrap:anywhere;margin:20px 0}#play{text-align:center}#kind,#clock{color:#59e8ff;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}a{color:#59e8ff}small{color:#c5b5d8}.team{display:flex;gap:8px;align-items:center;margin:8px 0}.team input{width:40%;min-width:0}.team strong{flex:1;text-align:center;font-size:26px}summary{cursor:pointer}label{display:block;margin:8px 0}#answers{text-align:left}#answers p{border-top:1px solid #59456c;padding-top:12px}#word.pop{animation:pop .45s ease-out}@keyframes pop{0%{transform:scale(.65);opacity:0}100%{transform:scale(1);opacity:1}}button:focus-visible{outline:3px solid #59e8ff} @media(prefers-reduced-motion:reduce){#word.pop{animation:none}} .tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.tools button{font-size:14px} #play[data-points="2"]{border-color:#ff52cf;box-shadow:0 0 20px #ff52cf33}#play[data-points="3"]{border-color:#ffd45b;box-shadow:0 0 20px #ffd45b44}</style><main><header>LE PARTY MUSICAL • V5.0</header><h1>🎤 POGNE LE MIC!</h1><div class="tools"><button id="sound">🔊 Son</button><button id="full">⛶ Plein écran</button><button id="install" hidden>Installer</button></div><section><details><summary>Paramètres de partie</summary><label>Langue <select id="lang"><option value="both">Mixte</option><option value="fr">Français</option><option value="en">Anglais</option></select></label><label>Répertoire <select id="theme"><option value="all">Tous les succès</option><option value="christmas">Noël</option><option value="qc">Artistes québécois (sélection)</option></select></label><label>Difficulté <select id="difficulty"><option value="all">Tous</option><option value="easy">Facile</option><option value="medium">Intermédiaire</option><option value="hard">Difficile</option></select></label><label>Chronomètre <select id="duration"><option value="0">Sans limite</option><option>5</option><option>10</option><option selected>20</option><option>30</option><option>60</option></select> secondes</label><label><input type="checkbox" id="double" checked> Défis doubles <select id="doubleRate"><option>10</option><option selected>25</option><option>40</option></select> %</label><label><input type="checkbox" id="triple" checked> Défis triples <select id="tripleRate"><option>2</option><option selected>5</option><option>10</option></select> %</label><button onclick="resetGame()">Nouvelle partie</button></details></section><section id="play"><div id="kind">À VOS MICROS</div><div id="word">PRÊTS?</div><div id="mission">Pigez votre premier mot.</div><h2 id="clock">—</h2><div class="row"><button onclick="startTimer()">▶ Chrono</button><button onclick="stopTimer()">Ⅱ Arrêt</button></div><p><button class="primary" onclick="draw()">⤨ NOUVELLE PIGE</button></p><div class="row"><button onclick="hint()">💡 Indice</button><button onclick="reveal()">🐱 Langue au chat</button></div><div id="answers"></div><p><small id="remaining"></small></p></section><section><h2>Pointage</h2><div id="teams"></div><button onclick="addTeam()">+ Équipe</button></section><section><details><summary>Historique des piges</summary><p id="history"></p></details></section><small>Édition prototype : associations proposées principalement à partir des titres, non vérifiées dans les paroles. Les liens ouvrent des recherches ciblées. Internet requis pour écouter les chansons.</small></main><script>
 const raw=`fr|Amour|L’amour existe encore~Céline Dion;Quand on n’a que l’amour~Jacques Brel;L’amour est sans pitié~Jean Leloup
 fr|Nuit|Nuit de folie~Début de soirée;Une nuit à Paris~Les Rita Mitsouko
 fr|Soleil|Le soleil donne~Laurent Voulzy;Au soleil~Jenifer
@@ -279,13 +279,232 @@ en|Faith|Faith~George Michael
 en|Hope|Hope~Shaggy
 en|Dreaming|California Dreamin’~The Mamas & the Papas
 en|California|California Girls~The Beach Boys
-en|Canada|O Canada~Traditionnel`;
-const bank=raw.split('\n').map(l=>{let [lang,word,s]=l.split('|');return {lang,word,songs:s.split(';').map(x=>x.split('~'))}});const $=id=>document.getElementById(id);let used=[],current=null,points=1,closed=false,awarded=false,timer=null,teams=[{name:'Équipe 1',score:0},{name:'Équipe 2',score:0}];const doubles=['Chante deux extraits sans reprendre le même artiste.','Chante 15 secondes sans hésiter.','Chante un extrait et fais deviner l’artiste à ton équipe.','Chante un extrait en alternant avec un partenaire.','Chante un extrait puis donne un autre titre du même artiste.','Chante deux chansons différentes contenant le mot.','Chante 20 secondes consécutives, avec le mot.','Chante un extrait et nomme le titre et l’artiste.','Chante un extrait en duo.','Chante un extrait avec une imitation de l’artiste.','Chante deux extraits de styles différents.','Chante un extrait puis fais chanter le refrain à ton équipe.','Chante un extrait contenant le mot deux fois.','Chante un extrait de 25 secondes.'];const triples=['Chante deux chansons et nomme leurs deux artistes.','Chante trois extraits avec ton équipe, chacun à son tour.','Chante deux extraits de décennies différentes et nomme les décennies.','Trouve trois chansons différentes contenant le mot.','Chante 30 secondes avec une chorégraphie improvisée.','Trouve trois chansons de trois artistes différents.','Chante trois extraits et nomme leurs titres.','Chante deux extraits contenant le mot et identifie leurs artistes sans aide.'];const random=a=>a[Math.floor(Math.random()*a.length)];const christmas=new Set("noël,neige,minuit,père,papa,sapin,cloche,renne,cadeaux,blanche,joyeux,douce,vent,christmas,snow,winter,silver,bell,santa,claus,jingle,merry,bright,silent,holy,little,drummer,wonderland,frosty,snowman,rudolph,reindeer,sleigh,last,tree".split(","));function pool(){return bank.filter(x=>($ ('theme').value==='all'||christmas.has(x.word.toLowerCase()))&&($('lang').value==='both'||x.lang===$('lang').value)&&!used.includes(x))}function update(){ $('remaining').textContent=pool().length+' mots disponibles • '+bank.length+' dans la banque';$('history').textContent=used.map(x=>x.word).join(' • ')}function draw(){stopTimer();let p=pool();if(!p.length){alert('Banque épuisée pour cette langue. Lancez une nouvelle partie.');return}current=random(p);used.push(current);let r=Math.random();points=$('triple').checked&&r<.05?3:$('double').checked&&r<($('triple').checked?.30:.25)?2:1;closed=false;awarded=false;$('word').textContent=current.word.toUpperCase();$('kind').textContent=points===1?'PIGE CLASSIQUE • 1 POINT':points===2?'🔥 COMPTE DOUBLE • 2 POINTS':'⚡ COMPTE TRIPLE • 3 POINTS';$('mission').textContent=points===1?'Chante un extrait contenant ce mot.':random(points===2?doubles:triples);$('answers').replaceChildren();$('clock').textContent=$('duration').value==='0'?'—':$('duration').value+' s';update();renderTeams()}function stopTimer(){clearInterval(timer);timer=null}function startTimer(){stopTimer();if(!current||closed||awarded)return;let n=Number($('duration').value);if(!n)return;$('clock').textContent=n+' s';timer=setInterval(()=>{n--;$('clock').textContent=n>0?n+' s':'TEMPS ÉCOULÉ!';if(!n)stopTimer()},1000)}function hint(){if(!current||closed)return;$('answers').textContent='Indice : '+current.songs[0][1]}function reveal(){if(!current)return;stopTimer();closed=true;let a=$('answers');a.replaceChildren();let h=document.createElement('h3');h.textContent='Réponses proposées';a.append(h);current.songs.forEach(([title,artist])=>{let p=document.createElement('p');p.textContent=title+' — '+artist+' ';for(let [label,url] of [['YouTube','https://www.youtube.com/results?search_query='],['Spotify','https://open.spotify.com/search/']]){let link=document.createElement('a');link.href=url+encodeURIComponent(title+' '+artist);link.target='_blank';link.rel='noopener';link.textContent=label;p.append(link,document.createTextNode('  '))}a.append(p)});let s=document.createElement('small');s.textContent='Pistes à vérifier dans les paroles. Aucun nouveau point pour cette pige.';a.append(s);renderTeams()}function renderTeams(){let root=$('teams');root.replaceChildren();teams.forEach((t,i)=>{let d=document.createElement('div');d.className='team';let input=document.createElement('input');input.value=t.name;input.setAttribute('aria-label','Nom équipe');input.oninput=()=>t.name=input.value;let score=document.createElement('strong');score.textContent=t.score;let minus=document.createElement('button');minus.textContent='−1';minus.onclick=()=>{t.score=Math.max(0,t.score-1);renderTeams()};let plus=document.createElement('button');plus.textContent='+'+points;plus.disabled=!current||closed||awarded;plus.onclick=()=>{t.score+=points;awarded=true;stopTimer();renderTeams()};d.append(input,score,minus,plus);root.append(d)})}function addTeam(){if(teams.length>=10)return;teams.push({name:'Équipe '+(teams.length+1),score:0});renderTeams()}function resetGame(){if(!confirm('Réinitialiser les piges et les scores?'))return;stopTimer();used=[];current=null;points=1;closed=false;awarded=false;teams.forEach(t=>t.score=0);$('play').dataset.points=1;$('word').textContent='PRÊTS?';$('kind').textContent='À VOS MICROS';$('mission').textContent='Pigez votre premier mot.';$('clock').textContent='—';$('answers').replaceChildren();update();renderTeams()}$('lang').onchange=update;$('theme').onchange=update;update();renderTeams();
+en|Canada|O Canada~Traditionnel
+fr|Mots|Les mots~Mylène Farmer
+fr|Bohème|La bohème~Charles Aznavour
+fr|Copains|Les copains d'abord~Georges Brassens
+fr|Amoureux|Les amoureux des bancs publics~Georges Brassens
+fr|Amoureuse|Amoureuse~Véronique Sanson
+fr|Étoile|Une étoile~Les Cowboys Fringants
+fr|Octobre|Octobre~Francis Cabrel
+fr|Mistral|Mistral gagnant~Renaud
+fr|Gagnant|Mistral gagnant~Renaud
+fr|Piano|Le piano de la plage~Charles Trenet
+fr|Plage|La plage aux romantiques~Pascal Danel
+fr|Romantiques|La plage aux romantiques~Pascal Danel
+fr|Paris|Sous le ciel de Paris~Édith Piaf
+fr|Ciel|Sous le ciel de Paris~Édith Piaf
+fr|Québec|Québec mon pays bleu~Roger Whittaker
+fr|Nord|Les gens du Nord~Enrico Macias
+fr|Sud|Le Sud~Nino Ferrer
+fr|Goût|Le goût de l'eau~Daniel Bélanger
+fr|Eau|L'eau vive~Guy Béart
+fr|Vive|L'eau vive~Guy Béart
+fr|Hymne|Hymne à l'amour~Édith Piaf
+fr|Foule|La foule~Édith Piaf
+fr|Milord|Milord~Édith Piaf
+fr|Regrette|Non, je ne regrette rien~Édith Piaf
+fr|Non|Non, je ne regrette rien~Édith Piaf
+fr|Oui|Oui, je l'adore~Pauline Ester
+fr|Adore|Oui, je l'adore~Pauline Ester
+fr|Bambino|Bambino~Dalida
+fr|Paroles|Paroles, paroles~Dalida et Alain Delon
+fr|Lundi|Le lundi au soleil~Claude François
+fr|Magnolias|Magnolias for Ever~Claude François
+fr|Alexandrie|Alexandrie Alexandra~Claude François
+fr|Habitude|Comme d'habitude~Claude François
+fr|Comme|Comme d'habitude~Claude François
+fr|Bêtises|Les bêtises~Sabine Paturel
+fr|Démons|Les démons de minuit~Images
+fr|Désenchantée|Désenchantée~Mylène Farmer
+fr|Libertine|Libertine~Mylène Farmer
+fr|California|California~Mylène Farmer
+fr|Sans|Sans contrefaçon~Mylène Farmer
+fr|Contrefaçon|Sans contrefaçon~Mylène Farmer
+fr|Évidemment|Évidemment~France Gall
+fr|Résiste|Résiste~France Gall
+fr|Debout|Il jouait du piano debout~France Gall
+fr|Jouait|Il jouait du piano debout~France Gall
+fr|Ella|Ella, elle l'a~France Gall
+fr|Besoin|Besoin d'amour~Starmania
+fr|Businessman|Le blues du businessman~Claude Dubois
+fr|Blues|Le blues du businessman~Claude Dubois
+fr|Stone|Le monde est stone~Starmania
+fr|Complainte|La complainte de la serveuse automate~Starmania
+fr|Serveuse|La complainte de la serveuse automate~Starmania
+fr|SOS|SOS d'un terrien en détresse~Daniel Balavoine
+fr|Terrien|SOS d'un terrien en détresse~Daniel Balavoine
+fr|Détresse|SOS d'un terrien en détresse~Daniel Balavoine
+fr|Sauver|Sauver l'amour~Daniel Balavoine
+fr|Chanteur|Le chanteur~Daniel Balavoine
+fr|Ailleurs|Ailleurs~Marjo
+fr|Chats|Chats sauvages~Marjo
+fr|Sauvages|Chats sauvages~Marjo
+fr|Provocante|Provocante~Marjo
+fr|Illégal|Illégal~Corbeau
+fr|Mentir|Mentir~Marie-Mai
+fr|Crier|Crier~Marie-Mai
+fr|Emmène|Emmène-moi~La Chicane
+fr|Calvaire|Calvaire~La Chicane
+fr|Tu|Tu m'aimes-tu~Richard Desjardins
+fr|Aimes|Tu m'aimes-tu~Richard Desjardins
+fr|Menteur|Le menteur~Daniel Bélanger
+fr|Rêver|Rêver mieux~Daniel Bélanger
+fr|Mieux|Rêver mieux~Daniel Bélanger
+fr|Sèche|Sèche tes pleurs~Daniel Bélanger
+fr|Pleurs|Sèche tes pleurs~Daniel Bélanger
+fr|Printemps|Les deux printemps~Daniel Bélanger
+fr|Deux|Les deux printemps~Daniel Bélanger
+fr|Sortez|Sortez-moi de moi~Daniel Bélanger
+fr|Échappée|L'échappée~Les Cowboys Fringants
+fr|Marine|La marine marchande~Les Cowboys Fringants
+fr|Marchande|La marine marchande~Les Cowboys Fringants
+fr|Amérique|L'Amérique pleure~Les Cowboys Fringants
+fr|Pleure|L'Amérique pleure~Les Cowboys Fringants
+fr|Toune|La toune d'automne~Les Cowboys Fringants
+fr|Plus|Plus rien~Les Cowboys Fringants
+fr|Tant|Tant qu'on aura de l'amour~Les Cowboys Fringants
+fr|Dégénérations|Dégénérations~Mes Aïeux
+fr|Julie|Julie~Les Colocs
+fr|Répondeur|Le répondeur~Les Colocs
+fr|Rue|La rue principale~Les Colocs
+fr|Principale|La rue principale~Les Colocs
+fr|Tassez|Tassez-vous de d'là~Les Colocs
+fr|Belzébuth|Belzébuth~Les Colocs
+fr|Balade|La balade des gens heureux~Gérard Lenorman
+fr|Heureux|La balade des gens heureux~Gérard Lenorman
+fr|Michèle|Michèle~Gérard Lenorman
+fr|Gros|Gros zéro~Les Trois Accords
+fr|Zéro|Gros zéro~Les Trois Accords
+fr|Saskatchewan|Saskatchewan~Les Trois Accords
+fr|Lucille|Lucille~Les Trois Accords
+fr|Bing|Bing Bing~Les Trois Accords
+fr|Caméra|Caméra vidéo~Les Trois Accords
+fr|Vidéo|Caméra vidéo~Les Trois Accords
+fr|Ouvre|Ouvre tes yeux Simon!~Les Trois Accords
+fr|Simon|Ouvre tes yeux Simon!~Les Trois Accords
+fr|Épaule|Sur mon épaule~Les Cowboys Fringants
+fr|Pub|Pub Royal~Les Cowboys Fringants
+fr|Royal|Pub Royal~Les Cowboys Fringants
+fr|Banane|La banane~Philippe Katerine
+fr|Louxor|Louxor j'adore~Philippe Katerine
+fr|Lion|Le lion est mort ce soir~Henri Salvador
+fr|Mort|Le lion est mort ce soir~Henri Salvador
+fr|Jardin|Jardin d'hiver~Henri Salvador
+fr|Travail|Le travail c'est la santé~Henri Salvador
+fr|Santé|Le travail c'est la santé~Henri Salvador
+fr|Bicyclette|À bicyclette~Yves Montand
+fr|Feuilles|Les feuilles mortes~Yves Montand
+fr|Mortes|Les feuilles mortes~Yves Montand
+en|Beat|Beat It~Michael Jackson
+en|Billie|Billie Jean~Michael Jackson
+en|Thriller|Thriller~Michael Jackson
+en|Smooth|Smooth Criminal~Michael Jackson
+en|Criminal|Smooth Criminal~Michael Jackson
+en|Man|Man in the Mirror~Michael Jackson
+en|Mirror|Man in the Mirror~Michael Jackson
+en|Dirty|Dirty Diana~Michael Jackson
+en|Diana|Dirty Diana~Michael Jackson
+en|Earth|Earth Song~Michael Jackson
+en|Care|They Don't Care About Us~Michael Jackson
+en|Us|They Don't Care About Us~Michael Jackson
+en|Bohemian|Bohemian Rhapsody~Queen
+en|Rhapsody|Bohemian Rhapsody~Queen
+en|Break|I Want to Break Free~Queen
+en|Want|I Want to Break Free~Queen;I Want It That Way~Backstreet Boys
+en|Another|Another One Bites the Dust~Queen
+en|Dust|Another One Bites the Dust~Queen
+en|Bites|Another One Bites the Dust~Queen
+en|Killer|Killer Queen~Queen
+en|Bicycle|Bicycle Race~Queen
+en|Race|Bicycle Race~Queen
+en|Flash|Flash~Queen
+en|Show|The Show Must Go On~Queen
+en|Must|The Show Must Go On~Queen
+en|Go|The Show Must Go On~Queen;Let It Go~Idina Menzel
+en|Let|Let It Be~The Beatles;Let It Go~Idina Menzel
+en|Help|Help!~The Beatles
+en|Hey|Hey Jude~The Beatles
+en|Jude|Hey Jude~The Beatles
+en|Strawberry|Strawberry Fields Forever~The Beatles
+en|Fields|Strawberry Fields Forever~The Beatles
+en|Submarine|Yellow Submarine~The Beatles
+en|Lucy|Lucy in the Sky with Diamonds~The Beatles
+en|Diamonds|Lucy in the Sky with Diamonds~The Beatles;Diamonds~Rihanna
+en|Penny|Penny Lane~The Beatles
+en|Lane|Penny Lane~The Beatles
+en|Here|Here Comes the Sun~The Beatles
+en|Comes|Here Comes the Sun~The Beatles
+en|Twist|Twist and Shout~The Beatles
+en|Hard|A Hard Day's Night~The Beatles
+en|Ticket|Ticket to Ride~The Beatles
+en|Ride|Ticket to Ride~The Beatles
+en|Madonna|Lady Madonna~The Beatles
+en|Lady|Lady Madonna~The Beatles;Lady~Kenny Rogers
+en|Material|Material Girl~Madonna
+en|Virgin|Like a Virgin~Madonna
+en|Prayer|Like a Prayer~Madonna;Livin' on a Prayer~Bon Jovi
+en|Vogue|Vogue~Madonna
+en|Holiday|Holiday~Madonna
+en|Frozen|Frozen~Madonna
+en|Secret|Secret~Madonna
+en|Express|Express Yourself~Madonna
+en|Yourself|Express Yourself~Madonna;Lose Yourself~Eminem
+en|Borderline|Borderline~Madonna
+en|Star|Lucky Star~Madonna;A Sky Full of Stars~Coldplay
+en|Hung|Hung Up~Madonna
+en|Up|Hung Up~Madonna;Wake Me Up~Avicii
+en|Wake|Wake Me Up~Avicii
+en|Poker|Poker Face~Lady Gaga
+en|Face|Poker Face~Lady Gaga
+en|Romance|Bad Romance~Lady Gaga
+en|Paparazzi|Paparazzi~Lady Gaga
+en|Born|Born This Way~Lady Gaga;Born to Run~Bruce Springsteen
+en|Way|Born This Way~Lady Gaga;I Want It That Way~Backstreet Boys
+en|Shallow|Shallow~Lady Gaga et Bradley Cooper
+en|Alejandro|Alejandro~Lady Gaga
+en|Applause|Applause~Lady Gaga
+en|Edge|The Edge of Glory~Lady Gaga
+en|Glory|The Edge of Glory~Lady Gaga
+en|Wrecking|Wrecking Ball~Miley Cyrus
+en|Ball|Wrecking Ball~Miley Cyrus
+en|Climb|The Climb~Miley Cyrus
+en|Malibu|Malibu~Miley Cyrus
+en|Roar|Roar~Katy Perry
+en|Firework|Firework~Katy Perry
+en|Teenage|Teenage Dream~Katy Perry
+en|Chained|Chained to the Rhythm~Katy Perry
+en|Rhythm|Chained to the Rhythm~Katy Perry;Rhythm Is a Dancer~Snap!
+en|Dancer|Rhythm Is a Dancer~Snap!
+en|Wide|Wide Awake~Katy Perry
+en|Awake|Wide Awake~Katy Perry
+en|Umbrella|Umbrella~Rihanna
+en|Work|Work~Rihanna
+en|Only|Only Girl (In the World)~Rihanna
+en|Monster|The Monster~Eminem et Rihanna
+en|Lose|Lose Yourself~Eminem
+en|Real|The Real Slim Shady~Eminem
+en|Slim|The Real Slim Shady~Eminem
+en|Shady|The Real Slim Shady~Eminem
+en|Stan|Stan~Eminem
+en|Without|Without Me~Eminem;With or Without You~U2
+en|Me|Without Me~Eminem;Take on Me~a-ha
+en|Streets|Where the Streets Have No Name~U2
+en|Name|Where the Streets Have No Name~U2;Say My Name~Destiny's Child
+en|Sunday|Sunday Bloody Sunday~U2
+en|Bloody|Sunday Bloody Sunday~U2
+en|Pride|Pride (In the Name of Love)~U2
+en|Sweetest|Sweetest Thing~U2
+en|Thing|Sweetest Thing~U2;Crazy Little Thing Called Love~Queen
+en|Elevation|Elevation~U2
+en|Vertigo|Vertigo~U2
+en|Viva|Viva la Vida~Coldplay`;
+const bank=raw.split('\n').map(l=>{let [lang,word,s]=l.split('|');return {lang,word,songs:s.split(';').map(x=>x.split('~'))}});const $=id=>document.getElementById(id);let used=[],current=null,points=1,closed=false,awarded=false,timer=null,teams=[{name:'Équipe 1',score:0},{name:'Équipe 2',score:0}];const doubles=['Chante deux extraits sans reprendre le même artiste.','Chante 15 secondes sans hésiter.','Chante un extrait et fais deviner l’artiste à ton équipe.','Chante un extrait en alternant avec un partenaire.','Chante un extrait puis donne un autre titre du même artiste.','Chante deux chansons différentes contenant le mot.','Chante 20 secondes consécutives, avec le mot.','Chante un extrait et nomme le titre et l’artiste.','Chante un extrait en duo.','Chante un extrait avec une imitation de l’artiste.','Chante deux extraits de styles différents.','Chante un extrait puis fais chanter le refrain à ton équipe.','Chante un extrait contenant le mot deux fois.','Chante un extrait de 25 secondes.'];const triples=['Chante deux chansons et nomme leurs deux artistes.','Chante trois extraits avec ton équipe, chacun à son tour.','Chante deux extraits de décennies différentes et nomme les décennies.','Trouve trois chansons différentes contenant le mot.','Chante 30 secondes avec une chorégraphie improvisée.','Trouve trois chansons de trois artistes différents.','Chante trois extraits et nomme leurs titres.','Chante deux extraits contenant le mot et identifie leurs artistes sans aide.'];const random=a=>a[Math.floor(Math.random()*a.length)];const christmas=new Set("noël,neige,minuit,père,papa,sapin,cloche,renne,cadeaux,blanche,joyeux,douce,vent,christmas,snow,winter,silver,bell,santa,claus,jingle,merry,bright,silent,holy,little,drummer,wonderland,frosty,snowman,rudolph,reindeer,sleigh,last,tree".split(","));const qc=/Céline Dion|Cowboys Fringants|Trois Accords|Colocs|Jean Leloup|Daniel Bélanger|Marie-Mai|Marjo|Corbeau|La Chicane|Richard Desjardins|Claude Dubois|Mes Aïeux|Ginette Reno|Éric Lapointe|Roch Voisine|Robert Charlebois|Gilles Vigneault|Michel Rivard|Harmonium|Pierre Lapointe|Bruno Pelletier|Garou/i;const easyWords=new Set("amour nuit soleil cœur vie monde route yeux pluie mer neige fille danser temps bonheur fou belle maman chanson lune feu main encore jamais rêve demain bleu rose aimer toi moi love baby fire night heart rain dance dream time life world girl boy crazy happy home road sky sun moon stars light blue red music party kiss eyes cry hello stay run free water wind stop go you me".split(" "));function difficulty(x){return easyWords.has(x.word.toLowerCase())?"easy":x.word.length>=9?"hard":"medium"}function pool(){return bank.filter(x=>($('theme').value==='all'||($('theme').value==='christmas'&&christmas.has(x.word.toLowerCase()))||($('theme').value==='qc'&&x.songs.some(a=>qc.test(a[1]))))&&($('difficulty').value==='all'||difficulty(x)===$('difficulty').value)&&($('lang').value==='both'||x.lang===$('lang').value)&&!used.includes(x))}function update(){ $('remaining').textContent=pool().length+' mots disponibles • '+bank.length+' dans la banque';$('history').textContent=used.map(x=>x.word).join(' • ')}function draw(){stopTimer();let p=pool();if(!p.length){alert('Banque épuisée pour cette langue. Lancez une nouvelle partie.');return}current=random(p);used.push(current);let r=Math.random()*100;let tr=$('triple').checked?Number($('tripleRate').value):0;let dr=$('double').checked?Number($('doubleRate').value):0;points=r<tr?3:r<tr+dr?2:1;closed=false;awarded=false;$('word').textContent=current.word.toUpperCase();$('kind').textContent=points===1?'PIGE CLASSIQUE • 1 POINT':points===2?'🔥 COMPTE DOUBLE • 2 POINTS':'⚡ COMPTE TRIPLE • 3 POINTS';$('mission').textContent=points===1?'Chante un extrait contenant ce mot.':random(points===2?doubles:triples);$('answers').replaceChildren();$('clock').textContent=$('duration').value==='0'?'—':$('duration').value+' s';update();renderTeams()}function stopTimer(){clearInterval(timer);timer=null}function startTimer(){stopTimer();if(!current||closed||awarded)return;let n=Number($('duration').value);if(!n)return;$('clock').textContent=n+' s';timer=setInterval(()=>{n--;$('clock').textContent=n>0?n+' s':'TEMPS ÉCOULÉ!';if(!n){stopTimer();beep(220)}},1000)}function hint(){if(!current||closed)return;$('answers').textContent='Indice : '+current.songs[0][1]}function reveal(){if(!current)return;stopTimer();closed=true;let a=$('answers');a.replaceChildren();let h=document.createElement('h3');h.textContent='Réponses proposées';a.append(h);current.songs.forEach(([title,artist])=>{let p=document.createElement('p');p.textContent=title+' — '+artist+' ';for(let [label,url] of [['YouTube','https://www.youtube.com/results?search_query='],['Spotify','https://open.spotify.com/search/']]){let link=document.createElement('a');link.href=url+encodeURIComponent(title+' '+artist);link.target='_blank';link.rel='noopener';link.textContent=label;p.append(link,document.createTextNode('  '))}a.append(p)});let s=document.createElement('small');s.textContent='Pistes à vérifier dans les paroles. Aucun nouveau point pour cette pige.';a.append(s);renderTeams()}function renderTeams(){let root=$('teams');root.replaceChildren();teams.forEach((t,i)=>{let d=document.createElement('div');d.className='team';let input=document.createElement('input');input.value=t.name;input.setAttribute('aria-label','Nom équipe');input.oninput=()=>t.name=input.value;let score=document.createElement('strong');score.textContent=t.score;let minus=document.createElement('button');minus.textContent='−1';minus.onclick=()=>{t.score=Math.max(0,t.score-1);renderTeams()};let plus=document.createElement('button');plus.textContent='+'+points;plus.disabled=!current||closed||awarded;plus.onclick=()=>{t.score+=points;awarded=true;stopTimer();renderTeams()};d.append(input,score,minus,plus);root.append(d)})}function addTeam(){if(teams.length>=10)return;teams.push({name:'Équipe '+(teams.length+1),score:0});renderTeams()}function resetGame(){if(!confirm('Réinitialiser les piges et les scores?'))return;stopTimer();used=[];current=null;points=1;closed=false;awarded=false;teams.forEach(t=>t.score=0);$('play').dataset.points=1;$('word').textContent='PRÊTS?';$('kind').textContent='À VOS MICROS';$('mission').textContent='Pigez votre premier mot.';$('clock').textContent='—';$('answers').replaceChildren();update();renderTeams()}$('lang').onchange=update;$('theme').onchange=update;$('difficulty').onchange=update;update();renderTeams();
 const key='pogne-v3';let sound=true, audio, installEvent;
 function beep(freq=440){if(!sound)return;try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();let o=audio.createOscillator(),g=audio.createGain();o.frequency.value=freq;g.gain.setValueAtTime(.08,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.22);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.23)}catch(e){}}
-function save(){try{localStorage.setItem(key,JSON.stringify({used:used.map(x=>bank.indexOf(x)),current:bank.indexOf(current),points,closed,awarded,teams,sound,theme:$('theme').value,lang:$('lang').value,duration:$('duration').value,double:$('double').checked,triple:$('triple').checked,mission:$('mission').textContent,kind:$('kind').textContent}))}catch(e){}}
-function restore(){try{let v=JSON.parse(localStorage.getItem(key));if(!v)return;used=v.used.map(i=>bank[i]).filter(Boolean);current=bank[v.current]||null;points=v.points;closed=v.closed;awarded=v.awarded;teams=v.teams;sound=v.sound;$('lang').value=v.lang;$('theme').value=v.theme||'all';$('duration').value=v.duration;$('double').checked=v.double;$('triple').checked=v.triple;$('mission').textContent=v.mission;$('kind').textContent=v.kind;if(current){$('word').textContent=current.word.toUpperCase();if(closed)reveal()}$('play').dataset.points=points;update();renderTeams()}catch(e){}}
-const oldDraw=draw;draw=function(){oldDraw();$('play').dataset.points=points;$('word').classList.remove('pop');void $('word').offsetWidth;$('word').classList.add('pop');beep(points===3?880:points===2?660:440);save()};
+function save(){try{localStorage.setItem(key,JSON.stringify({used:used.map(x=>bank.indexOf(x)),current:bank.indexOf(current),points,closed,awarded,teams,sound,theme:$('theme').value,difficulty:$('difficulty').value,doubleRate:$('doubleRate').value,tripleRate:$('tripleRate').value,lang:$('lang').value,duration:$('duration').value,double:$('double').checked,triple:$('triple').checked,mission:$('mission').textContent,kind:$('kind').textContent}))}catch(e){}}
+function restore(){try{let v=JSON.parse(localStorage.getItem(key));if(!v)return;used=v.used.map(i=>bank[i]).filter(Boolean);current=bank[v.current]||null;points=v.points;closed=v.closed;awarded=v.awarded;teams=v.teams;sound=v.sound;$('lang').value=v.lang;$('theme').value=v.theme||'all';$('difficulty').value=v.difficulty||'all';$('doubleRate').value=v.doubleRate||'25';$('tripleRate').value=v.tripleRate||'5';$('duration').value=v.duration;$('double').checked=v.double;$('triple').checked=v.triple;$('mission').textContent=v.mission;$('kind').textContent=v.kind;if(current){$('word').textContent=current.word.toUpperCase();if(closed)reveal()}$('play').dataset.points=points;update();renderTeams()}catch(e){}}
+doubles.push('Chante un extrait contenant le mot et nomme un autre succès de cet artiste.','Chante deux chansons contenant le mot, en alternance avec un partenaire.');triples.push('Chante trois extraits contenant le mot, sans répéter un artiste.');const oldDraw=draw;draw=function(){oldDraw();$('play').dataset.points=points;$('word').classList.remove('pop');void $('word').offsetWidth;$('word').classList.add('pop');beep(points===3?880:points===2?660:440);save()};
 const oldRender=renderTeams;renderTeams=function(){oldRender();save()};
 // Restore before the first save from the wrapped renderer.
 restore();$('sound').textContent=sound?'🔊 Son':'🔇 Son';$('sound').onclick=()=>{sound=!sound;$('sound').textContent=sound?'🔊 Son':'🔇 Son';beep();save()};$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){alert('Plein écran non disponible dans ce navigateur.')}};
