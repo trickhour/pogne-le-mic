@@ -1,3 +1,5 @@
 V22.42.4 : 98 associations ajoutées de mémoire, non vérifiées individuellement. 48 nouveaux mots. Filtre hors titre conservé.
 
 V22.42.5 : 18 associations ajoutées, 6 nouveaux mots. Sélection de mémoire, non vérifiée individuellement.
+
+V22.42.6 : 39 associations, 23 nouveaux mots, sélection de mémoire non vérifiée individuellement.
