@@ -1,1 +1,1 @@
-V22.42.2 : filtre strict des mots présents dans les titres, sans retour automatique aux titres. Les catégories sans association admissible sont exclues de la roue. Associations existantes non vérifiées individuellement; aucune nouvelle association ajoutée.
+V22.42.3 : 153 associations supplémentaires, 92 nouveaux mots. Associations proposées de mémoire, non vérifiées individuellement. Filtre hors titre conservé.
