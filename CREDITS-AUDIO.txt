@@ -1,0 +1,4 @@
+Arrangements originaux générés pour POGNE LE MIC!
+Rendu instrumental : TimGM6mb, Tim Brechbill (2004), David Bolton (2010), GPL-2.
+Source : https://github.com/musescore/musescore-old/commit/90c33ef9d87b3f5ff92efd3b07d89eb455fb1fef
+Les MP3 sont des rendus musicaux, pas des enregistrements de musiciens en direct. Applaudissements synthétiques conservés.
