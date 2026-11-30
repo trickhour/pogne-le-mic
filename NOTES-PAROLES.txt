@@ -3,3 +3,5 @@ V22.42.4 : 98 associations ajoutées de mémoire, non vérifiées individuelleme
 V22.42.5 : 18 associations ajoutées, 6 nouveaux mots. Sélection de mémoire, non vérifiée individuellement.
 
 V22.42.6 : 39 associations, 23 nouveaux mots, sélection de mémoire non vérifiée individuellement.
+
+V22.42.7 : 70 nouvelles associations, 40 nouveaux mots. Sélection de mémoire, non vérifiée sur des sources de paroles.
