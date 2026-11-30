@@ -1,207 +1,207 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#100b1d"><link rel="icon" href="icon-192.png"><title>Pogne le mic!</title><style>*{box-sizing:border-box}body{background:#100b1d;color:#fff;font:18px system-ui;margin:0}main{max-width:760px;margin:auto;padding:20px}h1{text-align:center;color:#ff52cf;font-size:clamp(32px,7vw,64px);margin:12px 0;text-shadow:0 0 24px #e32b9c}header{text-align:center;letter-spacing:4px;color:#59e8ff}section{background:#251a39;border:1px solid #493461;border-radius:20px;padding:20px;margin:16px 0}button,select,input{font:inherit;border-radius:12px;padding:12px;border:1px solid #75568e;background:#342449;color:white}button{cursor:pointer}button:hover{filter:brightness(1.3)}button:disabled{opacity:.4} .primary{background:#ed3cb5;color:#100b1d;font-weight:900;width:100%;font-size:23px}#word{font-size:clamp(45px,12vw,100px);font-weight:900;overflow-wrap:anywhere;margin:20px 0}#play{text-align:center}#kind,#clock{color:#59e8ff;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}a{color:#59e8ff}small{color:#c5b5d8}.team{display:flex;gap:8px;align-items:center;margin:8px 0}.team input{width:40%;min-width:0}.team strong{flex:1;text-align:center;font-size:26px}summary{cursor:pointer}label{display:block;margin:8px 0}#answers{text-align:left}#answers p{border-top:1px solid #59456c;padding-top:12px}#word.pop{animation:pop .45s ease-out}@keyframes pop{0%{transform:scale(.65);opacity:0}100%{transform:scale(1);opacity:1}}button:focus-visible{outline:3px solid #59e8ff} @media(prefers-reduced-motion:reduce){#word.pop{animation:none}} .tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.tools button{font-size:14px} #play[data-points="2"]{border-color:#ff52cf;box-shadow:0 0 20px #ff52cf33}#play[data-points="3"]{border-color:#ffd45b;box-shadow:0 0 20px #ffd45b44}</style><main><header>LE PARTY MUSICAL • V11.0</header><h1>🎤 POGNE LE MIC!</h1><div class="tools"><button id="sound">🔊 Son</button><button id="full">⛶ Plein écran</button><button id="install" hidden>Installer</button></div><section><details><summary>Paramètres de partie</summary><label>Langue <select id="lang"><option value="both">Mixte</option><option value="fr">Français</option><option value="en">Anglais</option></select></label><label>Répertoire <select id="theme" multiple size="7" style="width:100%"><option value="all">Toute la banque</option><option value="christmas">Noël</option><option value="qc">Artistes québécois (sélection)</option><option value="60">Années 60</option><option value="70">Années 70</option><option value="80">Années 80</option><option value="90">Années 90</option><option value="2000">Années 2000</option><option value="2010">Années 2010</option><option value="2020">Années 2020</option><option value="kids">Chansons pour enfants</option><option value="cartoon">Dessins animés</option><option value="series">Séries télévisées</option><option value="film">Chansons de films</option><option value="disney">Disney</option><option value="musical">Comédies musicales</option><option value="rock">Rock</option><option value="pop">Pop</option><option value="country">Country</option><option value="disco">Disco</option><option value="dance">Dance</option><option value="rap">Rap</option><option value="party">Party / karaoké</option><option value="trad">Traditionnel</option></select><small>Ctrl + clic pour plusieurs thèmes. Toute la banque ignore les filtres de langue et de difficulté.</small></label><label>Difficulté <select id="difficulty"><option value="all">Tous</option><option value="easy">Facile</option><option value="medium">Intermédiaire</option><option value="hard">Difficile</option></select></label><label>Chronomètre <select id="duration"><option value="0">Sans limite</option><option>5</option><option>10</option><option selected>20</option><option>30</option><option>60</option></select> secondes</label><label><input type="checkbox" id="double" checked> Défis doubles <select id="doubleRate"><option>10</option><option selected>25</option><option>40</option></select> %</label><label><input type="checkbox" id="triple" checked> Défis triples <select id="tripleRate"><option>2</option><option selected>5</option><option>10</option></select> %</label><label><input type="checkbox" id="replyEnabled" checked> Droit de réplique (10 secondes)</label><label><input type="checkbox" id="surprises" checked> Événements surprises (10 % des piges classiques)</label><button onclick="resetGame()">Nouvelle partie</button></details></section><section id="play"><div id="kind">À VOS MICROS</div><div id="word">PRÊTS?</div><div id="mission">Pigez votre premier mot.</div><h2 id="clock">—</h2><div class="row"><button onclick="startTimer()">▶ Chrono</button><button onclick="stopTimer()">Ⅱ Arrêt</button></div><p><button class="primary" onclick="draw()">⤨ NOUVELLE PIGE</button></p><div class="row"><button onclick="hint()">💡 Indice</button><button onclick="reveal()">🐱 Langue au chat</button></div><div id="replyBox" hidden><h3>⚡ Droit de réplique</h3><label>Équipe qui a échoué <select id="failedTeam"></select></label><label>Équipe adverse <select id="replyTeam"></select></label><button id="launchReply" onclick="launchReply()">Lancer la réplique</button></div><p id="replyStatus" aria-live="polite"></p><button id="replyButton" onclick="openReply()" disabled>⚡ Droit de réplique</button><div class="row"><button id="finalButton" onclick="startFinal()">🏆 Grande finale</button></div><button id="confirmFinal" hidden onclick="closed=true;renderTeams()">Confirmer le résultat final</button><p id="finalStatus" aria-live="polite"></p><div id="bonusBox" hidden style="border:1px solid #ffd45b;border-radius:14px;padding:12px;margin:14px 0;text-align:left"><h3 style="color:#ffd45b">⭐ Points supplémentaires</h3><p id="bonusSinger"></p><p id="bonusTheme"></p><label>Chanson validée <select id="bonusSong" onchange="renderBonus()"></select></label><button id="themeBonus" onclick="grantBonus('theme')">🎵 En plein dans le thème +1</button><label>Équipe experte <select id="expertTeam"></select></label><button id="expertBonus" onclick="grantBonus('expert')">🧠 Titre ET artiste +1</button><p id="bonusStatus" aria-live="polite"></p><small>Valide chaque chanson réellement chantée. Un bonus de chaque type par chanson, sans multiplicateur.</small></div><div id="answers"></div><p><small id="remaining"></small></p></section><section><h2>Pointage</h2><div id="teams"></div><button onclick="addTeam()">+ Équipe</button></section><section><details><summary>Historique des piges</summary><p id="history"></p></details></section><section><details><summary>Consulter toute la banque de mots</summary><input id="bankSearch" placeholder="Rechercher un mot ou un artiste" style="width:100%"><p id="bankCount"></p><div id="bankList" style="max-height:450px;overflow:auto"></div></details></section><small>Édition prototype : associations proposées principalement à partir des titres, non vérifiées dans les paroles. Les liens ouvrent des recherches ciblées. Internet requis pour écouter les chansons.</small></main><script>
-const raw=`fr|Amour|L’amour existe encore~Céline Dion;Quand on n’a que l’amour~Jacques Brel;L’amour est sans pitié~Jean Leloup
-fr|Nuit|Nuit de folie~Début de soirée;Une nuit à Paris~Les Rita Mitsouko
-fr|Soleil|Le soleil donne~Laurent Voulzy;Au soleil~Jenifer
-fr|Cœur|Pour que tu m’aimes encore~Céline Dion;Mon cœur est un violon~Lucienne Boyer
-fr|Vie|La vie en rose~Édith Piaf;C’est la vie~Khaled;Il était une fois la vie~Sandra Kim;L’histoire de la vie~Le Roi Lion
-fr|Monde|Tout le monde~Zazie;Un nouveau monde~Les Cowboys Fringants;Un autre monde~Téléphone
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#100b1d"><link rel="icon" href="icon-192.png"><title>Pogne le mic!</title><style>*{box-sizing:border-box}body{background:#100b1d;color:#fff;font:18px system-ui;margin:0}main{max-width:760px;margin:auto;padding:20px}h1{text-align:center;color:#ff52cf;font-size:clamp(32px,7vw,64px);margin:12px 0;text-shadow:0 0 24px #e32b9c}header{text-align:center;letter-spacing:4px;color:#59e8ff}section{background:#251a39;border:1px solid #493461;border-radius:20px;padding:20px;margin:16px 0}button,select,input{font:inherit;border-radius:12px;padding:12px;border:1px solid #75568e;background:#342449;color:white}button{cursor:pointer}button:hover{filter:brightness(1.3)}button:disabled{opacity:.4} .primary{background:#ed3cb5;color:#100b1d;font-weight:900;width:100%;font-size:23px}#word{font-size:clamp(45px,12vw,100px);font-weight:900;overflow-wrap:anywhere;margin:20px 0}#play{text-align:center}#kind,#clock{color:#59e8ff;font-weight:bold}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}a{color:#59e8ff}small{color:#c5b5d8}.team{display:flex;gap:8px;align-items:center;margin:8px 0}.team input{width:40%;min-width:0}.team strong{flex:1;text-align:center;font-size:26px}summary{cursor:pointer}label{display:block;margin:8px 0}#answers{text-align:left}#answers p{border-top:1px solid #59456c;padding-top:12px}#word.pop{animation:pop .45s ease-out}@keyframes pop{0%{transform:scale(.65);opacity:0}100%{transform:scale(1);opacity:1}}button:focus-visible{outline:3px solid #59e8ff} @media(prefers-reduced-motion:reduce){#word.pop{animation:none}} .tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.tools button{font-size:14px} #play[data-points="2"]{border-color:#ff52cf;box-shadow:0 0 20px #ff52cf33}#play[data-points="3"]{border-color:#ffd45b;box-shadow:0 0 20px #ffd45b44}.team{display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px;border:1px solid #75568e;border-radius:14px}.team input{width:100%}.team strong{font-size:32px}.scoreActions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}.scoreActions button{flex:1;min-width:58px}.scoreActions .win{background:#ed3cb5;color:#100b1d;font-weight:bold}.scoreActions .bonus{border-color:#59e8ff} #bonusBox{font-size:15px}</style><main><header>LE PARTY MUSICAL • V12.0</header><h1>🎤 POGNE LE MIC!</h1><div class="tools"><button id="sound">🔊 Son</button><button id="full">⛶ Plein écran</button><button id="install" hidden>Installer</button></div><section><details><summary>Paramètres de partie</summary><label>Langue <select id="lang"><option value="both">Mixte</option><option value="fr">Français</option><option value="en">Anglais</option></select></label><label>Répertoire <select id="theme" multiple size="7" style="width:100%"><option value="all">Toute la banque</option><option value="christmas">Noël</option><option value="qc">Artistes québécois (sélection)</option><option value="60">Années 60</option><option value="70">Années 70</option><option value="80">Années 80</option><option value="90">Années 90</option><option value="2000">Années 2000</option><option value="2010">Années 2010</option><option value="2020">Années 2020</option><option value="kids">Chansons pour enfants</option><option value="cartoon">Dessins animés</option><option value="series">Séries télévisées</option><option value="film">Chansons de films</option><option value="disney">Disney</option><option value="musical">Comédies musicales</option><option value="rock">Rock</option><option value="pop">Pop</option><option value="country">Country</option><option value="disco">Disco</option><option value="dance">Dance</option><option value="rap">Rap</option><option value="party">Party / karaoké</option><option value="trad">Traditionnel</option></select><small>Ctrl + clic pour plusieurs thèmes. Toute la banque ignore les filtres de langue et de difficulté.</small></label><label>Difficulté <select id="difficulty"><option value="all">Tous</option><option value="easy">Facile</option><option value="medium">Intermédiaire</option><option value="hard">Difficile</option></select></label><label>Chronomètre <select id="duration"><option value="0">Sans limite</option><option>5</option><option>10</option><option selected>20</option><option>30</option><option>60</option></select> secondes</label><label><input type="checkbox" id="double" checked> Défis doubles <select id="doubleRate"><option>10</option><option selected>25</option><option>40</option></select> %</label><label><input type="checkbox" id="triple" checked> Défis triples <select id="tripleRate"><option>2</option><option selected>5</option><option>10</option></select> %</label><label><input type="checkbox" id="replyEnabled" checked> Droit de réplique (10 secondes)</label><label><input type="checkbox" id="surprises" checked> Événements surprises (10 % des piges classiques)</label><button onclick="resetGame()">Nouvelle partie</button></details></section><section id="play"><div id="kind">À VOS MICROS</div><div id="word">PRÊTS?</div><div id="mission">Pigez votre premier mot.</div><h2 id="clock">—</h2><div class="row"><button onclick="startTimer()">▶ Chrono</button><button onclick="stopTimer()">Ⅱ Arrêt</button></div><p><button class="primary" onclick="draw()">⤨ NOUVELLE PIGE</button></p><div class="row"><button onclick="hint()">💡 Indice</button><button onclick="reveal()">🐱 Langue au chat</button></div><div id="replyBox" hidden><h3>⚡ Droit de réplique</h3><label>Équipe qui a échoué <select id="failedTeam"></select></label><label>Équipe adverse <select id="replyTeam"></select></label><button id="launchReply" onclick="launchReply()">Lancer la réplique</button></div><p id="replyStatus" aria-live="polite"></p><button id="replyButton" onclick="openReply()" disabled>⚡ Droit de réplique</button><div class="row"><button id="finalButton" onclick="startFinal()">🏆 Grande finale</button></div><button id="confirmFinal" hidden onclick="closed=true;renderTeams()">Confirmer le résultat final</button><p id="finalStatus" aria-live="polite"></p><div id="bonusBox" hidden style="border:1px solid #ffd45b;border-radius:14px;padding:12px;margin:14px 0;text-align:left"><h3 style="color:#ffd45b">⭐ Points supplémentaires</h3><p id="bonusSinger"></p><p id="bonusTheme"></p><label>Chanson validée <select id="bonusSong" onchange="renderTeams()"></select></label><button id="themeBonus" onclick="grantBonus('theme')">🎵 En plein dans le thème +1</button><label>Équipe experte <select id="expertTeam"></select></label><button id="expertBonus" onclick="grantBonus('expert')">🧠 Titre ET artiste +1</button><p id="bonusStatus" aria-live="polite"></p><small>Valide chaque chanson réellement chantée. Un bonus de chaque type par chanson, sans multiplicateur.</small></div><div id="answers"></div><p><small id="remaining"></small></p></section><section><h2>Pointage</h2><div id="teams"></div><button onclick="addTeam()">+ Équipe</button></section><section><details><summary>Historique des piges</summary><p id="history"></p></details></section><section><details><summary>Consulter toute la banque de mots</summary><input id="bankSearch" placeholder="Rechercher un mot ou un artiste" style="width:100%"><p id="bankCount"></p><div id="bankList" style="max-height:450px;overflow:auto"></div></details></section><small>Édition prototype : associations proposées principalement à partir des titres, non vérifiées dans les paroles. Les liens ouvrent des recherches ciblées. Internet requis pour écouter les chansons.</small></main><script>
+const raw=`fr|Amour|L’amour existe encore~Céline Dion;Quand on n’a que l’amour~Jacques Brel;L’amour est sans pitié~Jean Leloup;Une histoire d’amour~Mireille Mathieu;Quand les hommes vivront d’amour~Raymond Lévesque;Hymne à l'amour~Édith Piaf;Besoin d'amour~Starmania;Sauver l'amour~Daniel Balavoine;Tant qu'on aura de l'amour~Les Cowboys Fringants;Je te rends ton amour~Mylène Farmer
+fr|Nuit|Nuit de folie~Début de soirée;Une nuit à Paris~Les Rita Mitsouko;Douce nuit~Traditionnel
+fr|Soleil|Le soleil donne~Laurent Voulzy;Au soleil~Jenifer;Le lundi au soleil~Claude François
+fr|Cœur|Pour que tu m’aimes encore~Céline Dion;Mon cœur est un violon~Lucienne Boyer;Les yeux du cœur~Gerry Boulet
+fr|Vie|La vie en rose~Édith Piaf;C’est la vie~Khaled;Il était une fois la vie~Sandra Kim;L’histoire de la vie~Le Roi Lion;Aujourd’hui je dis bonjour à la vie~Harmonium;La vie est laide~Jean Leloup;J’ai rencontré l’homme de ma vie~Diane Dufresne;Aujourd’hui ma vie c’est d’la marde~Lisa LeBlanc
+fr|Monde|Tout le monde~Zazie;Un nouveau monde~Les Cowboys Fringants;Un autre monde~Téléphone;Seul au monde~Corneille;Tout le bonheur du monde~Sinsemilia;Le monde est stone~Starmania;Juste pour voir le monde~La Chicane;Tout le monde en même temps~Louis-Jean Cormier;Le monde tourne fort~Vincent Vallières;Un monde merveilleux~Les Trois Accords
 fr|Route|Sur la route~Gérald De Palmas;La route~Les Cowboys Fringants
-fr|Étoiles|Les étoiles filantes~Les Cowboys Fringants;Des étoiles dans les yeux~Mickey 3D
-fr|Yeux|Les yeux du cœur~Gerry Boulet;Dans les yeux d’Émilie~Joe Dassin
+fr|Étoiles|Les étoiles filantes~Les Cowboys Fringants;Des étoiles dans les yeux~Mickey 3D;Plus près des étoiles~Gold
+fr|Yeux|Les yeux du cœur~Gerry Boulet;Dans les yeux d’Émilie~Joe Dassin;Des étoiles dans les yeux~Mickey 3D;Les larmes aux yeux~Jeane Manson et Christian Delagrange;Ouvre tes yeux Simon!~Les Trois Accords;L’encre de tes yeux~Francis Cabrel;Les yeux de la mama~Kendji Girac;Tes yeux noirs~Indochine
 fr|Pluie|La pluie~Orelsan et Stromae
-fr|Mer|La mer~Charles Trenet;La mer~Les Trois Accords
-fr|Neige|Tombe la neige~Salvatore Adamo;Mon pays~Gilles Vigneault
-fr|Pays|Mon pays~Gilles Vigneault;Le plus beau voyage~Claude Gauthier
+fr|Mer|La mer~Charles Trenet;La mer~Les Trois Accords;Je voudrais voir la mer~Michel Rivard;Les filles du bord de mer~Salvatore Adamo;Les vacances au bord de la mer~Michel Jonasz
+fr|Neige|Tombe la neige~Salvatore Adamo;Mon pays~Gilles Vigneault;La blanche neige~Traditionnel
+fr|Pays|Mon pays~Gilles Vigneault;Le plus beau voyage~Claude Gauthier;Les gens de mon pays~Gilles Vigneault;Québec mon pays bleu~Roger Whittaker;Adieu mon pays~Enrico Macias;Les filles de mon pays~Enrico Macias;Le plat pays~Jacques Brel
 fr|Fille|La fille du père Noël~Jacques Dutronc;Une fille comme toi~Marc Dupré
-fr|Danser|Danser danser~Nanette Workman
-fr|Partir|Partir un jour~2Be3;Partir~Julien Clerc
-fr|Temps|Le temps des cathédrales~Bruno Pelletier;Avec le temps~Léo Ferré
-fr|Bonheur|Le bonheur~Daniel Bélanger;Il est où le bonheur~Christophe Maé
-fr|Fou|Fou n’importe où~Daniel Bélanger;Je suis fou~Les Trois Accords
-fr|Belle|Belle~Garou, Daniel Lavoie et Patrick Fiori;Ma belle~Les Colocs;Belle~Notre-Dame de Paris
-fr|Maman|Maman~Louane;Maman~Pierre Lapointe
-fr|Chanson|Chanson pour l’Auvergnat~Georges Brassens;Une chanson douce~Henri Salvador
+fr|Danser|Danser danser~Nanette Workman;Toutes les femmes savent danser~Loud
+fr|Partir|Partir un jour~2Be3;Partir~Julien Clerc;Avant de partir~Roch Voisine
+fr|Temps|Le temps des cathédrales~Bruno Pelletier;Avec le temps~Léo Ferré;Les temps fous~Daniel Bélanger;Tout le monde en même temps~Louis-Jean Cormier;La valse à mille temps~Jacques Brel
+fr|Bonheur|Le bonheur~Daniel Bélanger;Il est où le bonheur~Christophe Maé;Tout le bonheur du monde~Sinsemilia;L’argent fait le bonheur~Les Respectables
+fr|Fou|Fou n’importe où~Daniel Bélanger;Je suis fou~Les Trois Accords;J’t’aime comme un fou~Robert Charlebois
+fr|Belle|Belle~Garou, Daniel Lavoie et Patrick Fiori;Ma belle~Les Colocs;Belle~Notre-Dame de Paris;C’est une belle histoire~Michel Fugain
+fr|Maman|Maman~Louane;Maman~Pierre Lapointe;Allô maman bobo~Alain Souchon
+fr|Chanson|Chanson pour l’Auvergnat~Georges Brassens;Une chanson douce~Henri Salvador;Je ne suis qu’une chanson~Ginette Reno
 fr|Histoire|Une histoire d’amour~Mireille Mathieu;C’est une belle histoire~Michel Fugain;L’histoire de la vie~Le Roi Lion
 fr|Lune|J’ai demandé à la lune~Indochine;Au clair de la lune~Traditionnel
 fr|Train|Le train~Vilain Pingouin;Le train du Nord~Félix Leclerc
 fr|Bière|La bière~Jacques Brel;La bière~Les Cowboys Fringants
 fr|Feu|Allumer le feu~Johnny Hallyday;Le feu~Kendji Girac et Vianney
-fr|Main|Prendre un enfant par la main~Yves Duteil;Donne-moi ta main~Les BB
-fr|Encore|Encore et encore~Francis Cabrel;Encore un soir~Céline Dion;Pour que tu m’aimes encore~Céline Dion
-fr|Jamais|Jamais assez loin~Isabelle Boulay;Ne me quitte pas~Jacques Brel
-fr|Rêve|J’ai fait un rêve~Les Cowboys Fringants;Rêver~Mylène Farmer;Ce rêve bleu~Aladdin
+fr|Main|Prendre un enfant par la main~Yves Duteil;Donne-moi ta main~Les BB;Main Girl~Charlotte Cardin
+fr|Encore|Encore et encore~Francis Cabrel;Encore un soir~Céline Dion;Pour que tu m’aimes encore~Céline Dion;L’amour existe encore~Céline Dion;Hier encore~Charles Aznavour
+fr|Jamais|Jamais assez loin~Isabelle Boulay;Ne me quitte pas~Jacques Brel;Jamais trop tard~Marie-Mai;Si jamais j’oublie~Zaz
+fr|Rêve|J’ai fait un rêve~Les Cowboys Fringants;Rêver~Mylène Farmer;Ce rêve bleu~Aladdin;Femme de rêve~Claude Dubois
 fr|Liberté|Ma liberté~Georges Moustaki;Liberté~Les Enfoirés
 fr|Paradis|Le paradis blanc~Michel Berger
-fr|Noël|Petit papa Noël~Tino Rossi;23 décembre~Beau Dommage
+fr|Noël|Petit papa Noël~Tino Rossi;23 décembre~Beau Dommage;La fille du père Noël~Jacques Dutronc;Le père Noël arrive ce soir~Traditionnel;Noël blanc~Ginette Reno;Joyeux Noël~Traditionnel;Le village de Noël~Traditionnel
 fr|Demain|Demain matin, Montréal m’attend~Michel Tremblay;Demain~Bigflo et Oli
-fr|Bleu|Le bleu lumière~Vaiana;Les mots bleus~Christophe;Ce rêve bleu~Aladdin
+fr|Bleu|Le bleu lumière~Vaiana;Les mots bleus~Christophe;Ce rêve bleu~Aladdin;Québec mon pays bleu~Roger Whittaker
 fr|Rose|La vie en rose~Édith Piaf;La rose blanche~Mickey 3D
-fr|Aimer|Savoir aimer~Florent Pagny;Aimer~Roméo et Juliette
-fr|Toi|Pour toi~Marjo;Toi et moi~Guillaume Grand
-fr|Moi|Moi… Lolita~Alizée;Moi aimer toi~Vianney
-en|Love|All You Need Is Love~The Beatles;Crazy in Love~Beyoncé;I Will Always Love You~Whitney Houston
-en|Baby|Baby One More Time~Britney Spears;Baby~Justin Bieber;Ice Ice Baby~Vanilla Ice
-en|Fire|Ring of Fire~Johnny Cash;Girl on Fire~Alicia Keys
-en|Night|Night Fever~Bee Gees;The Night We Met~Lord Huron;One More Night~Phil Collins
-en|Heart|My Heart Will Go On~Céline Dion;Total Eclipse of the Heart~Bonnie Tyler;Heart of Glass~Blondie
-en|Rain|Purple Rain~Prince;Have You Ever Seen the Rain~Creedence Clearwater Revival;November Rain~Guns N’ Roses
-en|Dance|Just Dance~Lady Gaga;I Wanna Dance with Somebody~Whitney Houston;Dance the Night~Dua Lipa;Just Dance~Lady Gaga
-en|Dream|Dream On~Aerosmith;Dream a Little Dream of Me~The Mamas & the Papas;Dream Lover~Bobby Darin
-en|Time|Time After Time~Cyndi Lauper;One More Time~Daft Punk;The Time of My Life~Bill Medley & Jennifer Warnes;Baby One More Time~Britney Spears
-en|Life|It’s My Life~Bon Jovi;Life Is a Highway~Tom Cochrane;Life on Mars?~David Bowie;Circle of Life~The Lion King;Dancing Through Life~Wicked
-en|World|We Are the World~USA for Africa;What a Wonderful World~Louis Armstrong;Everybody Wants to Rule the World~Tears for Fears;A Whole New World~Aladdin;Around the World~Daft Punk
-en|Girl|Uptown Girl~Billy Joel;Material Girl~Madonna;Girl on Fire~Alicia Keys
-en|Boy|The Boy Is Mine~Brandy & Monica;Boy~Charlie Puth
-en|Crazy|Crazy~Gnarls Barkley;Crazy in Love~Beyoncé;Crazy~Patsy Cline
+fr|Aimer|Savoir aimer~Florent Pagny;Aimer~Roméo et Juliette;Moi aimer toi~Vianney;Mourir d’aimer~Charles Aznavour;Je vais t’aimer~Michel Sardou
+fr|Toi|Pour toi~Marjo;Toi et moi~Guillaume Grand;Une fille comme toi~Marc Dupré;Moi aimer toi~Vianney;Un enfant de toi~Phil Barney;Parce que c’est toi~Axelle Red;Ça c’est vraiment toi~Téléphone;On jase de toi~Noir Silence;New York avec toi~Téléphone;Des p’tits bouts de toi~Roxane Bruneau
+fr|Moi|Moi… Lolita~Alizée;Moi aimer toi~Vianney;Donne-moi ta main~Les BB;Toi et moi~Guillaume Grand;Danse avec moi~Martine St-Clair;Oublie-moi~Cœur de pirate;Emmène-moi~La Chicane;Sortez-moi de moi~Daniel Bélanger;Fais-moi une place~Julien Clerc;Fais-moi un show de boucane~Les Sœurs Boulay;Reviens-moi~Sylvain Cossette;Souris-moi~Les Trois Accords
+en|Love|All You Need Is Love~The Beatles;Crazy in Love~Beyoncé;I Will Always Love You~Whitney Houston;I Love Rock ’n’ Roll~Joan Jett;Somebody to Love~Queen;The Power of Love~Céline Dion;Pride (In the Name of Love)~U2;Crazy Little Thing Called Love~Queen;Make You Feel My Love~Adele;As Long as You Love Me~Backstreet Boys;We Found Love~Rihanna;You Give Love a Bad Name~Bon Jovi;Love Story~Taylor Swift;Love on the Brain~Rihanna;Stupid Love~Lady Gaga;Saving All My Love for You~Whitney Houston;Send My Love~Adele
+en|Baby|Baby One More Time~Britney Spears;Baby~Justin Bieber;Ice Ice Baby~Vanilla Ice;Santa Baby~Eartha Kitt
+en|Fire|Ring of Fire~Johnny Cash;Girl on Fire~Alicia Keys;Light My Fire~The Doors;We Didn’t Start the Fire~Billy Joel;Set Fire to the Rain~Adele
+en|Night|Night Fever~Bee Gees;The Night We Met~Lord Huron;One More Night~Phil Collins;Dance the Night~Dua Lipa;Silent Night~Bing Crosby;O Holy Night~Céline Dion;A Hard Day's Night~The Beatles;You Shook Me All Night Long~AC/DC;Last Friday Night~Katy Perry;Saturday Night’s Alright for Fighting~Elton John;All Through the Night~Cyndi Lauper
+en|Heart|My Heart Will Go On~Céline Dion;Total Eclipse of the Heart~Bonnie Tyler;Heart of Glass~Blondie;Heart of Gold~Neil Young;Open Your Heart~Madonna;Heart-Shaped Box~Nirvana;Quit Playing Games with My Heart~Backstreet Boys;Shape of My Heart~Backstreet Boys;Hungry Heart~Bruce Springsteen;Change of Heart~Cyndi Lauper
+en|Rain|Purple Rain~Prince;Have You Ever Seen the Rain~Creedence Clearwater Revival;November Rain~Guns N’ Roses;Set Fire to the Rain~Adele;November Rain~Guns N' Roses
+en|Dance|Just Dance~Lady Gaga;I Wanna Dance with Somebody~Whitney Houston;Dance the Night~Dua Lipa
+en|Dream|Dream On~Aerosmith;Dream a Little Dream of Me~The Mamas & the Papas;Dream Lover~Bobby Darin;Teenage Dream~Katy Perry
+en|Time|Time After Time~Cyndi Lauper;One More Time~Daft Punk;The Time of My Life~Bill Medley & Jennifer Warnes;Baby One More Time~Britney Spears;Old Time Rock and Roll~Bob Seger;Remember the Time~Michael Jackson;The Longest Time~Billy Joel
+en|Life|It’s My Life~Bon Jovi;Life Is a Highway~Tom Cochrane;Life on Mars?~David Bowie;Circle of Life~The Lion King;Dancing Through Life~Wicked;The Time of My Life~Bill Medley & Jennifer Warnes;Life in the Fast Lane~Eagles;Spice Up Your Life~Spice Girls;Circle of Life~Elton John;Larger Than Life~Backstreet Boys
+en|World|We Are the World~USA for Africa;What a Wonderful World~Louis Armstrong;Everybody Wants to Rule the World~Tears for Fears;A Whole New World~Aladdin;Around the World~Daft Punk;Only Girl (In the World)~Rihanna;Heal the World~Michael Jackson
+en|Girl|Uptown Girl~Billy Joel;Material Girl~Madonna;Girl on Fire~Alicia Keys;Only Girl (In the World)~Rihanna;I Kissed a Girl~Katy Perry
+en|Boy|The Boy Is Mine~Brandy & Monica;Boy~Charlie Puth;Little Drummer Boy~Bing Crosby et David Bowie;Little Drummer Boy~Boney M.;Rude Boy~Rihanna
+en|Crazy|Crazy~Gnarls Barkley;Crazy in Love~Beyoncé;Crazy~Patsy Cline;Crazy Little Thing Called Love~Queen
 en|Happy|Happy~Pharrell Williams;Happy Together~The Turtles
 en|Sorry|Sorry~Justin Bieber;Sorry~Madonna
-en|Forever|Forever Young~Alphaville;Forever~Chris Brown
-en|Home|Home~Michael Bublé;Sweet Home Alabama~Lynyrd Skynyrd;Take Me Home Country Roads~John Denver
-en|Road|Take Me Home, Country Roads~John Denver;Old Town Road~Lil Nas X
-en|Sky|Sky Full of Stars~Coldplay;Spirit in the Sky~Norman Greenbaum
+en|Forever|Forever Young~Alphaville;Forever~Chris Brown;Strawberry Fields Forever~The Beatles;Live Forever~Oasis
+en|Home|Home~Michael Bublé;Sweet Home Alabama~Lynyrd Skynyrd;Take Me Home Country Roads~John Denver;Take Me Home, Country Roads~John Denver
+en|Road|Take Me Home, Country Roads~John Denver;Old Town Road~Lil Nas X;Goodbye Yellow Brick Road~Elton John
+en|Sky|Sky Full of Stars~Coldplay;Spirit in the Sky~Norman Greenbaum;A Sky Full of Stars~Coldplay;Lucy in the Sky with Diamonds~The Beatles;Wheel in the Sky~Journey
 en|Sun|Here Comes the Sun~The Beatles;Island in the Sun~Weezer
-en|Moon|Fly Me to the Moon~Frank Sinatra;Bad Moon Rising~Creedence Clearwater Revival
-en|Stars|Counting Stars~OneRepublic;A Sky Full of Stars~Coldplay
-en|Light|Light My Fire~The Doors
-en|Blue|Blue Suede Shoes~Elvis Presley;Blue~Eiffel 65
-en|Red|Red Red Wine~UB40;Red~Taylor Swift
-en|Sugar|Sugar~Maroon 5;Sugar Sugar~The Archies
+en|Moon|Fly Me to the Moon~Frank Sinatra;Bad Moon Rising~Creedence Clearwater Revival;Walking on the Moon~The Police
+en|Stars|Counting Stars~OneRepublic;A Sky Full of Stars~Coldplay;Sky Full of Stars~Coldplay
+en|Light|Light My Fire~The Doors;Ray of Light~Madonna
+en|Blue|Blue Suede Shoes~Elvis Presley;Blue~Eiffel 65;True Blue~Madonna
+en|Red|Red Red Wine~UB40;Red~Taylor Swift;Rudolph the Red-Nosed Reindeer~Gene Autry
+en|Sugar|Sugar~Maroon 5;Sugar Sugar~The Archies;Brown Sugar~The Rolling Stones
 en|Money|Money~Pink Floyd;Money, Money, Money~ABBA
-en|Music|Music~Madonna;Don’t Stop the Music~Rihanna
+en|Music|Music~Madonna;Don’t Stop the Music~Rihanna;Don't Stop the Music~Rihanna
 en|Party|Party in the U.S.A.~Miley Cyrus;Party Rock Anthem~LMFAO
-en|Summer|Summer of ’69~Bryan Adams;Summer~Calvin Harris
+en|Summer|Summer of ’69~Bryan Adams;Summer~Calvin Harris;Cruel Summer~Taylor Swift
 en|Kiss|Kiss~Prince;Kiss Me~Sixpence None the Richer
-en|Eyes|Can’t Take My Eyes Off You~Frankie Valli
+en|Eyes|Can’t Take My Eyes Off You~Frankie Valli;Ocean Eyes~Billie Eilish;Bright Eyes~Art Garfunkel
 en|Cry|Cry Me a River~Justin Timberlake;Big Girls Don’t Cry~Fergie
 en|Hello|Hello~Adele;Hello~Lionel Richie
 en|Stay|Stay~Rihanna;Stay~The Kid LAROI & Justin Bieber
-en|Run|Run to You~Bryan Adams;Run~Snow Patrol
-en|Free|I Want to Break Free~Queen;Free Fallin’~Tom Petty
+en|Run|Run to You~Bryan Adams;Run~Snow Patrol;Born to Run~Bruce Springsteen
+en|Free|I Want to Break Free~Queen;Free Fallin’~Tom Petty;Free Bird~Lynyrd Skynyrd
 en|Angel|Angel~Sarah McLachlan;Angel~Shaggy
-en|Heaven|Heaven~Bryan Adams;Heaven Is a Place on Earth~Belinda Carlisle
-en|Rock|We Will Rock You~Queen;Rock with You~Michael Jackson
-en|Christmas|Last Christmas~Wham!;All I Want for Christmas Is You~Mariah Carey
-en|Water|Water~Tyla;Water Under the Bridge~Adele;Smoke on the Water~Deep Purple
-en|River|River~Joni Mitchell;River~Bishop Briggs
+en|Heaven|Heaven~Bryan Adams;Heaven Is a Place on Earth~Belinda Carlisle;Knockin’ on Heaven’s Door~Guns N’ Roses;Knockin' on Heaven's Door~Guns N' Roses
+en|Rock|We Will Rock You~Queen;Rock with You~Michael Jackson;Party Rock Anthem~LMFAO;I Love Rock ’n’ Roll~Joan Jett;Old Time Rock and Roll~Bob Seger;Jingle Bell Rock~Bobby Helms
+en|Christmas|Last Christmas~Wham!;All I Want for Christmas Is You~Mariah Carey;White Christmas~Bing Crosby;Have Yourself a Merry Little Christmas~Judy Garland;Merry Christmas Everyone~Shakin’ Stevens;Rockin’ Around the Christmas Tree~Brenda Lee
+en|Water|Water~Tyla;Water Under the Bridge~Adele;Smoke on the Water~Deep Purple;Bridge Over Troubled Water~Simon & Garfunkel
+en|River|River~Joni Mitchell;River~Bishop Briggs;Cry Me a River~Justin Timberlake
 en|Wind|Wind of Change~Scorpions;Candle in the Wind~Elton John
-en|Stop|Don’t Stop Believin’~Journey;Stop~Spice Girls
-en|Magic|Magic~Coldplay;Magic~Olivia Newton-John
+en|Stop|Don’t Stop Believin’~Journey;Stop~Spice Girls;Don’t Stop the Music~Rihanna;Can’t Stop the Feeling!~Justin Timberlake;Don’t Stop Me Now~Queen;Don't Stop the Music~Rihanna
+en|Magic|Magic~Coldplay;Magic~Olivia Newton-John;Every Little Thing She Does Is Magic~The Police;A Kind of Magic~Queen
 en|Tomorrow|Tomorrow~Annie;Tomorrow~Avril Lavigne
 en|Yesterday|Yesterday~The Beatles;Yesterday Once More~Carpenters
-en|Wild|Wild Thing~The Troggs;Born to Be Wild~Steppenwolf
-fr|Maison|La maison où j’ai grandi~Françoise Hardy;La maison sous les arbres~Gilbert Bécaud
-fr|Montréal|Montréal~Ariane Moffatt;Je reviendrai à Montréal~Robert Charlebois
+en|Wild|Wild Thing~The Troggs;Born to Be Wild~Steppenwolf;Wild Horses~The Rolling Stones
+fr|Maison|La maison où j’ai grandi~Françoise Hardy;La maison sous les arbres~Gilbert Bécaud;La maison près de la fontaine~Nino Ferrer
+fr|Montréal|Montréal~Ariane Moffatt;Je reviendrai à Montréal~Robert Charlebois;Demain matin, Montréal m’attend~Michel Tremblay
 fr|Été|L’été indien~Joe Dassin;Un été de porcelaine~Mort Shuman
-fr|Chat|Le chat~Pow Wow;Le chat de la voisine~Yves Montand
+fr|Chat|Le chat~Pow Wow;Le chat de la voisine~Yves Montand;Le chat du café des artistes~Jean-Pierre Ferland
 fr|Voix|La voix que j’ai~Offenbach;La voix des sages~Yannick Noah
-fr|Soir|Encore un soir~Céline Dion;Ce soir on danse à Naziland~Starmania
-fr|Seul|Seul~Garou;Seul au monde~Corneille
-fr|Rien|Non, je ne regrette rien~Édith Piaf;Rien à faire~Les BB
-fr|Tout|Tout~Lara Fabian;Tout le bonheur du monde~Sinsemilia
-fr|Nous|Nous~Hervé Vilard;Nous~Julien Doré;Promenons-nous dans les bois~Traditionnel
+fr|Soir|Encore un soir~Céline Dion;Ce soir on danse à Naziland~Starmania;Le père Noël arrive ce soir~Traditionnel;Le lion est mort ce soir~Henri Salvador;À soir on sort~Les Dales Hawerchuk;Y’a pas grand chose dans l’ciel à soir~Paul Piché
+fr|Seul|Seul~Garou;Seul au monde~Corneille;Tel un seul homme~Pierre Lapointe
+fr|Rien|Non, je ne regrette rien~Édith Piaf;Rien à faire~Les BB;Plus rien~Les Cowboys Fringants;Dis tout sans rien dire~Daniel Bélanger
+fr|Tout|Tout~Lara Fabian;Tout le bonheur du monde~Sinsemilia;Tout le monde~Zazie;Tout le monde en même temps~Louis-Jean Cormier;Dis tout sans rien dire~Daniel Bélanger
+fr|Nous|Nous~Hervé Vilard;Nous~Julien Doré;Promenons-nous dans les bois~Traditionnel;Le vent nous portera~Noir Désir;Il était une fois nous deux~Joe Dassin;Je reviens chez nous~Jean-Pierre Ferland
 fr|Toujours|Toujours vivant~Gerry Boulet;Toujours~Daniel Bélanger
 fr|Chance|La chance~Les Cowboys Fringants;Une chance qu’on s’a~Jean-Pierre Ferland
 fr|Souvenir|Souvenirs, souvenirs~Johnny Hallyday;Le souvenir de ce jour~Jenifer
 fr|Vivre|Vivre~Notre-Dame de Paris;Vivre pour le meilleur~Johnny Hallyday
-fr|Enfant|Prendre un enfant~Yves Duteil;Un enfant de toi~Phil Barney
-fr|Garçon|Comme un garçon~Sylvie Vartan;Un garçon pas comme les autres~Starmania
-fr|Fête|La fête~Michel Fugain;C’est la fête~Les Forbans
-fr|Danse|Alors on danse~Stromae;Danse avec moi~Martine St-Clair;La danse des canards~J. J. Lionel
+fr|Enfant|Prendre un enfant~Yves Duteil;Un enfant de toi~Phil Barney;Prendre un enfant par la main~Yves Duteil
+fr|Garçon|Comme un garçon~Sylvie Vartan;Un garçon pas comme les autres~Starmania;Un garçon pas comme les autres~Céline Dion
+fr|Fête|La fête~Michel Fugain;C’est la fête~Les Forbans;C’est notre fête aujourd’hui~Renée Claude
+fr|Danse|Alors on danse~Stromae;Danse avec moi~Martine St-Clair;La danse des canards~J. J. Lionel;Ce soir on danse à Naziland~Starmania;La danse à Saint-Dilon~Gilles Vigneault
 fr|Musique|La musique~Nicoletta;Musique~France Gall;Quand la musique est bonne~Jean-Jacques Goldman
 fr|Secret|Secret~Louane;Le secret~Lara Fabian
 fr|Promesse|La promesse~Emmanuel Moire;Promesse~Patrick Fiori
 fr|Chemin|Le chemin~Kyo;Le chemin de papa~Joe Dassin
 fr|Voyage|Voyage, voyage~Desireless;Le plus beau voyage~Claude Gauthier;Voyage voyage~Desireless
-fr|Rouge|Rouge~Michel Sardou;Rouge~Frédéric François
-fr|Blanc|Le paradis blanc~Michel Berger;Blanc~Julie Zenatti
-fr|Chocolat|Chocolat~Lartiste;Chocolat~Roméo Elvis
+fr|Rouge|Rouge~Michel Sardou;Rouge~Frédéric François;Le petit renne au nez rouge~Traditionnel;Entre Matane et Bâton Rouge~Isabelle Boulay;En rouge et noir~Jeanne Mas
+fr|Blanc|Le paradis blanc~Michel Berger;Blanc~Julie Zenatti;Le bateau blanc~Claude François;Noël blanc~Ginette Reno
+fr|Chocolat|Chocolat~Lartiste;Chocolat~Roméo Elvis;Le petit pain au chocolat~Joe Dassin
 en|Tonight|Tonight Tonight~Hot Chelle Rae;Tonight I’m Lovin’ You~Enrique Iglesias
-en|Together|Happy Together~The Turtles;Come Together~The Beatles
+en|Together|Happy Together~The Turtles;Come Together~The Beatles;We Are Never Ever Getting Back Together~Taylor Swift
 en|Alone|Alone~Heart;Alone~Alan Walker
-en|Never|Never Gonna Give You Up~Rick Astley;Never Say Never~Justin Bieber
-en|Always|Always~Bon Jovi;Always on My Mind~Willie Nelson
+en|Never|Never Gonna Give You Up~Rick Astley;Never Say Never~Justin Bieber;We Are Never Ever Getting Back Together~Taylor Swift
+en|Always|Always~Bon Jovi;Always on My Mind~Willie Nelson;I Will Always Love You~Whitney Houston;You Can’t Always Get What You Want~The Rolling Stones
 en|Beautiful|Beautiful~Christina Aguilera;You’re Beautiful~James Blunt;Beautiful Day~U2
-en|Sweet|Sweet Caroline~Neil Diamond;Sweet Dreams~Eurythmics
+en|Sweet|Sweet Caroline~Neil Diamond;Sweet Dreams~Eurythmics;Sweet Home Alabama~Lynyrd Skynyrd;Sweet Child o’ Mine~Guns N’ Roses;Sweet Child o' Mine~Guns N' Roses
 en|Honey|Honey Honey~ABBA;Honey~Mariah Carey
-en|Cold|Cold as Ice~Foreigner;Cold~Maroon 5
+en|Cold|Cold as Ice~Foreigner;Cold~Maroon 5;Hot N Cold~Katy Perry
 en|Hot|Hot Stuff~Donna Summer;Hot N Cold~Katy Perry
 en|Snow|Let It Snow!~Dean Martin;Snowman~Sia
 en|Ocean|Ocean Eyes~Billie Eilish;Ocean Drive~Duke Dumont
 en|Smile|Smile~Lily Allen;Smile~Nat King Cole
 en|Goodbye|Goodbye Yellow Brick Road~Elton John;Goodbye~Spice Girls
 en|Walk|Walk This Way~Aerosmith;Walk Like an Egyptian~The Bangles
-en|Fly|Fly Away~Lenny Kravitz;Fly~Sugar Ray
+en|Fly|Fly Away~Lenny Kravitz;Fly~Sugar Ray;Fly Me to the Moon~Frank Sinatra;I Believe I Can Fly~R. Kelly
 en|Freedom|Freedom! ’90~George Michael;Freedom~Pharrell Williams
 en|Believe|Believe~Cher;I Believe I Can Fly~R. Kelly
-en|Hell|Highway to Hell~AC/DC;Gives You Hell~The All-American Rejects
-en|Roll|I Love Rock ’n’ Roll~Joan Jett;Roll Over Beethoven~Chuck Berry
-en|Feeling|I Gotta Feeling~The Black Eyed Peas;Can’t Stop the Feeling!~Justin Timberlake;What a Feeling~Irene Cara
-en|Feel|Feel~Robbie Williams;Feel Good Inc.~Gorillaz
+en|Hell|Highway to Hell~AC/DC;Gives You Hell~The All-American Rejects;Good as Hell~Lizzo
+en|Roll|I Love Rock ’n’ Roll~Joan Jett;Roll Over Beethoven~Chuck Berry;Old Time Rock and Roll~Bob Seger
+en|Feeling|I Gotta Feeling~The Black Eyed Peas;Can’t Stop the Feeling!~Justin Timberlake;What a Feeling~Irene Cara;Peaceful Easy Feeling~Eagles
+en|Feel|Feel~Robbie Williams;Feel Good Inc.~Gorillaz;Man I Feel Like a Woman~Shania Twain;The Way You Make Me Feel~Michael Jackson;Make You Feel My Love~Adele
 en|Touch|Touch Me~The Doors;Touch~Little Mix
-en|Hold|Hold My Hand~Lady Gaga;Hold On~Wilson Phillips
-en|Again|Again~Lenny Kravitz;Here I Go Again~Whitesnake
-en|Away|Come Away with Me~Norah Jones;Fly Away~Lenny Kravitz
+en|Hold|Hold My Hand~Lady Gaga;Hold On~Wilson Phillips;I Won’t Hold You Back~Toto;Hold the Line~Toto
+en|Again|Again~Lenny Kravitz;Here I Go Again~Whitesnake;Oops I Did It Again~Britney Spears
+en|Away|Come Away with Me~Norah Jones;Fly Away~Lenny Kravitz;The One That Got Away~Katy Perry
 en|Right|Right Here Waiting~Richard Marx;Right Now~Van Halen
 en|Wrong|Wrong~Depeche Mode;Am I Wrong~Nico & Vinz
-en|Good|Good Vibrations~The Beach Boys;Good as Hell~Lizzo
-en|Bad|Bad~Michael Jackson;Bad Romance~Lady Gaga
-en|Young|Forever Young~Alphaville;We Are Young~fun.
+en|Good|Good Vibrations~The Beach Boys;Good as Hell~Lizzo;Feel Good Inc.~Gorillaz;Only the Good Die Young~Billy Joel
+en|Bad|Bad~Michael Jackson;Bad Romance~Lady Gaga;Bad Moon Rising~Creedence Clearwater Revival;You Give Love a Bad Name~Bon Jovi
+en|Young|Forever Young~Alphaville;We Are Young~fun.;When We Were Young~Adele;Only the Good Die Young~Billy Joel
 en|Old|Old Town Road~Lil Nas X;Old Time Rock and Roll~Bob Seger;Old MacDonald Had a Farm~Traditional
-en|One|One~U2;One More Time~Daft Punk;Baby One More Time~Britney Spears
+en|One|One~U2;One More Time~Daft Punk;Baby One More Time~Britney Spears;One More Night~Phil Collins;Another One Bites the Dust~Queen;The One That Got Away~Katy Perry;You’re Still the One~Shania Twain;One of These Nights~Eagles
 en|Two|Two Princes~Spin Doctors;Two of Us~The Beatles
 en|Everything|Everything~Michael Bublé;Everything I Do (I Do It for You)~Bryan Adams
-en|Nothing|Nothing Compares 2 U~Sinéad O’Connor;I Have Nothing~Whitney Houston
-en|Somebody|Somebody to Love~Queen;Somebody That I Used to Know~Gotye
+en|Nothing|Nothing Compares 2 U~Sinéad O’Connor;I Have Nothing~Whitney Houston;Nothing Else Matters~Metallica
+en|Somebody|Somebody to Love~Queen;Somebody That I Used to Know~Gotye;I Wanna Dance with Somebody~Whitney Houston
 en|Nobody|Nobody~Wonder Girls;Nobody’s Perfect~Jessie J
-en|Everybody|Everybody~Backstreet Boys;Everybody Hurts~R.E.M.;Where Everybody Knows Your Name~Gary Portnoy
+en|Everybody|Everybody~Backstreet Boys;Everybody Hurts~R.E.M.;Where Everybody Knows Your Name~Gary Portnoy;Everybody Wants to Rule the World~Tears for Fears
 en|Remember|Remember the Time~Michael Jackson;Do You Remember~Phil Collins
 en|Forget|Don’t You (Forget About Me)~Simple Minds;Forget You~CeeLo Green
 en|Queen|Dancing Queen~ABBA;Killer Queen~Queen
 en|Radio|Radio Ga Ga~Queen;Video Killed the Radio Star~The Buggles
 en|Telephone|Telephone~Lady Gaga;Hanging on the Telephone~Blondie
 en|Hotel|Hotel California~Eagles;Heartbreak Hotel~Elvis Presley
-en|Dreams|Dreams~Fleetwood Mac;Sweet Dreams~Eurythmics
+en|Dreams|Dreams~Fleetwood Mac;Sweet Dreams~Eurythmics;Boulevard of Broken Dreams~Green Day;Wildest Dreams~Taylor Swift
 en|Hands|Hands~Jewel;Hands to Myself~Selena Gomez
-en|Black|Back in Black~AC/DC;Black or White~Michael Jackson
-en|White|White Wedding~Billy Idol;White Christmas~Bing Crosby
-en|Yellow|Yellow~Coldplay;Yellow Submarine~The Beatles
-fr|Oiseau|L’oiseau~René Simard;Comme un oiseau~Marjo
-fr|Café|Le café~Oldelaf;Couleur café~Serge Gainsbourg
-fr|Poussière|Poussière d’ange~Ariane Moffatt
+en|Black|Back in Black~AC/DC;Black or White~Michael Jackson;Fade to Black~Metallica;Paint It Black~The Rolling Stones
+en|White|White Wedding~Billy Idol;White Christmas~Bing Crosby;Black or White~Michael Jackson
+en|Yellow|Yellow~Coldplay;Yellow Submarine~The Beatles;Goodbye Yellow Brick Road~Elton John
+fr|Oiseau|L’oiseau~René Simard;Comme un oiseau~Marjo;Fais comme l’oiseau~Michel Fugain
+fr|Café|Le café~Oldelaf;Couleur café~Serge Gainsbourg;Le café des trois colombes~Joe Dassin;Le chat du café des artistes~Jean-Pierre Ferland
+fr|Poussière|Poussière d’ange~Ariane Moffatt;Les murs de poussière~Francis Cabrel
 fr|Bateau|Le bateau blanc~Claude François;Un petit bateau~Marie Laforêt
-fr|Hiver|Mon pays~Gilles Vigneault;L’hiver approche~Les Cowboys Fringants
-fr|Vent|Le vent nous portera~Noir Désir;Vive le vent~Dalida
+fr|Hiver|Mon pays~Gilles Vigneault;L’hiver approche~Les Cowboys Fringants;Jardin d'hiver~Henri Salvador
+fr|Vent|Le vent nous portera~Noir Désir;Vive le vent~Dalida;Sous le vent~Céline Dion;Sous le vent~Garou
 fr|Rivière|La rivière de notre enfance~Garou et Michel Sardou
 fr|Montagne|La montagne~Jean Ferrat
 fr|Pont|Sur le pont d’Avignon~Traditionnel
-fr|Fleur|Le pouvoir des fleurs~Laurent Voulzy;Une fleur pour vous~Les Classels
+fr|Fleur|Le pouvoir des fleurs~Laurent Voulzy;Une fleur pour vous~Les Classels;La fleur aux dents~Joe Dassin
 fr|Téléphone|Le téléphone pleure~Claude François
-fr|Guitare|Ma guitare~Claude Dubois
+fr|Guitare|Ma guitare~Claude Dubois;Je joue de la guitare~Jean Leloup
 fr|Silence|Le silence~Les Cowboys Fringants
 fr|Larmes|Les larmes aux yeux~Jeane Manson et Christian Delagrange
-fr|Matin|Un beau matin~Zachary Richard
+fr|Matin|Un beau matin~Zachary Richard;Demain matin, Montréal m’attend~Michel Tremblay
 fr|Minuit|Minuit chrétien~Ginette Reno;Les démons de minuit~Images
-fr|Père|Petit papa Noël~Tino Rossi;Le père Noël arrive ce soir~Traditionnel
-fr|Papa|Petit papa Noël~Tino Rossi;Papaoutai~Stromae
+fr|Père|Petit papa Noël~Tino Rossi;Le père Noël arrive ce soir~Traditionnel;La fille du père Noël~Jacques Dutronc
+fr|Papa|Petit papa Noël~Tino Rossi;Papaoutai~Stromae;Le chemin de papa~Joe Dassin
 fr|Sapin|Mon beau sapin~Traditionnel
 fr|Cloche|Les cloches du hameau~Traditionnel
 fr|Renne|Le petit renne au nez rouge~Traditionnel
 fr|Cadeaux|Le père Noël arrive ce soir~Traditionnel
-fr|Blanche|Noël blanc~Ginette Reno;La blanche neige~Traditionnel
+fr|Blanche|Noël blanc~Ginette Reno;La blanche neige~Traditionnel;La rose blanche~Mickey 3D
 fr|Joyeux|Joyeux Noël~Traditionnel
-fr|Douce|Douce nuit~Traditionnel
+fr|Douce|Douce nuit~Traditionnel;Une chanson douce~Henri Salvador
 fr|Ensemble|Ensemble~Cœur de pirate
 fr|Oublier|Oublie-moi~Cœur de pirate;Ne m’oublie pas~Traditionnel
-fr|Loin|Loin d’ici~La Chicane
+fr|Loin|Loin d’ici~La Chicane;Jamais assez loin~Isabelle Boulay;Chanter pour ceux qui sont loin de chez eux~Michel Berger;Un peu plus haut un peu plus loin~Ginette Reno;Parce qu’on vient de loin~Corneille
 fr|Désir|Désir désir~Laurent Voulzy et Véronique Jannot
 fr|Sourire|Un sourire~Les Classels
 fr|Taxi|Joe le taxi~Vanessa Paradis
 fr|Bicycle|Mon bicycle~Les Trois Accords
 fr|Hawaï|Hawaïenne~Les Trois Accords
-fr|Afrique|L’Afrique~Julien Clerc
+fr|Afrique|L’Afrique~Julien Clerc;Afrique adieu~Michel Sardou
 fr|Bombe|La bombe humaine~Téléphone
-fr|Argent|L’argent~Les Cowboys Fringants
-fr|Gens|Les gens de mon pays~Gilles Vigneault
+fr|Argent|L’argent~Les Cowboys Fringants;L’argent fait le bonheur~Les Respectables
+fr|Gens|Les gens de mon pays~Gilles Vigneault;Les gens du Nord~Enrico Macias;La balade des gens heureux~Gérard Lenorman
 fr|Village|Le village de Noël~Traditionnel
 fr|Paix|Quand les hommes vivront d’amour~Raymond Lévesque
 fr|Guerre|La guerre~Les Cowboys Fringants
@@ -211,16 +211,16 @@ en|Rainbow|Over the Rainbow~Judy Garland;Rainbow~Kacey Musgraves
 en|Purple|Purple Rain~Prince
 en|Gold|Gold~Spandau Ballet;Heart of Gold~Neil Young
 en|Silver|Silver Bells~Bing Crosby
-en|Bell|Jingle Bells~Frank Sinatra;Ring My Bell~Anita Ward
-en|Santa|Santa Claus Is Coming to Town~Bruce Springsteen;Santa Baby~Eartha Kitt
-en|Claus|Santa Claus Is Coming to Town~The Jackson 5
-en|Jingle|Jingle Bell Rock~Bobby Helms;Jingle Bells~Frank Sinatra
+en|Bell|Jingle Bells~Frank Sinatra;Ring My Bell~Anita Ward;Jingle Bell Rock~Bobby Helms
+en|Santa|Santa Claus Is Coming to Town~Bruce Springsteen;Santa Baby~Eartha Kitt;Santa Claus Is Coming to Town~The Jackson 5
+en|Claus|Santa Claus Is Coming to Town~The Jackson 5;Santa Claus Is Coming to Town~Bruce Springsteen
+en|Jingle|Jingle Bell Rock~Bobby Helms;Jingle Bells~Frank Sinatra;Jingle Bells~Traditional
 en|Merry|Have Yourself a Merry Little Christmas~Judy Garland;Merry Christmas Everyone~Shakin’ Stevens
 en|Bright|Bright~Echosmith;Bright Eyes~Art Garfunkel
 en|Silent|Silent Night~Bing Crosby
 en|Holy|O Holy Night~Céline Dion
-en|Little|Little Drummer Boy~Bing Crosby et David Bowie;Little Lies~Fleetwood Mac;Twinkle Twinkle Little Star~Traditional
-en|Drummer|Little Drummer Boy~Boney M.
+en|Little|Little Drummer Boy~Bing Crosby et David Bowie;Little Lies~Fleetwood Mac;Twinkle Twinkle Little Star~Traditional;Dream a Little Dream of Me~The Mamas & the Papas;Have Yourself a Merry Little Christmas~Judy Garland;Little Drummer Boy~Boney M.;Crazy Little Thing Called Love~Queen;Every Little Thing She Does Is Magic~The Police
+en|Drummer|Little Drummer Boy~Boney M.;Little Drummer Boy~Bing Crosby et David Bowie
 en|Winter|Winter Wonderland~Tony Bennett;A Hazy Shade of Winter~Simon & Garfunkel
 en|Wonderland|Winter Wonderland~Tony Bennett
 en|Frosty|Frosty the Snowman~Gene Autry
@@ -228,28 +228,28 @@ en|Snowman|Snowman~Sia;Frosty the Snowman~Gene Autry
 en|Rudolph|Rudolph the Red-Nosed Reindeer~Gene Autry
 en|Reindeer|Rudolph the Red-Nosed Reindeer~Gene Autry
 en|Sleigh|Sleigh Ride~The Ronettes
-en|Last|Last Christmas~Wham!;At Last~Etta James
+en|Last|Last Christmas~Wham!;At Last~Etta James;Last Friday Night~Katy Perry
 en|Wish|I Wish~Stevie Wonder;Wish You Were Here~Pink Floyd
 en|Tree|Rockin’ Around the Christmas Tree~Brenda Lee
-en|Under|Under Pressure~Queen et David Bowie;Under the Bridge~Red Hot Chili Peppers
-en|Bridge|Bridge Over Troubled Water~Simon & Garfunkel
+en|Under|Under Pressure~Queen et David Bowie;Under the Bridge~Red Hot Chili Peppers;Water Under the Bridge~Adele;Whose Bed Have Your Boots Been Under~Shania Twain
+en|Bridge|Bridge Over Troubled Water~Simon & Garfunkel;Water Under the Bridge~Adele;Under the Bridge~Red Hot Chili Peppers
 en|Pressure|Under Pressure~Queen et David Bowie
 en|Doctor|Doctor Doctor~UFO;Doctor Jones~Aqua
 en|Dancefloor|Murder on the Dancefloor~Sophie Ellis-Bextor
 en|Dancing|Dancing Queen~ABBA;Dancing in the Dark~Bruce Springsteen;Dancing Through Life~Wicked
-en|Dark|Dancing in the Dark~Bruce Springsteen
-en|Paradise|Paradise~Coldplay;Paradise City~Guns N’ Roses
-en|City|Paradise City~Guns N’ Roses;We Built This City~Starship
+en|Dark|Dancing in the Dark~Bruce Springsteen;Dark Horse~Katy Perry
+en|Paradise|Paradise~Coldplay;Paradise City~Guns N’ Roses;Paradise City~Guns N' Roses
+en|City|Paradise City~Guns N’ Roses;We Built This City~Starship;Paradise City~Guns N' Roses
 en|Island|Island in the Sun~Weezer
 en|Mountain|Ain’t No Mountain High Enough~Marvin Gaye et Tammi Terrell
-en|High|High~Lighthouse Family;High Hopes~Panic! at the Disco
+en|High|High~Lighthouse Family;High Hopes~Panic! at the Disco;Ain’t No Mountain High Enough~Marvin Gaye et Tammi Terrell
 en|Low|Low~Flo Rida
 en|Power|The Power of Love~Céline Dion;Power~Kanye West
-en|Day|Beautiful Day~U2;Perfect Day~Lou Reed
-en|Perfect|Perfect~Ed Sheeran;Perfect Day~Lou Reed
+en|Day|Beautiful Day~U2;Perfect Day~Lou Reed;A Hard Day's Night~The Beatles;New Year’s Day~U2
+en|Perfect|Perfect~Ed Sheeran;Perfect Day~Lou Reed;Nobody’s Perfect~Jessie J
 en|Dreamer|Dreamer~Supertramp
 en|Imagine|Imagine~John Lennon
-en|Hero|Hero~Mariah Carey;Hero~Enrique Iglesias
+en|Hero|Hero~Mariah Carey;Hero~Enrique Iglesias;Anti-Hero~Taylor Swift
 en|Heroes|Heroes~David Bowie
 en|Champion|Champion~Kanye West
 en|Winner|The Winner Takes It All~ABBA
@@ -266,60 +266,60 @@ en|Tiger|Eye of the Tiger~Survivor
 en|Eye|Eye of the Tiger~Survivor
 en|Shake|Shake It Off~Taylor Swift
 en|Jump|Jump~Van Halen
-en|Shout|Shout~Tears for Fears
+en|Shout|Shout~Tears for Fears;Twist and Shout~The Beatles
 en|Sing|Sing~Ed Sheeran
-en|Song|Your Song~Elton John;The Lazy Song~Bruno Mars
+en|Song|Your Song~Elton John;The Lazy Song~Bruno Mars;Earth Song~Michael Jackson
 en|Lazy|The Lazy Song~Bruno Mars
-en|Lucky|Lucky~Britney Spears;Lucky~Jason Mraz et Colbie Caillat
+en|Lucky|Lucky~Britney Spears;Lucky~Jason Mraz et Colbie Caillat;Lucky Star~Madonna
 en|Toxic|Toxic~Britney Spears
 en|Stronger|Stronger~Kelly Clarkson
 en|Survivor|Survivor~Destiny’s Child
 en|Respect|Respect~Aretha Franklin
-en|Faith|Faith~George Michael
+en|Faith|Faith~George Michael;Keep the Faith~Bon Jovi
 en|Hope|Hope~Shaggy
 en|Dreaming|California Dreamin’~The Mamas & the Papas
-en|California|California Girls~The Beach Boys
+en|California|California Girls~The Beach Boys;Hotel California~Eagles;California Dreamin’~The Mamas & the Papas;California Gurls~Katy Perry
 en|Canada|O Canada~Traditionnel
-fr|Mots|Les mots~Mylène Farmer
+fr|Mots|Les mots~Mylène Farmer;Les mots bleus~Christophe
 fr|Bohème|La bohème~Charles Aznavour
 fr|Copains|Les copains d'abord~Georges Brassens
-fr|Amoureux|Les amoureux des bancs publics~Georges Brassens
+fr|Amoureux|Les amoureux des bancs publics~Georges Brassens;Salut les amoureux~Joe Dassin
 fr|Amoureuse|Amoureuse~Véronique Sanson
 fr|Étoile|Une étoile~Les Cowboys Fringants
 fr|Octobre|Octobre~Francis Cabrel
 fr|Mistral|Mistral gagnant~Renaud
 fr|Gagnant|Mistral gagnant~Renaud
-fr|Piano|Le piano de la plage~Charles Trenet
-fr|Plage|La plage aux romantiques~Pascal Danel
+fr|Piano|Le piano de la plage~Charles Trenet;Il jouait du piano debout~France Gall
+fr|Plage|La plage aux romantiques~Pascal Danel;Le piano de la plage~Charles Trenet
 fr|Romantiques|La plage aux romantiques~Pascal Danel
-fr|Paris|Sous le ciel de Paris~Édith Piaf
-fr|Ciel|Sous le ciel de Paris~Édith Piaf
-fr|Québec|Québec mon pays bleu~Roger Whittaker
-fr|Nord|Les gens du Nord~Enrico Macias
-fr|Sud|Le Sud~Nino Ferrer;Le sud~Nino Ferrer
-fr|Goût|Le goût de l'eau~Daniel Bélanger
-fr|Eau|L'eau vive~Guy Béart
-fr|Vive|L'eau vive~Guy Béart;Vive la Canadienne~Traditionnel
+fr|Paris|Sous le ciel de Paris~Édith Piaf;Une nuit à Paris~Les Rita Mitsouko;Il est cinq heures Paris s’éveille~Jacques Dutronc
+fr|Ciel|Sous le ciel de Paris~Édith Piaf;Y’a pas grand chose dans l’ciel à soir~Paul Piché
+fr|Québec|Québec mon pays bleu~Roger Whittaker;Québec Love~Robert Charlebois
+fr|Nord|Les gens du Nord~Enrico Macias;Le train du Nord~Félix Leclerc
+fr|Sud|Le sud~Nino Ferrer
+fr|Goût|Le goût de l'eau~Daniel Bélanger;Le goût amer~Les Cowboys Fringants
+fr|Eau|L'eau vive~Guy Béart;Le goût de l'eau~Daniel Bélanger;Couleur menthe à l’eau~Eddy Mitchell
+fr|Vive|L'eau vive~Guy Béart;Vive la Canadienne~Traditionnel;Vive le vent~Dalida
 fr|Hymne|Hymne à l'amour~Édith Piaf
 fr|Foule|La foule~Édith Piaf
 fr|Milord|Milord~Édith Piaf
 fr|Regrette|Non, je ne regrette rien~Édith Piaf
-fr|Non|Non, je ne regrette rien~Édith Piaf
+fr|Non|Non, je ne regrette rien~Édith Piaf;La poupée qui fait non~Michel Polnareff
 fr|Oui|Oui, je l'adore~Pauline Ester
-fr|Adore|Oui, je l'adore~Pauline Ester
+fr|Adore|Oui, je l'adore~Pauline Ester;Louxor j'adore~Philippe Katerine
 fr|Bambino|Bambino~Dalida
-fr|Paroles|Paroles, paroles~Dalida et Alain Delon
+fr|Paroles|Paroles, paroles~Dalida et Alain Delon;Histoires sans paroles~Harmonium
 fr|Lundi|Le lundi au soleil~Claude François
 fr|Magnolias|Magnolias for Ever~Claude François
 fr|Alexandrie|Alexandrie Alexandra~Claude François
 fr|Habitude|Comme d'habitude~Claude François
-fr|Comme|Comme d'habitude~Claude François
+fr|Comme|Comme d'habitude~Claude François;Une fille comme toi~Marc Dupré;Comme un garçon~Sylvie Vartan;Un garçon pas comme les autres~Starmania;Comme un oiseau~Marjo;J’t’aime comme un fou~Robert Charlebois;Comme avant~Marie-Mai;Un garçon pas comme les autres~Céline Dion;Loadé comme un gun~Éric Lapointe;Comme ils disent~Charles Aznavour;Fais comme l’oiseau~Michel Fugain;Comme des enfants~Cœur de pirate
 fr|Bêtises|Les bêtises~Sabine Paturel
 fr|Démons|Les démons de minuit~Images
 fr|Désenchantée|Désenchantée~Mylène Farmer
 fr|Libertine|Libertine~Mylène Farmer
 fr|California|California~Mylène Farmer
-fr|Sans|Sans contrefaçon~Mylène Farmer
+fr|Sans|Sans contrefaçon~Mylène Farmer;L’amour est sans pitié~Jean Leloup;Histoires sans paroles~Harmonium;Dis tout sans rien dire~Daniel Bélanger;Sans cri ni haine~Marie-Mai
 fr|Contrefaçon|Sans contrefaçon~Mylène Farmer
 fr|Évidemment|Évidemment~France Gall
 fr|Résiste|Résiste~France Gall
@@ -328,42 +328,42 @@ fr|Jouait|Il jouait du piano debout~France Gall
 fr|Ella|Ella, elle l'a~France Gall
 fr|Besoin|Besoin d'amour~Starmania
 fr|Businessman|Le blues du businessman~Claude Dubois
-fr|Blues|Le blues du businessman~Claude Dubois
+fr|Blues|Le blues du businessman~Claude Dubois;Mes blues passent pu dans porte~Offenbach
 fr|Stone|Le monde est stone~Starmania
 fr|Complainte|La complainte de la serveuse automate~Starmania
 fr|Serveuse|La complainte de la serveuse automate~Starmania
-fr|SOS|SOS d'un terrien en détresse~Daniel Balavoine
+fr|SOS|SOS d'un terrien en détresse~Daniel Balavoine;Tous les cris les SOS~Daniel Balavoine
 fr|Terrien|SOS d'un terrien en détresse~Daniel Balavoine
 fr|Détresse|SOS d'un terrien en détresse~Daniel Balavoine
 fr|Sauver|Sauver l'amour~Daniel Balavoine
-fr|Chanteur|Le chanteur~Daniel Balavoine
+fr|Chanteur|Le chanteur~Daniel Balavoine;Quand j’étais chanteur~Michel Delpech
 fr|Ailleurs|Ailleurs~Marjo
 fr|Chats|Chats sauvages~Marjo
-fr|Sauvages|Chats sauvages~Marjo
+fr|Sauvages|Chats sauvages~Marjo;Les oies sauvages~Mes Aïeux
 fr|Provocante|Provocante~Marjo
 fr|Illégal|Illégal~Corbeau
 fr|Mentir|Mentir~Marie-Mai
 fr|Crier|Crier~Marie-Mai
 fr|Emmène|Emmène-moi~La Chicane
 fr|Calvaire|Calvaire~La Chicane
-fr|Tu|Tu m'aimes-tu~Richard Desjardins
-fr|Aimes|Tu m'aimes-tu~Richard Desjardins;Pour que tu m’aimes encore~Céline Dion
+fr|Tu|Tu m'aimes-tu~Richard Desjardins;Pour que tu m’aimes encore~Céline Dion;Puisque tu pars~Jean-Jacques Goldman;J’irai où tu iras~Céline Dion;Il faut que tu t’en ailles~Marie-Mai;Seras-tu là~Michel Berger;Si tu reviens~Louis-Jean Cormier
+fr|Aimes|Tu m'aimes-tu~Richard Desjardins;Pour que tu m’aimes encore~Céline Dion;La forêt des mal-aimés~Pierre Lapointe
 fr|Menteur|Le menteur~Daniel Bélanger
-fr|Rêver|Rêver mieux~Daniel Bélanger
+fr|Rêver|Rêver mieux~Daniel Bélanger;Rêver~Mylène Farmer
 fr|Mieux|Rêver mieux~Daniel Bélanger
 fr|Sèche|Sèche tes pleurs~Daniel Bélanger
 fr|Pleurs|Sèche tes pleurs~Daniel Bélanger
 fr|Printemps|Les deux printemps~Daniel Bélanger
-fr|Deux|Les deux printemps~Daniel Bélanger
+fr|Deux|Les deux printemps~Daniel Bélanger;Il était une fois nous deux~Joe Dassin;Entre deux joints~Robert Charlebois
 fr|Sortez|Sortez-moi de moi~Daniel Bélanger
 fr|Échappée|L'échappée~Les Cowboys Fringants
 fr|Marine|La marine marchande~Les Cowboys Fringants
 fr|Marchande|La marine marchande~Les Cowboys Fringants
 fr|Amérique|L'Amérique pleure~Les Cowboys Fringants
-fr|Pleure|L'Amérique pleure~Les Cowboys Fringants
-fr|Toune|La toune d'automne~Les Cowboys Fringants
-fr|Plus|Plus rien~Les Cowboys Fringants
-fr|Tant|Tant qu'on aura de l'amour~Les Cowboys Fringants
+fr|Pleure|L'Amérique pleure~Les Cowboys Fringants;Le téléphone pleure~Claude François;Ça pleure aussi un homme~Ginette Reno
+fr|Toune|La toune d'automne~Les Cowboys Fringants;Toune d’automne~Les Cowboys Fringants
+fr|Plus|Plus rien~Les Cowboys Fringants;Le plus beau voyage~Claude Gauthier;Un peu plus haut un peu plus loin~Ginette Reno;Plus près des étoiles~Gold
+fr|Tant|Tant qu'on aura de l'amour~Les Cowboys Fringants;Il y a tant à faire~Daniel Bélanger;Un musicien parmi tant d’autres~Harmonium;Tant pis~Roch Voisine;Tant qu’il y aura des enfants~Marjo
 fr|Dégénérations|Dégénérations~Mes Aïeux
 fr|Julie|Julie~Les Colocs
 fr|Répondeur|Le répondeur~Les Colocs
@@ -401,28 +401,28 @@ en|Billie|Billie Jean~Michael Jackson
 en|Thriller|Thriller~Michael Jackson
 en|Smooth|Smooth Criminal~Michael Jackson
 en|Criminal|Smooth Criminal~Michael Jackson
-en|Man|Man in the Mirror~Michael Jackson
+en|Man|Man in the Mirror~Michael Jackson;Man I Feel Like a Woman~Shania Twain;Any Man of Mine~Shania Twain;Piano Man~Billy Joel;Rocket Man~Elton John
 en|Mirror|Man in the Mirror~Michael Jackson
-en|Dirty|Dirty Diana~Michael Jackson
+en|Dirty|Dirty Diana~Michael Jackson;Dirty Deeds Done Dirt Cheap~AC/DC
 en|Diana|Dirty Diana~Michael Jackson
-en|Earth|Earth Song~Michael Jackson
+en|Earth|Earth Song~Michael Jackson;Heaven Is a Place on Earth~Belinda Carlisle
 en|Care|They Don't Care About Us~Michael Jackson
-en|Us|They Don't Care About Us~Michael Jackson
+en|Us|They Don't Care About Us~Michael Jackson;Two of Us~The Beatles
 en|Bohemian|Bohemian Rhapsody~Queen
 en|Rhapsody|Bohemian Rhapsody~Queen
 en|Break|I Want to Break Free~Queen
-en|Want|I Want to Break Free~Queen;I Want It That Way~Backstreet Boys;Girls Just Want to Have Fun~Cyndi Lauper
+en|Want|I Want to Break Free~Queen;I Want It That Way~Backstreet Boys;Girls Just Want to Have Fun~Cyndi Lauper;All I Want for Christmas Is You~Mariah Carey;Any Way You Want It~Journey;You Can’t Always Get What You Want~The Rolling Stones;I Don’t Want to Miss a Thing~Aerosmith
 en|Another|Another One Bites the Dust~Queen
 en|Dust|Another One Bites the Dust~Queen
 en|Bites|Another One Bites the Dust~Queen
 en|Killer|Killer Queen~Queen
 en|Bicycle|Bicycle Race~Queen
 en|Race|Bicycle Race~Queen
-en|Flash|Flash~Queen
-en|Show|The Show Must Go On~Queen
+en|Flash|Flash~Queen;Jumpin’ Jack Flash~The Rolling Stones
+en|Show|The Show Must Go On~Queen;Show Me the Meaning of Being Lonely~Backstreet Boys
 en|Must|The Show Must Go On~Queen
-en|Go|The Show Must Go On~Queen;Let It Go~Idina Menzel
-en|Let|Let It Be~The Beatles;Let It Go~Idina Menzel
+en|Go|The Show Must Go On~Queen;Let It Go~Idina Menzel;My Heart Will Go On~Céline Dion;Here I Go Again~Whitesnake;Go Your Own Way~Fleetwood Mac
+en|Let|Let It Be~The Beatles;Let It Go~Idina Menzel;Let It Snow!~Dean Martin
 en|Help|Help!~The Beatles
 en|Hey|Hey Jude~The Beatles
 en|Jude|Hey Jude~The Beatles
@@ -432,40 +432,40 @@ en|Submarine|Yellow Submarine~The Beatles
 en|Lucy|Lucy in the Sky with Diamonds~The Beatles
 en|Diamonds|Lucy in the Sky with Diamonds~The Beatles;Diamonds~Rihanna
 en|Penny|Penny Lane~The Beatles
-en|Lane|Penny Lane~The Beatles
-en|Here|Here Comes the Sun~The Beatles
+en|Lane|Penny Lane~The Beatles;Life in the Fast Lane~Eagles
+en|Here|Here Comes the Sun~The Beatles;Here I Go Again~Whitesnake;Right Here Waiting~Richard Marx;Wish You Were Here~Pink Floyd
 en|Comes|Here Comes the Sun~The Beatles
 en|Twist|Twist and Shout~The Beatles
 en|Hard|A Hard Day's Night~The Beatles
 en|Ticket|Ticket to Ride~The Beatles
-en|Ride|Ticket to Ride~The Beatles
+en|Ride|Ticket to Ride~The Beatles;Sleigh Ride~The Ronettes
 en|Madonna|Lady Madonna~The Beatles
 en|Lady|Lady Madonna~The Beatles;Lady~Kenny Rogers
 en|Material|Material Girl~Madonna
 en|Virgin|Like a Virgin~Madonna
-en|Prayer|Like a Prayer~Madonna;Livin' on a Prayer~Bon Jovi
+en|Prayer|Like a Prayer~Madonna;Livin' on a Prayer~Bon Jovi;Livin’ on a Prayer~Bon Jovi
 en|Vogue|Vogue~Madonna
 en|Holiday|Holiday~Madonna
 en|Frozen|Frozen~Madonna
 en|Secret|Secret~Madonna
 en|Express|Express Yourself~Madonna
-en|Yourself|Express Yourself~Madonna;Lose Yourself~Eminem
+en|Yourself|Express Yourself~Madonna;Lose Yourself~Eminem;Have Yourself a Merry Little Christmas~Judy Garland
 en|Borderline|Borderline~Madonna
-en|Star|Lucky Star~Madonna;A Sky Full of Stars~Coldplay;Twinkle Twinkle Little Star~Traditional
+en|Star|Lucky Star~Madonna;A Sky Full of Stars~Coldplay;Twinkle Twinkle Little Star~Traditional;Video Killed the Radio Star~The Buggles
 en|Hung|Hung Up~Madonna
-en|Up|Hung Up~Madonna;Wake Me Up~Avicii
-en|Wake|Wake Me Up~Avicii
+en|Up|Hung Up~Madonna;Wake Me Up~Avicii;Never Gonna Give You Up~Rick Astley;Start Me Up~The Rolling Stones;Wake Me Up When September Ends~Green Day;Spice Up Your Life~Spice Girls
+en|Wake|Wake Me Up~Avicii;Wake Me Up When September Ends~Green Day
 en|Poker|Poker Face~Lady Gaga
 en|Face|Poker Face~Lady Gaga
 en|Romance|Bad Romance~Lady Gaga
 en|Paparazzi|Paparazzi~Lady Gaga
-en|Born|Born This Way~Lady Gaga;Born to Run~Bruce Springsteen
-en|Way|Born This Way~Lady Gaga;I Want It That Way~Backstreet Boys
+en|Born|Born This Way~Lady Gaga;Born to Run~Bruce Springsteen;Born to Be Wild~Steppenwolf;Born in the USA~Bruce Springsteen
+en|Way|Born This Way~Lady Gaga;I Want It That Way~Backstreet Boys;Walk This Way~Aerosmith;Any Way You Want It~Journey;The Way You Make Me Feel~Michael Jackson;Go Your Own Way~Fleetwood Mac
 en|Shallow|Shallow~Lady Gaga et Bradley Cooper
 en|Alejandro|Alejandro~Lady Gaga
 en|Applause|Applause~Lady Gaga
 en|Edge|The Edge of Glory~Lady Gaga
-en|Glory|The Edge of Glory~Lady Gaga
+en|Glory|The Edge of Glory~Lady Gaga;Glory Days~Bruce Springsteen;Morning Glory~Oasis
 en|Wrecking|Wrecking Ball~Miley Cyrus
 en|Ball|Wrecking Ball~Miley Cyrus
 en|Climb|The Climb~Miley Cyrus
@@ -475,12 +475,12 @@ en|Firework|Firework~Katy Perry
 en|Teenage|Teenage Dream~Katy Perry
 en|Chained|Chained to the Rhythm~Katy Perry
 en|Rhythm|Chained to the Rhythm~Katy Perry;Rhythm Is a Dancer~Snap!
-en|Dancer|Rhythm Is a Dancer~Snap!
+en|Dancer|Rhythm Is a Dancer~Snap!;Tiny Dancer~Elton John
 en|Wide|Wide Awake~Katy Perry
 en|Awake|Wide Awake~Katy Perry
 en|Umbrella|Umbrella~Rihanna
 en|Work|Work~Rihanna
-en|Only|Only Girl (In the World)~Rihanna
+en|Only|Only Girl (In the World)~Rihanna;Only the Good Die Young~Billy Joel
 en|Monster|The Monster~Eminem et Rihanna
 en|Lose|Lose Yourself~Eminem
 en|Real|The Real Slim Shady~Eminem
@@ -488,37 +488,37 @@ en|Slim|The Real Slim Shady~Eminem
 en|Shady|The Real Slim Shady~Eminem
 en|Stan|Stan~Eminem
 en|Without|Without Me~Eminem;With or Without You~U2
-en|Me|Without Me~Eminem;Take on Me~a-ha
+en|Me|Without Me~Eminem;Take on Me~a-ha;Dream a Little Dream of Me~The Mamas & the Papas;Take Me Home Country Roads~John Denver;Take Me Home, Country Roads~John Denver;Fly Me to the Moon~Frank Sinatra;Kiss Me~Sixpence None the Richer;Cry Me a River~Justin Timberlake;Touch Me~The Doors;Come Away with Me~Norah Jones;Don’t You (Forget About Me)~Simple Minds;Wake Me Up~Avicii;Take a Chance on Me~ABBA;Easy on Me~Adele;That Don’t Impress Me Much~Shania Twain;The Way You Make Me Feel~Michael Jackson;Look What You Made Me Do~Taylor Swift;As Long as You Love Me~Backstreet Boys;You Shook Me All Night Long~AC/DC;Start Me Up~The Rolling Stones;Don’t Stand So Close to Me~The Police;Stand by Me~Oasis;Don’t Stop Me Now~Queen;Wake Me Up When September Ends~Green Day;Piece of Me~Britney Spears;Please Forgive Me~Bryan Adams;You Belong with Me~Taylor Swift;Show Me the Meaning of Being Lonely~Backstreet Boys;Knowing Me Knowing You~ABBA
 en|Streets|Where the Streets Have No Name~U2
-en|Name|Where the Streets Have No Name~U2;Say My Name~Destiny's Child;Where Everybody Knows Your Name~Gary Portnoy
+en|Name|Where the Streets Have No Name~U2;Say My Name~Destiny's Child;Where Everybody Knows Your Name~Gary Portnoy;Pride (In the Name of Love)~U2;You Give Love a Bad Name~Bon Jovi
 en|Sunday|Sunday Bloody Sunday~U2
 en|Bloody|Sunday Bloody Sunday~U2
 en|Pride|Pride (In the Name of Love)~U2
 en|Sweetest|Sweetest Thing~U2
-en|Thing|Sweetest Thing~U2;Crazy Little Thing Called Love~Queen
+en|Thing|Sweetest Thing~U2;Crazy Little Thing Called Love~Queen;Wild Thing~The Troggs;Every Little Thing She Does Is Magic~The Police;I Don’t Want to Miss a Thing~Aerosmith
 en|Elevation|Elevation~U2
 en|Vertigo|Vertigo~U2
 en|Viva|Viva la Vida~Coldplay
-fr|Aime|Je l’aime à mourir~Francis Cabrel;J’aime ta grand-mère~Les Trois Accords;J’t’aime comme un fou~Robert Charlebois
-fr|Grand|Grand champion~Les Trois Accords;J’aime ta grand-mère~Les Trois Accords;Un beau grand slow~Éric Lapointe
+fr|Aime|Je l’aime à mourir~Francis Cabrel;J’aime ta grand-mère~Les Trois Accords;J’t’aime comme un fou~Robert Charlebois;Femmes je vous aime~Julien Clerc
+fr|Grand|Grand champion~Les Trois Accords;J’aime ta grand-mère~Les Trois Accords;Un beau grand slow~Éric Lapointe;Y’a pas grand chose dans l’ciel à soir~Paul Piché;Le rock’n’roll du grand flanc mou~Plume Latraverse
 fr|Ira|On ira~Jean-Jacques Goldman;On ira~Zaz
 fr|Tête|Diego libre dans sa tête~Michel Berger;La tête haute~Les Cowboys Fringants
-fr|Sous|Sous le vent~Céline Dion;Sous le vent~Garou
+fr|Sous|Sous le vent~Céline Dion;Sous le vent~Garou;La maison sous les arbres~Gilbert Bécaud;Sous le ciel de Paris~Édith Piaf;Sous les jupes des filles~Alain Souchon
 fr|Vole|Vole~Céline Dion;Je vole~Michel Sardou
 fr|Fous|Fous n’importe où~Daniel Bélanger;Les temps fous~Daniel Bélanger
-fr|Ange|Les ailes d’un ange~Robert Charlebois;Mon ange~Éric Lapointe
+fr|Ange|Les ailes d’un ange~Robert Charlebois;Mon ange~Éric Lapointe;Poussière d’ange~Ariane Moffatt;Un ange frappe à ma porte~Natasha St-Pier
 fr|Haute|La dame de Haute-Savoie~Francis Cabrel;La tête haute~Les Cowboys Fringants
 fr|Terre|Piscine hors terre~Les Trois Accords;Terre promise~Éric Lapointe
-fr|Faire|Il y a tant à faire~Daniel Bélanger;Qu’est-ce que ça peut ben faire~Éric Lapointe
+fr|Faire|Il y a tant à faire~Daniel Bélanger;Qu’est-ce que ça peut ben faire~Éric Lapointe;Rien à faire~Les BB
 fr|Avant|Avant de partir~Roch Voisine;Comme avant~Marie-Mai
 fr|Femme|Être une femme~Michel Sardou;Femme de rêve~Claude Dubois
 fr|Nuits|Trois nuits par semaine~Indochine;Les nuits parisiennes~Louise Attaque
-fr|Mourir|Je l’aime à mourir~Francis Cabrel;Mourir d’aimer~Charles Aznavour
-fr|Autres|Un garçon pas comme les autres~Céline Dion;Un musicien parmi tant d’autres~Harmonium
+fr|Mourir|Je l’aime à mourir~Francis Cabrel;Mourir d’aimer~Charles Aznavour;Mourir sur scène~Dalida
+fr|Autres|Un garçon pas comme les autres~Céline Dion;Un musicien parmi tant d’autres~Harmonium;Un garçon pas comme les autres~Starmania
 fr|France|Le roi de France~Jean Leloup;Le France~Michel Sardou
 fr|Corrida|La corrida~Francis Cabrel;La corrida de la Corriveau~Mes Aïeux
-fr|Automne|Toune d’automne~Les Cowboys Fringants;Depuis l’automne~Harmonium
-fr|Importe|Fous n’importe où~Daniel Bélanger;N’importe quoi~Éric Lapointe
+fr|Automne|Toune d’automne~Les Cowboys Fringants;Depuis l’automne~Harmonium;La toune d'automne~Les Cowboys Fringants
+fr|Importe|Fous n’importe où~Daniel Bélanger;N’importe quoi~Éric Lapointe;Fou n’importe où~Daniel Bélanger
 fr|Pourtant|Pourtant~Roch Voisine;Et pourtant~Charles Aznavour
 fr|Formidable|For me formidable~Charles Aznavour;Formidable~Stromae
 fr|Eux|Chanter pour ceux qui sont loin de chez eux~Michel Berger
@@ -526,8 +526,8 @@ fr|Fin|La fin du show~Les Cowboys Fringants
 fr|Cul|Ti-cul~Les Cowboys Fringants
 fr|Vol|Vol à l’étalage~Les Trois Accords
 fr|Roi|Le roi de France~Jean Leloup
-fr|Hui|Aujourd’hui je dis bonjour à la vie~Harmonium
-fr|Dis|Aujourd’hui je dis bonjour à la vie~Harmonium
+fr|Hui|Aujourd’hui je dis bonjour à la vie~Harmonium;Aujourd’hui ma vie c’est d’la marde~Lisa LeBlanc;C’est notre fête aujourd’hui~Renée Claude
+fr|Dis|Aujourd’hui je dis bonjour à la vie~Harmonium;J’te l’dis quand même~Patrick Bruel;Dis tout sans rien dire~Daniel Bélanger
 fr|Moé|Passe-moé la puck~Les Colocs
 fr|Gun|Loadé comme un gun~Éric Lapointe
 fr|Ben|Qu’est-ce que ça peut ben faire~Éric Lapointe
@@ -536,7 +536,7 @@ fr|Ils|Comme ils disent~Charles Aznavour
 fr|Bay|Canary Bay~Indochine
 fr|Boy|College Boy~Indochine
 fr|Léa|Léa~Louise Attaque
-fr|Qué|Qué vendrá~Zaz
+fr|Qué|Qué vendrá~Zaz;Quand on n’a que l’amour~Jacques Brel;Pour que tu m’aimes encore~Céline Dion;La voix que j’ai~Offenbach;Qu’est-ce que ça peut ben faire~Éric Lapointe;Il faut que tu t’en ailles~Marie-Mai;Sache que je~Jean-Jacques Goldman;Parce que c’est toi~Axelle Red;Je n’attendais que vous~Garou;Ça que c’tait~Alaclair Ensemble
 fr|Ave|Ave Cesaria~Stromae
 fr|Mal|La forêt des mal-aimés~Pierre Lapointe
 fr|Nom|Au nom des cieux galvanisés~Pierre Lapointe
@@ -549,12 +549,12 @@ fr|Bout|Au bout de mes rêves~Jean-Jacques Goldman
 fr|Pars|Puisque tu pars~Jean-Jacques Goldman
 fr|Cire|Poupée de cire poupée de son~France Gall
 fr|Ceux|Chanter pour ceux qui sont loin de chez eux~Michel Berger
-fr|Chez|Chanter pour ceux qui sont loin de chez eux~Michel Berger
+fr|Chez|Chanter pour ceux qui sont loin de chez eux~Michel Berger;Je reviens chez nous~Jean-Pierre Ferland
 fr|Sais|Je sais pas~Céline Dion
 fr|Irai|J’irai où tu iras~Céline Dion
 fr|Iras|J’irai où tu iras~Céline Dion
-fr|Show|La fin du show~Les Cowboys Fringants
-fr|Gars|Le gars de la compagnie~Les Cowboys Fringants
+fr|Show|La fin du show~Les Cowboys Fringants;Fais-moi un show de boucane~Les Sœurs Boulay
+fr|Gars|Le gars de la compagnie~Les Cowboys Fringants;Le gars d’la compagnie~Les Cowboys Fringants
 fr|Mère|J’aime ta grand-mère~Les Trois Accords
 fr|Hors|Piscine hors terre~Les Trois Accords
 fr|Lost|I Lost My Baby~Jean Leloup
@@ -567,9 +567,9 @@ fr|Vert|Vert~Harmonium
 fr|Tite|Juste une p’tite nuite~Les Colocs
 fr|Dédé|Dédé~Les Colocs
 fr|Puck|Passe-moé la puck~Les Colocs
-fr|Aura|Tant qu’il y aura des enfants~Marjo
+fr|Aura|Tant qu’il y aura des enfants~Marjo;Tant qu'on aura de l'amour~Les Cowboys Fringants
 fr|Quoi|N’importe quoi~Éric Lapointe
-fr|Beau|Un beau grand slow~Éric Lapointe
+fr|Beau|Un beau grand slow~Éric Lapointe;Le plus beau voyage~Claude Gauthier;Un beau matin~Zachary Richard;Mon beau sapin~Traditionnel;Vraiment beau~Les Trois Accords
 fr|Slow|Un beau grand slow~Éric Lapointe
 fr|Peut|Qu’est-ce que ça peut ben faire~Éric Lapointe
 fr|Lacs|Les lacs du Connemara~Michel Sardou
@@ -588,16 +588,16 @@ fr|Déni|Le déni de l’évidence~Mes Aïeux
 fr|Oies|Les oies sauvages~Mes Aïeux
 fr|Dieu|Si Dieu existe~Claude Dubois
 fr|Haut|Un peu plus haut un peu plus loin~Ginette Reno
-fr|Suis|Je ne suis qu’une chanson~Ginette Reno
+fr|Suis|Je ne suis qu’une chanson~Ginette Reno;Je suis fou~Les Trois Accords
 fr|Salut|Salut les amoureux~Joe Dassin
-fr|Petit|Le petit pain au chocolat~Joe Dassin;Il était un petit navire~Traditionnel
+fr|Petit|Le petit pain au chocolat~Joe Dassin;Il était un petit navire~Traditionnel;Petit papa Noël~Tino Rossi;Un petit bateau~Marie Laforêt;Le petit renne au nez rouge~Traditionnel;Le petit âne gris~Hugues Aufray;Le petit ballon~Les Trois Accords
 fr|Était|Il était une fois nous deux~Joe Dassin;Il était un petit navire~Traditionnel;Il était une fois la vie~Sandra Kim
 fr|Marie|Petite Marie~Francis Cabrel
-fr|Encre|L’encre de tes yeux~Francis Cabrel
+fr|Encre|L’encre de tes yeux~Francis Cabrel;Sang d’encre~Jean Leloup
 fr|Écrit|C’est écrit~Francis Cabrel
-fr|Quand|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Quand|Quand la musique est bonne~Jean-Jacques Goldman;Quand on n’a que l’amour~Jacques Brel;Quand les hommes vivront d’amour~Raymond Lévesque;J’te l’dis quand même~Patrick Bruel;Quand j’étais chanteur~Michel Delpech;Quand on arrive en ville~Starmania
 fr|Bonne|Quand la musique est bonne~Jean-Jacques Goldman
-fr|Donne|Je te donne~Jean-Jacques Goldman
+fr|Donne|Je te donne~Jean-Jacques Goldman;Le soleil donne~Laurent Voulzy;Donne-moi ta main~Les BB
 fr|Signe|Il suffira d’un signe~Jean-Jacques Goldman
 fr|Rêves|Au bout de mes rêves~Jean-Jacques Goldman
 fr|Sache|Sache que je~Jean-Jacques Goldman
@@ -616,7 +616,7 @@ fr|Saint|La danse à Saint-Dilon~Gilles Vigneault
 fr|Dilon|La danse à Saint-Dilon~Gilles Vigneault
 fr|Parmi|Un musicien parmi tant d’autres~Harmonium
 fr|Dixie|Dixie~Harmonium
-fr|Juste|Juste une p’tite nuite~Les Colocs
+fr|Juste|Juste une p’tite nuite~Les Colocs;Juste pour voir le monde~La Chicane
 fr|Nuite|Juste une p’tite nuite~Les Colocs
 fr|Passe|Passe-moé la puck~Les Colocs
 fr|Celle|Celle qui va~Marjo
@@ -624,30 +624,30 @@ fr|Loadé|Loadé comme un gun~Éric Lapointe
 fr|Motel|Motel 117~Éric Lapointe
 fr|Serai|Je te serai fidèle~Roch Voisine
 fr|Vieux|Les vieux mariés~Michel Sardou
-en|Like|Cuts Like a Knife~Bryan Adams;Man I Feel Like a Woman~Shania Twain;Like a Virgin~Madonna;Like a Prayer~Madonna;Someone Like You~Adele
-en|Take|Take a Chance on Me~ABBA;Take a Bow~Rihanna;Take It Easy~Eagles;Every Breath You Take~The Police;Take On Me~a-ha;Take Me Home Country Roads~John Denver
-en|Back|We Are Never Ever Getting Back Together~Taylor Swift;I Won’t Hold You Back~Toto;Don’t Look Back in Anger~Oasis;Back in Black~AC/DC
+en|Like|Cuts Like a Knife~Bryan Adams;Man I Feel Like a Woman~Shania Twain;Like a Virgin~Madonna;Like a Prayer~Madonna;Someone Like You~Adele;Walk Like an Egyptian~The Bangles;Smells Like Teen Spirit~Nirvana
+en|Take|Take a Chance on Me~ABBA;Take a Bow~Rihanna;Take It Easy~Eagles;Every Breath You Take~The Police;Take On Me~a-ha;Take Me Home Country Roads~John Denver;Take Me Home, Country Roads~John Denver;Can’t Take My Eyes Off You~Frankie Valli
+en|Back|We Are Never Ever Getting Back Together~Taylor Swift;I Won’t Hold You Back~Toto;Don’t Look Back in Anger~Oasis;Back in Black~AC/DC;Back to December~Taylor Swift
 en|New|New Kid in Town~Eagles;New York State of Mind~Billy Joel;New Year’s Day~U2;A Whole New World~Aladdin
-en|Come|Come Together~The Beatles;When I Come Around~Green Day;Come as You Are~Nirvana
+en|Come|Come Together~The Beatles;When I Come Around~Green Day;Come as You Are~Nirvana;Come Away with Me~Norah Jones
 en|True|True Blue~Madonna;True Colors~Cyndi Lauper;Sad but True~Metallica
 en|Easy|Easy on Me~Adele;Take It Easy~Eagles;Peaceful Easy Feeling~Eagles
 en|Gimme|Gimme Gimme Gimme~ABBA;Gimme More~Britney Spears;Gimme Shelter~The Rolling Stones
 en|Bed|Bed of Roses~Bon Jovi;Whose Bed Have Your Boots Been Under~Shania Twain
 en|Any|Any Man of Mine~Shania Twain;Any Way You Want It~Journey
 en|Got|The One That Got Away~Katy Perry;Janie’s Got a Gun~Aerosmith
-en|Say|Say You’ll Be There~Spice Girls;Some Might Say~Oasis
-en|Know|Does Your Mother Know~ABBA;How Will I Know~Whitney Houston
+en|Say|Say You’ll Be There~Spice Girls;Some Might Say~Oasis;Never Say Never~Justin Bieber;Say My Name~Destiny's Child
+en|Know|Does Your Mother Know~ABBA;How Will I Know~Whitney Houston;Somebody That I Used to Know~Gotye
 en|Much|That Don’t Impress Me Much~Shania Twain;Too Much~Spice Girls
-en|Mine|Any Man of Mine~Shania Twain;Sweet Child o’ Mine~Guns N’ Roses
+en|Mine|Any Man of Mine~Shania Twain;Sweet Child o’ Mine~Guns N’ Roses;The Boy Is Mine~Brandy & Monica;Mine~Taylor Swift;Sweet Child o' Mine~Guns N' Roses
 en|Make|The Way You Make Me Feel~Michael Jackson;Make You Feel My Love~Adele
 en|Open|Open Your Heart~Madonna;Open Arms~Journey
 en|Live|Live to Tell~Madonna;Live Forever~Oasis
 en|Look|Look What You Made Me Do~Taylor Swift;Don’t Look Back in Anger~Oasis
-en|Were|I Knew You Were Trouble~Taylor Swift;When We Were Young~Adele
-en|More|Baby One More Time~Britney Spears;Gimme More~Britney Spears
+en|Were|I Knew You Were Trouble~Taylor Swift;When We Were Young~Adele;Wish You Were Here~Pink Floyd
+en|More|Baby One More Time~Britney Spears;Gimme More~Britney Spears;One More Night~Phil Collins;One More Time~Daft Punk;Yesterday Once More~Carpenters
 en|Long|As Long as You Love Me~Backstreet Boys;You Shook Me All Night Long~AC/DC
 en|Ways|Separate Ways~Journey;Mysterious Ways~U2
-en|Girls|Fat Bottomed Girls~Queen;Girls Just Want to Have Fun~Cyndi Lauper
+en|Girls|Fat Bottomed Girls~Queen;Girls Just Want to Have Fun~Cyndi Lauper;Big Girls Don’t Cry~Fergie;California Girls~The Beach Boys
 en|Woman|Have You Ever Really Loved a Woman~Bryan Adams;Man I Feel Like a Woman~Shania Twain
 en|Still|You’re Still the One~Shania Twain;I Still Haven’t Found What I’m Looking For~U2
 en|Wanna|Wanna Be Startin’ Somethin’~Michael Jackson;I Wanna Dance with Somebody~Whitney Houston
@@ -655,10 +655,10 @@ en|Found|We Found Love~Rihanna;I Still Haven’t Found What I’m Looking For~U2
 en|Start|We Didn’t Start the Fire~Billy Joel;Start Me Up~The Rolling Stones
 en|Every|Every Breath You Take~The Police;Every Little Thing She Does Is Magic~The Police
 en|Stand|Don’t Stand So Close to Me~The Police;Stand by Me~Oasis
-en|Around|Wrapped Around Your Finger~The Police;When I Come Around~Green Day;Around the World~Daft Punk
+en|Around|Wrapped Around Your Finger~The Police;When I Come Around~Green Day;Around the World~Daft Punk;Rockin’ Around the Christmas Tree~Brenda Lee
 en|Trouble|I Knew You Were Trouble~Taylor Swift;Trouble~Coldplay
 en|Mia|Mamma Mia~ABBA
-en|Now|Don’t Stop Me Now~Queen
+en|Now|Don’t Stop Me Now~Queen;Right Now~Van Halen
 en|Fat|Fat Bottomed Girls~Queen
 en|Ray|Ray of Light~Madonna
 en|Set|Set Fire to the Rain~Adele
@@ -678,7 +678,7 @@ en|Sad|Sad but True~Metallica
 en|But|Sad but True~Metallica
 en|Get|You Can’t Always Get What You Want~The Rolling Stones
 en|Kind|A Kind of Magic~Queen
-en|Give|You Give Love a Bad Name~Bon Jovi
+en|Give|You Give Love a Bad Name~Bon Jovi;Never Gonna Give You Up~Rick Astley
 en|Dead|Wanted Dead or Alive~Bon Jovi
 en|Keep|Keep the Faith~Bon Jovi
 en|Cuts|Cuts Like a Knife~Bryan Adams
@@ -704,13 +704,13 @@ en|Line|Hold the Line~Toto
 en|Lies|Little Lies~Fleetwood Mac
 en|Sara|Sara~Fleetwood Mac
 en|Fast|Life in the Fast Lane~Eagles
-en|Town|New Kid in Town~Eagles
+en|Town|New Kid in Town~Eagles;Old Town Road~Lil Nas X;Santa Claus Is Coming to Town~Bruce Springsteen;Santa Claus Is Coming to Town~The Jackson 5
 en|Days|Glory Days~Bruce Springsteen
 en|Didn|We Didn’t Start the Fire~Billy Joel
 en|York|New York State of Mind~Billy Joel
-en|Mind|New York State of Mind~Billy Joel
+en|Mind|New York State of Mind~Billy Joel;Always on My Mind~Willie Nelson
 en|Vida|Viva la Vida~Coldplay
-en|Full|A Sky Full of Stars~Coldplay
+en|Full|A Sky Full of Stars~Coldplay;Sky Full of Stars~Coldplay
 en|Hymn|Hymn for the Weekend~Coldplay
 en|Year|New Year’s Day~U2
 en|Case|Basket Case~Green Day
@@ -719,7 +719,7 @@ en|Guns|21 Guns~Green Day
 en|Some|Some Might Say~Oasis
 en|Teen|Smells Like Teen Spirit~Nirvana
 en|Miss|I Don’t Want to Miss a Thing~Aerosmith
-en|Door|Knockin’ on Heaven’s Door~Guns N’ Roses
+en|Door|Knockin’ on Heaven’s Door~Guns N’ Roses;Knockin' on Heaven's Door~Guns N' Roses
 en|Done|Dirty Deeds Done Dirt Cheap~AC/DC
 en|Dirt|Dirty Deeds Done Dirt Cheap~AC/DC
 en|Else|Nothing Else Matters~Metallica
@@ -730,7 +730,7 @@ en|Jack|Jumpin’ Jack Flash~The Rolling Stones
 en|Mamma|Mamma Mia~ABBA
 en|Takes|The Winner Takes It All~ABBA
 en|Super|Super Trouper~ABBA
-en|Livin|Livin’ on a Prayer~Bon Jovi
+en|Livin|Livin’ on a Prayer~Bon Jovi;Livin' on a Prayer~Bon Jovi
 en|Alive|Wanted Dead or Alive~Bon Jovi;Stayin’ Alive~Bee Gees
 en|Roses|Bed of Roses~Bon Jovi
 en|Knife|Cuts Like a Knife~Bryan Adams
@@ -743,7 +743,7 @@ en|Rigby|Eleanor Rigby~The Beatles
 en|While|While My Guitar Gently Weeps~The Beatles
 en|Weeps|While My Guitar Gently Weeps~The Beatles
 en|Blank|Blank Space~Taylor Swift
-en|Space|Blank Space~Taylor Swift
+en|Space|Blank Space~Taylor Swift;Space Oddity~David Bowie
 en|Story|Love Story~Taylor Swift
 en|Cruel|Cruel Summer~Taylor Swift
 en|Style|Style~Taylor Swift
@@ -753,7 +753,7 @@ fr|Homme|Ça pleure aussi un homme~Ginette Reno;Tel un seul homme~Pierre Lapoint
 fr|Fais|Fais attention~Les BB;Fais comme l’oiseau~Michel Fugain;Fais-moi une place~Julien Clerc;Fais-moi un show de boucane~Les Sœurs Boulay
 fr|Reviens|Reviens~Garou;Je reviens chez nous~Jean-Pierre Ferland;Reviens-moi~Sylvain Cossette;Si tu reviens~Louis-Jean Cormier
 fr|Voir|Juste pour voir le monde~La Chicane;Viens donc m’voir~La Chicane;Je voudrais voir la mer~Michel Rivard
-fr|Fait|L’argent fait le bonheur~Les Respectables;La poupée qui fait non~Michel Polnareff;On leur a fait croire~Alex Nevsky
+fr|Fait|L’argent fait le bonheur~Les Respectables;La poupée qui fait non~Michel Polnareff;On leur a fait croire~Alex Nevsky;J’ai fait un rêve~Les Cowboys Fringants
 fr|Adieu|Afrique adieu~Michel Sardou;Adieu~Cœur de pirate;Adieu mon pays~Enrico Macias
 fr|Place|Place des grands hommes~Patrick Bruel;Fais-moi une place~Julien Clerc;Place de la République~Cœur de pirate
 fr|Filles|Sous les jupes des filles~Alain Souchon;Les filles du bord de mer~Salvatore Adamo;Les filles de mon pays~Enrico Macias
@@ -765,7 +765,7 @@ fr|Près|La maison près de la fontaine~Nino Ferrer;Plus près des étoiles~Gold
 fr|Cinq|Il est cinq heures Paris s’éveille~Jacques Dutronc;Cinq à sept~Koriass
 fr|Love|Love me please love me~Michel Polnareff;Québec Love~Robert Charlebois
 fr|Bord|Les filles du bord de mer~Salvatore Adamo;Les vacances au bord de la mer~Michel Jonasz
-fr|Jour|Un jour ou l’autre~Isabelle Boulay;Le réveillon du jour de l’an~La Bottine Souriante
+fr|Jour|Un jour ou l’autre~Isabelle Boulay;Le réveillon du jour de l’an~La Bottine Souriante;Partir un jour~2Be3;Le souvenir de ce jour~Jenifer
 fr|Trois|Trois nuits par semaine~Indochine;Le café des trois colombes~Joe Dassin
 fr|Plein|Plein de tendresse~Claude Dubois;J’en ai plein mon cass~Émile Bilodeau
 fr|Entre|Entre deux joints~Robert Charlebois;Entre Matane et Bâton Rouge~Isabelle Boulay
@@ -778,7 +778,7 @@ fr|Porte|Un ange frappe à ma porte~Natasha St-Pier;Mes blues passent pu dans po
 fr|Poupée|Poupée de cire poupée de son~France Gall;La poupée qui fait non~Michel Polnareff
 fr|Toutes|Les maisons toutes pareilles~Les Cowboys Fringants;Toutes les femmes savent danser~Loud
 fr|Amours|Amours~Louise Attaque;Les amours les travaux~Gilles Vigneault
-fr|Oublie|Si jamais j’oublie~Zaz;Oublie-moi~Cœur de pirate
+fr|Oublie|Si jamais j’oublie~Zaz;Oublie-moi~Cœur de pirate;Ne m’oublie pas~Traditionnel
 fr|Quatre|Quatre saisons dans le désordre~Daniel Bélanger;La ballade des caisses de vingt-quatre~Plume Latraverse
 fr|Grands|Place des grands hommes~Patrick Bruel;Les grands boulevards~Yves Montand
 fr|Femmes|Femmes je vous aime~Julien Clerc;Toutes les femmes savent danser~Loud
@@ -791,11 +791,11 @@ fr|Couleur|Couleur café~Serge Gainsbourg;Couleur menthe à l’eau~Eddy Mitchel
 fr|Artistes|Artistes~Claude Dubois;Le chat du café des artistes~Jean-Pierre Ferland
 fr|Vraiment|Ça c’est vraiment toi~Téléphone;Vraiment beau~Les Trois Accords
 fr|Compagnie|Le gars de la compagnie~Les Cowboys Fringants;Le gars d’la compagnie~Les Cowboys Fringants
-fr|Histoires|Histoires sans paroles~Harmonium;Les histoires d’A~Les Rita Mitsouko
+fr|Histoires|Histoires sans paroles~Harmonium;Les histoires d’A~Les Rita Mitsouko;Les belles histoires~Les Cowboys Fringants
 fr|Tendresse|Plein de tendresse~Claude Dubois;La tendresse~Bourvil
 fr|Attendais|Je n’attendais que vous~Garou;J’attendais~Céline Dion
 fr|Attention|Fais attention~Les BB;Attention mesdames et messieurs~Michel Fugain
-fr|Bartendresse|La bartendresse~Éric Lapointe;La Bartendresse~Éric Lapointe
+fr|Bartendresse|La Bartendresse~Éric Lapointe
 fr|Tour|Le tour de l’île~Félix Leclerc
 fr|Bois|Un incident à Bois-des-Filion~Beau Dommage;Promenons-nous dans les bois~Traditionnel
 fr|Boys|Les boys~Éric Lapointe
@@ -859,7 +859,7 @@ fr|Mêmes|Tous les mêmes~Stromae
 fr|Enfer|L’enfer~Stromae
 fr|Gitan|Gitan~Garou
 fr|Forêt|La forêt des mal-aimés~Pierre Lapointe
-fr|Aimés|La forêt des mal-aimés~Pierre Lapointe
+fr|Aimés|La forêt des mal-aimés~Pierre Lapointe;Pour que tu m’aimes encore~Céline Dion;Tu m'aimes-tu~Richard Desjardins
 fr|Cieux|Au nom des cieux galvanisés~Pierre Lapointe
 fr|Aussi|Ça pleure aussi un homme~Ginette Reno
 fr|Dents|La fleur aux dents~Joe Dassin
@@ -890,7 +890,7 @@ en|After|Time After Time~Cyndi Lauper
 en|Close|Don’t Stand So Close to Me~The Police
 en|Speed|Speed of Sound~Coldplay
 en|Sound|Speed of Sound~Coldplay
-en|Place|In My Place~Coldplay
+en|Place|In My Place~Coldplay;Heaven Is a Place on Earth~Belinda Carlisle
 en|Haven|I Still Haven’t Found What I’m Looking For~U2
 en|Idiot|American Idiot~Green Day
 en|Anger|Don’t Look Back in Anger~Oasis
@@ -898,11 +898,11 @@ en|Might|Some Might Say~Oasis
 en|Bloom|In Bloom~Nirvana
 en|Cryin|Cryin’~Aerosmith
 en|Janie|Janie’s Got a Gun~Aerosmith
-en|Child|Sweet Child o’ Mine~Guns N’ Roses
+en|Child|Sweet Child o’ Mine~Guns N’ Roses;Sweet Child o' Mine~Guns N' Roses
 en|Civil|Civil War~Guns N’ Roses
 en|Shook|You Shook Me All Night Long~AC/DC
 en|Hells|Hells Bells~AC/DC
-en|Bells|Hells Bells~AC/DC
+en|Bells|Hells Bells~AC/DC;Silver Bells~Bing Crosby;Jingle Bells~Frank Sinatra;Jingle Bells~Traditional
 en|Deeds|Dirty Deeds Done Dirt Cheap~AC/DC
 en|Cheap|Dirty Deeds Done Dirt Cheap~AC/DC
 en|Shoot|Shoot to Thrill~AC/DC
@@ -951,7 +951,7 @@ en|Uptown|Uptown Girl~Billy Joel
 en|Scenes|Scenes from an Italian Restaurant~Billy Joel
 en|Saving|Saving All My Love for You~Whitney Houston
 en|Colors|True Colors~Cyndi Lauper
-en|Change|Change of Heart~Cyndi Lauper
+en|Change|Change of Heart~Cyndi Lauper;Wind of Change~Scorpions
 en|Breath|Every Breath You Take~The Police
 en|Bottle|Message in a Bottle~The Police
 en|Finger|Wrapped Around Your Finger~The Police
@@ -960,9 +960,9 @@ en|Desire|Desire~U2
 en|Basket|Basket Case~Green Day
 en|Broken|Boulevard of Broken Dreams~Green Day
 en|Smells|Smells Like Teen Spirit~Nirvana
-en|Spirit|Smells Like Teen Spirit~Nirvana
+en|Spirit|Smells Like Teen Spirit~Nirvana;Spirit in the Sky~Norman Greenbaum
 en|Shaped|Heart-Shaped Box~Nirvana
-en|Jungle|Welcome to the Jungle~Guns N’ Roses
+en|Jungle|Welcome to the Jungle~Guns N’ Roses;Welcome to the Jungle~Guns N' Roses
 en|Thrill|Shoot to Thrill~AC/DC
 en|Master|Master of Puppets~Metallica
 en|Horses|Wild Horses~The Rolling Stones
@@ -999,19 +999,19 @@ en|Wrapped|Wrapped Around Your Finger~The Police
 en|Weekend|Hymn for the Weekend~Coldplay
 en|Looking|I Still Haven’t Found What I’m Looking For~U2
 en|Morning|Morning Glory~Oasis
-en|Just|Girls Just Want to Have Fun~Cyndi Lauper
-en|Have|Girls Just Want to Have Fun~Cyndi Lauper
+en|Just|Girls Just Want to Have Fun~Cyndi Lauper;Just Dance~Lady Gaga
+en|Have|Girls Just Want to Have Fun~Cyndi Lauper;Have You Ever Seen the Rain~Creedence Clearwater Revival;I Have Nothing~Whitney Houston;Have Yourself a Merry Little Christmas~Judy Garland;Where the Streets Have No Name~U2;Whose Bed Have Your Boots Been Under~Shania Twain;Have You Ever Really Loved a Woman~Bryan Adams
 en|Stayin|Stayin’ Alive~Bee Gees
 en|Wonderwall|Wonderwall~Oasis
-en|Off|Shake It Off~Taylor Swift
-fr|Souris|Une souris verte~Traditionnel
+en|Off|Shake It Off~Taylor Swift;Can’t Take My Eyes Off You~Frankie Valli
+fr|Souris|Une souris verte~Traditionnel;Souris-moi~Les Trois Accords
 fr|Verte|Une souris verte~Traditionnel
 fr|Clair|Au clair de la lune~Traditionnel
 fr|Frère|Frère Jacques~Traditionnel
 fr|Jacques|Frère Jacques~Traditionnel
 fr|Font|Ainsi font font font~Traditionnel
 fr|Navire|Il était un petit navire~Traditionnel
-fr|Vous|Savez-vous planter les choux~Traditionnel
+fr|Vous|Savez-vous planter les choux~Traditionnel;Une fleur pour vous~Les Classels;Tassez-vous de d'là~Les Colocs;Femmes je vous aime~Julien Clerc;Je n’attendais que vous~Garou
 fr|Planter|Savez-vous planter les choux~Traditionnel
 fr|Savez|Savez-vous planter les choux~Traditionnel
 fr|Choux|Savez-vous planter les choux~Traditionnel
@@ -1019,7 +1019,7 @@ fr|Promenons|Promenons-nous dans les bois~Traditionnel
 en|Twinkle|Twinkle Twinkle Little Star~Traditional
 en|Farm|Old MacDonald Had a Farm~Traditional
 en|Macdonald|Old MacDonald Had a Farm~Traditional
-en|Had|Old MacDonald Had a Farm~Traditional
+en|Had|Old MacDonald Had a Farm~Traditional;If I Had $1000000~Barenaked Ladies
 en|Row|Row Row Row Your Boat~Traditional
 en|Boat|Row Row Row Your Boat~Traditional
 en|Theme|Pokémon Theme~Jason Paige;DuckTales Theme~Jeff Pescetto;SpongeBob SquarePants Theme~Painty the Pirate
@@ -1032,9 +1032,9 @@ fr|Mystérieuses|Les mystérieuses cités d’or~Générique français
 fr|Cités|Les mystérieuses cités d’or~Générique français
 fr|Schtroumpfs|Les Schtroumpfs~Générique français
 en|Knows|Where Everybody Knows Your Name~Gary Portnoy
-en|Where|Where Everybody Knows Your Name~Gary Portnoy
+en|Where|Where Everybody Knows Your Name~Gary Portnoy;Where the Streets Have No Name~U2
 en|Thank|Thank You for Being a Friend~Cynthia Fee
-en|Being|Thank You for Being a Friend~Cynthia Fee
+en|Being|Thank You for Being a Friend~Cynthia Fee;Show Me the Meaning of Being Lonely~Backstreet Boys
 en|Friend|Thank You for Being a Friend~Cynthia Fee
 en|Prince|The Fresh Prince of Bel-Air~DJ Jazzy Jeff & The Fresh Prince
 en|Air|The Fresh Prince of Bel-Air~DJ Jazzy Jeff & The Fresh Prince
@@ -1042,15 +1042,15 @@ en|Bel|The Fresh Prince of Bel-Air~DJ Jazzy Jeff & The Fresh Prince
 en|Fresh|The Fresh Prince of Bel-Air~DJ Jazzy Jeff & The Fresh Prince
 en|Ghostbusters|Ghostbusters~Ray Parker Jr.
 en|Footloose|Footloose~Kenny Loggins
-en|What|What a Feeling~Irene Cara
+en|What|What a Feeling~Irene Cara;What a Wonderful World~Louis Armstrong;Look What You Made Me Do~Taylor Swift;I Still Haven’t Found What I’m Looking For~U2;You Can’t Always Get What You Want~The Rolling Stones
 fr|Libérée|Libérée délivrée~Anaïs Delva
 fr|Délivrée|Libérée délivrée~Anaïs Delva
 en|Whole|A Whole New World~Aladdin
 en|Memory|Memory~Cats
 en|Smoke|Smoke on the Water~Deep Purple
-en|Country|Take Me Home Country Roads~John Denver
-en|Roads|Take Me Home Country Roads~John Denver
-en|Ring|Ring of Fire~Johnny Cash
+en|Country|Take Me Home Country Roads~John Denver;Take Me Home, Country Roads~John Denver
+en|Roads|Take Me Home Country Roads~John Denver;Take Me Home, Country Roads~John Denver
+en|Ring|Ring of Fire~Johnny Cash;Ring My Bell~Anita Ward
 fr|Après|Mille après mille~Willie Lamothe
 en|Survive|I Will Survive~Gloria Gaynor
 en|Freak|Le Freak~Chic
@@ -1060,10 +1060,10 @@ fr|Canards|La danse des canards~J. J. Lionel
 en|Celebration|Celebration~Kool & The Gang
 en|Ymca|YMCA~Village People
 fr|Claire|À la claire fontaine~Traditionnel
-fr|Fontaine|À la claire fontaine~Traditionnel
+fr|Fontaine|À la claire fontaine~Traditionnel;La maison près de la fontaine~Nino Ferrer
 fr|Canadienne|Vive la Canadienne~Traditionnel`;
 const bank=raw.split('\n').map(l=>{let [lang,word,s]=l.split('|');return {lang,word,songs:s.split(';').map(x=>x.split('~'))}});const $=id=>document.getElementById(id);let bonus=null;let reply=null;let finalRound=false,finished=false;let used=[],current=null,points=1,closed=false,awarded=false,timer=null,teams=[{name:'Équipe 1',score:0},{name:'Équipe 2',score:0}];const doubles=['Chante deux extraits sans reprendre le même artiste.','Chante 15 secondes sans hésiter.','Chante un extrait et fais deviner l’artiste à ton équipe.','Chante un extrait en alternant avec un partenaire.','Chante un extrait puis donne un autre titre du même artiste.','Chante deux chansons différentes contenant le mot.','Chante 20 secondes consécutives, avec le mot.','Chante un extrait et nomme le titre et l’artiste.','Chante un extrait en duo.','Chante un extrait avec une imitation de l’artiste.','Chante deux extraits de styles différents.','Chante un extrait puis fais chanter le refrain à ton équipe.','Chante un extrait contenant le mot deux fois.','Chante un extrait de 25 secondes.'];const triples=['Chante deux chansons et nomme leurs deux artistes.','Chante trois extraits avec ton équipe, chacun à son tour.','Chante deux extraits de décennies différentes et nomme les décennies.','Trouve trois chansons différentes contenant le mot.','Chante 30 secondes avec une chorégraphie improvisée.','Trouve trois chansons de trois artistes différents.','Chante trois extraits et nomme leurs titres.','Chante deux extraits contenant le mot et identifie leurs artistes sans aide.'];const random=a=>a[Math.floor(Math.random()*a.length)];const christmas=new Set("noël,neige,minuit,père,papa,sapin,cloche,renne,cadeaux,blanche,joyeux,douce,vent,christmas,snow,winter,silver,bell,santa,claus,jingle,merry,bright,silent,holy,little,drummer,wonderland,frosty,snowman,rudolph,reindeer,sleigh,last,tree".split(","));const qc=/Céline Dion|Cowboys Fringants|Trois Accords|Colocs|Jean Leloup|Daniel Bélanger|Marie-Mai|Marjo|Corbeau|La Chicane|Richard Desjardins|Claude Dubois|Mes Aïeux|Ginette Reno|Éric Lapointe|Roch Voisine|Robert Charlebois|Gilles Vigneault|Michel Rivard|Harmonium|Pierre Lapointe|Bruno Pelletier|Garou/i;const easyWords=new Set("amour nuit soleil cœur vie monde route yeux pluie mer neige fille danser temps bonheur fou belle maman chanson lune feu main encore jamais rêve demain bleu rose aimer toi moi love baby fire night heart rain dance dream time life world girl boy crazy happy home road sky sun moon stars light blue red music party kiss eyes cry hello stay run free water wind stop go you me".split(" "));function difficulty(x){return easyWords.has(x.word.toLowerCase())?"easy":x.word.length>=9?"hard":"medium"}const themeTags={"626": {"80": [["Take On Me", "a-ha"]], "country": [["Take Me Home Country Roads", "John Denver"]]}, "412": {"80": [["Girls Just Want to Have Fun", "Cyndi Lauper"]]}, "648": {"80": [["Girls Just Want to Have Fun", "Cyndi Lauper"]]}, "1000": {"80": [["Girls Just Want to Have Fun", "Cyndi Lauper"]]}, "669": {"80": [["Girls Just Want to Have Fun", "Cyndi Lauper"]]}, "1001": {"80": [["Girls Just Want to Have Fun", "Cyndi Lauper"]]}, "161": {"80": [["Sweet Dreams", "Eurythmics"]]}, "122": {"80": [["Sweet Dreams", "Eurythmics"]]}, "112": {"80": [["Voyage voyage", "Desireless"]]}, "316": {"80": [["Les démons de minuit", "Images"]]}, "181": {"80": [["Les démons de minuit", "Images"]]}, "108": {"80": [["Quand la musique est bonne", "Jean-Jacques Goldman"]]}, "596": {"80": [["Quand la musique est bonne", "Jean-Jacques Goldman"]]}, "597": {"80": [["Quand la musique est bonne", "Jean-Jacques Goldman"]]}, "157": {"70": [["Dancing Queen", "ABBA"]]}, "237": {"70": [["Dancing Queen", "ABBA"]], "musical": [["Dancing Through Life", "Wicked"]]}, "732": {"70": [["Stayin’ Alive", "Bee Gees"]]}, "1002": {"70": [["Stayin’ Alive", "Bee Gees"]]}, "297": {"70": [["Le sud", "Nino Ferrer"]]}, "435": {"60": [["Here Comes the Sun", "The Beatles"]]}, "60": {"60": [["Here Comes the Sun", "The Beatles"]]}, "434": {"60": [["Here Comes the Sun", "The Beatles"]]}, "275": {"60": [["Respect", "Aretha Franklin"]]}, "282": {"60": [["La bohème", "Charles Aznavour"]]}, "1003": {"90": [["Wonderwall", "Oasis"]]}, "41": {"90": [["Baby One More Time", "Britney Spears"]]}, "645": {"90": [["Baby One More Time", "Britney Spears"]]}, "48": {"90": [["Baby One More Time", "Britney Spears"]]}, "148": {"90": [["Baby One More Time", "Britney Spears"]]}, "28": {"90": [["Pour que tu m’aimes encore", "Céline Dion"]]}, "348": {"90": [["Pour que tu m’aimes encore", "Céline Dion"]]}, "246": {"2000": [["Beautiful Day", "U2"]]}, "121": {"2000": [["Beautiful Day", "U2"]]}, "40": {"2000": [["Crazy in Love", "Beyoncé"]]}, "53": {"2000": [["Crazy in Love", "Beyoncé"]]}, "365": {"2000": [["Dégénérations", "Mes Aïeux"]]}, "265": {"2010": [["Shake It Off", "Taylor Swift"]]}, "1004": {"2010": [["Shake It Off", "Taylor Swift"]]}, "695": {"2010": [["Rolling in the Deep", "Adele"]]}, "979": {"2010": [["Rolling in the Deep", "Adele"]]}, "855": {"2010": [["Alors on danse", "Stromae"]]}, "107": {"2010": [["Alors on danse", "Stromae"]], "party": [["La danse des canards", "J. J. Lionel"]]}, "257": {"2020": [["Flowers", "Miley Cyrus"]]}, "393": {"2020": [["Santé", "Stromae"]]}, "1005": {"kids": [["Une souris verte", "Traditionnel"]]}, "1006": {"kids": [["Une souris verte", "Traditionnel"]]}, "23": {"kids": [["Au clair de la lune", "Traditionnel"]]}, "1007": {"kids": [["Au clair de la lune", "Traditionnel"]]}, "1008": {"kids": [["Frère Jacques", "Traditionnel"]]}, "1009": {"kids": [["Frère Jacques", "Traditionnel"]]}, "1010": {"kids": [["Ainsi font font font", "Traditionnel"]]}, "852": {"kids": [["Ainsi font font font", "Traditionnel"]]}, "592": {"kids": [["Il était un petit navire", "Traditionnel"]], "cartoon": [["Il était une fois la vie", "Sandra Kim"]]}, "1011": {"kids": [["Il était un petit navire", "Traditionnel"]]}, "591": {"kids": [["Il était un petit navire", "Traditionnel"]]}, "1012": {"kids": [["Savez-vous planter les choux", "Traditionnel"]]}, "1013": {"kids": [["Savez-vous planter les choux", "Traditionnel"]]}, "1014": {"kids": [["Savez-vous planter les choux", "Traditionnel"]]}, "1015": {"kids": [["Savez-vous planter les choux", "Traditionnel"]]}, "1016": {"kids": [["Promenons-nous dans les bois", "Traditionnel"]]}, "99": {"kids": [["Promenons-nous dans les bois", "Traditionnel"]]}, "798": {"kids": [["Promenons-nous dans les bois", "Traditionnel"]]}, "220": {"kids": [["Twinkle Twinkle Little Star", "Traditional"]]}, "452": {"kids": [["Twinkle Twinkle Little Star", "Traditional"]]}, "1017": {"kids": [["Twinkle Twinkle Little Star", "Traditional"]]}, "147": {"kids": [["Old MacDonald Had a Farm", "Traditional"]]}, "1018": {"kids": [["Old MacDonald Had a Farm", "Traditional"]]}, "1019": {"kids": [["Old MacDonald Had a Farm", "Traditional"]]}, "1020": {"kids": [["Old MacDonald Had a Farm", "Traditional"]]}, "1021": {"kids": [["Row Row Row Your Boat", "Traditional"]]}, "1022": {"kids": [["Row Row Row Your Boat", "Traditional"]]}, "1023": {"cartoon": [["Pokémon Theme", "Jason Paige"], ["DuckTales Theme", "Jeff Pescetto"], ["SpongeBob SquarePants Theme", "Painty the Pirate"]]}, "1024": {"cartoon": [["Pokémon Theme", "Jason Paige"]]}, "1025": {"cartoon": [["DuckTales Theme", "Jeff Pescetto"]]}, "1026": {"cartoon": [["The Flintstones", "Hoyt Curtin"]]}, "1027": {"cartoon": [["SpongeBob SquarePants Theme", "Painty the Pirate"]]}, "1028": {"cartoon": [["SpongeBob SquarePants Theme", "Painty the Pirate"]]}, "1029": {"cartoon": [["Les mystérieuses cités d’or", "Générique français"]]}, "1030": {"cartoon": [["Les mystérieuses cités d’or", "Générique français"]]}, "1031": {"cartoon": [["Les Schtroumpfs", "Générique français"]]}, "543": {"cartoon": [["Il était une fois la vie", "Sandra Kim"]]}, "4": {"cartoon": [["Il était une fois la vie", "Sandra Kim"]], "disney": [["L’histoire de la vie", "Le Roi Lion"]]}, "878": {"series": [["I’ll Be There for You", "The Rembrandts"]]}, "1032": {"series": [["Where Everybody Knows Your Name", "Gary Portnoy"]]}, "154": {"series": [["Where Everybody Knows Your Name", "Gary Portnoy"]]}, "1033": {"series": [["Where Everybody Knows Your Name", "Gary Portnoy"]]}, "491": {"series": [["Where Everybody Knows Your Name", "Gary Portnoy"]]}, "1034": {"series": [["Thank You for Being a Friend", "Cynthia Fee"]]}, "1035": {"series": [["Thank You for Being a Friend", "Cynthia Fee"]]}, "1036": {"series": [["Thank You for Being a Friend", "Cynthia Fee"]]}, "1037": {"series": [["The Fresh Prince of Bel-Air", "DJ Jazzy Jeff & The Fresh Prince"]]}, "1038": {"series": [["The Fresh Prince of Bel-Air", "DJ Jazzy Jeff & The Fresh Prince"]]}, "1039": {"series": [["The Fresh Prince of Bel-Air", "DJ Jazzy Jeff & The Fresh Prince"]]}, "1040": {"series": [["The Fresh Prince of Bel-Air", "DJ Jazzy Jeff & The Fresh Prince"]]}, "44": {"film": [["My Heart Will Go On", "Céline Dion"]]}, "264": {"film": [["Eye of the Tiger", "Survivor"]]}, "263": {"film": [["Eye of the Tiger", "Survivor"]]}, "1041": {"film": [["Ghostbusters", "Ray Parker Jr."]]}, "1042": {"film": [["Footloose", "Kenny Loggins"]]}, "136": {"film": [["What a Feeling", "Irene Cara"]]}, "1043": {"film": [["What a Feeling", "Irene Cara"]]}, "1044": {"disney": [["Libérée délivrée", "Anaïs Delva"]]}, "1045": {"disney": [["Libérée délivrée", "Anaïs Delva"]]}, "35": {"disney": [["Ce rêve bleu", "Aladdin"]]}, "30": {"disney": [["Ce rêve bleu", "Aladdin"]]}, "22": {"disney": [["L’histoire de la vie", "Le Roi Lion"]]}, "423": {"disney": [["Let It Go", "Idina Menzel"]]}, "628": {"disney": [["A Whole New World", "Aladdin"]]}, "1046": {"disney": [["A Whole New World", "Aladdin"]]}, "50": {"disney": [["A Whole New World", "Aladdin"]], "dance": [["Around the World", "Daft Punk"]]}, "923": {"disney": [["Circle of Life", "The Lion King"]]}, "49": {"disney": [["Circle of Life", "The Lion King"]], "musical": [["Dancing Through Life", "Wicked"]]}, "1047": {"musical": [["Memory", "Cats"]]}, "992": {"musical": [["Dancing Through Life", "Wicked"]]}, "19": {"musical": [["Belle", "Notre-Dame de Paris"]]}, "80": {"rock": [["We Will Rock You", "Queen"]]}, "1048": {"rock": [["Smoke on the Water", "Deep Purple"]]}, "82": {"rock": [["Smoke on the Water", "Deep Purple"]]}, "5": {"rock": [["Un autre monde", "Téléphone"]]}, "773": {"rock": [["Un autre monde", "Téléphone"]]}, "458": {"pop": [["Bad Romance", "Lady Gaga"]]}, "145": {"pop": [["Bad Romance", "Lady Gaga"]]}, "581": {"pop": [["Je veux", "Zaz"]]}, "1049": {"country": [["Take Me Home Country Roads", "John Denver"]]}, "1050": {"country": [["Take Me Home Country Roads", "John Denver"]]}, "57": {"country": [["Take Me Home Country Roads", "John Denver"]]}, "1051": {"country": [["Ring of Fire", "Johnny Cash"]]}, "42": {"country": [["Ring of Fire", "Johnny Cash"]]}, "1052": {"country": [["Mille après mille", "Willie Lamothe"]]}, "867": {"country": [["Mille après mille", "Willie Lamothe"]]}, "1053": {"disco": [["I Will Survive", "Gloria Gaynor"]]}, "1054": {"disco": [["Le Freak", "Chic"]]}, "656": {"dance": [["Around the World", "Daft Punk"]]}, "475": {"dance": [["Rhythm Is a Dancer", "Snap!"]]}, "476": {"dance": [["Rhythm Is a Dancer", "Snap!"]]}, "483": {"rap": [["Lose Yourself", "Eminem"]]}, "450": {"rap": [["Lose Yourself", "Eminem"]]}, "1055": {"rap": [["La tribu de Dana", "Manau"]]}, "1056": {"rap": [["La tribu de Dana", "Manau"]]}, "1057": {"party": [["La danse des canards", "J. J. Lionel"]]}, "1058": {"party": [["Celebration", "Kool & The Gang"]]}, "1059": {"party": [["YMCA", "Village People"]]}, "1060": {"trad": [["À la claire fontaine", "Traditionnel"]]}, "1061": {"trad": [["À la claire fontaine", "Traditionnel"]]}, "1062": {"trad": [["Vive la Canadienne", "Traditionnel"]]}, "300": {"trad": [["Vive la Canadienne", "Traditionnel"]]}};function selectedThemes(){return Array.from($('theme').selectedOptions,o=>o.value)}function allBank(){return !selectedThemes().length||selectedThemes().includes('all')}function themedSongs(x){if(allBank())return x.songs;let out=[];for(let t of selectedThemes()){if(t==='christmas'&&christmas.has(x.word.toLowerCase()))out.push(...x.songs);else if(t==='qc')out.push(...x.songs.filter(a=>qc.test(a[1])));else out.push(...(themeTags[bank.indexOf(x)]?.[t]||[]))}return out}function pool(){return bank.filter(x=>!used.includes(x)&&(allBank()||(themedSongs(x).length&&($('difficulty').value==='all'||difficulty(x)===$('difficulty').value)&&($('lang').value==='both'||x.lang===$('lang').value))))}
-function update(){ $('remaining').textContent=pool().length+' mots disponibles • '+bank.length+' dans la banque';$('history').textContent=used.map(x=>x.word).join(' • ')}function draw(){if(finished||finalRound)return;stopTimer();let p=pool();if(!p.length){alert('Banque épuisée pour cette langue. Lancez une nouvelle partie.');return}reply=null;bonus=null;current=random(p);used.push(current);let r=Math.random()*100;let tr=$('triple').checked?Number($('tripleRate').value):0;let dr=$('double').checked?Number($('doubleRate').value):0;points=r<tr?3:r<tr+dr?2:1;closed=false;awarded=false;$('word').textContent=current.word.toUpperCase();$('kind').textContent=points===1?'PIGE CLASSIQUE • 1 POINT':points===2?'🔥 COMPTE DOUBLE • 2 POINTS':'⚡ COMPTE TRIPLE • 3 POINTS';$('mission').textContent=points===1?'Chante un extrait contenant ce mot.':random(points===2?doubles:triples);if(points===1&&$('surprises').checked&&Math.random()<.10){$('kind').textContent='🎉 SURPRISE • 1 POINT';$('mission').textContent=random(['Chante en duo avec un partenaire.','Chante en faisant des gestes pour illustrer le mot.','Chante comme si tu étais sur une scène de spectacle.','Chante un extrait et nomme son artiste.','Chante un extrait en faisant participer ton équipe.'])+' Le mot doit être chanté.';}$('answers').replaceChildren();$('clock').textContent=$('duration').value==='0'?'—':$('duration').value+' s';update();renderTeams()}function stopTimer(){clearInterval(timer);timer=null}function startTimer(){if(reply)return;stopTimer();if(!current||closed||awarded)return;let n=Number($('duration').value);if(!n)return;$('clock').textContent=n+' s';timer=setInterval(()=>{n--;$('clock').textContent=n>0?n+' s':'TEMPS ÉCOULÉ!';if(!n){stopTimer();beep(220)}},1000)}function hint(){if(!current||closed||reply)return;$('answers').textContent='Indice : '+(themedSongs(current)[0]||current.songs[0])[1]}function reveal(){if(!current)return;if(reply)reply.active=false;stopTimer();closed=true;let a=$('answers');a.replaceChildren();let h=document.createElement('h3');h.textContent='Réponses proposées';a.append(h);(themedSongs(current).length?themedSongs(current):current.songs).forEach(([title,artist])=>{let p=document.createElement('p');p.textContent=title+' — '+artist+' ';for(let [label,url] of [['YouTube','https://www.youtube.com/results?search_query='],['Spotify','https://open.spotify.com/search/']]){let link=document.createElement('a');link.href=url+encodeURIComponent(title+' '+artist);link.target='_blank';link.rel='noopener';link.textContent=label;p.append(link,document.createTextNode('  '))}a.append(p)});let s=document.createElement('small');s.textContent='Pistes à vérifier dans les paroles. Aucun nouveau point pour cette pige.';a.append(s);renderTeams()}function renderTeams(){let root=$('teams');root.replaceChildren();teams.forEach((t,i)=>{let d=document.createElement('div');d.className='team';let input=document.createElement('input');input.value=t.name;input.setAttribute('aria-label','Nom équipe');input.oninput=()=>t.name=input.value;let score=document.createElement('strong');score.textContent=t.score;let minus=document.createElement('button');minus.textContent='−1';minus.onclick=()=>{t.score=Math.max(0,t.score-1);renderTeams()};let plus=document.createElement('button');plus.textContent='+'+points;plus.disabled=!current||closed||awarded||(reply!==null&&(!reply.active||reply.team!==i));plus.onclick=()=>{t.score+=points;awarded=true;bonus={singer:i,themes:allBank()?[]:selectedThemes(),songs:Array.from({length:Math.max(1,Number(promptSongCount())||1)},()=>({theme:false,expert:null}))};if(reply)reply.active=false;stopTimer();renderTeams()};d.append(input,score,minus,plus);root.append(d)})}function promptSongCount(){let m=$('mission').textContent.toLowerCase();let n=/trois (chansons|extraits)/.test(m)?3:/deux (chansons|extraits)/.test(m)?2:1;return n}
+function update(){ $('remaining').textContent=pool().length+' mots disponibles • '+bank.length+' dans la banque';$('history').textContent=used.map(x=>x.word).join(' • ')}function draw(){if(finished||finalRound)return;stopTimer();let p=pool();if(!p.length){alert('Banque épuisée pour cette langue. Lancez une nouvelle partie.');return}reply=null;bonus=null;current=random(p);used.push(current);let r=Math.random()*100;let tr=$('triple').checked?Number($('tripleRate').value):0;let dr=$('double').checked?Number($('doubleRate').value):0;points=r<tr?3:r<tr+dr?2:1;closed=false;awarded=false;$('word').textContent=current.word.toUpperCase();$('kind').textContent=points===1?'PIGE CLASSIQUE • 1 POINT':points===2?'🔥 COMPTE DOUBLE • 2 POINTS':'⚡ COMPTE TRIPLE • 3 POINTS';$('mission').textContent=points===1?'Chante un extrait contenant ce mot.':random(points===2?doubles:triples);if(points===1&&$('surprises').checked&&Math.random()<.10){$('kind').textContent='🎉 SURPRISE • 1 POINT';$('mission').textContent=random(['Chante en duo avec un partenaire.','Chante en faisant des gestes pour illustrer le mot.','Chante comme si tu étais sur une scène de spectacle.','Chante un extrait et nomme son artiste.','Chante un extrait en faisant participer ton équipe.'])+' Le mot doit être chanté.';}$('answers').replaceChildren();$('clock').textContent=$('duration').value==='0'?'—':$('duration').value+' s';update();renderTeams()}function stopTimer(){clearInterval(timer);timer=null}function startTimer(){if(reply)return;stopTimer();if(!current||closed||awarded)return;let n=Number($('duration').value);if(!n)return;$('clock').textContent=n+' s';timer=setInterval(()=>{n--;$('clock').textContent=n>0?n+' s':'TEMPS ÉCOULÉ!';if(!n){stopTimer();beep(220)}},1000)}function hint(){if(!current||closed||reply)return;$('answers').textContent='Indice : '+(themedSongs(current)[0]||current.songs[0])[1]}function reveal(){if(!current)return;if(reply)reply.active=false;stopTimer();closed=true;let a=$('answers');a.replaceChildren();let h=document.createElement('h3');h.textContent='Réponses proposées';a.append(h);[...new Map([...themedSongs(current),...current.songs].map(x=>[x.join("~"),x])).values()].forEach(([title,artist])=>{let p=document.createElement('p');p.textContent=title+' — '+artist+' ';for(let [label,url] of [['YouTube','https://www.youtube.com/results?search_query='],['Spotify','https://open.spotify.com/search/']]){let link=document.createElement('a');link.href=url+encodeURIComponent(title+' '+artist);link.target='_blank';link.rel='noopener';link.textContent=label;p.append(link,document.createTextNode('  '))}a.append(p)});let s=document.createElement('small');s.textContent='Pistes à vérifier dans les paroles. Aucun nouveau point pour cette pige.';a.append(s);renderTeams()}function renderTeams(){let root=$('teams');root.replaceChildren();teams.forEach((t,i)=>{let d=document.createElement('div');d.className='team';let input=document.createElement('input');input.value=t.name;input.setAttribute('aria-label','Nom équipe');input.oninput=()=>t.name=input.value;let score=document.createElement('strong');score.textContent=t.score;let minus=document.createElement('button');minus.textContent='−1';minus.onclick=()=>{t.score=Math.max(0,t.score-1);renderTeams()};let plus=document.createElement('button');plus.textContent='+'+points;plus.disabled=!current||closed||awarded||(reply!==null&&(!reply.active||reply.team!==i));plus.onclick=()=>{t.score+=points;awarded=true;bonus={singer:i,themes:allBank()?[]:selectedThemes(),songs:Array.from({length:Math.max(1,Number(promptSongCount())||1)},()=>({theme:false,expert:null}))};if(reply)reply.active=false;stopTimer();renderTeams()};let actions=document.createElement('div');actions.className='scoreActions';plus.className='win';plus.textContent='Réussi +'+points;actions.append(plus,minus);for(let n of [1,2,3]){let b=document.createElement('button');b.textContent='+'+n;b.title='Correction manuelle du score';b.onclick=()=>{t.score+=n;renderTeams()};actions.append(b)}for(let type of ['theme','expert']){let b=document.createElement('button');b.className='bonus';b.textContent=type==='theme'?'🎵 Thème +1':'🧠 Expert +1';let slot=bonus?.songs[Number($('bonusSong').value)||0];b.disabled=!bonus||!awarded||closed||!slot||(type==='theme'?(bonus.singer!==i||!bonus.themes.length||slot.theme):slot.expert!==null);b.onclick=()=>{$('expertTeam').value=String(i);grantBonus(type)};actions.append(b)}d.append(input,score,actions);root.append(d)})}function promptSongCount(){let m=$('mission').textContent.toLowerCase();let n=/trois (chansons|extraits)/.test(m)?3:/deux (chansons|extraits)/.test(m)?2:1;return n}
 function renderBonus(){let box=$('bonusBox');box.hidden=!bonus||!awarded||closed;if(box.hidden)return;let song=$('bonusSong'),expert=$('expertTeam');let old=Number(song.value)||0, e=expert.value; song.replaceChildren(...bonus.songs.map((_,i)=>new Option('Chanson '+(i+1),i)));song.value=String(Math.min(old,bonus.songs.length-1));expert.replaceChildren(...teams.map((t,i)=>new Option(t.name,i)));if(e!==''&&teams[Number(e)])expert.value=e;let b=bonus.songs[Number(song.value)];$('bonusSinger').textContent='Équipe qui chante : '+teams[bonus.singer].name;let names=Array.from($('theme').options).filter(o=>bonus.themes.includes(o.value)).map(o=>o.textContent);$('bonusTheme').textContent=names.length?'Thème : '+names.join(' / '):'Aucun thème imposé : bonus thème indisponible.';$('themeBonus').disabled=!names.length||b.theme;$('expertBonus').disabled=b.expert!==null;$('bonusStatus').textContent=(b.theme?'Bonus thème attribué. ':'')+(b.expert!==null?'Bonus expert : '+teams[b.expert].name:'');}
 function grantBonus(type){if(!bonus||!awarded||closed)return;let b=bonus.songs[Number($('bonusSong').value)];if(!b)return;if(type==='theme'){if(b.theme||!bonus.themes.length)return;b.theme=true;teams[bonus.singer].score++;}else{let i=Number($('expertTeam').value);if(b.expert!==null||!teams[i])return;b.expert=i;teams[i].score++;}renderTeams();beep(880);}
 function addTeam(){if(teams.length>=10)return;teams.push({name:'Équipe '+(teams.length+1),score:0});renderTeams()}function resetGame(){if(!confirm('Réinitialiser les piges et les scores?'))return;stopTimer();finalRound=false;finished=false;reply=null;bonus=null;used=[];current=null;points=1;closed=false;awarded=false;teams.forEach(t=>t.score=0);$('play').dataset.points=1;$('word').textContent='PRÊTS?';$('kind').textContent='À VOS MICROS';$('mission').textContent='Pigez votre premier mot.';$('clock').textContent='—';$('answers').replaceChildren();update();renderTeams()}$('lang').onchange=update;$('theme').value='all';$('theme').onchange=()=>{update();updateFinal()};$('difficulty').onchange=update;update();renderTeams();
