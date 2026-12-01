@@ -1,0 +1,1 @@
+Mode animateur unique. Inventaires accessibles par équipe. Pouvoirs : activation ou conservation. Surprise : réussite ou échec. Défis et jackpots : validation par les boutons du tour. Les pouvoirs reçus entre deux tours doivent être conservés avant activation au prochain tour admissible.
