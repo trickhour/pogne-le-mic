@@ -1,0 +1,1 @@
+V22.45 : refonte visuelle de la régie existante, sans changement des règles. Roue à gauche, mot et chrono à droite, scores en haut. Adaptation mobile. Pas de nouvel écran TV synchronisé. Tests navigateur non effectués.

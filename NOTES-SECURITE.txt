@@ -1,0 +1,1 @@
+V22.44 : copie de secours du dernier état principal différent et valide, récupération si état principal invalide, sauvegarde périodique et à la mise en arrière-plan, protection des boutons Réussi/Échec de la régie (450 ms). Le chrono et la finale en cours ne sont pas restaurés à la seconde près. Aucun changement de banque.
