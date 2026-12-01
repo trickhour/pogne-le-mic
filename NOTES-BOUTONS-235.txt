@@ -1,0 +1,1 @@
+V23.5 : boutons métalliques CSS, états focus et pression, sans déplacement. Règles et roue inchangées. Rendu navigateur non testé.
