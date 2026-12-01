@@ -1,0 +1,1 @@
+V23.4 : nouveaux dégradés SVG des segments, reflets radiaux, bordure en relief et flèche métallique. Images du contour et du microphone conservées. Aucun changement aux règles ou à la banque. Rendu navigateur non testé.
