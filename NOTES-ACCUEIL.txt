@@ -1,0 +1,1 @@
+V22.45.1 : quatre boutons lisibles, logo original, configuration responsive en deux colonnes. Règles inchangées. Banque et trophées restent dans les menus du jeu. Tests syntaxiques uniquement.
