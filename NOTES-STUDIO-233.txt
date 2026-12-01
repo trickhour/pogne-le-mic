@@ -1,0 +1,1 @@
+V23.3 : décor de scène existant, éclairage CSS fixe, hiérarchie visuelle de la régie et de la TV. Aucun changement aux règles ou à la banque. Tests navigateur non effectués.
