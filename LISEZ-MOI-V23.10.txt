@@ -1,0 +1,1 @@
+Roue : catégories disponibles recalculées avant chaque tirage. Répétition autorisée si une seule catégorie reste. Aucun changement de banque ou de règles.
