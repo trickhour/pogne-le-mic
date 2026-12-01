@@ -1,0 +1,1 @@
+Affichage dynamique : roue avant le défi, mot et chronomètre agrandis pendant le défi. Règles inchangées. Tests syntaxiques uniquement.
