@@ -1,0 +1,1 @@
+V23.8 : état du tour et prochaine équipe, protection de validation et démarrage du chrono. Rotation existante conservée. Tests navigateur à faire.
