@@ -1,0 +1,1 @@
+Habillage CSS : métal, verre fumé, relief des commandes et cadran. Aucun changement des règles ou des illustrations. Tests visuels sur tablette nécessaires.
