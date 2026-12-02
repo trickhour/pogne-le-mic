@@ -1,0 +1,1 @@
+V25.7 : sortie de secours des pouvoirs, protection du mode classique contre les files de cartes, suspension du suivi visuel en arrière-plan. Tests syntaxiques uniquement, essais interactifs nécessaires.
