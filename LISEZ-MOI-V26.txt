@@ -1,0 +1,4 @@
+POGNE LE MIC! — V26 ÉDITION OFFICIELLE
+Extraire tous les fichiers puis ouvrir index.html ou publier sur GitHub Pages.
+Version de référence issue de V25.8 : changement de version et de cache uniquement.
+14 tests confirmés par le joueur; sélection unique non explicitement confirmée. Aucun nouveau test interactif effectué ici.
