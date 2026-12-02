@@ -1,0 +1,1 @@
+V24.7 : commandes principales agrandies, grille responsive, menus secondaires harmonisés et ouverture exclusive des panneaux commandes/pointages. Règles inchangées. Tests navigateur non effectués.

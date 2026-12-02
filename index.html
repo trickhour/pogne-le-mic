@@ -1869,4 +1869,21 @@ panel.addEventListener('click',e=>{const b=e.target.closest('button[data-delta]'
 undo.onclick=()=>{if(!manual||finished||teams[manual.i]?.score!==manual.after)return;const m=manual;manual=null;teams[m.i].score=m.before;observe('Annulation correction');renderTeams();save();paint()};
 const oldReset=resetGame;resetGame=function(){const before=used;const r=oldReset.apply(this,arguments);if(before!==used){history=[];manual=null;last=teams.map(t=>t.score);persist();paint()}return r};panel.addEventListener('toggle',paint);setInterval(()=>{observe();if(panel.open)undo.disabled=!manual||finished},500);paint();if($('version229'))$('version229').textContent='V24.5 • SMART SCORE';})();</script>
 
-<style>#theme22[hidden]{display:none!important}.configChips246{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:6px;margin:8px 0}.configChips246 button{font-size:14px!important;min-height:42px;white-space:normal}.configChips246 button[aria-pressed=true]{border:2px solid #6ce8df!important;background:#16494d!important;color:#fff!important}#configSummary246{grid-column:1/-1;border:1px solid #bd9857;border-radius:12px;padding:12px;color:#f5d78e;text-align:center}#fields22>button{grid-column:1/-1}</style><script>if($('version229'))$('version229').textContent='V24.6 • SMART CONFIGURATION';</script>
+<style>#theme22[hidden]{display:none!important}.configChips246{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:6px;margin:8px 0}.configChips246 button{font-size:14px!important;min-height:42px;white-space:normal}.configChips246 button[aria-pressed=true]{border:2px solid #6ce8df!important;background:#16494d!important;color:#fff!important}#configSummary246{grid-column:1/-1;border:1px solid #bd9857;border-radius:12px;padding:12px;color:#f5d78e;text-align:center}#fields22>button{grid-column:1/-1}</style><script>if($('version229'))$('version229').textContent='V24.6 • SMART CONFIGURATION';</script><style id="smartInterface247">
+html body #regiePro[open]{padding:clamp(10px,1.6vw,24px)!important;gap:8px!important;min-width:0;box-sizing:border-box}
+html body #regiePro #rpteams{grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr))!important;gap:8px!important;margin:0!important}
+html body #regiePro #rpteams article{min-width:0;overflow-wrap:anywhere;padding:10px!important}
+html body #regiePro #rpmain{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px!important}
+html body #regiePro #rpmain button{grid-column:span 2;min-height:48px!important;font-size:clamp(15px,1.5vw,22px)!important;white-space:normal;line-height:1.2}
+html body #regiePro #rpmain #rpwin,html body #regiePro #rpmain #rplose{grid-column:span 3;min-height:68px!important;font-size:clamp(20px,2.3vw,32px)!important}
+html body.displayReady2312 #regiePro #rpmain{display:none!important}
+html body #regiePro #expressMore,html body #regiePro #score245{margin:0!important;padding:8px 12px!important;border:1px solid #80643e!important;border-radius:12px!important;background:#21182b!important}
+html body #regiePro details>summary{padding:10px!important;min-height:24px;cursor:pointer;line-height:1.35}
+html body #regiePro #smart238{margin:0!important;padding:8px!important;text-align:center}
+html body.simple22 #regiePro #modeBanner243{background:#10232e;color:#b9f5ff;border-color:#53cbd5}
+html body.wild28 #regiePro #modeBanner243{background:#36123e;color:#ffd5f5;border-color:#ed65d0}
+html body #regiePro .inventoryBtn237{width:100%;min-height:38px;white-space:normal}
+html body dialog{max-width:min(92vw,900px);max-height:90vh;overflow:auto;box-sizing:border-box}
+html body #regiePro button:focus-visible{outline:3px solid #fff0b5!important;outline-offset:2px}
+@media(max-width:520px){html body #regiePro #rpmain button{grid-column:span 3}html body #regiePro #rpmain #expressReveal{grid-column:1/-1}html body #regiePro #rpteams{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style><script>(()=>{const more=$('expressMore'),score=$('score245');if(more&&score){for(const d of [more,score])d.addEventListener('toggle',()=>{if(d.open){const other=d===more?score:more;if(other.open)other.open=false}})}const v=$('version229');if(v)v.textContent='V24.7 • SMART INTERFACE';})();</script>
