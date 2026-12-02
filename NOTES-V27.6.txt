@@ -1,0 +1,1 @@
+V27.6 : éclairage CSS par mode, décor continu, panneaux et scène harmonisés. Aucun changement aux règles ni aux illustrations. Rendu tablette non testé.
