@@ -1,0 +1,1 @@
+V24.5 : gestion manuelle des scores, historique local des variations, annulation de la dernière correction manuelle tant qu’aucune autre variation ne survient. Calculs du jeu inchangés. Tests navigateur non effectués.
