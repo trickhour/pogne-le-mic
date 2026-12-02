@@ -2007,3 +2007,13 @@ pool=function(){const candidates=previous();if(!candidates.length)return candida
 const d=$('difficulty');if(d){d.querySelector('option[value="all"]').textContent='Accessible — mots courants en priorité';d.querySelector('option[value="easy"]').textContent='Facile — sélection renforcée';}
 const v=$('version229');if(v)v.textContent='V27.8 • MUSIC EASY PLAY';
 })();</script>
+
+<script>(()=>{
+const norm=s=>String(s).normalize('NFC').trim().toLocaleLowerCase();
+const unique=a=>[...new Map(a.filter(v=>v[0]?.trim()&&v[1]?.trim()).map(v=>[norm(v[0])+'~'+norm(v[1]),v])).values()];
+const prior=categorySongs;categorySongs=function(x,t){const a=unique(prior(x,t));return a.length>=2?a:[]};
+const prev=themedSongs;themedSongs=function(x){const a=unique(prev(x));return a.length>=2?a:[]};
+const oldPool=pool;pool=function(){return oldPool().filter(x=>themedSongs(x).length>=2)};
+const d=$('difficulty');if(d){d.querySelector('option[value="all"]').textContent='Accessible — 2 chansons minimum';}
+const v=$('version229');if(v)v.textContent='V27.9 • QUALITÉ MUSICALE';
+})();</script>

@@ -1,0 +1,1 @@
+Tirage : minimum de deux associations distinctes, priorité aux mots courants et à trois chansons ou plus. Les associations existantes ne sont pas vérifiées individuellement dans les paroles. Certaines catégories peuvent être épuisées plus rapidement.
