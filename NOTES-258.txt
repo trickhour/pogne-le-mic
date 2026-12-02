@@ -1,0 +1,1 @@
+V25.8 — Audit statique. 58 scripts inline validés par node --check. Archive source intacte. Ressources cache et icônes contrôlées. Chromium : délai dépassé, aucun test interactif validé. Aucun changement de règles. Version et cache actualisés.
