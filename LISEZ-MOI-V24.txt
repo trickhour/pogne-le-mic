@@ -1,0 +1,2 @@
+V24.0 — Édition candidate
+Base V23.14 conservée. Numéro et cache actualisés. Aucune correction fonctionnelle supplémentaire. Tests interactifs et récupération des cartes, répliques et finales à compléter.
