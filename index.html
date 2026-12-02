@@ -1923,3 +1923,13 @@ html body dialog.wager43{background:radial-gradient(ellipse at top,#4b2c46,#170d
 html body #home18 button,html body #setup22 button,html body #tableTools251 button{border-radius:14px!important;font-style:normal!important}
 html body #regiePro button:focus-visible,html body dialog button:focus-visible{outline:3px solid #fff1bd!important;outline-offset:2px}
 </style><script>(()=>{const v=$('version229');if(v)v.textContent='V25.5 • TABLE PARTY SIGNATURE';})();</script>
+
+<style id="ultra256">
+#reward256{box-sizing:border-box;min-height:42px;grid-column:1/-1;text-align:center;color:#ffe3a1;font-weight:800;font-size:clamp(15px,2.2vw,23px);padding:8px;border-radius:12px;overflow-wrap:anywhere}
+#reward256.earned256{background:linear-gradient(110deg,#173e32,#292039);border:1px solid #d8b46b}
+#reward256.earned256{animation:rewardGlow256 .6s ease-out}@keyframes rewardGlow256{from{box-shadow:0 0 18px #e8c16e88}to{box-shadow:none}}
+html body #tableTurn249{padding:12px!important}html body #tableTurn249>*:first-child{font-size:clamp(18px,3vw,32px)!important;line-height:1.2;overflow-wrap:anywhere}
+html body #cards17modal article{border-width:3px!important}html body #cards17modal article h2{font-size:clamp(22px,4vw,36px);line-height:1.15;color:#ffe2a2}
+html body #podium14:not([hidden]){padding:clamp(14px,3vw,32px)!important;text-align:center}html body #podium14 h2{font-size:clamp(26px,5vw,48px);color:#ffe2a2}html body #podium14 p{padding:12px;border-radius:12px;background:#ffffff09;overflow-wrap:anywhere}html body #podium14 p:first-of-type{border:1px solid #e8c16e;background:linear-gradient(110deg,#49351e,#26172e);font-size:clamp(22px,4vw,36px)}
+@media(prefers-reduced-motion:reduce){#reward256.earned256{animation:none}}
+</style><script>(()=>{const root=$('rpteams');if(!root)return;const notice=document.createElement('div');notice.id='reward256';notice.setAttribute('role','status');notice.setAttribute('aria-live','polite');root.after(notice);let previous=teams.map(t=>Number(t.score)||0),ref=used,turn=used.length;function sync(){const scores=teams.map(t=>Number(t.score)||0);if(ref!==used||scores.length!==previous.length||used.length<turn){notice.textContent='';notice.classList.remove('earned256');ref=used;previous=scores;turn=used.length;return}if(turn!==used.length){notice.textContent='';notice.classList.remove('earned256');turn=used.length}const changes=scores.map((v,i)=>({i,d:v-previous[i]})).filter(x=>x.d!==0);previous=scores;if(changes.length){notice.textContent=changes.map(x=>teams[x.i].name+' : '+(x.d>0?'+':'')+x.d+' pt'+(Math.abs(x.d)>1?'s':'')).join(' • ');notice.classList.toggle('earned256',changes.some(x=>x.d>0));}}visualPoll253(sync,300);const v=$('version229');if(v)v.textContent='V25.6 • TABLE PARTY ULTRA';})();</script>

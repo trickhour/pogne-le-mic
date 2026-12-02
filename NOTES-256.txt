@@ -1,0 +1,1 @@
+V25.6 : affichage des variations de score, mise en valeur des équipes, cartes et podium. Aucun changement aux règles. Tests sur tablette non réalisés.
