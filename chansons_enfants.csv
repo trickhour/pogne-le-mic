@@ -1,201 +1,201 @@
-﻿id;mot;chanson;categorie;langue;statut;youtube;source
-1;Fontaine;À la claire fontaine;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine;
-2;Eau;À la claire fontaine;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine;
-3;Baigné;À la claire fontaine;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine;
-4;Rose;À la claire fontaine;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine;
-5;Lune;Au clair de la lune;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Au+clair+de+la+lune;
-6;Plume;Au clair de la lune;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Au+clair+de+la+lune;
-7;Chandelle;Au clair de la lune;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Au+clair+de+la+lune;
-8;Porte;Au clair de la lune;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Au+clair+de+la+lune;
-9;Dormez;Frère Jacques;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques;
-10;Matines;Frère Jacques;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques;
-11;Sonnez;Frère Jacques;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques;
-12;Frère;Frère Jacques;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques;
-13;Souris;Une souris verte;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Une+souris+verte;
-14;Herbe;Une souris verte;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Une+souris+verte;
-15;Queue;Une souris verte;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Une+souris+verte;
-16;Escargot;Une souris verte;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Une+souris+verte;
-17;Navire;Il était un petit navire;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire;
-18;Navigué;Il était un petit navire;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire;
-19;Vivres;Il était un petit navire;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire;
-20;Manger;Il était un petit navire;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire;
-21;Pont;Sur le pont d'Avignon;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon;
-22;Danse;Sur le pont d'Avignon;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon;
-23;Messieurs;Sur le pont d'Avignon;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon;
-24;Dames;Sur le pont d'Avignon;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon;
-25;Tête;Alouette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Alouette;
-26;Bec;Alouette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Alouette;
-27;Cou;Alouette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Alouette;
-28;Ailes;Alouette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Alouette;
-29;Choux;Savez-vous planter les choux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux;
-30;Pied;Savez-vous planter les choux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux;
-31;Genou;Savez-vous planter les choux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux;
-32;Nez;Savez-vous planter les choux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux;
-33;Bergère;Il pleut il pleut bergère;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re;
-34;Moutons;Il pleut il pleut bergère;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re;
-35;Tonnerre;Il pleut il pleut bergère;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re;
-36;Orage;Il pleut il pleut bergère;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re;
-37;Moulin;Meunier tu dors;Chansons pour enfants;fr;confirme_textuellement;https://www.youtube.com/results?search_query=Meunier+tu+dors;https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-meunier-tu-dors.html
-38;Vite;Meunier tu dors;Chansons pour enfants;fr;confirme_textuellement;https://www.youtube.com/results?search_query=Meunier+tu+dors;https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-meunier-tu-dors.html
-39;Fort;Meunier tu dors;Chansons pour enfants;fr;confirme_textuellement;https://www.youtube.com/results?search_query=Meunier+tu+dors;https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-meunier-tu-dors.html
-40;Meunier;Meunier tu dors;Chansons pour enfants;fr;confirme_textuellement;https://www.youtube.com/results?search_query=Meunier+tu+dors;https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-meunier-tu-dors.html
-41;Maison;Dans sa maison un grand cerf;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf;
-42;Fenêtre;Dans sa maison un grand cerf;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf;
-43;Lapin;Dans sa maison un grand cerf;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf;
-44;Main;Dans sa maison un grand cerf;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf;
-45;Éléphant;Un éléphant qui se balançait;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait;
-46;Toile;Un éléphant qui se balançait;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait;
-47;Araignée;Un éléphant qui se balançait;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait;
-48;Balançait;Un éléphant qui se balançait;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait;
-49;Pomme;Pomme de reinette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Pomme+de+reinette;
-50;Tapis;Pomme de reinette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Pomme+de+reinette;
-51;Légumes;Les beaux légumes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes;
-52;Tomates;Les beaux légumes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes;
-53;Carottes;Les beaux légumes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes;
-54;Poireaux;Les beaux légumes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes;
-55;Dents;Brosse brosse brosse;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Brosse+brosse+brosse;
-56;Brosse;Brosse brosse brosse;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Brosse+brosse+brosse;
-57;Propres;Brosse brosse brosse;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Brosse+brosse+brosse;
-58;Blanches;Brosse brosse brosse;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Brosse+brosse+brosse;
-59;Poissons;Les poissons;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+poissons;
-60;Lac;Les poissons;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+poissons;
-61;Rivière;Les poissons;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+poissons;
-62;Lumière;Les poissons;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+poissons;
-63;Papillons;La chanson de Passe-Partout;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout;
-64;Souliers;La chanson de Passe-Partout;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout;
-65;Galop;La chanson de Passe-Partout;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout;
-66;Oiseaux;La chanson de Passe-Partout;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout;
-67;Chat;Monsieur le Chat;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Monsieur+le+Chat;
-68;Griffes;Monsieur le Chat;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Monsieur+le+Chat;
-69;Langue;Monsieur le Chat;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Monsieur+le+Chat;
-70;Dos;Monsieur le Chat;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Monsieur+le+Chat;
-71;Chocolat;Un bon chocolat chaud;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+bon+chocolat+chaud;
-72;Chaud;Un bon chocolat chaud;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+bon+chocolat+chaud;
-73;Lait;Un bon chocolat chaud;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+bon+chocolat+chaud;
-74;Sucre;Un bon chocolat chaud;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Un+bon+chocolat+chaud;
-75;Vache;La vache en Alaska;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+vache+en+Alaska;
-76;Alaska;La vache en Alaska;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+vache+en+Alaska;
-77;Froid;La vache en Alaska;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+vache+en+Alaska;
-78;Neige;La vache en Alaska;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+vache+en+Alaska;
-79;Cheval;Le petit cheval;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+cheval;
-80;Courage;Le petit cheval;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+cheval;
-81;Campagne;Le petit cheval;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+cheval;
-82;Mauvais;Le petit cheval;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+cheval;
-83;Ferme;La ferme à Maturin;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+ferme+%C3%A0+Maturin;
-84;Canard;La ferme à Maturin;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+ferme+%C3%A0+Maturin;
-85;Cochon;La ferme à Maturin;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+ferme+%C3%A0+Maturin;
-86;Chien;La ferme à Maturin;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+ferme+%C3%A0+Maturin;
-87;Peur;Des fois j'ai peur;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur;
-88;Monstre;Des fois j'ai peur;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur;
-89;Bisous;Des fois j'ai peur;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur;
-90;Noir;Des fois j'ai peur;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur;
-91;Bois;Promenons-nous dans les bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois;
-92;Loup;Promenons-nous dans les bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois;
-93;Culotte;Promenons-nous dans les bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois;
-94;Chemise;Promenons-nous dans les bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois;
-95;Carton;Pirouette cacahuète;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te;
-96;Papier;Pirouette cacahuète;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te;
-97;Escalier;Pirouette cacahuète;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te;
-98;Facteur;Pirouette cacahuète;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te;
-99;Maman;Fais dodo;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Fais+dodo;
-100;Papa;Fais dodo;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Fais+dodo;
-101;Rouleau;La petite Charlotte — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s;
-102;Gâteau;La petite Charlotte — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s;
-103;Fourneau;La petite Charlotte — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s;
-104;Plateau;La petite Charlotte — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s;
-105;Bulles;L'escargot — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s;
-106;Salades;L'escargot — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s;
-107;Cornes;L'escargot — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s;
-108;Fraises;L'escargot — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s;
-109;École;Les bêtises à l'école — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s;
-110;Maîtresse;Les bêtises à l'école — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s;
-111;Grimaces;Les bêtises à l'école — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s;
-112;Bêtises;Les bêtises à l'école — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s;
-113;Armoire;L'ogre — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s;
-114;Muscle;L'ogre — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s;
-115;Bras;L'ogre — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s;
-116;Copine;L'ogre — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s;
-117;Tambour;Le beau tambour — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s;
-118;Nuit;Le beau tambour — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s;
-119;Dimanche;Le beau tambour — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s;
-120;Voisins;Le beau tambour — Henri Dès;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s;
-121;Fesses;La danse des canards;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+danse+des+canards;
-122;Derrière;La danse des canards;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+danse+des+canards;
-123;Refrain;La danse des canards;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+danse+des+canards;
-124;Rigoler;La danse des canards;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=La+danse+des+canards;
-125;Page;Tourne la page;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Tourne+la+page;
-126;Tourne;Tourne la page;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Tourne+la+page;
-127;Histoire;Tourne la page;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Tourne+la+page;
-128;Demain;Tourne la page;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Tourne+la+page;
-129;Dinosaures;Les dinosaures;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+dinosaures;
-130;Géants;Les dinosaures;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+dinosaures;
-131;Pattes;Les dinosaures;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+dinosaures;
-132;Terre;Les dinosaures;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Les+dinosaures;
-133;Train;Le petit train;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+train;
-134;Voyage;Le petit train;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+train;
-135;Gare;Le petit train;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+train;
-136;Wagon;Le petit train;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+petit+train;
-137;Raison;Ah vous dirai-je maman;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman;
-138;Grandes;Ah vous dirai-je maman;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman;
-139;Personnes;Ah vous dirai-je maman;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman;
-140;Bonbons;Ah vous dirai-je maman;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman;
-141;Coquelicot;Gentil coquelicot;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Gentil+coquelicot;
-142;Rosée;Gentil coquelicot;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Gentil+coquelicot;
-143;Rossignol;Gentil coquelicot;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Gentil+coquelicot;
-144;Doux;Gentil coquelicot;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Gentil+coquelicot;
-145;Roi;Le bon roi Dagobert;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert;
-146;Envers;Le bon roi Dagobert;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert;
-147;Saint;Le bon roi Dagobert;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert;
-148;Habit;Le bon roi Dagobert;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert;
-149;Âne;Mon âne;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Mon+%C3%A2ne;
-150;Mal;Mon âne;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Mon+%C3%A2ne;
-151;Pêche;À la pêche aux moules;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules;
-152;Moules;À la pêche aux moules;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules;
-153;Gens;À la pêche aux moules;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules;
-154;Ville;À la pêche aux moules;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules;
-155;Bateaux;Maman les petits bateaux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Maman+les+petits+bateaux;
-156;Jambes;Maman les petits bateaux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Maman+les+petits+bateaux;
-157;Marchent;Maman les petits bateaux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Maman+les+petits+bateaux;
-158;Monde;Maman les petits bateaux;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Maman+les+petits+bateaux;
-159;Furet;Il court il court le furet;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+court+il+court+le+furet;
-160;Couru;Il court il court le furet;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+court+il+court+le+furet;
-161;Repassera;Il court il court le furet;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+court+il+court+le+furet;
-162;Joli;Il court il court le furet;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Il+court+il+court+le+furet;
-163;Fermier;Le fermier dans son pré;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9;
-164;Pré;Le fermier dans son pré;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9;
-165;Femme;Le fermier dans son pré;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9;
-166;Fromage;Le fermier dans son pré;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9;
-167;Prisons;Dans les prisons de Nantes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes;
-168;Prisonnier;Dans les prisons de Nantes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes;
-169;Clés;Dans les prisons de Nantes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes;
-170;Mer;Dans les prisons de Nantes;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes;
-171;Lauriers;Nous n'irons plus au bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois;
-172;Coupés;Nous n'irons plus au bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois;
-173;Belle;Nous n'irons plus au bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois;
-174;Embrasser;Nous n'irons plus au bois;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois;
-175;Chapeaux;Cadet Rousselle;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Cadet+Rousselle;
-176;Hirondelles;Cadet Rousselle;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Cadet+Rousselle;
-177;Cheveux;Cadet Rousselle;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Cadet+Rousselle;
-178;Garçons;Cadet Rousselle;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Cadet+Rousselle;
-179;Blonde;Auprès de ma blonde;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde;
-180;Jardin;Auprès de ma blonde;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde;
-181;Tourterelle;Auprès de ma blonde;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde;
-182;Colombe;Auprès de ma blonde;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde;
-183;Jeunes;Trois jeunes tambours;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Trois+jeunes+tambours;
-184;Guerre;Trois jeunes tambours;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Trois+jeunes+tambours;
-185;Fille;Trois jeunes tambours;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Trois+jeunes+tambours;
-186;Argent;Trois jeunes tambours;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Trois+jeunes+tambours;
-187;Branche;À la volette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+volette;
-188;Cassée;À la volette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+volette;
-189;Tombé;À la volette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+volette;
-190;Blessé;À la volette;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=%C3%80+la+volette;
-191;Crocodile;Ah les crocodiles;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+les+crocodiles;
-192;Afrique;Ah les crocodiles;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+les+crocodiles;
-193;Enfants;Ah les crocodiles;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+les+crocodiles;
-194;Adieu;Ah les crocodiles;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Ah+les+crocodiles;
-195;Vent;Vive le vent;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Vive+le+vent;
-196;Hiver;Vive le vent;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Vive+le+vent;
-197;Boules;Vive le vent;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Vive+le+vent;
-198;Sapin;Vive le vent;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Vive+le+vent;
-199;Ciel;Petit Papa Noël;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Petit+Papa+No%C3%ABl;
-200;Jouets;Petit Papa Noël;Chansons pour enfants;fr;a_verifier;https://www.youtube.com/results?search_query=Petit+Papa+No%C3%ABl;
+id,mot,chanson,categorie,langue,statut,youtube,source
+1,Fontaine,À la claire fontaine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine,https://www.repereculturel.ca/chansons-de-camp/a-la-claire-fontaine
+2,Eau,À la claire fontaine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine,https://www.repereculturel.ca/chansons-de-camp/a-la-claire-fontaine
+3,Baigné,À la claire fontaine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine,https://www.repereculturel.ca/chansons-de-camp/a-la-claire-fontaine
+4,Rose,À la claire fontaine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine,https://www.repereculturel.ca/chansons-de-camp/a-la-claire-fontaine
+5,Lune,Au clair de la lune,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Au+clair+de+la+lune,https://cahiersenfants.com/comptines-pour-la-maternelle/
+6,Plume,Au clair de la lune,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Au+clair+de+la+lune,https://cahiersenfants.com/comptines-pour-la-maternelle/
+7,Chandelle,Au clair de la lune,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Au+clair+de+la+lune,https://cahiersenfants.com/comptines-pour-la-maternelle/
+8,Porte,Au clair de la lune,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Au+clair+de+la+lune,https://cahiersenfants.com/comptines-pour-la-maternelle/
+9,Dormez,Frère Jacques,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques,https://cahiersenfants.com/comptines-pour-la-maternelle/
+10,Matines,Frère Jacques,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques,https://cahiersenfants.com/comptines-pour-la-maternelle/
+11,Sonnez,Frère Jacques,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques,https://cahiersenfants.com/comptines-pour-la-maternelle/
+12,Frère,Frère Jacques,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques,https://cahiersenfants.com/comptines-pour-la-maternelle/
+13,Souris,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.youtube.com/watch?v=6A55ck9CjHk
+14,Herbe,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.youtube.com/watch?v=6A55ck9CjHk
+15,Queue,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.youtube.com/watch?v=6A55ck9CjHk
+16,Escargot,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.youtube.com/watch?v=6A55ck9CjHk
+17,Navire,Il était un petit navire,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire,https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-il-etait-un-petit-navire.html
+18,Navigué,Il était un petit navire,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire,https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-il-etait-un-petit-navire.html
+19,Vivres,Il était un petit navire,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire,https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-il-etait-un-petit-navire.html
+20,Manger,Il était un petit navire,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire,https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-il-etait-un-petit-navire.html
+21,Pont,Sur le pont d'Avignon,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon,https://cahiersenfants.com/comptines-pour-la-maternelle/
+22,Danse,Sur le pont d'Avignon,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon,https://cahiersenfants.com/comptines-pour-la-maternelle/
+23,Messieurs,Sur le pont d'Avignon,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon,https://cahiersenfants.com/comptines-pour-la-maternelle/
+24,Dames,Sur le pont d'Avignon,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon,https://cahiersenfants.com/comptines-pour-la-maternelle/
+25,Tête,Alouette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Alouette,https://cahiersenfants.com/comptines-pour-la-maternelle/
+26,Bec,Alouette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Alouette,https://cahiersenfants.com/comptines-pour-la-maternelle/
+27,Cou,Alouette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Alouette,https://cahiersenfants.com/comptines-pour-la-maternelle/
+28,Ailes,L’été (c’est fait pour jouer) — Passe-Partout,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Passe-Partout+L%27%C3%A9t%C3%A9,https://passepartout.telequebec.tv/pdf/paroles.pdf
+29,Choux,Savez-vous planter les choux,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux,https://cahiersenfants.com/comptines-pour-la-maternelle/
+30,Pied,Savez-vous planter les choux,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux,https://cahiersenfants.com/comptines-pour-la-maternelle/
+31,Genou,Savez-vous planter les choux,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux,https://cahiersenfants.com/comptines-pour-la-maternelle/
+32,Nez,Savez-vous planter les choux,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux,https://cahiersenfants.com/comptines-pour-la-maternelle/
+33,Bergère,Il pleut il pleut bergère,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re,https://fr.wikisource.org/wiki/Chansons_populaires_enfantines/Il_pleut_berg%C3%A8re
+34,Moutons,Il pleut il pleut bergère,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re,https://fr.wikisource.org/wiki/Chansons_populaires_enfantines/Il_pleut_berg%C3%A8re
+35,Tonnerre,Il pleut il pleut bergère,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re,https://fr.wikisource.org/wiki/Chansons_populaires_enfantines/Il_pleut_berg%C3%A8re
+36,Orage,Il pleut il pleut bergère,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re,https://fr.wikisource.org/wiki/Chansons_populaires_enfantines/Il_pleut_berg%C3%A8re
+37,Moulin,Meunier tu dors,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Meunier+tu+dors,https://www.youtube.com/watch?v=mWseBo3ymCs
+38,Vite,Meunier tu dors,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Meunier+tu+dors,https://www.youtube.com/watch?v=mWseBo3ymCs
+39,Fort,Meunier tu dors,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Meunier+tu+dors,https://www.youtube.com/watch?v=mWseBo3ymCs
+40,Meunier,Meunier tu dors,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Meunier+tu+dors,https://www.youtube.com/watch?v=mWseBo3ymCs
+41,Maison,Dans sa maison un grand cerf,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf,https://cache.media.education.gouv.fr/file/Langage/18/7/Ress_c1_langage_oralecrit_comptines_529187.pdf#page=10
+42,Fenêtre,Dans sa maison un grand cerf,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf,https://cache.media.education.gouv.fr/file/Langage/18/7/Ress_c1_langage_oralecrit_comptines_529187.pdf#page=10
+43,Lapin,Dans sa maison un grand cerf,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf,https://cache.media.education.gouv.fr/file/Langage/18/7/Ress_c1_langage_oralecrit_comptines_529187.pdf#page=10
+44,Main,Dans sa maison un grand cerf,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf,https://cache.media.education.gouv.fr/file/Langage/18/7/Ress_c1_langage_oralecrit_comptines_529187.pdf#page=10
+45,Éléphant,Un éléphant qui se balançait,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait,https://paperzz.com/doc/5415012/mon-livret-de-chansons-comptines-%C3%A0-dire-ou-%C3%A0-mimer-jeux-d
+46,Toile,Un éléphant qui se balançait,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait,https://paperzz.com/doc/5415012/mon-livret-de-chansons-comptines-%C3%A0-dire-ou-%C3%A0-mimer-jeux-d
+47,Araignée,Un éléphant qui se balançait,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait,https://paperzz.com/doc/5415012/mon-livret-de-chansons-comptines-%C3%A0-dire-ou-%C3%A0-mimer-jeux-d
+48,Balançait,Un éléphant qui se balançait,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait,https://paperzz.com/doc/5415012/mon-livret-de-chansons-comptines-%C3%A0-dire-ou-%C3%A0-mimer-jeux-d
+49,Pomme,Pomme de reinette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pomme+de+reinette,https://www.les-comptines.com/pomme-de-reinette-et-pomme-dapi/
+50,Tapis,Pomme de reinette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pomme+de+reinette,https://www.les-comptines.com/pomme-de-reinette-et-pomme-dapi/
+51,Légumes,Les beaux légumes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes,https://passepartout.telequebec.tv/pdf/paroles.pdf
+52,Tomates,Les beaux légumes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes,https://passepartout.telequebec.tv/pdf/paroles.pdf
+53,Carottes,Les beaux légumes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes,https://passepartout.telequebec.tv/pdf/paroles.pdf
+54,Poireaux,Les beaux légumes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes,https://passepartout.telequebec.tv/pdf/paroles.pdf
+55,Dents,Brosse brosse brosse,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Brosse+brosse+brosse,https://passepartout.telequebec.tv/pdf/paroles.pdf
+56,Brosse,Brosse brosse brosse,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Brosse+brosse+brosse,https://passepartout.telequebec.tv/pdf/paroles.pdf
+57,Propres,Brosse brosse brosse,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Brosse+brosse+brosse,https://passepartout.telequebec.tv/pdf/paroles.pdf
+58,Blanches,Brosse brosse brosse,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Brosse+brosse+brosse,https://passepartout.telequebec.tv/pdf/paroles.pdf
+59,Poissons,Les poissons,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+poissons,https://passepartout.telequebec.tv/pdf/paroles.pdf
+60,Lac,Les poissons,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+poissons,https://passepartout.telequebec.tv/pdf/paroles.pdf
+61,Rivière,Les poissons,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+poissons,https://passepartout.telequebec.tv/pdf/paroles.pdf
+62,Lumière,Les poissons,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+poissons,https://passepartout.telequebec.tv/pdf/paroles.pdf
+63,Papillons,La chanson de Passe-Partout,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout,https://passepartout.telequebec.tv/pdf/paroles.pdf
+64,Souliers,La chanson de Passe-Partout,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout,https://passepartout.telequebec.tv/pdf/paroles.pdf
+65,Galop,La chanson de Passe-Partout,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout,https://passepartout.telequebec.tv/pdf/paroles.pdf
+66,Oiseaux,La chanson de Passe-Partout,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout,https://passepartout.telequebec.tv/pdf/paroles.pdf
+67,Chat,Monsieur le Chat,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Monsieur+le+Chat,https://passepartout.telequebec.tv/pdf/paroles.pdf
+68,Griffes,Monsieur le Chat,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Monsieur+le+Chat,https://passepartout.telequebec.tv/pdf/paroles.pdf
+69,Langue,Monsieur le Chat,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Monsieur+le+Chat,https://passepartout.telequebec.tv/pdf/paroles.pdf
+70,Dos,Monsieur le Chat,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Monsieur+le+Chat,https://passepartout.telequebec.tv/pdf/paroles.pdf
+71,Huile,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.didier-jeunesse.com/video/une-souris-verte/
+72,Chaud,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.didier-jeunesse.com/video/une-souris-verte/
+73,Lait,La ferme des prés — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+ferme+des+pr%C3%A9s+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+74,Tiroir,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.didier-jeunesse.com/video/une-souris-verte/
+75,Vache,La ferme des prés — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+ferme+des+pr%C3%A9s+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+76,Chapeau,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.didier-jeunesse.com/video/une-souris-verte/
+77,Verte,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.didier-jeunesse.com/video/une-souris-verte/
+78,Crottes,Une souris verte,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Une+souris+verte,https://www.didier-jeunesse.com/video/une-souris-verte/
+79,Cheval,Le petit cheval,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+cheval,https://www.paroles.net/georges-brassens/paroles-le-petit-cheval
+80,Courage,Le petit cheval,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+cheval,https://www.paroles.net/georges-brassens/paroles-le-petit-cheval
+81,Village,Le petit cheval,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+cheval,https://www.paroles.net/georges-brassens/paroles-le-petit-cheval
+82,Mauvais,Le petit cheval,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+cheval,https://www.paroles.net/georges-brassens/paroles-le-petit-cheval
+83,Ferme,La ferme des prés — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+ferme+des+pr%C3%A9s+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+84,Maisonnette,Petit escargot,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Petit+escargot,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+85,Cochons,La ferme des prés — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+ferme+des+pr%C3%A9s+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+86,Heureux,Petit escargot,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Petit+escargot,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+87,Peur,Des fois j'ai peur,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur,https://passepartout.telequebec.tv/pdf/paroles.pdf
+88,Monstre,Des fois j'ai peur,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur,https://passepartout.telequebec.tv/pdf/paroles.pdf
+89,Bisous,Des fois j'ai peur,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur,https://passepartout.telequebec.tv/pdf/paroles.pdf
+90,Noir,Des fois j'ai peur,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur,https://passepartout.telequebec.tv/pdf/paroles.pdf
+91,Bois,Nous n'irons plus au bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Nous+n%E2%80%99+irons+plus+au+bois,https://raddo-ethnodoc.com/raddo/document/114021
+92,Loup,Promenons-nous dans les bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois,https://www.hautbearn.fr/fileadmin/documents/4.Grandir/Petite_enfance/comptines_chansons.pdf#page=8
+93,Culotte,Promenons-nous dans les bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois,https://www.hautbearn.fr/fileadmin/documents/4.Grandir/Petite_enfance/comptines_chansons.pdf#page=8
+94,Chemise,Promenons-nous dans les bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois,https://www.hautbearn.fr/fileadmin/documents/4.Grandir/Petite_enfance/comptines_chansons.pdf#page=8
+95,Carton,Pirouette cacahuète,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te,https://www.les-comptines.com/pirouette-cacahuete/
+96,Papier,Pirouette cacahuète,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te,https://www.les-comptines.com/pirouette-cacahuete/
+97,Escaliers,Pirouette cacahuète,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te,https://www.les-comptines.com/pirouette-cacahuete/
+98,Facteur,Pirouette cacahuète,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te,https://www.les-comptines.com/pirouette-cacahuete/
+99,Pleut,Petit escargot,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Petit+escargot,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+100,Tourne,Le petit moulin,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+moulin,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+101,Rouleau,La petite Charlotte — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+102,Gâteau,La petite Charlotte — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+103,Fourneau,La petite Charlotte — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+104,Plateau,La petite Charlotte — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+105,Bulles,L'escargot — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+106,Salades,L'escargot — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+107,Cornes,L'escargot — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+108,Fraises,L'escargot — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/zinzin/
+109,École,Les bêtises à l'école — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-les-betises-a-l-ecole
+110,Maîtresse,Les bêtises à l'école — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-les-betises-a-l-ecole
+111,Grimaces,Les bêtises à l'école — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-les-betises-a-l-ecole
+112,Bêtises,Les bêtises à l'école — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-les-betises-a-l-ecole
+113,Armoire,L'ogre — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-l-ogre
+114,Muscle,L'ogre — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-l-ogre
+115,Bras,L'ogre — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-l-ogre
+116,Copine,L'ogre — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s,https://www.paroles.net/henry-des/paroles-l-ogre
+117,Tambour,Le beau tambour — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+118,Nuit,Le beau tambour — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+119,Dimanche,Le beau tambour — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+120,Voisins,Le beau tambour — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+121,Popotin,La danse des canards,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+danse+des+canards,https://www.youtube.com/watch?v=nqll57KHoTM
+122,Reins,La danse des canards,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+danse+des+canards,https://www.youtube.com/watch?v=nqll57KHoTM
+123,Refrain,La danse des canards,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+danse+des+canards,https://www.youtube.com/watch?v=nqll57KHoTM
+124,Mare,La danse des canards,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=La+danse+des+canards,https://www.youtube.com/watch?v=nqll57KHoTM
+125,Ponton,Le petit chemin — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+chemin+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+126,Lilas,Le petit chemin — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+chemin+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+127,Pommier,Le petit chemin — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+chemin+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+128,Tracteur,Le petit chemin — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+chemin+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+129,Camions,Camions ça fait prout — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Camions+%C3%A7a+fait+prout+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+130,Route,Camions ça fait prout — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Camions+%C3%A7a+fait+prout+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+131,Vacances,Camions ça fait prout — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Camions+%C3%A7a+fait+prout+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+132,Voitures,Camions ça fait prout — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Camions+%C3%A7a+fait+prout+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+133,Cadeau,Pour toi maman — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pour+toi+maman+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+134,Champs,Pour toi maman — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pour+toi+maman+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+135,Pot,Pour toi maman — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pour+toi+maman+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+136,Fleurs,Pour toi maman — Henri Dès,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Pour+toi+maman+%E2%80%94+Henri+D%C3%A8s,https://www.henrides.net/album/le-beau-tambour/
+137,Raison,Ah vous dirai-je maman,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman,https://www.profs-edition.com/uploads/extrait_pdf/38-Duos-violoncelle-extrait.pdf
+138,Frappe,Le petit moulin,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+moulin,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+139,Vole,Le petit moulin,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+moulin,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+140,Bonbons,Ah vous dirai-je maman,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman,https://www.profs-edition.com/uploads/extrait_pdf/38-Duos-violoncelle-extrait.pdf
+141,Coquelicot,Gentil coquelicot,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Gentil+coquelicot,https://www.petitestetes.com/comptines/paroles-de-comptines-en-francais/paroles-gentil-coquelicot.html
+142,Romarin,Gentil coquelicot,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Gentil+coquelicot,https://www.petitestetes.com/comptines/paroles-de-comptines-en-francais/paroles-gentil-coquelicot.html
+143,Rossignol,Gentil coquelicot,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Gentil+coquelicot,https://www.petitestetes.com/comptines/paroles-de-comptines-en-francais/paroles-gentil-coquelicot.html
+144,Latin,Gentil coquelicot,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Gentil+coquelicot,https://www.petitestetes.com/comptines/paroles-de-comptines-en-francais/paroles-gentil-coquelicot.html
+145,Roi,Le bon roi Dagobert,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert,https://fr.wikisource.org/wiki/Œuvres_complètes_de_Charles_Péguy/Tome_1/La_chanson_du_roi_Dagobert
+146,Nage,Le petit moulin,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+moulin,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+147,Saint,Le bon roi Dagobert,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert,https://fr.wikisource.org/wiki/Œuvres_complètes_de_Charles_Péguy/Tome_1/La_chanson_du_roi_Dagobert
+148,Habit,Le bon roi Dagobert,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert,https://fr.wikisource.org/wiki/Œuvres_complètes_de_Charles_Péguy/Tome_1/La_chanson_du_roi_Dagobert
+149,Oiseau,Le petit moulin,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+petit+moulin,https://expydoc.com/doc/3393463/t%C3%A9l%C3%A9charger
+150,Marionnettes,Ainsi font font font,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ainsi+font+font+font,https://circ-ien-thann.site.ac-strasbourg.fr/ien/wp-content/uploads/2017/11/La-comptine-%C3%A0-l%C3%A9cole-maternelle1.pdf#page=23
+151,Pêche,À la pêche aux moules,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules,https://www.profs-edition.com/uploads/extrait_pdf/38-Duos-violoncelle-extrait.pdf
+152,Moules,À la pêche aux moules,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules,https://www.profs-edition.com/uploads/extrait_pdf/38-Duos-violoncelle-extrait.pdf
+153,Gens,À la pêche aux moules,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules,https://www.profs-edition.com/uploads/extrait_pdf/38-Duos-violoncelle-extrait.pdf
+154,Ville,À la pêche aux moules,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules,https://www.profs-edition.com/uploads/extrait_pdf/38-Duos-violoncelle-extrait.pdf
+155,Bateaux,Maman les petits bateaux,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Maman+les+petits+bateaux,https://lesplusdoucescomptinesetberceuses.bandcamp.com/album/les-plus-douces-comptines-et-berceuses
+156,Jambes,Maman les petits bateaux,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Maman+les+petits+bateaux,https://lesplusdoucescomptinesetberceuses.bandcamp.com/album/les-plus-douces-comptines-et-berceuses
+157,Tours,Ainsi font font font,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ainsi+font+font+font,https://circ-ien-thann.site.ac-strasbourg.fr/ien/wp-content/uploads/2017/11/La-comptine-%C3%A0-l%C3%A9cole-maternelle1.pdf#page=23
+158,Monde,Maman les petits bateaux,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Maman+les+petits+bateaux,https://lesplusdoucescomptinesetberceuses.bandcamp.com/album/les-plus-douces-comptines-et-berceuses
+159,Furet,Il court il court le furet,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Il+court+il+court+le+furet,https://fr.wikipedia.org/wiki/Il_court%2C_il_court%2C_le_furet
+160,Cerf,Dans sa maison un grand cerf,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf,https://www.youtube.com/watch?v=3tbaM_rfR30
+161,Chasseur,Dans sa maison un grand cerf,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf,https://www.youtube.com/watch?v=3tbaM_rfR30
+162,Serrer,Dans sa maison un grand cerf,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf,https://www.youtube.com/watch?v=3tbaM_rfR30
+163,Fermier,Le fermier dans son pré,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9,https://www.youtube.com/watch?v=MSZccQufd1c
+164,Pré,Le fermier dans son pré,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9,https://www.youtube.com/watch?v=MSZccQufd1c
+165,Femme,Le fermier dans son pré,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9,https://www.youtube.com/watch?v=MSZccQufd1c
+166,Fromage,Le fermier dans son pré,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9,https://www.youtube.com/watch?v=MSZccQufd1c
+167,Prisons,Dans les prisons de Nantes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes,https://comptines.tv/dans_les_prisons_de_nantes
+168,Prisonnier,Dans les prisons de Nantes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes,https://comptines.tv/dans_les_prisons_de_nantes
+169,Grève,Dans les prisons de Nantes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes,https://comptines.tv/dans_les_prisons_de_nantes
+170,Mer,Dans les prisons de Nantes,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes,https://comptines.tv/dans_les_prisons_de_nantes
+171,Lauriers,Nous n'irons plus au bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois,https://music.amazon.fr/tracks/B003GIJ01I
+172,Coupés,Nous n'irons plus au bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois,https://music.amazon.fr/tracks/B003GIJ01I
+173,Belle,Nous n'irons plus au bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois,https://music.amazon.fr/tracks/B003GIJ01I
+174,Ramasser,Nous n'irons plus au bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Nous+n%E2%80%99+irons+plus+au+bois,https://raddo-ethnodoc.com/raddo/document/114021
+175,Chapeaux,Cadet Rousselle,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Cadet+Rousselle,https://www.youtube.com/watch?v=spVySFyW64E
+176,Hirondelles,Cadet Rousselle,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Cadet+Rousselle,https://www.youtube.com/watch?v=spVySFyW64E
+177,Cheveux,Cadet Rousselle,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Cadet+Rousselle,https://www.youtube.com/watch?v=spVySFyW64E
+178,Garçons,Cadet Rousselle,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Cadet+Rousselle,https://www.youtube.com/watch?v=spVySFyW64E
+179,Blonde,Auprès de ma blonde,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde,https://www.komitee-freigericht.de/app/download/4990344/Liederbuch_%2BKomite_Freigericht_v1.pdf
+180,Jardin,Auprès de ma blonde,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde,https://www.komitee-freigericht.de/app/download/4990344/Liederbuch_%2BKomite_Freigericht_v1.pdf
+181,Tourterelle,Auprès de ma blonde,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde,https://www.komitee-freigericht.de/app/download/4990344/Liederbuch_%2BKomite_Freigericht_v1.pdf
+182,Colombe,Auprès de ma blonde,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde,https://www.komitee-freigericht.de/app/download/4990344/Liederbuch_%2BKomite_Freigericht_v1.pdf
+183,Jeunes,Trois jeunes tambours,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Trois+jeunes+tambours,https://www.youtube.com/watch?v=n81mtuWS054
+184,Guerre,Trois jeunes tambours,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Trois+jeunes+tambours,https://www.youtube.com/watch?v=n81mtuWS054
+185,Fille,Trois jeunes tambours,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Trois+jeunes+tambours,https://www.youtube.com/watch?v=n81mtuWS054
+186,Sautez,Nous n'irons plus au bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Nous+n%E2%80%99+irons+plus+au+bois,https://raddo-ethnodoc.com/raddo/document/114021
+187,Branche,À la volette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+volette,https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptine-la-volette.html
+188,Cassée,À la volette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+volette,https://www.iletaitunehistoire.com/genres/comptines-et-chansons/lire/biblidcha_017
+189,Tombé,À la volette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+volette,https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptine-la-volette.html
+190,Blessé,À la volette,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=%C3%80+la+volette,https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptine-la-volette.html
+191,Amours,Nous n'irons plus au bois,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Nous+n%E2%80%99+irons+plus+au+bois,https://raddo-ethnodoc.com/raddo/document/114021
+192,Poussière,Ah les crocodiles,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ah+les+crocodiles,https://maiasaura.fr/collections/comptines/products/ah-les-crocodiles
+193,Enfants,Ainsi font font font,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ainsi+font+font+font,https://circ-ien-thann.site.ac-strasbourg.fr/ien/wp-content/uploads/2017/11/La-comptine-%C3%A0-l%C3%A9cole-maternelle1.pdf#page=23
+194,Adieu,Ah les crocodiles,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ah+les+crocodiles,https://www.youtube.com/watch?v=3nDA7CD8Bis
+195,Marche,Ah les crocodiles,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ah+les+crocodiles,https://maiasaura.fr/collections/comptines/products/ah-les-crocodiles
+196,Animaux,Ah les crocodiles,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Ah+les+crocodiles,https://maiasaura.fr/collections/comptines/products/ah-les-crocodiles
+197,Capucine,Dansons la capucine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dansons+la+capucine,https://www.enfancemusique.com/wp-content/livrets/emcd797b.pdf#page=8
+198,Voisine,Dansons la capucine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dansons+la+capucine,https://www.enfancemusique.com/wp-content/livrets/emcd797b.pdf#page=8
+199,Plaisir,Dansons la capucine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dansons+la+capucine,https://www.enfancemusique.com/wp-content/livrets/emcd797b.pdf#page=8
+200,Toujours,Dansons la capucine,Chansons pour enfants,fr,confirme_textuellement,https://www.youtube.com/results?search_query=Dansons+la+capucine,https://www.enfancemusique.com/wp-content/livrets/emcd797b.pdf#page=8
