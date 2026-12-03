@@ -9,8 +9,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Diane Tell, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=Diane+Tell+Si+j%27%C3%A9tais+un+homme+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/diane-tell/paroles-si-j-etais-un-homme"
   },
   {
     "id": 2,
@@ -22,8 +22,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Diane Tell, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=Diane+Tell+Si+j%27%C3%A9tais+un+homme+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/diane-tell/paroles-si-j-etais-un-homme"
   },
   {
     "id": 3,
@@ -35,8 +35,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Diane Tell, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=Diane+Tell+Si+j%27%C3%A9tais+un+homme+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/diane-tell/paroles-si-j-etais-un-homme"
   },
   {
     "id": 4,
@@ -48,8 +48,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Diane Tell, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=Diane+Tell+Si+j%27%C3%A9tais+un+homme+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/diane-tell/paroles-si-j-etais-un-homme"
   },
   {
     "id": 5,
@@ -61,8 +61,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Céline Dion, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=C%C3%A9line+Dion+D%27amour+ou+d%27amiti%C3%A9+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-celine-dion/paroles-d-amour-ou-d-amitie.html"
   },
   {
     "id": 6,
@@ -74,8 +74,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Céline Dion, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=C%C3%A9line+Dion+D%27amour+ou+d%27amiti%C3%A9+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-celine-dion/paroles-d-amour-ou-d-amitie.html"
   },
   {
     "id": 7,
@@ -87,8 +87,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Céline Dion, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=C%C3%A9line+Dion+D%27amour+ou+d%27amiti%C3%A9+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-celine-dion/paroles-d-amour-ou-d-amitie.html"
   },
   {
     "id": 8,
@@ -100,8 +100,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Céline Dion, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=C%C3%A9line+Dion+D%27amour+ou+d%27amiti%C3%A9+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-celine-dion/paroles-d-amour-ou-d-amitie.html"
   },
   {
     "id": 9,
@@ -113,8 +113,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Daniel Lavoie, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Daniel+Lavoie+Ils+s%27aiment+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/daniel-lavoie/paroles-ils-s-aiment"
   },
   {
     "id": 10,
@@ -126,8 +126,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Daniel Lavoie, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Daniel+Lavoie+Ils+s%27aiment+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/daniel-lavoie/paroles-ils-s-aiment"
   },
   {
     "id": 11,
@@ -139,8 +139,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Daniel Lavoie, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Daniel+Lavoie+Ils+s%27aiment+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/daniel-lavoie/paroles-ils-s-aiment"
   },
   {
     "id": 12,
@@ -152,8 +152,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Daniel Lavoie, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Daniel+Lavoie+Ils+s%27aiment+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/daniel-lavoie/paroles-ils-s-aiment"
   },
   {
     "id": 13,
@@ -165,8 +165,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Marjo, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Marjo+Chats+sauvages+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles-musique.com/paroles-Marjo-Chats-sauvages-lyrics%2Cp02562483"
   },
   {
     "id": 14,
@@ -178,8 +178,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Marjo, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Marjo+Chats+sauvages+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles-musique.com/paroles-Marjo-Chats-sauvages-lyrics%2Cp02562483"
   },
   {
     "id": 15,
@@ -191,8 +191,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Marjo, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Marjo+Chats+sauvages+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles-musique.com/paroles-Marjo-Chats-sauvages-lyrics%2Cp02562483"
   },
   {
     "id": 16,
@@ -204,8 +204,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Marjo, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Marjo+Chats+sauvages+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles-musique.com/paroles-Marjo-Chats-sauvages-lyrics%2Cp02562483"
   },
   {
     "id": 17,
@@ -216,9 +216,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet, paru en 1988.",
-    "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+Toujours+vivant+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=-nm69cziJfw",
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/toujours-vivant/"
   },
   {
     "id": 18,
@@ -229,9 +229,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet, paru en 1988.",
-    "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+Toujours+vivant+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=-nm69cziJfw",
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/toujours-vivant/"
   },
   {
     "id": 19,
@@ -242,9 +242,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet, paru en 1988.",
-    "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+Toujours+vivant+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=-nm69cziJfw",
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/toujours-vivant/"
   },
   {
     "id": 20,
@@ -255,9 +255,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet, paru en 1988.",
-    "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+Toujours+vivant+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=-nm69cziJfw",
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/toujours-vivant/"
   },
   {
     "id": 21,
@@ -269,8 +269,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet et Marjo, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+et+Marjo+Les+yeux+du+c%C5%93ur+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/les-yeux-du-coeur/"
   },
   {
     "id": 22,
@@ -282,8 +282,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet et Marjo, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+et+Marjo+Les+yeux+du+c%C5%93ur+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/les-yeux-du-coeur/"
   },
   {
     "id": 23,
@@ -295,8 +295,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet et Marjo, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+et+Marjo+Les+yeux+du+c%C5%93ur+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/les-yeux-du-coeur/"
   },
   {
     "id": 24,
@@ -308,8 +308,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Gerry Boulet et Marjo, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=Gerry+Boulet+et+Marjo+Les+yeux+du+c%C5%93ur+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/les-yeux-du-coeur/"
   },
   {
     "id": 25,
@@ -321,8 +321,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Michel Rivard, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Michel+Rivard+Je+voudrais+voir+la+mer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/michel-rivard/paroles-je-voudrais-voir-la-mer"
   },
   {
     "id": 26,
@@ -334,8 +334,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Michel Rivard, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Michel+Rivard+Je+voudrais+voir+la+mer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/michel-rivard/paroles-je-voudrais-voir-la-mer"
   },
   {
     "id": 27,
@@ -347,8 +347,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Michel Rivard, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Michel+Rivard+Je+voudrais+voir+la+mer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/michel-rivard/paroles-je-voudrais-voir-la-mer"
   },
   {
     "id": 28,
@@ -360,8 +360,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Michel Rivard, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Michel+Rivard+Je+voudrais+voir+la+mer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/michel-rivard/paroles-je-voudrais-voir-la-mer"
   },
   {
     "id": 29,
@@ -372,9 +372,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Marie-Denise Pelletier, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Marie-Denise+Pelletier+Tous+les+cris+les+S.O.S.+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=lFbJUcsammE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=lFbJUcsammE"
   },
   {
     "id": 30,
@@ -385,9 +385,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Marie-Denise Pelletier, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Marie-Denise+Pelletier+Tous+les+cris+les+S.O.S.+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=lFbJUcsammE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=lFbJUcsammE"
   },
   {
     "id": 31,
@@ -398,9 +398,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Marie-Denise Pelletier, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Marie-Denise+Pelletier+Tous+les+cris+les+S.O.S.+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=lFbJUcsammE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=lFbJUcsammE"
   },
   {
     "id": 32,
@@ -411,9 +411,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "fr",
     "indice": "Un succès de Marie-Denise Pelletier, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Marie-Denise+Pelletier+Tous+les+cris+les+S.O.S.+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=lFbJUcsammE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=lFbJUcsammE"
   },
   {
     "id": 33,
@@ -425,8 +425,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de France Gall, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=France+Gall+Ella+elle+l%27a+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/france-gall/paroles-ella-elle-l-a"
   },
   {
     "id": 34,
@@ -438,8 +438,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de France Gall, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=France+Gall+Ella+elle+l%27a+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/france-gall/paroles-ella-elle-l-a"
   },
   {
     "id": 35,
@@ -451,8 +451,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de France Gall, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=France+Gall+Ella+elle+l%27a+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/france-gall/paroles-ella-elle-l-a"
   },
   {
     "id": 36,
@@ -464,8 +464,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de France Gall, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=France+Gall+Ella+elle+l%27a+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/france-gall/paroles-ella-elle-l-a"
   },
   {
     "id": 37,
@@ -477,8 +477,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Vanessa Paradis, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Vanessa+Paradis+Joe+le+taxi+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/vanessa-paradis/paroles-joe-le-taxi"
   },
   {
     "id": 38,
@@ -490,8 +490,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Vanessa Paradis, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Vanessa+Paradis+Joe+le+taxi+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/vanessa-paradis/paroles-joe-le-taxi"
   },
   {
     "id": 39,
@@ -503,8 +503,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Vanessa Paradis, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Vanessa+Paradis+Joe+le+taxi+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/vanessa-paradis/paroles-joe-le-taxi"
   },
   {
     "id": 40,
@@ -516,8 +516,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Vanessa Paradis, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Vanessa+Paradis+Joe+le+taxi+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/vanessa-paradis/paroles-joe-le-taxi"
   },
   {
     "id": 41,
@@ -529,8 +529,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Indochine, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Indochine+L%27Aventurier+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/indochine/paroles-l-aventurier"
   },
   {
     "id": 42,
@@ -542,8 +542,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Indochine, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Indochine+L%27Aventurier+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/indochine/paroles-l-aventurier"
   },
   {
     "id": 43,
@@ -555,8 +555,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Indochine, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Indochine+L%27Aventurier+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/indochine/paroles-l-aventurier"
   },
   {
     "id": 44,
@@ -568,8 +568,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Indochine, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Indochine+L%27Aventurier+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/indochine/paroles-l-aventurier"
   },
   {
     "id": 45,
@@ -581,8 +581,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Jacques Goldman, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Jacques+Goldman+Quand+la+musique+est+bonne+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://jjgoldman.net/jean-jacques-goldman/chansons/quand-la-musique-est-bonne/"
   },
   {
     "id": 46,
@@ -594,8 +594,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Jacques Goldman, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Jacques+Goldman+Quand+la+musique+est+bonne+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://jjgoldman.net/jean-jacques-goldman/chansons/quand-la-musique-est-bonne/"
   },
   {
     "id": 47,
@@ -607,8 +607,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Jacques Goldman, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Jacques+Goldman+Quand+la+musique+est+bonne+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://jjgoldman.net/jean-jacques-goldman/chansons/quand-la-musique-est-bonne/"
   },
   {
     "id": 48,
@@ -620,8 +620,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Jacques Goldman, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Jacques+Goldman+Quand+la+musique+est+bonne+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://jjgoldman.net/jean-jacques-goldman/chansons/quand-la-musique-est-bonne/"
   },
   {
     "id": 49,
@@ -633,8 +633,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Mylène Farmer, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Myl%C3%A8ne+Farmer+Sans+contrefa%C3%A7on+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mylene.net/mylene/d_s_sans-contrefacon_paroles.php"
   },
   {
     "id": 50,
@@ -646,8 +646,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Mylène Farmer, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Myl%C3%A8ne+Farmer+Sans+contrefa%C3%A7on+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mylene.net/mylene/d_s_sans-contrefacon_paroles.php"
   },
   {
     "id": 51,
@@ -659,8 +659,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Billie+Jean+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/billie-jean/"
   },
   {
     "id": 52,
@@ -672,8 +672,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Billie+Jean+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/billie-jean/"
   },
   {
     "id": 53,
@@ -685,8 +685,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Billie+Jean+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/billie-jean/"
   },
   {
     "id": 54,
@@ -698,8 +698,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Billie+Jean+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/billie-jean/"
   },
   {
     "id": 55,
@@ -711,8 +711,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Thriller+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=sOnqjkJTMaA"
   },
   {
     "id": 56,
@@ -724,8 +724,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Thriller+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=sOnqjkJTMaA"
   },
   {
     "id": 57,
@@ -737,8 +737,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Thriller+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=sOnqjkJTMaA"
   },
   {
     "id": 58,
@@ -750,8 +750,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Thriller+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=sOnqjkJTMaA"
   },
   {
     "id": 59,
@@ -763,8 +763,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Beat+It+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/beat-it/"
   },
   {
     "id": 60,
@@ -776,8 +776,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Beat+It+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/beat-it/"
   },
   {
     "id": 61,
@@ -789,8 +789,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Beat+It+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/beat-it/"
   },
   {
     "id": 62,
@@ -802,8 +802,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Michael Jackson, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Michael+Jackson+Beat+It+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.mjworld.net/music/thriller/beat-it/"
   },
   {
     "id": 63,
@@ -815,8 +815,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Virgin+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-virgin-2"
   },
   {
     "id": 64,
@@ -828,8 +828,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Virgin+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-virgin-2"
   },
   {
     "id": 65,
@@ -841,8 +841,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Virgin+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-virgin-2"
   },
   {
     "id": 66,
@@ -854,8 +854,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Virgin+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-virgin-2"
   },
   {
     "id": 67,
@@ -867,8 +867,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1989.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-prayer"
   },
   {
     "id": 68,
@@ -880,8 +880,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1989.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-prayer"
   },
   {
     "id": 69,
@@ -893,8 +893,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1989.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-prayer"
   },
   {
     "id": 70,
@@ -906,8 +906,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Madonna, paru en 1989.",
     "youtube": "https://www.youtube.com/results?search_query=Madonna+Like+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.madonna.com/pages/song/like-a-prayer"
   },
   {
     "id": 71,
@@ -919,8 +919,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Girls+Just+Want+to+Have+Fun+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.loc.gov/static/programs/national-recording-preservation-plan/tools-and-resources/documents/Girls-Just-Want-To-Have-Fun.pdf ; https://www.crb.gov/proceedings/2006-3/copyright-owners/finell-rebuttal-statement-related-exhibits.pdf"
   },
   {
     "id": 72,
@@ -932,8 +932,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Girls+Just+Want+to+Have+Fun+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.loc.gov/static/programs/national-recording-preservation-plan/tools-and-resources/documents/Girls-Just-Want-To-Have-Fun.pdf ; https://www.crb.gov/proceedings/2006-3/copyright-owners/finell-rebuttal-statement-related-exhibits.pdf"
   },
   {
     "id": 73,
@@ -945,8 +945,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Girls+Just+Want+to+Have+Fun+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.loc.gov/static/programs/national-recording-preservation-plan/tools-and-resources/documents/Girls-Just-Want-To-Have-Fun.pdf ; https://www.crb.gov/proceedings/2006-3/copyright-owners/finell-rebuttal-statement-related-exhibits.pdf"
   },
   {
     "id": 74,
@@ -958,8 +958,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Girls+Just+Want+to+Have+Fun+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.loc.gov/static/programs/national-recording-preservation-plan/tools-and-resources/documents/Girls-Just-Want-To-Have-Fun.pdf ; https://www.crb.gov/proceedings/2006-3/copyright-owners/finell-rebuttal-statement-related-exhibits.pdf"
   },
   {
     "id": 75,
@@ -970,9 +970,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
-    "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Time+After+Time+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=wdqDfzUUyTE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=wdqDfzUUyTE"
   },
   {
     "id": 76,
@@ -983,9 +983,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
-    "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Time+After+Time+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=wdqDfzUUyTE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=wdqDfzUUyTE"
   },
   {
     "id": 77,
@@ -996,9 +996,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
-    "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Time+After+Time+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=wdqDfzUUyTE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=wdqDfzUUyTE"
   },
   {
     "id": 78,
@@ -1009,9 +1009,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Cyndi Lauper, paru en 1983.",
-    "youtube": "https://www.youtube.com/results?search_query=Cyndi+Lauper+Time+After+Time+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=wdqDfzUUyTE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=wdqDfzUUyTE"
   },
   {
     "id": 79,
@@ -1023,8 +1023,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Whitney Houston, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Whitney+Houston+I+Wanna+Dance+with+Somebody+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.whitneyhouston.com/track/i-wanna-dance-with-somebody-who-loves-me/"
   },
   {
     "id": 80,
@@ -1036,8 +1036,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Whitney Houston, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Whitney+Houston+I+Wanna+Dance+with+Somebody+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.whitneyhouston.com/track/i-wanna-dance-with-somebody-who-loves-me/"
   },
   {
     "id": 81,
@@ -1049,8 +1049,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Whitney Houston, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Whitney+Houston+I+Wanna+Dance+with+Somebody+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.whitneyhouston.com/track/i-wanna-dance-with-somebody-who-loves-me/"
   },
   {
     "id": 82,
@@ -1062,8 +1062,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Whitney Houston, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Whitney+Houston+I+Wanna+Dance+with+Somebody+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.whitneyhouston.com/track/i-wanna-dance-with-somebody-who-loves-me/"
   },
   {
     "id": 83,
@@ -1075,8 +1075,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de George Michael, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=George+Michael+Careless+Whisper+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=W94hAT6RV1U"
   },
   {
     "id": 84,
@@ -1088,8 +1088,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de George Michael, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=George+Michael+Careless+Whisper+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=W94hAT6RV1U"
   },
   {
     "id": 85,
@@ -1101,8 +1101,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de George Michael, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=George+Michael+Careless+Whisper+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=W94hAT6RV1U"
   },
   {
     "id": 86,
@@ -1114,8 +1114,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de George Michael, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=George+Michael+Careless+Whisper+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=W94hAT6RV1U"
   },
   {
     "id": 87,
@@ -1127,8 +1127,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de a-ha, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=a-ha+Take+on+Me+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.lyricdown.com/lrc/a-ha-take-on-me-14649"
   },
   {
     "id": 88,
@@ -1140,8 +1140,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de a-ha, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=a-ha+Take+on+Me+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.lyricdown.com/lrc/a-ha-take-on-me-14649"
   },
   {
     "id": 89,
@@ -1153,8 +1153,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de a-ha, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=a-ha+Take+on+Me+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.lyricdown.com/lrc/a-ha-take-on-me-14649"
   },
   {
     "id": 90,
@@ -1166,8 +1166,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de a-ha, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=a-ha+Take+on+Me+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.lyricdown.com/lrc/a-ha-take-on-me-14649"
   },
   {
     "id": 91,
@@ -1179,8 +1179,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Lionel Richie, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Lionel+Richie+Hello+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://s2.vagalume.com/lionel-richie/hello.html"
   },
   {
     "id": 92,
@@ -1192,8 +1192,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Lionel Richie, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Lionel+Richie+Hello+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://s2.vagalume.com/lionel-richie/hello.html"
   },
   {
     "id": 93,
@@ -1205,8 +1205,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Lionel Richie, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Lionel+Richie+Hello+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://s2.vagalume.com/lionel-richie/hello.html"
   },
   {
     "id": 94,
@@ -1218,8 +1218,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Lionel Richie, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Lionel+Richie+Hello+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://s2.vagalume.com/lionel-richie/hello.html"
   },
   {
     "id": 95,
@@ -1231,8 +1231,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Prince, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Prince+Purple+Rain+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.musicchartsarchive.cheneyweb.com/singles/prince/purple-rain"
   },
   {
     "id": 96,
@@ -1244,8 +1244,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Prince, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Prince+Purple+Rain+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.musicchartsarchive.cheneyweb.com/singles/prince/purple-rain"
   },
   {
     "id": 97,
@@ -1257,8 +1257,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Prince, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Prince+Purple+Rain+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.musicchartsarchive.cheneyweb.com/singles/prince/purple-rain"
   },
   {
     "id": 98,
@@ -1270,8 +1270,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Prince, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Prince+Purple+Rain+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.musicchartsarchive.cheneyweb.com/singles/prince/purple-rain"
   },
   {
     "id": 99,
@@ -1283,8 +1283,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Tina Turner, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Tina+Turner+What%27s+Love+Got+to+Do+with+It+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=oGpFcHTxjZs"
   },
   {
     "id": 100,
@@ -1296,8 +1296,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Tina Turner, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Tina+Turner+What%27s+Love+Got+to+Do+with+It+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=oGpFcHTxjZs"
   },
   {
     "id": 101,
@@ -1309,8 +1309,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+Livin%27+on+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.springsteenlyrics.com/lyrics.php?song=livinonaprayer_original"
   },
   {
     "id": 102,
@@ -1322,8 +1322,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+Livin%27+on+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.springsteenlyrics.com/lyrics.php?song=livinonaprayer_original"
   },
   {
     "id": 103,
@@ -1335,8 +1335,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+Livin%27+on+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.springsteenlyrics.com/lyrics.php?song=livinonaprayer_original"
   },
   {
     "id": 104,
@@ -1348,8 +1348,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+Livin%27+on+a+Prayer+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.springsteenlyrics.com/lyrics.php?song=livinonaprayer_original"
   },
   {
     "id": 105,
@@ -1361,8 +1361,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+You+Give+Love+a+Bad+Name+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/bon-jovi/bon-jovi-you-give-love-a-bad-name"
   },
   {
     "id": 106,
@@ -1374,8 +1374,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+You+Give+Love+a+Bad+Name+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/bon-jovi/bon-jovi-you-give-love-a-bad-name"
   },
   {
     "id": 107,
@@ -1387,8 +1387,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+You+Give+Love+a+Bad+Name+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/bon-jovi/bon-jovi-you-give-love-a-bad-name"
   },
   {
     "id": 108,
@@ -1400,8 +1400,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bon Jovi, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Bon+Jovi+You+Give+Love+a+Bad+Name+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/bon-jovi/bon-jovi-you-give-love-a-bad-name"
   },
   {
     "id": 109,
@@ -1413,8 +1413,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Europe, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Europe+The+Final+Countdown+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-europe/paroles-the-final-countdown.html"
   },
   {
     "id": 110,
@@ -1426,8 +1426,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Europe, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Europe+The+Final+Countdown+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-europe/paroles-the-final-countdown.html"
   },
   {
     "id": 111,
@@ -1439,8 +1439,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Europe, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Europe+The+Final+Countdown+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-europe/paroles-the-final-countdown.html"
   },
   {
     "id": 112,
@@ -1452,8 +1452,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Europe, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Europe+The+Final+Countdown+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-europe/paroles-the-final-countdown.html"
   },
   {
     "id": 113,
@@ -1517,8 +1517,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bryan Adams, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Bryan+Adams+Summer+of+%2769+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=9f06QZCVUHg"
   },
   {
     "id": 118,
@@ -1530,8 +1530,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bryan Adams, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Bryan+Adams+Summer+of+%2769+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=9f06QZCVUHg"
   },
   {
     "id": 119,
@@ -1543,8 +1543,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bryan Adams, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Bryan+Adams+Summer+of+%2769+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=9f06QZCVUHg"
   },
   {
     "id": 120,
@@ -1556,8 +1556,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Bryan Adams, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Bryan+Adams+Summer+of+%2769+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=9f06QZCVUHg"
   },
   {
     "id": 121,
@@ -1569,8 +1569,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Journey, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Journey+Don%27t+Stop+Believin%27+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/journey-dont-stop-believin"
   },
   {
     "id": 122,
@@ -1582,8 +1582,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Journey, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Journey+Don%27t+Stop+Believin%27+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/journey-dont-stop-believin"
   },
   {
     "id": 123,
@@ -1595,8 +1595,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Journey, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Journey+Don%27t+Stop+Believin%27+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/journey-dont-stop-believin"
   },
   {
     "id": 124,
@@ -1608,8 +1608,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Journey, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Journey+Don%27t+Stop+Believin%27+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/journey-dont-stop-believin"
   },
   {
     "id": 125,
@@ -1621,8 +1621,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de AC/DC, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=AC%2FDC+You+Shook+Me+All+Night+Long+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/ac-dc-you-shook-me-all-night-long-1980"
   },
   {
     "id": 126,
@@ -1634,8 +1634,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de AC/DC, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=AC%2FDC+You+Shook+Me+All+Night+Long+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/ac-dc-you-shook-me-all-night-long-1980"
   },
   {
     "id": 127,
@@ -1647,8 +1647,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de AC/DC, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=AC%2FDC+You+Shook+Me+All+Night+Long+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/ac-dc-you-shook-me-all-night-long-1980"
   },
   {
     "id": 128,
@@ -1660,8 +1660,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de AC/DC, paru en 1980.",
     "youtube": "https://www.youtube.com/results?search_query=AC%2FDC+You+Shook+Me+All+Night+Long+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://readdork.com/lyrics/ac-dc-you-shook-me-all-night-long-1980"
   },
   {
     "id": 129,
@@ -1673,8 +1673,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Guns N' Roses, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Guns+N%27+Roses+Sweet+Child+o%27+Mine+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.livenirvana.com/songguide/sweet-child-o-mine.html"
   },
   {
     "id": 130,
@@ -1686,8 +1686,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Guns N' Roses, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Guns+N%27+Roses+Sweet+Child+o%27+Mine+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.livenirvana.com/songguide/sweet-child-o-mine.html"
   },
   {
     "id": 131,
@@ -1699,8 +1699,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Guns N' Roses, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Guns+N%27+Roses+Sweet+Child+o%27+Mine+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.livenirvana.com/songguide/sweet-child-o-mine.html"
   },
   {
     "id": 132,
@@ -1712,8 +1712,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Guns N' Roses, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=Guns+N%27+Roses+Sweet+Child+o%27+Mine+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.livenirvana.com/songguide/sweet-child-o-mine.html"
   },
   {
     "id": 133,
@@ -1725,8 +1725,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Survivor, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Survivor+Eye+of+the+Tiger+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/survivor/survivor-eye-of-the-tiger"
   },
   {
     "id": 134,
@@ -1738,8 +1738,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Survivor, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Survivor+Eye+of+the+Tiger+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/survivor/survivor-eye-of-the-tiger"
   },
   {
     "id": 135,
@@ -1751,8 +1751,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Survivor, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Survivor+Eye+of+the+Tiger+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/survivor/survivor-eye-of-the-tiger"
   },
   {
     "id": 136,
@@ -1764,8 +1764,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Survivor, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Survivor+Eye+of+the+Tiger+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/survivor/survivor-eye-of-the-tiger"
   },
   {
     "id": 137,
@@ -1777,8 +1777,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/toto/toto-africa"
   },
   {
     "id": 138,
@@ -1790,8 +1790,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/toto/toto-africa"
   },
   {
     "id": 139,
@@ -1803,8 +1803,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/toto/toto-africa"
   },
   {
     "id": 140,
@@ -1816,8 +1816,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://lyricsweb.com/song/toto/toto-africa"
   },
   {
     "id": 141,
@@ -1829,8 +1829,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Police, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Police+Every+Breath+You+Take+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=rGWF3ZsZPYs"
   },
   {
     "id": 142,
@@ -1842,8 +1842,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Police, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Police+Every+Breath+You+Take+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=rGWF3ZsZPYs"
   },
   {
     "id": 143,
@@ -1855,8 +1855,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Police, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Police+Every+Breath+You+Take+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=rGWF3ZsZPYs"
   },
   {
     "id": 144,
@@ -1868,8 +1868,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Police, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Police+Every+Breath+You+Take+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=rGWF3ZsZPYs"
   },
   {
     "id": 145,
@@ -1881,8 +1881,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de U2, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=U2+With+or+Without+You+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.u2.com/pages/song/with-or-without-you"
   },
   {
     "id": 146,
@@ -1894,8 +1894,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de U2, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=U2+With+or+Without+You+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.u2.com/pages/song/with-or-without-you"
   },
   {
     "id": 147,
@@ -1907,8 +1907,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de U2, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=U2+With+or+Without+You+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.u2.com/pages/song/with-or-without-you"
   },
   {
     "id": 148,
@@ -1920,8 +1920,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de U2, paru en 1987.",
     "youtube": "https://www.youtube.com/results?search_query=U2+With+or+Without+You+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.u2.com/pages/song/with-or-without-you"
   },
   {
     "id": 149,
@@ -1933,8 +1933,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Scorpions, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Scorpions+Still+Loving+You+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.the-scorpions.com/album/still-loving-you-2/"
   },
   {
     "id": 150,
@@ -1946,8 +1946,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Scorpions, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Scorpions+Still+Loving+You+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.the-scorpions.com/album/still-loving-you-2/"
   },
   {
     "id": 151,
@@ -1959,8 +1959,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Eurythmics, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Eurythmics+Sweet+Dreams+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.eurythmics.com/music/sweet-dreams-are-made-of-this/"
   },
   {
     "id": 152,
@@ -1972,8 +1972,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Eurythmics, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Eurythmics+Sweet+Dreams+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.eurythmics.com/music/sweet-dreams-are-made-of-this/"
   },
   {
     "id": 153,
@@ -1985,8 +1985,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Eurythmics, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Eurythmics+Sweet+Dreams+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.eurythmics.com/music/sweet-dreams-are-made-of-this/"
   },
   {
     "id": 154,
@@ -1998,8 +1998,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Eurythmics, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Eurythmics+Sweet+Dreams+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.eurythmics.com/music/sweet-dreams-are-made-of-this/"
   },
   {
     "id": 155,
@@ -2063,8 +2063,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Dead or Alive, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Dead+or+Alive+You+Spin+Me+Round+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1984/Smash-Hits-1984-11-08.pdf#page=41"
   },
   {
     "id": 160,
@@ -2076,8 +2076,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Dead or Alive, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Dead+or+Alive+You+Spin+Me+Round+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1984/Smash-Hits-1984-11-08.pdf#page=41"
   },
   {
     "id": 161,
@@ -2089,8 +2089,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Dead or Alive, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Dead+or+Alive+You+Spin+Me+Round+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1984/Smash-Hits-1984-11-08.pdf#page=41"
   },
   {
     "id": 162,
@@ -2102,8 +2102,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Dead or Alive, paru en 1984.",
     "youtube": "https://www.youtube.com/results?search_query=Dead+or+Alive+You+Spin+Me+Round+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1984/Smash-Hits-1984-11-08.pdf#page=41"
   },
   {
     "id": 163,
@@ -2167,8 +2167,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Kim Wilde, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Kim+Wilde+Kids+in+America+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1981/Smash-Hits-1981-03-05.pdf#page=36"
   },
   {
     "id": 168,
@@ -2180,8 +2180,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Kim Wilde, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Kim+Wilde+Kids+in+America+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1981/Smash-Hits-1981-03-05.pdf#page=36"
   },
   {
     "id": 169,
@@ -2193,8 +2193,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Kim Wilde, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Kim+Wilde+Kids+in+America+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1981/Smash-Hits-1981-03-05.pdf#page=36"
   },
   {
     "id": 170,
@@ -2206,8 +2206,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Kim Wilde, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Kim+Wilde+Kids+in+America+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.worldradiohistory.com/UK/Smash-Hits/1981/Smash-Hits-1981-03-05.pdf#page=36"
   },
   {
     "id": 171,
@@ -2219,8 +2219,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Culture Club, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Culture+Club+Karma+Chameleon+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=qSiD4RZiunU"
   },
   {
     "id": 172,
@@ -2232,8 +2232,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Culture Club, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Culture+Club+Karma+Chameleon+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=qSiD4RZiunU"
   },
   {
     "id": 173,
@@ -2245,8 +2245,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Culture Club, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Culture+Club+Karma+Chameleon+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=qSiD4RZiunU"
   },
   {
     "id": 174,
@@ -2258,8 +2258,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Culture Club, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Culture+Club+Karma+Chameleon+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=qSiD4RZiunU"
   },
   {
     "id": 175,
@@ -2271,8 +2271,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Depeche Mode, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Depeche+Mode+Just+Can%27t+Get+Enough+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.archives.depechemode.com/lyrics/justcantgetenough.html"
   },
   {
     "id": 176,
@@ -2284,8 +2284,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Depeche Mode, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Depeche+Mode+Just+Can%27t+Get+Enough+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.archives.depechemode.com/lyrics/justcantgetenough.html"
   },
   {
     "id": 177,
@@ -2297,8 +2297,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Depeche Mode, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Depeche+Mode+Just+Can%27t+Get+Enough+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.archives.depechemode.com/lyrics/justcantgetenough.html"
   },
   {
     "id": 178,
@@ -2310,8 +2310,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Depeche Mode, paru en 1981.",
     "youtube": "https://www.youtube.com/results?search_query=Depeche+Mode+Just+Can%27t+Get+Enough+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.archives.depechemode.com/lyrics/justcantgetenough.html"
   },
   {
     "id": 179,
@@ -2323,8 +2323,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Irene Cara, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Irene+Cara+Flashdance...+What+a+Feeling+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/ULTDISCO_01B/ULTDISCO_01B-02.html"
   },
   {
     "id": 180,
@@ -2336,8 +2336,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Irene Cara, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Irene+Cara+Flashdance...+What+a+Feeling+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/ULTDISCO_01B/ULTDISCO_01B-02.html"
   },
   {
     "id": 181,
@@ -2349,8 +2349,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Irene Cara, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Irene+Cara+Flashdance...+What+a+Feeling+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/ULTDISCO_01B/ULTDISCO_01B-02.html"
   },
   {
     "id": 182,
@@ -2362,8 +2362,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Irene Cara, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=Irene+Cara+Flashdance...+What+a+Feeling+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/ULTDISCO_01B/ULTDISCO_01B-02.html"
   },
   {
     "id": 183,
@@ -2375,8 +2375,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Pointer Sisters, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Pointer+Sisters+Jump+%28For+My+Love%29+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=TyXIdBqi9Ug"
   },
   {
     "id": 184,
@@ -2388,8 +2388,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Pointer Sisters, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Pointer+Sisters+Jump+%28For+My+Love%29+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=TyXIdBqi9Ug"
   },
   {
     "id": 185,
@@ -2401,8 +2401,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Pointer Sisters, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Pointer+Sisters+Jump+%28For+My+Love%29+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=TyXIdBqi9Ug"
   },
   {
     "id": 186,
@@ -2414,8 +2414,8 @@ export const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de The Pointer Sisters, paru en 1983.",
     "youtube": "https://www.youtube.com/results?search_query=The+Pointer+Sisters+Jump+%28For+My+Love%29+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=TyXIdBqi9Ug"
   },
   {
     "id": 187,
@@ -2427,8 +2427,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Images, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Images+Les+d%C3%A9mons+de+minuit+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/images/paroles-les-demons-de-minuit"
   },
   {
     "id": 188,
@@ -2440,8 +2440,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Images, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Images+Les+d%C3%A9mons+de+minuit+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/images/paroles-les-demons-de-minuit"
   },
   {
     "id": 189,
@@ -2453,8 +2453,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Images, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Images+Les+d%C3%A9mons+de+minuit+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/images/paroles-les-demons-de-minuit"
   },
   {
     "id": 190,
@@ -2466,8 +2466,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Images, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Images+Les+d%C3%A9mons+de+minuit+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/images/paroles-les-demons-de-minuit"
   },
   {
     "id": 191,
@@ -2479,8 +2479,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Début de soirée, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=D%C3%A9but+de+soir%C3%A9e+Nuit+de+folie+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-debut-de-soiree/paroles-nuit-de-folie.html"
   },
   {
     "id": 192,
@@ -2492,8 +2492,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Début de soirée, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=D%C3%A9but+de+soir%C3%A9e+Nuit+de+folie+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-debut-de-soiree/paroles-nuit-de-folie.html"
   },
   {
     "id": 193,
@@ -2505,8 +2505,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Début de soirée, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=D%C3%A9but+de+soir%C3%A9e+Nuit+de+folie+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-debut-de-soiree/paroles-nuit-de-folie.html"
   },
   {
     "id": 194,
@@ -2518,8 +2518,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Début de soirée, paru en 1988.",
     "youtube": "https://www.youtube.com/results?search_query=D%C3%A9but+de+soir%C3%A9e+Nuit+de+folie+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://paroles2chansons.lemonde.fr/paroles-debut-de-soiree/paroles-nuit-de-folie.html"
   },
   {
     "id": 195,
@@ -2531,8 +2531,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Pierre Mader, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Pierre+Mader+Macumba+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/jean-pierre-mader/paroles-macumba"
   },
   {
     "id": 196,
@@ -2544,8 +2544,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Pierre Mader, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Pierre+Mader+Macumba+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/jean-pierre-mader/paroles-macumba"
   },
   {
     "id": 197,
@@ -2557,8 +2557,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Pierre Mader, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Pierre+Mader+Macumba+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/jean-pierre-mader/paroles-macumba"
   },
   {
     "id": 198,
@@ -2570,8 +2570,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Jean-Pierre Mader, paru en 1985.",
     "youtube": "https://www.youtube.com/results?search_query=Jean-Pierre+Mader+Macumba+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.paroles.net/jean-pierre-mader/paroles-macumba"
   },
   {
     "id": 199,
@@ -2583,8 +2583,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Desireless, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Desireless+Voyage+voyage+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.karafun.com/fr-ca/karaoke/desireless/voyage-voyage/"
   },
   {
     "id": 200,
@@ -2596,8 +2596,8 @@ export const ANNEES80 = [
     "langue": "fr",
     "indice": "Un succès de Desireless, paru en 1986.",
     "youtube": "https://www.youtube.com/results?search_query=Desireless+Voyage+voyage+official",
-    "statut": "a_verifier",
-    "source": ""
+    "statut": "verifie",
+    "source": "https://www.karafun.com/fr-ca/karaoke/desireless/voyage-voyage/"
   }
 ];
 export default ANNEES80;
