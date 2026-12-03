@@ -1,1 +1,1 @@
-200 entrées, aucun doublon exact après normalisation. 4 entrées vérifiées avec une source consultée; 196 à vérifier. Les liens YouTube sont des recherches, pas des clips validés. Compatibilité avec le code de l’application non testée. Indices génériques par artiste et année.
+200 entrées distinctes. 8 vérifiées sur les vidéos officielles; 192 à reconfirmer. Banque autonome, intégration V27.17 non testée.

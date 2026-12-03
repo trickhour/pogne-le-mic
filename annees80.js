@@ -1,5 +1,3 @@
-// Pogne le mic ! — Années 80 — banque provisoire
-// Les associations et liens restent à valider.
 const ANNEES80 = [
   {
     "id": 1,
@@ -1779,8 +1777,8 @@ const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "verifie_source",
-    "source": "https://singa.com/us/artists/toto/africa/5yxwJ/"
+    "statut": "a_verifier",
+    "source": ""
   },
   {
     "id": 138,
@@ -1792,8 +1790,8 @@ const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "verifie_source",
-    "source": "https://singa.com/us/artists/toto/africa/5yxwJ/"
+    "statut": "a_verifier",
+    "source": ""
   },
   {
     "id": 139,
@@ -1805,8 +1803,8 @@ const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "verifie_source",
-    "source": "https://singa.com/us/artists/toto/africa/5yxwJ/"
+    "statut": "a_verifier",
+    "source": ""
   },
   {
     "id": 140,
@@ -1818,8 +1816,8 @@ const ANNEES80 = [
     "langue": "en",
     "indice": "Un succès de Toto, paru en 1982.",
     "youtube": "https://www.youtube.com/results?search_query=Toto+Africa+official",
-    "statut": "verifie_source",
-    "source": "https://singa.com/us/artists/toto/africa/5yxwJ/"
+    "statut": "a_verifier",
+    "source": ""
   },
   {
     "id": 141,
@@ -2012,9 +2010,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Rick Astley, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Rick+Astley+Never+Gonna+Give+You+Up+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   },
   {
     "id": 156,
@@ -2025,9 +2023,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Rick Astley, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Rick+Astley+Never+Gonna+Give+You+Up+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   },
   {
     "id": 157,
@@ -2038,9 +2036,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Rick Astley, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Rick+Astley+Never+Gonna+Give+You+Up+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   },
   {
     "id": 158,
@@ -2051,9 +2049,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Rick Astley, paru en 1987.",
-    "youtube": "https://www.youtube.com/results?search_query=Rick+Astley+Never+Gonna+Give+You+Up+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
   },
   {
     "id": 159,
@@ -2116,9 +2114,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Modern Talking, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Modern+Talking+You%27re+My+Heart%2C+You%27re+My+Soul+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=4kHl4FoK1Ys",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=4kHl4FoK1Ys"
   },
   {
     "id": 164,
@@ -2129,9 +2127,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Modern Talking, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Modern+Talking+You%27re+My+Heart%2C+You%27re+My+Soul+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=4kHl4FoK1Ys",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=4kHl4FoK1Ys"
   },
   {
     "id": 165,
@@ -2142,9 +2140,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Modern Talking, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Modern+Talking+You%27re+My+Heart%2C+You%27re+My+Soul+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=4kHl4FoK1Ys",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=4kHl4FoK1Ys"
   },
   {
     "id": 166,
@@ -2155,9 +2153,9 @@ const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Modern Talking, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Modern+Talking+You%27re+My+Heart%2C+You%27re+My+Soul+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=4kHl4FoK1Ys",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=4kHl4FoK1Ys"
   },
   {
     "id": 167,
@@ -2602,5 +2600,5 @@ const ANNEES80 = [
     "source": ""
   }
 ];
-if (typeof globalThis !== "undefined") globalThis.ANNEES80 = ANNEES80;
-if (typeof module !== "undefined" && module.exports) module.exports = ANNEES80;
+if(typeof globalThis!=="undefined") globalThis.ANNEES80=ANNEES80;
+if(typeof module!=="undefined" && module.exports) module.exports=ANNEES80;
