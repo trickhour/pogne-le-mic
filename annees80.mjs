@@ -1464,9 +1464,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Queen, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Queen+Radio+Ga+Ga+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=pMYCOYjIKrE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=BMhvaYdtyss"
   },
   {
     "id": 114,
@@ -1477,9 +1477,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Queen, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Queen+Radio+Ga+Ga+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=pMYCOYjIKrE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=BMhvaYdtyss"
   },
   {
     "id": 115,
@@ -1490,9 +1490,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Queen, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Queen+Radio+Ga+Ga+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=pMYCOYjIKrE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=BMhvaYdtyss"
   },
   {
     "id": 116,
@@ -1503,9 +1503,9 @@ export const ANNEES80 = [
     "categorie": "Années 80",
     "langue": "en",
     "indice": "Un succès de Queen, paru en 1984.",
-    "youtube": "https://www.youtube.com/results?search_query=Queen+Radio+Ga+Ga+official",
-    "statut": "a_verifier",
-    "source": ""
+    "youtube": "https://www.youtube.com/watch?v=pMYCOYjIKrE",
+    "statut": "verifie",
+    "source": "https://www.youtube.com/watch?v=BMhvaYdtyss"
   },
   {
     "id": 117,

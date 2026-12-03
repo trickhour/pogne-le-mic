@@ -1,1 +1,1 @@
-200 entrées distinctes. 8 vérifiées sur les vidéos officielles; 192 à reconfirmer. Banque autonome, intégration V27.17 non testée.
+200 mots distincts. 12 entrées marquées vérifiées (8 héritées, 4 Queen contrôlées ici), 188 à vérifier. Banque seule, pas application complète.
