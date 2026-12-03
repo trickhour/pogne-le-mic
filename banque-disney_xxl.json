@@ -1,0 +1,1409 @@
+[
+  {
+    "mot": "animal",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "chemin",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "langue",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "lion",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "tête",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "cœur",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "temps",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "soleil",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "ciel",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pouvoir",
+    "film": "Le Roi Lion",
+    "chanson": "Je voudrais déjà être roi",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "vie",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "souci",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "fleur",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "odeur",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "cochon",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "parfum",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "tempête",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "magnifique",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "fantastique",
+    "film": "Le Roi Lion",
+    "chanson": "Hakuna Matata",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "hiver",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "nuit",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "neige",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "vent",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "secret",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "enfance",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "été",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "froid",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "liberté",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "tristesse",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "peur",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "magie",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "espace",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "glace",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "princesse",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "solitude",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "demain",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "passé",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "hauteur",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "attention",
+    "film": "La Reine des neiges",
+    "chanson": "Libérée, délivrée",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "prie",
+    "film": "Pinocchio",
+    "chanson": "Quand on prie la bonne étoile",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "mer",
+    "film": "Vaiana",
+    "chanson": "Le Bleu lumière",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "appelle",
+    "film": "Vaiana",
+    "chanson": "Le Bleu lumière",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "parler",
+    "film": "Le Livre de la jungle",
+    "chanson": "Être un homme comme vous",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "marcher",
+    "film": "Le Livre de la jungle",
+    "chanson": "Être un homme comme vous",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "voisin",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "ballet",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "harmonie",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "ronde",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "terre",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "poissons",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "bonheur",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "patron",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "heure",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "bulles",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "rythme",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "violon",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "sable",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "copains",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "soupe",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "vagues",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "carnaval",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "heureux",
+    "film": "La Petite Sirène",
+    "chanson": "Sous l'océan",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "monde",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "yeux",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "voyage",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "couleurs",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pays",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "interdit",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "légère",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "étoiles",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "chevaux",
+    "film": "Aladdin",
+    "chanson": "Ce rêve bleu",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pensées",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "vérité",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "avenir",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "endroit",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "brume",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "lumières",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "ennui",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "regard",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "douceur",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "soir",
+    "film": "Raiponce",
+    "chanson": "Je veux y croire",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "feu",
+    "film": "Hercule",
+    "chanson": "Jamais je n'avouerai",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "passion",
+    "film": "Hercule",
+    "chanson": "Jamais je n'avouerai",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "histoire",
+    "film": "Hercule",
+    "chanson": "Jamais je n'avouerai",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "chanson",
+    "film": "Hercule",
+    "chanson": "Jamais je n'avouerai",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "fille",
+    "film": "Hercule",
+    "chanson": "Jamais je n'avouerai",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "frissons",
+    "film": "Tarzan",
+    "chanson": "Je veux savoir",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "corps",
+    "film": "Tarzan",
+    "chanson": "Je veux savoir",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "émotions",
+    "film": "Tarzan",
+    "chanson": "Je veux savoir",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "arbres",
+    "film": "Tarzan",
+    "chanson": "Je veux savoir",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "main",
+    "film": "Tarzan",
+    "chanson": "Je veux savoir",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "équilibre",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "flèche",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "amis",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "régime",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "gym",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "nager",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "lune",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "forts",
+    "film": "Mulan",
+    "chanson": "Comme un homme",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "chat",
+    "film": "Les Aristochats",
+    "chanson": "Tout le monde veut devenir un cat",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pattes",
+    "film": "Les Aristochats",
+    "chanson": "Tout le monde veut devenir un cat",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "boutons",
+    "film": "Les Aristochats",
+    "chanson": "Tout le monde veut devenir un cat",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "trompette",
+    "film": "Les Aristochats",
+    "chanson": "Tout le monde veut devenir un cat",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "jazz",
+    "film": "Les Aristochats",
+    "chanson": "Tout le monde veut devenir un cat",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pied",
+    "film": "Les Aristochats",
+    "chanson": "Tout le monde veut devenir un cat",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pirate",
+    "film": "Les Aristochats",
+    "chanson": "Tout le monde veut devenir un cat",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "mariage",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "belle",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "nuage",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "rire",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "orage",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pardon",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pluie",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "fête",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "jour",
+    "film": "Encanto",
+    "chanson": "Ne parlons pas de Bruno",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "maison",
+    "film": "Encanto",
+    "chanson": "Pour la vie",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "famille",
+    "film": "Encanto",
+    "chanson": "Pour la vie",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "ensemble",
+    "film": "Encanto",
+    "chanson": "Pour la vie",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "miracle",
+    "film": "Encanto",
+    "chanson": "Pour la vie",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "impossible",
+    "film": "Encanto",
+    "chanson": "Pour la vie",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "immense",
+    "film": "Encanto",
+    "chanson": "Pour la vie",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "château",
+    "film": "Blanche-Neige",
+    "chanson": "Un jour mon prince viendra",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "printemps",
+    "film": "Blanche-Neige",
+    "chanson": "Un jour mon prince viendra",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "amour",
+    "film": "Blanche-Neige",
+    "chanson": "Un jour mon prince viendra",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "oiseaux",
+    "film": "Blanche-Neige",
+    "chanson": "Un jour mon prince viendra",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "cloches",
+    "film": "Blanche-Neige",
+    "chanson": "Un jour mon prince viendra",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "rêve",
+    "film": "Cendrillon",
+    "chanson": "Tendre rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "âme",
+    "film": "Cendrillon",
+    "chanson": "Tendre rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "peine",
+    "film": "Cendrillon",
+    "chanson": "Tendre rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "oubli",
+    "film": "Cendrillon",
+    "chanson": "Tendre rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "doux",
+    "film": "Cendrillon",
+    "chanson": "Tendre rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "croire",
+    "film": "Cendrillon",
+    "chanson": "Tendre rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pierre",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "loup",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "espoir",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "nature",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "peau",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "poussière",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "aigle",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "fruits",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "cercle",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "différence",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "langage",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "tapis",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "esprit",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "raison",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pleurs",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "forêts",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "peindre",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "prix",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "air",
+    "film": "Pocahontas",
+    "chanson": "L'air du vent",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "papillon",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "rose",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "geste",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "cachette",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "refrains",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "étrange",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pareil",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "offerte",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "inconnus",
+    "film": "La Belle et la Bête",
+    "chanson": "Histoire éternelle",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "ville",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "tranquille",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "père",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "matin",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "travail",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "bataille",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "gagner",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "erreurs",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "sommet",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "efforts",
+    "film": "La Princesse et la Grenouille",
+    "chanson": "Au bout du rêve",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "lit",
+    "film": "Toy Story",
+    "chanson": "Je suis ton ami",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pote",
+    "film": "Toy Story",
+    "chanson": "Je suis ton ami",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "malin",
+    "film": "Toy Story",
+    "chanson": "Je suis ton ami",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "puissant",
+    "film": "Toy Story",
+    "chanson": "Je suis ton ami",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "personne",
+    "film": "Toy Story",
+    "chanson": "Je suis ton ami",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "années",
+    "film": "Toy Story",
+    "chanson": "Je suis ton ami",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "toujours",
+    "film": "Toy Story",
+    "chanson": "Je suis ton ami",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "guitare",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "bras",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "regret",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pleurer",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "chante",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "loin",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "près",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "devoir",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "aller",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "pourtant",
+    "film": "Coco",
+    "chanson": "Ne m'oublie pas",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "bleu",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "guide",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "sourire",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "dormir",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "idéal",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "visage",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "chaud",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "partager",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "rentrer",
+    "film": "Frère des ours",
+    "chanson": "Je m'en vais",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "futur",
+    "film": "Peter Pan",
+    "chanson": "Tu t'envoles",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "sol",
+    "film": "Peter Pan",
+    "chanson": "Tu t'envoles",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "ailes",
+    "film": "Peter Pan",
+    "chanson": "Tu t'envoles",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "imaginaire",
+    "film": "Peter Pan",
+    "chanson": "Tu t'envoles",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  },
+  {
+    "mot": "voyager",
+    "film": "Peter Pan",
+    "chanson": "Tu t'envoles",
+    "statut": "à revalider",
+    "version": "à confirmer"
+  }
+]
