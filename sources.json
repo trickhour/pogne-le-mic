@@ -1,15 +1,262 @@
-{
-  "Spider-Man": "https://www.youtube.com/watch?v=fz66-TXOSoc",
-  "Nils Holgersson": "https://www.youtube.com/watch?v=eNrpWyQV7Jo",
-  "Lady Oscar": "https://www.lemondeladyoscar.com/anim%C3%A9s/g%C3%A9n%C3%A9riques/fran%C3%A7ais-audio-vid%C3%A9o/",
-  "Jayce et les conquérants de la lumière": "https://www.youtube.com/watch?v=1bT77XP52uw",
-  "Il était une fois… la vie": "https://www.youtube.com/watch?v=kNnpHAszq64",
-  "Les Schtroumpfs": "https://www.coucoucircus.org/da/422-schtroumpfs-les-generique-1",
-  "Mon petit poney": "https://www.youtube.com/watch?v=U0YBnWme5zo",
-  "Cobra": "https://www.youtube.com/watch?v=PQw1ogP-boo",
-  "Albator": "https://www.youtube.com/watch?v=di2PBJXy9Hs",
-  "Bouba": "https://www.youtube.com/watch?v=HDa07orKCVE",
-  "Rémi sans famille": "https://www.youtube.com/watch?v=jIH9MGwTYz8",
-  "La Bande à Picsou": "https://www.youtube.com/watch?v=xV00y9FM9Y8",
-  "Tic et Tac, les Rangers du risque": "https://www.youtube.com/watch?v=e4xUygwyKGk"
-}
+[
+  {
+    "chanson": "À la claire fontaine",
+    "youtube": "https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine",
+    "source": ""
+  },
+  {
+    "chanson": "Au clair de la lune",
+    "youtube": "https://www.youtube.com/results?search_query=Au+clair+de+la+lune",
+    "source": ""
+  },
+  {
+    "chanson": "Frère Jacques",
+    "youtube": "https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques",
+    "source": ""
+  },
+  {
+    "chanson": "Une souris verte",
+    "youtube": "https://www.youtube.com/results?search_query=Une+souris+verte",
+    "source": ""
+  },
+  {
+    "chanson": "Il était un petit navire",
+    "youtube": "https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire",
+    "source": ""
+  },
+  {
+    "chanson": "Sur le pont d'Avignon",
+    "youtube": "https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon",
+    "source": ""
+  },
+  {
+    "chanson": "Alouette",
+    "youtube": "https://www.youtube.com/results?search_query=Alouette",
+    "source": ""
+  },
+  {
+    "chanson": "Savez-vous planter les choux",
+    "youtube": "https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux",
+    "source": ""
+  },
+  {
+    "chanson": "Il pleut il pleut bergère",
+    "youtube": "https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re",
+    "source": ""
+  },
+  {
+    "chanson": "Meunier tu dors",
+    "youtube": "https://www.youtube.com/results?search_query=Meunier+tu+dors",
+    "source": "https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-meunier-tu-dors.html"
+  },
+  {
+    "chanson": "Dans sa maison un grand cerf",
+    "youtube": "https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf",
+    "source": ""
+  },
+  {
+    "chanson": "Un éléphant qui se balançait",
+    "youtube": "https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait",
+    "source": ""
+  },
+  {
+    "chanson": "Pomme de reinette",
+    "youtube": "https://www.youtube.com/results?search_query=Pomme+de+reinette",
+    "source": ""
+  },
+  {
+    "chanson": "Les beaux légumes",
+    "youtube": "https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes",
+    "source": ""
+  },
+  {
+    "chanson": "Brosse brosse brosse",
+    "youtube": "https://www.youtube.com/results?search_query=Brosse+brosse+brosse",
+    "source": ""
+  },
+  {
+    "chanson": "Les poissons",
+    "youtube": "https://www.youtube.com/results?search_query=Les+poissons",
+    "source": ""
+  },
+  {
+    "chanson": "La chanson de Passe-Partout",
+    "youtube": "https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout",
+    "source": ""
+  },
+  {
+    "chanson": "Monsieur le Chat",
+    "youtube": "https://www.youtube.com/results?search_query=Monsieur+le+Chat",
+    "source": ""
+  },
+  {
+    "chanson": "Un bon chocolat chaud",
+    "youtube": "https://www.youtube.com/results?search_query=Un+bon+chocolat+chaud",
+    "source": ""
+  },
+  {
+    "chanson": "La vache en Alaska",
+    "youtube": "https://www.youtube.com/results?search_query=La+vache+en+Alaska",
+    "source": ""
+  },
+  {
+    "chanson": "Le petit cheval",
+    "youtube": "https://www.youtube.com/results?search_query=Le+petit+cheval",
+    "source": ""
+  },
+  {
+    "chanson": "La ferme à Maturin",
+    "youtube": "https://www.youtube.com/results?search_query=La+ferme+%C3%A0+Maturin",
+    "source": ""
+  },
+  {
+    "chanson": "Des fois j'ai peur",
+    "youtube": "https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur",
+    "source": ""
+  },
+  {
+    "chanson": "Promenons-nous dans les bois",
+    "youtube": "https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois",
+    "source": ""
+  },
+  {
+    "chanson": "Pirouette cacahuète",
+    "youtube": "https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te",
+    "source": ""
+  },
+  {
+    "chanson": "Fais dodo",
+    "youtube": "https://www.youtube.com/results?search_query=Fais+dodo",
+    "source": ""
+  },
+  {
+    "chanson": "La petite Charlotte — Henri Dès",
+    "youtube": "https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s",
+    "source": ""
+  },
+  {
+    "chanson": "L'escargot — Henri Dès",
+    "youtube": "https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s",
+    "source": ""
+  },
+  {
+    "chanson": "Les bêtises à l'école — Henri Dès",
+    "youtube": "https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s",
+    "source": ""
+  },
+  {
+    "chanson": "L'ogre — Henri Dès",
+    "youtube": "https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s",
+    "source": ""
+  },
+  {
+    "chanson": "Le beau tambour — Henri Dès",
+    "youtube": "https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s",
+    "source": ""
+  },
+  {
+    "chanson": "La danse des canards",
+    "youtube": "https://www.youtube.com/results?search_query=La+danse+des+canards",
+    "source": ""
+  },
+  {
+    "chanson": "Tourne la page",
+    "youtube": "https://www.youtube.com/results?search_query=Tourne+la+page",
+    "source": ""
+  },
+  {
+    "chanson": "Les dinosaures",
+    "youtube": "https://www.youtube.com/results?search_query=Les+dinosaures",
+    "source": ""
+  },
+  {
+    "chanson": "Le petit train",
+    "youtube": "https://www.youtube.com/results?search_query=Le+petit+train",
+    "source": ""
+  },
+  {
+    "chanson": "Ah vous dirai-je maman",
+    "youtube": "https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman",
+    "source": ""
+  },
+  {
+    "chanson": "Gentil coquelicot",
+    "youtube": "https://www.youtube.com/results?search_query=Gentil+coquelicot",
+    "source": ""
+  },
+  {
+    "chanson": "Le bon roi Dagobert",
+    "youtube": "https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert",
+    "source": ""
+  },
+  {
+    "chanson": "Mon âne",
+    "youtube": "https://www.youtube.com/results?search_query=Mon+%C3%A2ne",
+    "source": ""
+  },
+  {
+    "chanson": "À la pêche aux moules",
+    "youtube": "https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules",
+    "source": ""
+  },
+  {
+    "chanson": "Maman les petits bateaux",
+    "youtube": "https://www.youtube.com/results?search_query=Maman+les+petits+bateaux",
+    "source": ""
+  },
+  {
+    "chanson": "Il court il court le furet",
+    "youtube": "https://www.youtube.com/results?search_query=Il+court+il+court+le+furet",
+    "source": ""
+  },
+  {
+    "chanson": "Le fermier dans son pré",
+    "youtube": "https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9",
+    "source": ""
+  },
+  {
+    "chanson": "Dans les prisons de Nantes",
+    "youtube": "https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes",
+    "source": ""
+  },
+  {
+    "chanson": "Nous n'irons plus au bois",
+    "youtube": "https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois",
+    "source": ""
+  },
+  {
+    "chanson": "Cadet Rousselle",
+    "youtube": "https://www.youtube.com/results?search_query=Cadet+Rousselle",
+    "source": ""
+  },
+  {
+    "chanson": "Auprès de ma blonde",
+    "youtube": "https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde",
+    "source": ""
+  },
+  {
+    "chanson": "Trois jeunes tambours",
+    "youtube": "https://www.youtube.com/results?search_query=Trois+jeunes+tambours",
+    "source": ""
+  },
+  {
+    "chanson": "À la volette",
+    "youtube": "https://www.youtube.com/results?search_query=%C3%80+la+volette",
+    "source": ""
+  },
+  {
+    "chanson": "Ah les crocodiles",
+    "youtube": "https://www.youtube.com/results?search_query=Ah+les+crocodiles",
+    "source": ""
+  },
+  {
+    "chanson": "Vive le vent",
+    "youtube": "https://www.youtube.com/results?search_query=Vive+le+vent",
+    "source": ""
+  },
+  {
+    "chanson": "Petit Papa Noël",
+    "youtube": "https://www.youtube.com/results?search_query=Petit+Papa+No%C3%ABl",
+    "source": ""
+  }
+]
