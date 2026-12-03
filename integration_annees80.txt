@@ -1,0 +1,6 @@
+Choisir un seul format.
+HTML classique : <script src="annees80.js"></script> avant le script du jeu. Accès : globalThis.ANNEES80.
+Modules ES : import ANNEES80 from "./annees80.mjs";
+CommonJS : const ANNEES80 = require("./annees80.js");
+Le tableau contient 200 objets. Adapter le registre des catégories au code existant.
+Banque provisoire : paroles et liens non intégralement vérifiés.

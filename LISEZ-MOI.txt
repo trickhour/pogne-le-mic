@@ -1,1 +1,1 @@
-200 mots uniques après normalisation, 52 chansons. 4 associations contrôlées sur une source accessible lors de cet audit; 196 à revalider. Années indicatives. Liens YouTube de recherche, non vérifiés individuellement. Compatibilité application non testée. Aucune parole complète incluse.
+200 entrées, aucun doublon exact après normalisation. 4 entrées vérifiées avec une source consultée; 196 à vérifier. Les liens YouTube sont des recherches, pas des clips validés. Compatibilité avec le code de l’application non testée. Indices génériques par artiste et année.
