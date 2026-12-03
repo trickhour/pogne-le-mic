@@ -1,0 +1,4 @@
+Pogne le mic ! — Disney XXL
+201 mots distincts retenus, 25 en réserve.
+Banque candidate reconstruite depuis la conversation. Les associations ne sont pas certifiées : paroles exactes, doublage et liens à vérifier. Aucun test audio effectué. Aucun code de l’application inclus.
+JSON et CSV : mot, film, chanson, statut, version.
