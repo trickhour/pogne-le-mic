@@ -1,1 +1,1 @@
-200 candidats uniques, 52 chansons. 4 mots confirmés dans la source consultée pour Meunier tu dors. 196 à vérifier indépendamment. Liens YouTube de recherche, non testés. Compatibilité application non testée. Des variantes et mots moins accessibles subsistent.
+200 mots uniques après normalisation, 52 chansons. 4 associations contrôlées sur une source accessible lors de cet audit; 196 à revalider. Années indicatives. Liens YouTube de recherche, non vérifiés individuellement. Compatibilité application non testée. Aucune parole complète incluse.

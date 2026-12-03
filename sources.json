@@ -1,262 +1,366 @@
 [
   {
-    "chanson": "À la claire fontaine",
-    "youtube": "https://www.youtube.com/results?search_query=%C3%80+la+claire+fontaine",
-    "source": ""
+    "artiste": "Claude Dubois",
+    "chanson": "Comme un million de gens",
+    "annee": 1974,
+    "youtube": "https://www.youtube.com/results?search_query=Claude+Dubois+Comme+un+million+de+gens",
+    "source_paroles": ""
   },
   {
-    "chanson": "Au clair de la lune",
-    "youtube": "https://www.youtube.com/results?search_query=Au+clair+de+la+lune",
-    "source": ""
+    "artiste": "Robert Charlebois",
+    "chanson": "Lindberg",
+    "annee": 1968,
+    "youtube": "https://www.youtube.com/results?search_query=Robert+Charlebois+Lindberg",
+    "source_paroles": ""
   },
   {
-    "chanson": "Frère Jacques",
-    "youtube": "https://www.youtube.com/results?search_query=Fr%C3%A8re+Jacques",
-    "source": ""
+    "artiste": "Jean-Pierre Ferland",
+    "chanson": "Le petit roi",
+    "annee": 1970,
+    "youtube": "https://www.youtube.com/results?search_query=Jean-Pierre+Ferland+Le+petit+roi",
+    "source_paroles": ""
   },
   {
-    "chanson": "Une souris verte",
-    "youtube": "https://www.youtube.com/results?search_query=Une+souris+verte",
-    "source": ""
+    "artiste": "Ginette Reno",
+    "chanson": "Un peu plus haut, un peu plus loin",
+    "annee": 1969,
+    "youtube": "https://www.youtube.com/results?search_query=Ginette+Reno+Un+peu+plus+haut%2C+un+peu+plus+loin",
+    "source_paroles": ""
   },
   {
-    "chanson": "Il était un petit navire",
-    "youtube": "https://www.youtube.com/results?search_query=Il+%C3%A9tait+un+petit+navire",
-    "source": ""
+    "artiste": "Félix Leclerc",
+    "chanson": "Le tour de l'île",
+    "annee": 1975,
+    "youtube": "https://www.youtube.com/results?search_query=F%C3%A9lix+Leclerc+Le+tour+de+l%27%C3%AEle",
+    "source_paroles": ""
   },
   {
-    "chanson": "Sur le pont d'Avignon",
-    "youtube": "https://www.youtube.com/results?search_query=Sur+le+pont+d%27Avignon",
-    "source": ""
+    "artiste": "Joe Dassin",
+    "chanson": "Les Champs-Élysées",
+    "annee": 1969,
+    "youtube": "https://www.youtube.com/results?search_query=Joe+Dassin+Les+Champs-%C3%89lys%C3%A9es",
+    "source_paroles": ""
   },
   {
-    "chanson": "Alouette",
-    "youtube": "https://www.youtube.com/results?search_query=Alouette",
-    "source": ""
+    "artiste": "Joe Dassin",
+    "chanson": "L'été indien",
+    "annee": 1975,
+    "youtube": "https://www.youtube.com/results?search_query=Joe+Dassin+L%27%C3%A9t%C3%A9+indien",
+    "source_paroles": ""
   },
   {
-    "chanson": "Savez-vous planter les choux",
-    "youtube": "https://www.youtube.com/results?search_query=Savez-vous+planter+les+choux",
-    "source": ""
+    "artiste": "Michel Fugain",
+    "chanson": "Une belle histoire",
+    "annee": 1972,
+    "youtube": "https://www.youtube.com/results?search_query=Michel+Fugain+Une+belle+histoire",
+    "source_paroles": ""
   },
   {
-    "chanson": "Il pleut il pleut bergère",
-    "youtube": "https://www.youtube.com/results?search_query=Il+pleut+il+pleut+berg%C3%A8re",
-    "source": ""
+    "artiste": "Claude François",
+    "chanson": "Alexandrie Alexandra",
+    "annee": 1977,
+    "youtube": "https://www.youtube.com/results?search_query=Claude+Fran%C3%A7ois+Alexandrie+Alexandra",
+    "source_paroles": ""
   },
   {
-    "chanson": "Meunier tu dors",
-    "youtube": "https://www.youtube.com/results?search_query=Meunier+tu+dors",
-    "source": "https://grandiravec.nathan.fr/activites-famille/comptines-histoires/comptines/comptine-meunier-tu-dors.html"
+    "artiste": "Dalida",
+    "chanson": "Gigi l'amoroso",
+    "annee": 1974,
+    "youtube": "https://www.youtube.com/results?search_query=Dalida+Gigi+l%27amoroso",
+    "source_paroles": ""
   },
   {
-    "chanson": "Dans sa maison un grand cerf",
-    "youtube": "https://www.youtube.com/results?search_query=Dans+sa+maison+un+grand+cerf",
-    "source": ""
+    "artiste": "Michel Sardou",
+    "chanson": "La Maladie d'amour",
+    "annee": 1973,
+    "youtube": "https://www.youtube.com/results?search_query=Michel+Sardou+La+Maladie+d%27amour",
+    "source_paroles": ""
   },
   {
-    "chanson": "Un éléphant qui se balançait",
-    "youtube": "https://www.youtube.com/results?search_query=Un+%C3%A9l%C3%A9phant+qui+se+balan%C3%A7ait",
-    "source": ""
+    "artiste": "Nicoletta",
+    "chanson": "Mamy Blue",
+    "annee": 1971,
+    "youtube": "https://www.youtube.com/results?search_query=Nicoletta+Mamy+Blue",
+    "source_paroles": ""
   },
   {
-    "chanson": "Pomme de reinette",
-    "youtube": "https://www.youtube.com/results?search_query=Pomme+de+reinette",
-    "source": ""
+    "artiste": "Françoise Hardy",
+    "chanson": "Tous les garçons et les filles",
+    "annee": 1962,
+    "youtube": "https://www.youtube.com/results?search_query=Fran%C3%A7oise+Hardy+Tous+les+gar%C3%A7ons+et+les+filles",
+    "source_paroles": ""
   },
   {
-    "chanson": "Les beaux légumes",
-    "youtube": "https://www.youtube.com/results?search_query=Les+beaux+l%C3%A9gumes",
-    "source": ""
+    "artiste": "The Beatles",
+    "chanson": "Yesterday",
+    "annee": 1965,
+    "youtube": "https://www.youtube.com/results?search_query=The+Beatles+Yesterday",
+    "source_paroles": ""
   },
   {
-    "chanson": "Brosse brosse brosse",
-    "youtube": "https://www.youtube.com/results?search_query=Brosse+brosse+brosse",
-    "source": ""
+    "artiste": "The Beatles",
+    "chanson": "Hey Jude",
+    "annee": 1968,
+    "youtube": "https://www.youtube.com/results?search_query=The+Beatles+Hey+Jude",
+    "source_paroles": ""
   },
   {
-    "chanson": "Les poissons",
-    "youtube": "https://www.youtube.com/results?search_query=Les+poissons",
-    "source": ""
+    "artiste": "The Rolling Stones",
+    "chanson": "Satisfaction",
+    "annee": 1965,
+    "youtube": "https://www.youtube.com/results?search_query=The+Rolling+Stones+Satisfaction",
+    "source_paroles": ""
   },
   {
-    "chanson": "La chanson de Passe-Partout",
-    "youtube": "https://www.youtube.com/results?search_query=La+chanson+de+Passe-Partout",
-    "source": ""
+    "artiste": "Elvis Presley",
+    "chanson": "Can't Help Falling in Love",
+    "annee": 1961,
+    "youtube": "https://www.youtube.com/results?search_query=Elvis+Presley+Can%27t+Help+Falling+in+Love",
+    "source_paroles": ""
   },
   {
-    "chanson": "Monsieur le Chat",
-    "youtube": "https://www.youtube.com/results?search_query=Monsieur+le+Chat",
-    "source": ""
+    "artiste": "The Beach Boys",
+    "chanson": "Surfin' USA",
+    "annee": 1963,
+    "youtube": "https://www.youtube.com/results?search_query=The+Beach+Boys+Surfin%27+USA",
+    "source_paroles": ""
   },
   {
-    "chanson": "Un bon chocolat chaud",
-    "youtube": "https://www.youtube.com/results?search_query=Un+bon+chocolat+chaud",
-    "source": ""
+    "artiste": "The Beach Boys",
+    "chanson": "Good Vibrations",
+    "annee": 1966,
+    "youtube": "https://www.youtube.com/results?search_query=The+Beach+Boys+Good+Vibrations",
+    "source_paroles": ""
   },
   {
-    "chanson": "La vache en Alaska",
-    "youtube": "https://www.youtube.com/results?search_query=La+vache+en+Alaska",
-    "source": ""
+    "artiste": "The Supremes",
+    "chanson": "Stop! In the Name of Love",
+    "annee": 1965,
+    "youtube": "https://www.youtube.com/results?search_query=The+Supremes+Stop%21+In+the+Name+of+Love",
+    "source_paroles": ""
   },
   {
-    "chanson": "Le petit cheval",
-    "youtube": "https://www.youtube.com/results?search_query=Le+petit+cheval",
-    "source": ""
+    "artiste": "The Mamas & the Papas",
+    "chanson": "California Dreamin'",
+    "annee": 1965,
+    "youtube": "https://www.youtube.com/results?search_query=The+Mamas+%26+the+Papas+California+Dreamin%27",
+    "source_paroles": ""
   },
   {
-    "chanson": "La ferme à Maturin",
-    "youtube": "https://www.youtube.com/results?search_query=La+ferme+%C3%A0+Maturin",
-    "source": ""
+    "artiste": "Simon & Garfunkel",
+    "chanson": "The Sound of Silence",
+    "annee": 1964,
+    "youtube": "https://www.youtube.com/results?search_query=Simon+%26+Garfunkel+The+Sound+of+Silence",
+    "source_paroles": ""
   },
   {
-    "chanson": "Des fois j'ai peur",
-    "youtube": "https://www.youtube.com/results?search_query=Des+fois+j%27ai+peur",
-    "source": ""
+    "artiste": "Tom Jones",
+    "chanson": "Delilah",
+    "annee": 1968,
+    "youtube": "https://www.youtube.com/results?search_query=Tom+Jones+Delilah",
+    "source_paroles": ""
   },
   {
-    "chanson": "Promenons-nous dans les bois",
-    "youtube": "https://www.youtube.com/results?search_query=Promenons-nous+dans+les+bois",
-    "source": ""
+    "artiste": "Ben E. King",
+    "chanson": "Stand by Me",
+    "annee": 1961,
+    "youtube": "https://www.youtube.com/results?search_query=Ben+E.+King+Stand+by+Me",
+    "source_paroles": ""
   },
   {
-    "chanson": "Pirouette cacahuète",
-    "youtube": "https://www.youtube.com/results?search_query=Pirouette+cacahu%C3%A8te",
-    "source": ""
+    "artiste": "Louis Armstrong",
+    "chanson": "What a Wonderful World",
+    "annee": 1967,
+    "youtube": "https://www.youtube.com/results?search_query=Louis+Armstrong+What+a+Wonderful+World",
+    "source_paroles": ""
   },
   {
-    "chanson": "Fais dodo",
-    "youtube": "https://www.youtube.com/results?search_query=Fais+dodo",
-    "source": ""
+    "artiste": "Nancy Sinatra",
+    "chanson": "These Boots Are Made for Walkin'",
+    "annee": 1966,
+    "youtube": "https://www.youtube.com/results?search_query=Nancy+Sinatra+These+Boots+Are+Made+for+Walkin%27",
+    "source_paroles": ""
   },
   {
-    "chanson": "La petite Charlotte — Henri Dès",
-    "youtube": "https://www.youtube.com/results?search_query=La+petite+Charlotte+%E2%80%94+Henri+D%C3%A8s",
-    "source": ""
+    "artiste": "ABBA",
+    "chanson": "Dancing Queen",
+    "annee": 1976,
+    "youtube": "https://www.youtube.com/results?search_query=ABBA+Dancing+Queen",
+    "source_paroles": ""
   },
   {
-    "chanson": "L'escargot — Henri Dès",
-    "youtube": "https://www.youtube.com/results?search_query=L%27escargot+%E2%80%94+Henri+D%C3%A8s",
-    "source": ""
+    "artiste": "ABBA",
+    "chanson": "Mamma Mia",
+    "annee": 1975,
+    "youtube": "https://www.youtube.com/results?search_query=ABBA+Mamma+Mia",
+    "source_paroles": ""
   },
   {
-    "chanson": "Les bêtises à l'école — Henri Dès",
-    "youtube": "https://www.youtube.com/results?search_query=Les+b%C3%AAtises+%C3%A0+l%27%C3%A9cole+%E2%80%94+Henri+D%C3%A8s",
-    "source": ""
+    "artiste": "Queen",
+    "chanson": "Bohemian Rhapsody",
+    "annee": 1975,
+    "youtube": "https://www.youtube.com/results?search_query=Queen+Bohemian+Rhapsody",
+    "source_paroles": ""
   },
   {
-    "chanson": "L'ogre — Henri Dès",
-    "youtube": "https://www.youtube.com/results?search_query=L%27ogre+%E2%80%94+Henri+D%C3%A8s",
-    "source": ""
+    "artiste": "Queen",
+    "chanson": "We Will Rock You",
+    "annee": 1977,
+    "youtube": "https://www.youtube.com/results?search_query=Queen+We+Will+Rock+You",
+    "source_paroles": ""
   },
   {
-    "chanson": "Le beau tambour — Henri Dès",
-    "youtube": "https://www.youtube.com/results?search_query=Le+beau+tambour+%E2%80%94+Henri+D%C3%A8s",
-    "source": ""
+    "artiste": "Bee Gees",
+    "chanson": "Stayin' Alive",
+    "annee": 1977,
+    "youtube": "https://www.youtube.com/results?search_query=Bee+Gees+Stayin%27+Alive",
+    "source_paroles": ""
   },
   {
-    "chanson": "La danse des canards",
-    "youtube": "https://www.youtube.com/results?search_query=La+danse+des+canards",
-    "source": ""
+    "artiste": "Elton John",
+    "chanson": "Your Song",
+    "annee": 1970,
+    "youtube": "https://www.youtube.com/results?search_query=Elton+John+Your+Song",
+    "source_paroles": ""
   },
   {
-    "chanson": "Tourne la page",
-    "youtube": "https://www.youtube.com/results?search_query=Tourne+la+page",
-    "source": ""
+    "artiste": "Elton John",
+    "chanson": "Rocket Man",
+    "annee": 1972,
+    "youtube": "https://www.youtube.com/results?search_query=Elton+John+Rocket+Man",
+    "source_paroles": ""
   },
   {
-    "chanson": "Les dinosaures",
-    "youtube": "https://www.youtube.com/results?search_query=Les+dinosaures",
-    "source": ""
+    "artiste": "Eagles",
+    "chanson": "Hotel California",
+    "annee": 1976,
+    "youtube": "https://www.youtube.com/results?search_query=Eagles+Hotel+California",
+    "source_paroles": ""
   },
   {
-    "chanson": "Le petit train",
-    "youtube": "https://www.youtube.com/results?search_query=Le+petit+train",
-    "source": ""
+    "artiste": "Fleetwood Mac",
+    "chanson": "Dreams",
+    "annee": 1977,
+    "youtube": "https://www.youtube.com/results?search_query=Fleetwood+Mac+Dreams",
+    "source_paroles": ""
   },
   {
-    "chanson": "Ah vous dirai-je maman",
-    "youtube": "https://www.youtube.com/results?search_query=Ah+vous+dirai-je+maman",
-    "source": ""
+    "artiste": "Boney M.",
+    "chanson": "Rivers of Babylon",
+    "annee": 1978,
+    "youtube": "https://www.youtube.com/results?search_query=Boney+M.+Rivers+of+Babylon",
+    "source_paroles": ""
   },
   {
-    "chanson": "Gentil coquelicot",
-    "youtube": "https://www.youtube.com/results?search_query=Gentil+coquelicot",
-    "source": ""
+    "artiste": "Gloria Gaynor",
+    "chanson": "I Will Survive",
+    "annee": 1978,
+    "youtube": "https://www.youtube.com/results?search_query=Gloria+Gaynor+I+Will+Survive",
+    "source_paroles": ""
   },
   {
-    "chanson": "Le bon roi Dagobert",
-    "youtube": "https://www.youtube.com/results?search_query=Le+bon+roi+Dagobert",
-    "source": ""
+    "artiste": "Village People",
+    "chanson": "Y.M.C.A.",
+    "annee": 1978,
+    "youtube": "https://www.youtube.com/results?search_query=Village+People+Y.M.C.A.",
+    "source_paroles": ""
   },
   {
-    "chanson": "Mon âne",
-    "youtube": "https://www.youtube.com/results?search_query=Mon+%C3%A2ne",
-    "source": ""
+    "artiste": "John Lennon",
+    "chanson": "Imagine",
+    "annee": 1971,
+    "youtube": "https://www.youtube.com/results?search_query=John+Lennon+Imagine",
+    "source_paroles": ""
   },
   {
-    "chanson": "À la pêche aux moules",
-    "youtube": "https://www.youtube.com/results?search_query=%C3%80+la+p%C3%AAche+aux+moules",
-    "source": ""
+    "artiste": "Beau Dommage",
+    "chanson": "La complainte du phoque en Alaska",
+    "annee": 1974,
+    "youtube": "https://www.youtube.com/results?search_query=Beau+Dommage+La+complainte+du+phoque+en+Alaska",
+    "source_paroles": ""
   },
   {
-    "chanson": "Maman les petits bateaux",
-    "youtube": "https://www.youtube.com/results?search_query=Maman+les+petits+bateaux",
-    "source": ""
+    "artiste": "Beau Dommage",
+    "chanson": "Le blues d'la métropole",
+    "annee": 1975,
+    "youtube": "https://www.youtube.com/results?search_query=Beau+Dommage+Le+blues+d%27la+m%C3%A9tropole",
+    "source_paroles": ""
   },
   {
-    "chanson": "Il court il court le furet",
-    "youtube": "https://www.youtube.com/results?search_query=Il+court+il+court+le+furet",
-    "source": ""
+    "artiste": "Harmonium",
+    "chanson": "Pour un instant",
+    "annee": 1974,
+    "youtube": "https://www.youtube.com/results?search_query=Harmonium+Pour+un+instant",
+    "source_paroles": "https://www.karafun.com/fr-ca/karaoke/harmonium/pour-un-instant/"
   },
   {
-    "chanson": "Le fermier dans son pré",
-    "youtube": "https://www.youtube.com/results?search_query=Le+fermier+dans+son+pr%C3%A9",
-    "source": ""
+    "artiste": "Offenbach",
+    "chanson": "Mes blues passent pu dans porte",
+    "annee": 1979,
+    "youtube": "https://www.youtube.com/results?search_query=Offenbach+Mes+blues+passent+pu+dans+porte",
+    "source_paroles": ""
   },
   {
-    "chanson": "Dans les prisons de Nantes",
-    "youtube": "https://www.youtube.com/results?search_query=Dans+les+prisons+de+Nantes",
-    "source": ""
+    "artiste": "Robert Charlebois",
+    "chanson": "Je reviendrai à Montréal",
+    "annee": 1976,
+    "youtube": "https://www.youtube.com/results?search_query=Robert+Charlebois+Je+reviendrai+%C3%A0+Montr%C3%A9al",
+    "source_paroles": ""
   },
   {
-    "chanson": "Nous n'irons plus au bois",
-    "youtube": "https://www.youtube.com/results?search_query=Nous+n%27irons+plus+au+bois",
-    "source": ""
+    "artiste": "Jean-Pierre Ferland",
+    "chanson": "Le chat du café des artistes",
+    "annee": 1970,
+    "youtube": "https://www.youtube.com/results?search_query=Jean-Pierre+Ferland+Le+chat+du+caf%C3%A9+des+artistes",
+    "source_paroles": ""
   },
   {
-    "chanson": "Cadet Rousselle",
-    "youtube": "https://www.youtube.com/results?search_query=Cadet+Rousselle",
-    "source": ""
+    "artiste": "Jacques Brel",
+    "chanson": "Amsterdam",
+    "annee": 1964,
+    "youtube": "https://www.youtube.com/results?search_query=Jacques+Brel+Amsterdam",
+    "source_paroles": ""
   },
   {
-    "chanson": "Auprès de ma blonde",
-    "youtube": "https://www.youtube.com/results?search_query=Aupr%C3%A8s+de+ma+blonde",
-    "source": ""
+    "artiste": "Charles Aznavour",
+    "chanson": "La Bohème",
+    "annee": 1965,
+    "youtube": "https://www.youtube.com/results?search_query=Charles+Aznavour+La+Boh%C3%A8me",
+    "source_paroles": ""
   },
   {
-    "chanson": "Trois jeunes tambours",
-    "youtube": "https://www.youtube.com/results?search_query=Trois+jeunes+tambours",
-    "source": ""
+    "artiste": "Boney M.",
+    "chanson": "Daddy Cool",
+    "annee": 1976,
+    "youtube": "https://www.youtube.com/results?search_query=Boney+M.+Daddy+Cool",
+    "source_paroles": ""
   },
   {
-    "chanson": "À la volette",
-    "youtube": "https://www.youtube.com/results?search_query=%C3%80+la+volette",
-    "source": ""
+    "artiste": "Donna Summer",
+    "chanson": "Hot Stuff",
+    "annee": 1979,
+    "youtube": "https://www.youtube.com/results?search_query=Donna+Summer+Hot+Stuff",
+    "source_paroles": ""
   },
   {
-    "chanson": "Ah les crocodiles",
-    "youtube": "https://www.youtube.com/results?search_query=Ah+les+crocodiles",
-    "source": ""
+    "artiste": "Earth, Wind & Fire",
+    "chanson": "September",
+    "annee": 1978,
+    "youtube": "https://www.youtube.com/results?search_query=Earth%2C+Wind+%26+Fire+September",
+    "source_paroles": ""
   },
   {
-    "chanson": "Vive le vent",
-    "youtube": "https://www.youtube.com/results?search_query=Vive+le+vent",
-    "source": ""
+    "artiste": "The Jackson 5",
+    "chanson": "ABC",
+    "annee": 1970,
+    "youtube": "https://www.youtube.com/results?search_query=The+Jackson+5+ABC",
+    "source_paroles": ""
   },
   {
-    "chanson": "Petit Papa Noël",
-    "youtube": "https://www.youtube.com/results?search_query=Petit+Papa+No%C3%ABl",
-    "source": ""
+    "artiste": "The Beatles",
+    "chanson": "Let It Be",
+    "annee": 1970,
+    "youtube": "https://www.youtube.com/results?search_query=The+Beatles+Let+It+Be",
+    "source_paroles": ""
   }
 ]
