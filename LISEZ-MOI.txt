@@ -1,1 +1,1 @@
-200 mots distincts. 192 statuts hérités sans nouvel audit; 8 associations contrôlées dans les sources indiquées. Banque autonome, pas application complète.
+200 mots distincts. Banque provisoire : paroles non vérifiées individuellement. Format fr/en|Mot|Titre~Artiste. Intégration V26 non testée.

@@ -1,0 +1,200 @@
+fr|Lune|Au clair de la lune~Traditionnel
+fr|Plume|Au clair de la lune~Traditionnel
+fr|Chandelle|Au clair de la lune~Traditionnel
+fr|Porte|Au clair de la lune~Traditionnel
+fr|Feu|Au clair de la lune~Traditionnel
+fr|Fontaine|À la claire fontaine~Traditionnel
+fr|Eau|À la claire fontaine~Traditionnel
+fr|Rose|À la claire fontaine~Traditionnel
+fr|Rossignol|À la claire fontaine~Traditionnel
+fr|Cœur|À la claire fontaine~Traditionnel
+fr|Pomme|Pomme de reinette et pomme d’api~Traditionnel
+fr|Tapis|Pomme de reinette et pomme d’api~Traditionnel
+fr|Rouge|Pomme de reinette et pomme d’api~Traditionnel
+fr|Gris|Pomme de reinette et pomme d’api~Traditionnel
+fr|Pont|Sur le pont d’Avignon~Traditionnel
+fr|Danse|Sur le pont d’Avignon~Traditionnel
+fr|Rond|Sur le pont d’Avignon~Traditionnel
+fr|Dames|Sur le pont d’Avignon~Traditionnel
+fr|Souris|Une souris verte~Traditionnel
+fr|Herbe|Une souris verte~Traditionnel
+fr|Queue|Une souris verte~Traditionnel
+fr|Huile|Une souris verte~Traditionnel
+fr|Escargot|Une souris verte~Traditionnel
+fr|Navire|Il était un petit navire~Traditionnel
+fr|Navigué|Il était un petit navire~Traditionnel
+fr|Vivres|Il était un petit navire~Traditionnel
+fr|Matelots|Il était un petit navire~Traditionnel
+fr|Hasard|Il était un petit navire~Traditionnel
+fr|Bois|Promenons-nous dans les bois~Traditionnel
+fr|Loup|Promenons-nous dans les bois~Traditionnel
+fr|Chemise|Promenons-nous dans les bois~Traditionnel
+fr|Culotte|Promenons-nous dans les bois~Traditionnel
+fr|Chapeau|Promenons-nous dans les bois~Traditionnel
+fr|Poules|Quand trois poules vont aux champs~Traditionnel
+fr|Champs|Quand trois poules vont aux champs~Traditionnel
+fr|Devant|Quand trois poules vont aux champs~Traditionnel
+fr|Derrière|Quand trois poules vont aux champs~Traditionnel
+fr|Meunier|Meunier tu dors~Traditionnel
+fr|Moulin|Meunier tu dors~Traditionnel
+fr|Vite|Meunier tu dors~Traditionnel
+fr|Alouette|Alouette~Traditionnel
+fr|Tête|Alouette~Traditionnel
+fr|Bec|Alouette~Traditionnel
+fr|Yeux|Alouette~Traditionnel
+fr|Cou|Alouette~Traditionnel
+fr|Sonnez|Frère Jacques~Traditionnel
+fr|Matines|Frère Jacques~Traditionnel
+fr|Frère|Frère Jacques~Traditionnel
+fr|Dormez|Frère Jacques~Traditionnel
+fr|Éléphant|Un éléphant qui se balançait~Traditionnel
+fr|Toile|Un éléphant qui se balançait~Traditionnel
+fr|Araignée|Un éléphant qui se balançait~Traditionnel
+fr|Amusant|Un éléphant qui se balançait~Traditionnel
+fr|Crocodiles|Ah les crocodiles~Traditionnel
+fr|Afrique|Ah les crocodiles~Traditionnel
+fr|Guerre|Ah les crocodiles~Traditionnel
+fr|Enfants|Ah les crocodiles~Traditionnel
+fr|Marionnettes|Ainsi font font font~Traditionnel
+fr|Petites|Ainsi font font font~Traditionnel
+fr|Tours|Ainsi font font font~Traditionnel
+fr|Mains|Ainsi font font font~Traditionnel
+fr|Maman|Fais dodo Colas~Traditionnel
+fr|Papa|Fais dodo Colas~Traditionnel
+fr|Chocolat|Fais dodo Colas~Traditionnel
+fr|Gâteau|Fais dodo Colas~Traditionnel
+fr|Lapin|Mon petit lapin~Traditionnel
+fr|Jardin|Mon petit lapin~Traditionnel
+fr|Chagrin|Mon petit lapin~Traditionnel
+fr|Chou|Mon petit lapin~Traditionnel
+fr|Maison|Pirouette cacahuète~Traditionnel
+fr|Carton|Pirouette cacahuète~Traditionnel
+fr|Escaliers|Pirouette cacahuète~Traditionnel
+fr|Papier|Pirouette cacahuète~Traditionnel
+fr|Facteur|Pirouette cacahuète~Traditionnel
+fr|Nez|Pirouette cacahuète~Traditionnel
+fr|Pêche|À la pêche aux moules~Traditionnel
+fr|Moules|À la pêche aux moules~Traditionnel
+fr|Garçons|À la pêche aux moules~Traditionnel
+fr|Bergère|Il était une bergère~Traditionnel
+fr|Fromage|Il était une bergère~Traditionnel
+fr|Chat|Il était une bergère~Traditionnel
+fr|Lait|Il était une bergère~Traditionnel
+fr|Cheval|À cheval sur mon bidet~Traditionnel
+fr|Bidet|À cheval sur mon bidet~Traditionnel
+fr|Trot|À cheval sur mon bidet~Traditionnel
+fr|Galop|À cheval sur mon bidet~Traditionnel
+fr|Bateaux|Maman les petits bateaux~Traditionnel
+fr|Jambes|Maman les petits bateaux~Traditionnel
+fr|Vont|Maman les petits bateaux~Traditionnel
+fr|Poule|Une poule sur un mur~Traditionnel
+fr|Mur|Une poule sur un mur~Traditionnel
+fr|Dur|Une poule sur un mur~Traditionnel
+fr|Cerf|Dans sa maison un grand cerf~Traditionnel
+fr|Fenêtre|Dans sa maison un grand cerf~Traditionnel
+fr|Chasseur|Dans sa maison un grand cerf~Traditionnel
+fr|Tuer|Dans sa maison un grand cerf~Traditionnel
+fr|Gentil|Gentil coquelicot~Traditionnel
+fr|Coquelicot|Gentil coquelicot~Traditionnel
+fr|Laurier|Gentil coquelicot~Traditionnel
+fr|Bouquet|Gentil coquelicot~Traditionnel
+fr|Moutons|Il pleut bergère~Traditionnel
+fr|Orage|Il pleut bergère~Traditionnel
+fr|Tonnant|Il pleut bergère~Traditionnel
+fr|Coucou|Dans la forêt lointaine~Traditionnel
+fr|Forêt|Dans la forêt lointaine~Traditionnel
+fr|Hibou|Dans la forêt lointaine~Traditionnel
+fr|Pied|Savez-vous planter les choux~Traditionnel
+fr|Doigt|Savez-vous planter les choux~Traditionnel
+fr|Genou|Savez-vous planter les choux~Traditionnel
+fr|Coude|Savez-vous planter les choux~Traditionnel
+fr|Oiseau|À la volette~Traditionnel
+fr|Branche|À la volette~Traditionnel
+fr|Cassée|À la volette~Traditionnel
+fr|Aile|À la volette~Traditionnel
+fr|Romarin|J’ai descendu dans mon jardin~Traditionnel
+fr|Coquin|J’ai descendu dans mon jardin~Traditionnel
+fr|Cueillir|J’ai descendu dans mon jardin~Traditionnel
+fr|Roi|Le bon roi Dagobert~Traditionnel
+fr|Envers|Le bon roi Dagobert~Traditionnel
+fr|Saint|Le bon roi Dagobert~Traditionnel
+fr|Majesté|Le bon roi Dagobert~Traditionnel
+fr|Bal|Sur le pont du Nord~Traditionnel
+fr|Mère|Sur le pont du Nord~Traditionnel
+fr|Fille|Sur le pont du Nord~Traditionnel
+fr|Frères|Sur le pont du Nord~Traditionnel
+fr|Furet|Il court il court le furet~Traditionnel
+fr|Joli|Il court il court le furet~Traditionnel
+fr|Passé|Il court il court le furet~Traditionnel
+fr|Raison|Ah vous dirai-je maman~Traditionnel
+fr|Bonbons|Ah vous dirai-je maman~Traditionnel
+fr|Tourment|Ah vous dirai-je maman~Traditionnel
+fr|Grande|Ah vous dirai-je maman~Traditionnel
+fr|Tortue|La famille tortue~Traditionnel
+fr|Rat|La famille tortue~Traditionnel
+fr|Jamais|La famille tortue~Traditionnel
+fr|Courir|La famille tortue~Traditionnel
+fr|Cochon|Un petit cochon pendu au plafond~Traditionnel
+fr|Plafond|Un petit cochon pendu au plafond~Traditionnel
+fr|Tirez|Un petit cochon pendu au plafond~Traditionnel
+fr|Or|Un petit cochon pendu au plafond~Traditionnel
+fr|Argent|Un petit cochon pendu au plafond~Traditionnel
+fr|Oignon|J’aime l’oignon~Traditionnel
+fr|Frit|J’aime l’oignon~Traditionnel
+fr|Canon|J’aime l’oignon~Traditionnel
+fr|Sabots|En passant par la Lorraine~Traditionnel
+fr|Capitaines|En passant par la Lorraine~Traditionnel
+fr|Vilaine|En passant par la Lorraine~Traditionnel
+fr|Reine|En passant par la Lorraine~Traditionnel
+fr|Pique|Pique pique et colégram~Traditionnel
+fr|Bourre|Pique pique et colégram~Traditionnel
+fr|Gomme|Pique pique et colégram~Traditionnel
+fr|Lundi|Lundi matin l’empereur~Traditionnel
+fr|Empereur|Lundi matin l’empereur~Traditionnel
+fr|Prince|Lundi matin l’empereur~Traditionnel
+fr|Mardi|Lundi matin l’empereur~Traditionnel
+fr|Dimanche|Lundi matin l’empereur~Traditionnel
+fr|Brûle|Au feu les pompiers~Traditionnel
+fr|Cuisine|Au feu les pompiers~Traditionnel
+fr|Cantinière|Au feu les pompiers~Traditionnel
+fr|Brigadier|Au feu les pompiers~Traditionnel
+fr|Doux|Dodo l’enfant do~Traditionnel
+fr|Sommeil|Dodo l’enfant do~Traditionnel
+fr|Trompe|Un éléphant ça trompe énormément~Traditionnel
+fr|Énormément|Un éléphant ça trompe énormément~Traditionnel
+fr|Kilomètre|Un kilomètre à pied~Traditionnel
+fr|Souliers|Un kilomètre à pied~Traditionnel
+fr|Laine|La laine des moutons~Traditionnel
+fr|Lavons|La laine des moutons~Traditionnel
+fr|Michel|La mère Michel~Traditionnel
+fr|Perdu|La mère Michel~Traditionnel
+fr|Récompense|La mère Michel~Traditionnel
+fr|Pâques|Malbrough s’en va-t-en guerre~Traditionnel
+fr|Trinité|Malbrough s’en va-t-en guerre~Traditionnel
+fr|Page|Malbrough s’en va-t-en guerre~Traditionnel
+fr|Noir|Malbrough s’en va-t-en guerre~Traditionnel
+fr|Lauriers|Nous n’irons plus au bois~Traditionnel
+fr|Coupés|Nous n’irons plus au bois~Traditionnel
+fr|Belles|Nous n’irons plus au bois~Traditionnel
+fr|Embrasser|Nous n’irons plus au bois~Traditionnel
+fr|Route|Sur la route de Louviers~Traditionnel
+fr|Cantonnier|Sur la route de Louviers~Traditionnel
+fr|Cailloux|Sur la route de Louviers~Traditionnel
+fr|Blonde|Auprès de ma blonde~Traditionnel
+fr|Dormir|Auprès de ma blonde~Traditionnel
+fr|Fermier|Le fermier dans son pré~Traditionnel
+fr|Pré|Le fermier dans son pré~Traditionnel
+fr|Femme|Le fermier dans son pré~Traditionnel
+fr|Enfant|Le fermier dans son pré~Traditionnel
+fr|Nourrice|Le fermier dans son pré~Traditionnel
+fr|Chien|Le fermier dans son pré~Traditionnel
+fr|Cadet|Cadet Rousselle~Traditionnel
+fr|Habits|Cadet Rousselle~Traditionnel
+fr|Épée|Cadet Rousselle~Traditionnel
+fr|Homme|Il était un petit homme~Traditionnel
+fr|Canards|La danse des canards~J. J. Lionel
+fr|Plumes|La danse des canards~J. J. Lionel
+fr|Bassin|La danse des canards~J. J. Lionel
+fr|Rigolo|La danse des canards~J. J. Lionel
+fr|Brosse|Brosse brosse brosse~Passe-Partout
+fr|Dents|Brosse brosse brosse~Passe-Partout
