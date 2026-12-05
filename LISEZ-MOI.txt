@@ -1,1 +1,1 @@
-200 mots distincts. Banque provisoire : paroles non vérifiées individuellement. Format fr/en|Mot|Titre~Artiste. Intégration V26 non testée.
+Banque provisoire de 200 mots distincts. Associations et paroles non vérifiées individuellement. Intégration V26 non testée.
