@@ -1,1 +1,3 @@
-Banque provisoire de 200 mots distincts. Associations et paroles non vérifiées individuellement. Intégration V26 non testée.
+Pogne le mic V26 — reconstruction améliorée
+Décompresser puis ouvrir index.html ou publier tous les fichiers à la racine de GitHub Pages.
+Le micro dépend du navigateur, des permissions et parfois du réseau. Il détecte des mots, pas la chanson ni la mélodie. Les banques restent provisoires. Le mode hors ligne nécessite une première visite HTTPS réussie. Les trophées et records sont locaux. La grande finale affiche le podium; pas de manche finale spéciale.
