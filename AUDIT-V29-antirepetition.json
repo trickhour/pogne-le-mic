@@ -1,0 +1,8 @@
+{
+  "associations": 2000,
+  "scripts_checked": 74,
+  "simulated_draws": 500,
+  "test": "no repeated reference song or word; restored history; reset; punctuation and case normalization",
+  "browser_test": "not performed",
+  "lyrics": "not rechecked"
+}
