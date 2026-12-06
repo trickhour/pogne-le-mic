@@ -1,11 +1,5 @@
-POGNE LE MIC ! — V28 (base restaurée)
-
-Cette archive reprend le visuel et les fonctions de la source V26 fournie, avec le titre V28 et une liste complète des 21 catégories demandées.
-
-Banques actuellement intégrées : 7 catégories de 200 entrées chacune (1 400 entrées). Les 14 autres catégories sont affichées dans la configuration mais désactivées jusqu'à intégration de leurs banques. Aucune donnée fictive n'a été ajoutée pour prétendre atteindre 4 200 mots.
-
-Les paroles et associations des banques existantes ne sont pas certifiées exhaustivement. Les mots doivent être vérifiés contre des sources de paroles autorisées avant publication.
-
-Installation GitHub Pages : extraire tous les fichiers à la racine du dépôt et activer Pages sur la branche principale. Première visite HTTPS requise pour le cache hors connexion.
-
-Tests réalisés : syntaxe JavaScript avec Node.js, intégrité de l'archive, cohérence des 21 catégories et garde-fous empêchant le tirage dans une banque vide. Les tests de navigateur réel, tablette, audio et hors connexion restent à faire.
+POGNE LE MIC ! V28 — 15 catégories
+Décompresser puis ouvrir index.html ou publier tous les fichiers à la racine de GitHub Pages.
+Décor : fichiers disco.webp, wheel-hub.webp et wheel-rim.webp récupérés de la bibliothèque; intégrés à la base V28 disponible.
+750 associations de travail. Rock (701–750) non audité; les corrections de la conversation ont été reprises sans revalidation indépendante. Les autres entrées ne sont pas toutes documentées.
+Les indices affichent titre et artiste/œuvre. Connexion nécessaire pour YouTube.
