@@ -1,0 +1,113 @@
+{
+  "langues_renseignees": 600,
+  "repartition": {
+    "fr": 624,
+    "en": 1281,
+    "ro": 1,
+    "es": 90,
+    "pt": 4
+  },
+  "categories_similaires": [
+    {
+      "categorie_a": "Quebecois",
+      "categorie_b": "Rock québécois",
+      "chansons_communes": 23
+    },
+    {
+      "categorie_a": "Latino, salsa et reggaeton",
+      "categorie_b": "Musique latine",
+      "chansons_communes": 22
+    },
+    {
+      "categorie_a": "Amour",
+      "categorie_b": "Mariage et piste de danse",
+      "chansons_communes": 19
+    },
+    {
+      "categorie_a": "Annees_2010",
+      "categorie_b": "Pop",
+      "chansons_communes": 18
+    },
+    {
+      "categorie_a": "Party_karaoke",
+      "categorie_b": "Succès incontournables des partys",
+      "chansons_communes": 16
+    },
+    {
+      "categorie_a": "Rock",
+      "categorie_b": "hardmetal",
+      "chansons_communes": 15
+    },
+    {
+      "categorie_a": "Annees_90",
+      "categorie_b": "Party_karaoke",
+      "chansons_communes": 13
+    },
+    {
+      "categorie_a": "Annees_80",
+      "categorie_b": "Francophone_internationale",
+      "chansons_communes": 12
+    },
+    {
+      "categorie_a": "Souvenirs d'école et d'adolescence",
+      "categorie_b": "Succès incontournables des partys",
+      "chansons_communes": 10
+    },
+    {
+      "categorie_a": "Party_karaoke",
+      "categorie_b": "Mariage et piste de danse",
+      "chansons_communes": 10
+    },
+    {
+      "categorie_a": "Oldies_60_70",
+      "categorie_b": "Party_karaoke",
+      "chansons_communes": 10
+    },
+    {
+      "categorie_a": "Oldies_60_70",
+      "categorie_b": "Mariage et piste de danse",
+      "chansons_communes": 10
+    },
+    {
+      "categorie_a": "Disco",
+      "categorie_b": "Mariage et piste de danse",
+      "chansons_communes": 10
+    },
+    {
+      "categorie_a": "Annees_90",
+      "categorie_b": "Rock",
+      "chansons_communes": 10
+    },
+    {
+      "categorie_a": "Quebecois",
+      "categorie_b": "Party_karaoke",
+      "chansons_communes": 9
+    },
+    {
+      "categorie_a": "Mariage et piste de danse",
+      "categorie_b": "Succès incontournables des partys",
+      "chansons_communes": 9
+    },
+    {
+      "categorie_a": "Disco",
+      "categorie_b": "Succès incontournables des partys",
+      "chansons_communes": 9
+    },
+    {
+      "categorie_a": "Annees_90",
+      "categorie_b": "Souvenirs d'école et d'adolescence",
+      "chansons_communes": 9
+    },
+    {
+      "categorie_a": "Annees_90",
+      "categorie_b": "Rock alternatif et grunge",
+      "chansons_communes": 9
+    },
+    {
+      "categorie_a": "Annees_80",
+      "categorie_b": "Souvenirs d'école et d'adolescence",
+      "chansons_communes": 9
+    }
+  ],
+  "limites": "Langues classées selon les mots et chansons connus, sans validation des paroles. Catégories conservées. Tests interactifs non effectués."
+}
