@@ -1,0 +1,6 @@
+V28.6 — récupération partielle, 1 629 associations de travail.
+Base originale V28.5 de 1 600 entrées conservée. 29 propositions Voyage et road trip ajoutées; certaines associations corrigées de manière provisoire, toutes à vérifier dans les paroles.
+Les 50 associations de rupture et les 21 premières de Voyage ne sont pas disponibles dans le ZIP source ni dans le contexte récupéré. Elles ne sont pas inventées.
+Modifications de code: pointage normal 1, désactivation des bonus automatiques principaux, réplique 15 s, chrono principal 30 s, tirage aléatoire, nouveau cache. Les cartes et les médias d’origine restent présents.
+Vérification syntaxique JS et intégrité ZIP uniquement; pas de validation interactive complète.
+Extraire tous les fichiers puis ouvrir index.html ou publier sur GitHub Pages.
