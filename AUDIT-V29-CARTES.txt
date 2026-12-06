@@ -1,0 +1,1 @@
+110 cartes : 30 surprises, 20 pouvoirs, 40 défis, 20 jackpots. Tests isolés : 1100 piges sans répétition dans chaque cycle; syntaxe des 75 scripts et service worker. Corrections : filtrage des cartes en attente désactivées, protection de la pige directe, échange depuis inventaire. Aucun test navigateur complet. Les paroles ne sont pas revérifiées.
