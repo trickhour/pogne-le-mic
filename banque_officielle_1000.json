@@ -776,7 +776,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "You're so fucking special",
-    "spotify": "https://open.spotify.com/search/Creep%20Radiohead",
+    "spotify": "https://open.spotify.com/track/2gNWbsABh1pTOfTpIcnqhn",
     "id": 51
   },
   {
@@ -791,7 +791,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Go totally crazy",
-    "spotify": "https://open.spotify.com/search/Man%21%20I%20Feel%20Like%20a%20Woman%21%20Shania%20Twain",
+    "spotify": "https://open.spotify.com/track/6jnbD51ola1mYQQqCupD08",
     "id": 52
   },
   {
@@ -806,7 +806,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "In your head",
-    "spotify": "https://open.spotify.com/search/Zombie%20The%20Cranberries",
+    "spotify": "https://open.spotify.com/track/2IZZqH4K02UIYg5EohpNHF",
     "id": 53
   },
   {
@@ -821,38 +821,42 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Un sens à ma musique",
-    "spotify": "https://open.spotify.com/search/Des%20mots%20qui%20sonnent%20C%C3%A9line%20Dion",
+    "spotify": "https://open.spotify.com/track/1fc2epo3BzvOzRSmBc1nma",
     "id": 54
   },
   {
     "category": "90",
-    "word": "SAISON",
+    "word": "VODKA",
     "songs": [
       [
-        "Les deux printemps",
-        "Daniel Bélanger"
+        "Tubthumping",
+        "Chumbawamba"
       ]
     ],
-    "lang": "fr",
-    "hintLanguage": "Français",
-    "phrase": "La plus belle saison de ma vie",
-    "spotify": "https://open.spotify.com/search/Les%20deux%20printemps%20Daniel%20B%C3%A9langer",
-    "id": 55
+    "lang": "en",
+    "hintLanguage": "Anglais",
+    "phrase": "An alcoholic drink: vodka",
+    "spotify": "https://open.spotify.com/track/1AoqetLtVA9wa75359Xrb8",
+    "id": 55,
+    "phraseType": "reformulation",
+    "wordValidation": "à revérifier"
   },
   {
     "category": "90",
-    "word": "ATTENTION",
+    "word": "WINE",
     "songs": [
       [
-        "1990",
-        "Jean Leloup"
+        "Save Tonight",
+        "Eagle-Eye Cherry"
       ]
     ],
-    "lang": "fr",
-    "hintLanguage": "Français",
-    "phrase": "Mesdames et messieurs attention",
-    "spotify": "https://open.spotify.com/search/1990%20Jean%20Leloup",
-    "id": 56
+    "lang": "en",
+    "hintLanguage": "Anglais",
+    "phrase": "A drink of wine",
+    "spotify": "https://open.spotify.com/track/4gTpYfHdAJp6gbSDCkE0dx",
+    "id": 56,
+    "phraseType": "reformulation",
+    "wordValidation": "à revérifier"
   },
   {
     "category": "90",
@@ -866,7 +870,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Julie pleurait sur le divan",
-    "spotify": "https://open.spotify.com/search/Julie%20Les%20Colocs",
+    "spotify": "https://open.spotify.com/track/23pegWiD8MC2jQaRbCm4dg",
     "id": 57
   },
   {
@@ -881,7 +885,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Friendship never ends",
-    "spotify": "https://open.spotify.com/search/Wannabe%20Spice%20Girls",
+    "spotify": "https://open.spotify.com/track/7qpvLstF3L1UgyEDBV4pjx",
     "id": 58
   },
   {
@@ -896,7 +900,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Life in plastic",
-    "spotify": "https://open.spotify.com/search/Barbie%20Girl%20Aqua",
+    "spotify": "https://open.spotify.com/track/1yQtkiEOGGfnZNIXXrGoVP",
     "id": 59
   },
   {
@@ -911,7 +915,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Am I original?",
-    "spotify": "https://open.spotify.com/search/Everybody%20%28Backstreet%27s%20Back%29%20Backstreet%20Boys",
+    "spotify": "https://open.spotify.com/track/0z2UhyqquH2AawM5m0NSku",
     "id": 60
   },
   {
@@ -926,7 +930,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Pump it and trumpet",
-    "spotify": "https://open.spotify.com/search/Mambo%20No.%205%20Lou%20Bega",
+    "spotify": "https://open.spotify.com/track/5cxRkF2y1HToIwFfkx5LBL",
     "id": 61
   },
   {
@@ -941,7 +945,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I'd fight for you",
-    "spotify": "https://open.spotify.com/search/%28Everything%20I%20Do%29%20I%20Do%20It%20for%20You%20Bryan%20Adams",
+    "spotify": "https://open.spotify.com/track/5nydh0uIcz9gxSoJY6FtTn",
     "id": 62
   },
   {
@@ -956,7 +960,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Rain on your wedding day",
-    "spotify": "https://open.spotify.com/search/Ironic%20Alanis%20Morissette",
+    "spotify": "https://open.spotify.com/track/0Ct7rurGhaxjaX0yR6B9t5",
     "id": 63
   },
   {
@@ -971,7 +975,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Hanging out the passenger side",
-    "spotify": "https://open.spotify.com/search/No%20Scrubs%20TLC",
+    "spotify": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
     "id": 64
   },
   {
@@ -986,7 +990,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Stick to the rivers and the lakes",
-    "spotify": "https://open.spotify.com/search/Waterfalls%20TLC",
+    "spotify": "https://open.spotify.com/track/4wyXAYfJyE04Kx0aICYk9y",
     "id": 65
   },
   {
@@ -1001,7 +1005,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Illusion never changed",
-    "spotify": "https://open.spotify.com/search/Torn%20Natalie%20Imbruglia",
+    "spotify": "https://open.spotify.com/track/2HXSjnfVfBtc1kKawVhSd7",
     "id": 66
   },
   {
@@ -1016,7 +1020,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "My loneliness is killing me",
-    "spotify": "https://open.spotify.com/search/%E2%80%A6Baby%20One%20More%20Time%20Britney%20Spears",
+    "spotify": "https://open.spotify.com/track/5J0VJC4DbSBjvfm2pKUoXY",
     "id": 67
   },
   {
@@ -1031,7 +1035,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Plant a seed",
-    "spotify": "https://open.spotify.com/search/MMMBop%20Hanson",
+    "spotify": "https://open.spotify.com/track/0ODnuviwRejS9AdU6wzlfG",
     "id": 68
   },
   {
@@ -1046,7 +1050,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Power and the money",
-    "spotify": "https://open.spotify.com/search/Gangsta%27s%20Paradise%20Coolio",
+    "spotify": "https://open.spotify.com/track/2ubXHpNW6NqPUIpQmNKnUT",
     "id": 69
   },
   {
@@ -1061,7 +1065,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Our memories",
-    "spotify": "https://open.spotify.com/search/Don%27t%20Speak%20No%20Doubt",
+    "spotify": "https://open.spotify.com/track/6urCAbunOQI4bLhmGpX7iS",
     "id": 70
   },
   {
@@ -1076,7 +1080,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "We both kinda liked the film",
-    "spotify": "https://open.spotify.com/search/Breakfast%20at%20Tiffany%27s%20Deep%20Blue%20Something",
+    "spotify": "https://open.spotify.com/track/5CxT1OaFLRwG0BF5XefMwp",
     "id": 71
   },
   {
@@ -1091,7 +1095,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Let the music take control",
-    "spotify": "https://open.spotify.com/search/Gonna%20Make%20You%20Sweat%20C%2BC%20Music%20Factory",
+    "spotify": "https://open.spotify.com/track/5jbEWyAlzcBR90k1cYy8Yr",
     "id": 72
   },
   {
@@ -1106,7 +1110,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Am I just paranoid?",
-    "spotify": "https://open.spotify.com/search/Basket%20Case%20Green%20Day",
+    "spotify": "https://open.spotify.com/track/6L89mwZXSOwYl76YXfX13s",
     "id": 73
   },
   {
@@ -1121,7 +1125,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I'm a loser and a user",
-    "spotify": "https://open.spotify.com/search/When%20I%20Come%20Around%20Green%20Day",
+    "spotify": "https://open.spotify.com/track/1Dr1fXbc2IxaK1Mu8P8Khz",
     "id": 74
   },
   {
@@ -1136,7 +1140,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "The blue corn moon",
-    "spotify": "https://open.spotify.com/search/Colors%20of%20the%20Wind%20Judy%20Kuhn",
+    "spotify": "https://open.spotify.com/track/1TqC0fdkadaQO8sIEn6Wjn",
     "id": 75
   },
   {
@@ -1151,7 +1155,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I tried so hard and got so far",
-    "spotify": "https://open.spotify.com/search/In%20the%20End%20Linkin%20Park",
+    "spotify": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
     "id": 76
   },
   {
@@ -1166,7 +1170,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "You are home, home where I wanted to go",
-    "spotify": "https://open.spotify.com/search/Clocks%20Coldplay",
+    "spotify": "https://open.spotify.com/track/0BCPKOYdS2jbQ8iyB56Zns",
     "id": 77
   },
   {
@@ -1181,7 +1185,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Your skin, oh yeah, your skin and bones",
-    "spotify": "https://open.spotify.com/search/Yellow%20Coldplay",
+    "spotify": "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg",
     "id": 78
   },
   {
@@ -1196,7 +1200,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I hear Jerusalem bells a-ringing",
-    "spotify": "https://open.spotify.com/search/Viva%20la%20Vida%20Coldplay",
+    "spotify": "https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b",
     "id": 79
   },
   {
@@ -1211,7 +1215,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Shake it like a Polaroid picture",
-    "spotify": "https://open.spotify.com/search/Hey%20Ya%21%20OutKast",
+    "spotify": "https://open.spotify.com/track/2PpruBYCo4H7WOBJ7Q2EwM",
     "id": 80
   },
   {
@@ -1226,7 +1230,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Ton arrière-arrière-grand-père, il a défriché la terre",
-    "spotify": "https://open.spotify.com/search/D%C3%A9g%C3%A9n%C3%A9rations%20Mes%20A%C3%AFeux",
+    "spotify": "https://open.spotify.com/track/3WgK1nC3pQmJ9UtBF4oNMR",
     "id": 81
   },
   {
@@ -1241,7 +1245,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "To seize everything you ever wanted—one moment",
-    "spotify": "https://open.spotify.com/search/Lose%20Yourself%20Eminem",
+    "spotify": "https://open.spotify.com/track/2jvHb9SHJDi8Ugky7tUzUb",
     "id": 82
   },
   {
@@ -1256,7 +1260,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "When the sun shine, we shine together",
-    "spotify": "https://open.spotify.com/search/Umbrella%20Rihanna",
+    "spotify": "https://open.spotify.com/track/2yPoXCs7BSIUrucMdK5PzV",
     "id": 83
   },
   {
@@ -1271,7 +1275,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Boy, don't try to front",
-    "spotify": "https://open.spotify.com/search/Womanizer%20Britney%20Spears",
+    "spotify": "https://open.spotify.com/track/3D8l6byKgzhUNhx4pnfmsc",
     "id": 84
   },
   {
@@ -1286,7 +1290,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I saw your face in a crowded place",
-    "spotify": "https://open.spotify.com/search/You%27re%20Beautiful%20James%20Blunt",
+    "spotify": "https://open.spotify.com/track/1OqsOW8XJqpq785ocuZKOs",
     "id": 85
   },
   {
@@ -1301,7 +1305,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "You cut me open and I",
-    "spotify": "https://open.spotify.com/search/Bleeding%20Love%20Leona%20Lewis",
+    "spotify": "https://open.spotify.com/track/4mV0cZATmeoD9E9BBIb9kH",
     "id": 86
   },
   {
@@ -1316,7 +1320,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I'm gonna smile 'cause I deserve to",
-    "spotify": "https://open.spotify.com/search/Better%20in%20Time%20Leona%20Lewis",
+    "spotify": "https://open.spotify.com/track/3jjujdWJ72nww5eGnfs2E7",
     "id": 87
   },
   {
@@ -1331,7 +1335,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Every time I do it makes me laugh",
-    "spotify": "https://open.spotify.com/search/Photograph%20Nickelback",
+    "spotify": "https://open.spotify.com/track/3hb2ScEVkGchcAQqrPLP0R",
     "id": 88
   },
   {
@@ -1346,7 +1350,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "She's back in the atmosphere",
-    "spotify": "https://open.spotify.com/search/Drops%20of%20Jupiter%20Train",
+    "spotify": "https://open.spotify.com/track/2hKdd3qO7cWr2Jo0Bcs0MA",
     "id": 89
   },
   {
@@ -1361,7 +1365,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "One nation controlled by the media",
-    "spotify": "https://open.spotify.com/search/American%20Idiot%20Green%20Day",
+    "spotify": "https://open.spotify.com/track/6nTiIhLmQ3FWhvrGafw2zj",
     "id": 90
   },
   {
@@ -1376,7 +1380,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "In your house I long to be",
-    "spotify": "https://open.spotify.com/search/Like%20a%20Stone%20Audioslave",
+    "spotify": "https://open.spotify.com/track/3YuaBvuZqcwN3CEAyyoaei",
     "id": 91
   },
   {
@@ -1391,7 +1395,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "liked it then you shoulda put a ring on it",
-    "spotify": "https://open.spotify.com/search/Single%20Ladies%20Beyonc%C3%A9",
+    "spotify": "https://open.spotify.com/track/5R9a4t5t5O0IsznsrKPVro",
     "id": 92
   },
   {
@@ -1406,7 +1410,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Boots with the fur",
-    "spotify": "https://open.spotify.com/search/Low%20Flo%20Rida",
+    "spotify": "https://open.spotify.com/track/36nfKPGZeUnJWKrCEqTG3m",
     "id": 93
   },
   {
@@ -1421,7 +1425,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "What's wrong with the world, mama?",
-    "spotify": "https://open.spotify.com/search/Where%20Is%20the%20Love%3F%20Black%20Eyed%20Peas",
+    "spotify": "https://open.spotify.com/track/3CNqo3gYrfexdrtjFmC9he",
     "id": 94
   },
   {
@@ -1436,7 +1440,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Don't cha wish your girlfriend was hot like me?",
-    "spotify": "https://open.spotify.com/search/Don%27t%20Cha%20Pussycat%20Dolls",
+    "spotify": "https://open.spotify.com/track/0BxfFnk0YfHmn3w6G6j6lO",
     "id": 95
   },
   {
@@ -1451,23 +1455,24 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I won't hesitate no more",
-    "spotify": "https://open.spotify.com/search/I%27m%20Yours%20Jason%20Mraz",
+    "spotify": "https://open.spotify.com/track/1SFkuAvipbtDeDZKzKEDlh",
     "id": 96
   },
   {
     "category": "2000",
-    "word": "SILENCE",
+    "word": "CAMERA",
     "songs": [
       [
-        "Je veux tout",
-        "Ariane Moffatt"
+        "Bad Day",
+        "Daniel Powter"
       ]
     ],
-    "lang": "fr",
-    "hintLanguage": "Français",
-    "phrase": "Je veux tout, le silence et les promesses",
-    "spotify": "https://open.spotify.com/search/Je%20veux%20tout%20Ariane%20Moffatt",
-    "id": 97
+    "lang": "en",
+    "hintLanguage": "Anglais",
+    "phrase": "A CAMERA captures a difficult day.",
+    "spotify": "https://open.spotify.com/track/5ruy3CtStDelMMDY0hulSB",
+    "id": 97,
+    "phraseType": "reformulation"
   },
   {
     "category": "2000",
@@ -1481,7 +1486,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Seul au fond de l’abîme",
-    "spotify": "https://open.spotify.com/search/Seul%20Garou",
+    "spotify": "https://open.spotify.com/track/7MRyru6giOwdtFYL5KQEVq",
     "id": 98
   },
   {
@@ -1496,7 +1501,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "revient cette douce mélancolie",
-    "spotify": "https://open.spotify.com/search/%C3%80%20la%20faveur%20de%20l%27automne%20T%C3%A9t%C3%A9",
+    "spotify": "https://open.spotify.com/track/7DBNIXsmRAEDnhMsp4dZkQ",
     "id": 99
   },
   {
@@ -1511,7 +1516,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Que c'était juste une aventure",
-    "spotify": "https://open.spotify.com/search/J%27ai%20demand%C3%A9%20%C3%A0%20la%20lune%20Indochine",
+    "spotify": "https://open.spotify.com/track/2QSAj76Ba6aMFX9RlXdUdO",
     "id": 100
   },
   {
