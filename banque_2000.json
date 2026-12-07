@@ -15,11 +15,11 @@
       "controle": "source antérieure non revérifiée"
     },
     {
-      "word": "Forêts",
+      "word": "Parure",
       "hint": "Mon beau sapin~Traditionnel",
       "lang": "fr",
       "id": 3,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Hautbois",
@@ -36,11 +36,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Terre",
+      "word": "Berceau",
       "hint": "Minuit chrétien~Traditionnel",
       "lang": "fr",
       "id": 6,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 11",
+      "source": "https://fr.wikisource.org/wiki/Minuit_chr%C3%A9tiens"
     },
     {
       "word": "Montagnes",
@@ -57,11 +58,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Berceau",
+      "word": "Séraphins",
       "hint": "Entre le bœuf et l'âne gris~Traditionnel",
       "lang": "fr",
       "id": 9,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://choralepolefontainebleau.org/bibliotheque/chants/entre-le-boeuf-et-lane-gris-2141/"
     },
     {
       "word": "Bonheur",
@@ -92,11 +94,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Chanter",
+      "word": "Chantons",
       "hint": "Noël nouvelet~Traditionnel",
       "lang": "fr",
       "id": 14,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://www.stairwellcarollers.com/fr/nn-paroles/"
     },
     {
       "word": "Treetops",
@@ -120,11 +123,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Fire",
+      "word": "Signs",
       "hint": "Let It Snow! Let It Snow! Let It Snow!~Dean Martin",
       "lang": "en",
       "id": 18,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 12",
+      "source": "https://www.youtube.com/watch?v=UD9_OupWfAc"
     },
     {
       "word": "Snowman",
@@ -155,11 +159,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Magic",
+      "word": "Coal",
       "hint": "Frosty the Snowman~Gene Autry",
       "lang": "en",
       "id": 23,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Pumpkin",
@@ -169,11 +173,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Dancing",
+      "word": "Frosty",
       "hint": "Jingle Bell Rock~Bobby Helms",
       "lang": "en",
       "id": 25,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 12",
+      "source": "https://asklyrics.com/songs/bobby-helms-jingle-bell-rock-lyrics"
     },
     {
       "word": "Stocking",
@@ -183,18 +188,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Tears",
+      "word": "Special",
       "hint": "Last Christmas~Wham!",
       "lang": "en",
       "id": 27,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Heart",
+      "word": "Bottom",
       "hint": "Feliz Navidad~José Feliciano",
       "lang": "en",
       "id": 28,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 14",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-jose-feliciano/paroles-feliz-navidad.html"
     },
     {
       "word": "Parties",
@@ -218,11 +224,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Fear",
+      "word": "Rich",
       "hint": "Happy Xmas (War Is Over)~John Lennon et Yoko Ono",
       "lang": "en",
       "id": 32,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 11",
+      "source": "https://www.johnlennon.com/music/singles/happy-xmas-war-is-over/"
     },
     {
       "word": "Choir",
@@ -232,25 +239,28 @@
       "controle": "à confirmer"
     },
     {
-      "word": "World",
+      "word": "Chimes",
       "hint": "Do They Know It's Christmas?~Band Aid",
       "lang": "en",
       "id": 34,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 13",
+      "source": "https://www.lyricdown.com/lrc/band-aid-do-they-know-its-christmas-10348208"
     },
     {
-      "word": "Church",
+      "word": "Halls",
       "hint": "Christmas (Baby Please Come Home)~Darlene Love",
       "lang": "en",
       "id": 35,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 12",
+      "source": "https://www.musicchartsarchive.com/singles/darlene-love/christmas-baby-please-come-home"
     },
     {
-      "word": "Friends",
+      "word": "Cozy",
       "hint": "Sleigh Ride~The Ronettes",
       "lang": "en",
       "id": 36,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 11",
+      "source": "https://www.lyricdown.com/lyrics/the-ronettes-sleigh-ride-23012647"
     },
     {
       "word": "List",
@@ -267,11 +277,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Dreams",
+      "word": "Holidays",
       "hint": "Merry Christmas Darling~Carpenters",
       "lang": "en",
       "id": 39,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 13",
+      "source": "https://www.lyricdown.com/lrc/carpenters-merry-christmas-darling-single-version-single-version-26179706"
     },
     {
       "word": "Yacht",
@@ -288,11 +299,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Car",
+      "word": "Driver",
       "hint": "Driving Home for Christmas~Chris Rea",
       "lang": "en",
       "id": 42,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "source consultée lot 11",
+      "source": "https://www.youtube.com/watch?v=tKAmBAGy1_A"
     },
     {
       "word": "Season",
@@ -323,11 +335,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Love",
+      "word": "Focus",
       "hint": "Santa Tell Me~Ariana Grande",
       "lang": "en",
       "id": 47,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 14",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-ariana-grande/paroles-santa-tell-me.html"
     },
     {
       "word": "Hug",
@@ -337,90 +350,101 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Brother",
+      "word": "Chains",
       "hint": "O Holy Night~Adolphe Adam / version anglaise",
       "lang": "en",
       "id": 49,
-      "controle": "source antérieure non revérifiée"
+      "controle": "source consultée lot 13",
+      "source": "https://en.wikisource.org/wiki/O_Holy_Night"
     },
     {
-      "word": "Kiss",
+      "word": "Cup",
       "hint": "A Holly Jolly Christmas~Burl Ives",
       "lang": "en",
       "id": 50,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 12",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-burl-ives/paroles-a-holly-jolly-christmas.html"
     }
   ],
   "Quebecois": [
     {
-      "word": "Souvenirs",
+      "word": "Balançoires",
       "hint": "Les étoiles filantes~Les Cowboys Fringants",
       "lang": "fr",
       "id": 51,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/les-cowboys-fringants/les-etoiles-filantes/"
     },
     {
-      "word": "Planète",
+      "word": "Orignaux",
       "hint": "Plus rien~Les Cowboys Fringants",
       "lang": "fr",
       "id": 52,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 17",
+      "source": "https://www.youtube.com/watch?v=OAsz8_8-Ma4"
     },
     {
-      "word": "Police",
+      "word": "Menottes",
       "hint": "La manifestation~Les Cowboys Fringants",
       "lang": "fr",
       "id": 53,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 26",
+      "source": "https://www.paroles.net/les-cowboys-fringants/paroles-la-manifestation"
     },
     {
-      "word": "Camion",
+      "word": "Klaxon",
       "hint": "L'Amérique pleure~Les Cowboys Fringants",
       "lang": "fr",
       "id": 54,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 17",
+      "source": "https://www.youtube.com/watch?v=gCFgiC3mlOM"
     },
     {
-      "word": "Bière",
+      "word": "Lavabo",
       "hint": "Le shack à Hector~Les Cowboys Fringants",
       "lang": "fr",
       "id": 55,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 26",
+      "source": "https://www.paroles.net/les-cowboys-fringants/paroles-le-shack-a-hector"
     },
     {
-      "word": "Poussière",
+      "word": "Couette",
       "hint": "Tant qu'on aura de l'amour~Les Cowboys Fringants",
       "lang": "fr",
       "id": 56,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 26",
+      "source": "https://www.paroles.net/les-cowboys-fringants/paroles-tant-qu-on-aura-de-l-amour"
     },
     {
-      "word": "Rideau",
+      "word": "Chandelle",
       "hint": "La fin du show~Les Cowboys Fringants",
       "lang": "fr",
       "id": 57,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 26",
+      "source": "https://www.youtube.com/watch?v=eoNTblEQtf4"
     },
     {
-      "word": "Magasin",
+      "word": "Bombe",
       "hint": "La rue principale~Les Colocs",
       "lang": "fr",
       "id": 58,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://lyricsweb.com/song/les-colocs/les-colocs-la-rue-principale"
     },
     {
-      "word": "Dépanneur",
+      "word": "Liqueur",
       "hint": "Julie~Les Colocs",
       "lang": "fr",
       "id": 59,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 26",
+      "source": "https://www.paroles.net/les-colocs/paroles-julie"
     },
     {
-      "word": "Ami",
+      "word": "Chum",
       "hint": "Tassez-vous de d'là~Les Colocs",
       "lang": "fr",
       "id": 60,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Job",
@@ -437,18 +461,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Histoire",
+      "word": "Lois",
       "hint": "Pour un instant~Harmonium",
       "lang": "fr",
       "id": 63,
-      "controle": "source antérieure non revérifiée"
+      "controle": "source consultée lot 17",
+      "source": "https://www.karafun.com/fr-ca/karaoke/harmonium/pour-un-instant/"
     },
     {
-      "word": "Maison",
+      "word": "Bouteille",
       "hint": "Un musicien parmi tant d'autres~Harmonium",
       "lang": "fr",
       "id": 64,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 17",
+      "source": "https://www.karafun.com/fr-ca/karaoke/harmonium/un-musicien-parmi-tant-d-autres/"
     },
     {
       "word": "Soleil",
@@ -472,11 +498,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Cigarette",
+      "word": "Passeport",
       "hint": "Le blues d'la métropole~Beau Dommage",
       "lang": "fr",
       "id": 68,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 20",
+      "source": "https://www.paroles.net/beau-dommage/paroles-le-blues-d-la-metropole"
     },
     {
       "word": "Dimanche",
@@ -493,11 +520,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Hiver",
+      "word": "Saison",
       "hint": "Mon pays~Gilles Vigneault",
       "lang": "fr",
       "id": 71,
-      "controle": "source antérieure non revérifiée"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Tour",
@@ -514,18 +541,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Bagages",
+      "word": "Formules",
       "hint": "Pour que tu m'aimes encore~Céline Dion",
       "lang": "fr",
       "id": 74,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Musique",
+      "word": "Télévision",
       "hint": "Des mots qui sonnent~Céline Dion",
       "lang": "fr",
       "id": 75,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 27",
+      "source": "https://www.celinedion.com/discography/on-ne-change-pas/"
     },
     {
       "word": "Rêve",
@@ -535,46 +563,51 @@
       "controle": "source antérieure non revérifiée"
     },
     {
-      "word": "Peur",
+      "word": "Bombes",
       "hint": "L'amour existe encore~Céline Dion",
       "lang": "fr",
       "id": 77,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Costumes",
+      "word": "Veste",
       "hint": "On ne change pas~Céline Dion",
       "lang": "fr",
       "id": 78,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 27",
+      "source": "https://www.paroles.net/celine-dion/paroles-on-ne-change-pas"
     },
     {
-      "word": "Fleurs",
+      "word": "Balcon",
       "hint": "S'il suffisait d'aimer~Céline Dion",
       "lang": "fr",
       "id": 79,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://www.celinedion.com/fr/discography/sil-suffisait-daimer-fr/"
     },
     {
-      "word": "Guerre",
+      "word": "Jogging",
       "hint": "1990~Jean Leloup",
       "lang": "fr",
       "id": 80,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 27",
+      "source": "https://www.jeanleloup.net/fr/chansons/1990/index.html"
     },
     {
-      "word": "Café",
+      "word": "Mobylette",
       "hint": "Isabelle~Jean Leloup",
       "lang": "fr",
       "id": 81,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 27",
+      "source": "https://www.jeanleloup.net/fr/chansons/isabelle/index.html"
     },
     {
-      "word": "Car",
+      "word": "Darling",
       "hint": "I Lost My Baby~Jean Leloup",
-      "lang": "fr",
+      "lang": "en",
       "id": 82,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.jeanleloup.net/fr/chansons/i_lost_my_baby/partition/index.html"
     },
     {
       "word": "Belle",
@@ -598,32 +631,36 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Étoiles",
+      "word": "Épaule",
       "hint": "Rêver mieux~Daniel Bélanger",
       "lang": "fr",
       "id": 86,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 27",
+      "source": "https://www.paroles.net/daniel-belanger/paroles-rever-mieux"
     },
     {
-      "word": "Monde",
+      "word": "Orteils",
       "hint": "Fous n'importe où~Daniel Bélanger",
       "lang": "fr",
       "id": 87,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 27",
+      "source": "https://www.paroles.net/daniel-belanger/paroles-fous-n-importe-ou"
     },
     {
-      "word": "Enfants",
+      "word": "Millionnaire",
       "hint": "Dégénérations~Mes Aïeux",
       "lang": "fr",
       "id": 88,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.le-chansonnier.com/chanson/mes-aieux/degeneration/"
     },
     {
-      "word": "Terre",
+      "word": "Souplesse",
       "hint": "Je veux tout~Ariane Moffatt",
       "lang": "fr",
       "id": 89,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.paroles.net/ariane-moffatt/paroles-je-veux-tout"
     },
     {
       "word": "Nuit",
@@ -661,18 +698,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Âme",
+      "word": "Minuit",
       "hint": "Les yeux du cœur~Gerry Boulet",
       "lang": "fr",
       "id": 95,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Vent",
+      "word": "Vagues",
       "hint": "Un beau grand bateau~Gerry Boulet",
       "lang": "fr",
       "id": 96,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Chanteur",
@@ -712,32 +749,34 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Distance",
+      "word": "Lifetime",
       "hint": "My Heart Will Go On~Céline Dion",
       "lang": "en",
       "id": 102,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Bagages",
+      "word": "Magie",
       "hint": "Pour que tu m'aimes encore~Céline Dion",
       "lang": "fr",
       "id": 103,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Musique",
+      "word": "Résonnent",
       "hint": "Des mots qui sonnent~Céline Dion",
       "lang": "fr",
       "id": 104,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.celinedion.com/fr/discography/dion-chante-plamondon-fr/"
     },
     {
-      "word": "Nights",
+      "word": "Cruel",
       "hint": "It's All Coming Back to Me Now~Céline Dion",
       "lang": "en",
       "id": 105,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 31",
+      "source": "https://www.celinedion.com/discography/my-love-essential-collection/"
     },
     {
       "word": "Mosquito",
@@ -754,137 +793,154 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Guerre",
+      "word": "Soldats",
       "hint": "1990~Jean Leloup",
       "lang": "fr",
       "id": 108,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.jeanleloup.net/fr/chansons/1990/index.html"
     },
     {
-      "word": "Café",
+      "word": "Serveuse",
       "hint": "Isabelle~Jean Leloup",
       "lang": "fr",
       "id": 109,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://jeanleloup.net/fr/chansons/isabelle/partition/index.html"
     },
     {
-      "word": "Tourbillon",
+      "word": "Torrents",
       "hint": "Les deux printemps~Daniel Bélanger",
       "lang": "fr",
       "id": 110,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.paroles.net/daniel-belanger/paroles-les-deux-printemps"
     },
     {
-      "word": "Larmes",
+      "word": "Revoir",
       "hint": "Sèche tes pleurs~Daniel Bélanger",
       "lang": "fr",
       "id": 111,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://guitar-jam.ca/partition/daniel-belanger/seche-tes-pleurs"
     },
     {
-      "word": "Dépanneur",
+      "word": "Divan",
       "hint": "Julie~Les Colocs",
       "lang": "fr",
       "id": 112,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.paroles.net/les-colocs/paroles-julie"
     },
     {
-      "word": "Magasin",
+      "word": "Bulldozer",
       "hint": "La rue principale~Les Colocs",
       "lang": "fr",
       "id": 113,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://lyricsweb.com/song/les-colocs/les-colocs-la-rue-principale"
     },
     {
-      "word": "Corner",
+      "word": "Whisper",
       "hint": "Losing My Religion~R.E.M.",
       "lang": "en",
       "id": 114,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Fire",
+      "word": "Winding",
       "hint": "Wonderwall~Oasis",
       "lang": "en",
       "id": 115,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://oasisinet.com/lyrics/wonderwall-2/"
     },
     {
-      "word": "Bed",
+      "word": "Fireplace",
       "hint": "Don't Look Back in Anger~Oasis",
       "lang": "en",
       "id": 116,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 30",
+      "source": "https://www.oasisinet.com/lyrics/dont-look-back-in-anger-3/"
     },
     {
-      "word": "Friends",
+      "word": "Friendship",
       "hint": "Wannabe~Spice Girls",
       "lang": "en",
       "id": 117,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 15",
+      "source": "https://spice-girls.net/spicegirls/lyrics/spice/wannabe/"
     },
     {
-      "word": "Plastic",
+      "word": "Undress",
       "hint": "Barbie Girl~Aqua",
       "lang": "en",
       "id": 118,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 15",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-aqua/paroles-barbie-girl.html"
     },
     {
-      "word": "Love",
+      "word": "Strong",
       "hint": "Believe~Cher",
       "lang": "en",
       "id": 119,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Desire",
+      "word": "Worlds",
       "hint": "I Want It That Way~Backstreet Boys",
       "lang": "en",
       "id": 120,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 15",
+      "source": "https://www.youtube.com/watch?v=z6Wq59qrdB0"
     },
     {
-      "word": "Body",
+      "word": "Brothers",
       "hint": "Everybody (Backstreet's Back)~Backstreet Boys",
       "lang": "en",
       "id": 121,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 28",
+      "source": "https://backstreetboys.app/museum/song/everybody-backstreets-back"
     },
     {
-      "word": "Trumpet",
+      "word": "Liquor",
       "hint": "Mambo No. 5~Lou Bega",
       "lang": "en",
       "id": 122,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 18",
+      "source": "https://singa.com/us/artists/lou-bega/mambo-no-5/KebP5/"
     },
     {
-      "word": "Soul",
+      "word": "Sacrifice",
       "hint": "(Everything I Do) I Do It for You~Bryan Adams",
       "lang": "en",
       "id": 123,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 28",
+      "source": "https://www.youtube.com/watch?v=Y0pdQU87dc8"
     },
     {
-      "word": "Rain",
+      "word": "Wedding",
       "hint": "Ironic~Alanis Morissette",
       "lang": "en",
       "id": 124,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 14",
+      "source": "https://muzikum.eu/en/alanis-morissette/ironic-lyrics"
     },
     {
-      "word": "Skirts",
+      "word": "Attraction",
       "hint": "Man! I Feel Like a Woman!~Shania Twain",
       "lang": "en",
       "id": 125,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 19",
+      "source": "https://www.macacalyrics.com/shania-twain/man-i-feel-like-a-woman/"
     },
     {
-      "word": "Passenger",
+      "word": "Trash",
       "hint": "No Scrubs~TLC",
       "lang": "en",
       "id": 126,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 14",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-tlc/paroles-no-scrubs-lp-version.html"
     },
     {
       "word": "Rivers",
@@ -894,39 +950,44 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Floor",
+      "word": "Illusion",
       "hint": "Torn~Natalie Imbruglia",
       "lang": "en",
       "id": 128,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 16",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-natalie-imbruglia/paroles-torn.html"
     },
     {
-      "word": "Loneliness",
+      "word": "Confess",
       "hint": "…Baby One More Time~Britney Spears",
       "lang": "en",
       "id": 129,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 19",
+      "source": "https://www.lyricdown.com/lrc/britney-spears-baby-one-more-time-1999-9503028"
     },
     {
-      "word": "Flower",
+      "word": "Daisy",
       "hint": "MMMBop~Hanson",
       "lang": "en",
       "id": 130,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 18",
+      "source": "https://hanson.net/lyrics_popup.html?item_id=11673"
     },
     {
-      "word": "Angel",
+      "word": "Perfect",
       "hint": "Creep~Radiohead",
       "lang": "en",
       "id": 131,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 20",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-radiohead/paroles-creep.html"
     },
     {
-      "word": "Tanks",
+      "word": "Violence",
       "hint": "Zombie~The Cranberries",
       "lang": "en",
       "id": 132,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 15",
+      "source": "https://cranberriesworld.com/music/song-list-a-z/zombie/"
     },
     {
       "word": "Snake",
@@ -936,11 +997,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Valley",
+      "word": "Chalk",
       "hint": "Gangsta's Paradise~Coolio",
       "lang": "en",
       "id": 134,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 16",
+      "source": "https://ohhla.com/anonymous/coolio/paradise/gangsta.coo.txt"
     },
     {
       "word": "City",
@@ -950,60 +1012,66 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Memories",
+      "word": "Reasons",
       "hint": "Don't Speak~No Doubt",
       "lang": "en",
       "id": 136,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 20",
+      "source": "https://www.youtube.com/watch?v=EEn2N-0Dkuw"
     },
     {
-      "word": "Film",
+      "word": "Common",
       "hint": "Breakfast at Tiffany's~Deep Blue Something",
       "lang": "en",
       "id": 137,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 28",
+      "source": "https://singa.com/en/artists/deep-blue-something/breakfast-at-tiffanys/jG2LJ/"
     },
     {
-      "word": "Money",
+      "word": "Slave",
       "hint": "Bitter Sweet Symphony~The Verve",
       "lang": "en",
       "id": 138,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 29",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-the-verve/paroles-bitter-sweet-symphony.html"
     },
     {
-      "word": "Candlelight",
+      "word": "Mocha",
       "hint": "Livin' la Vida Loca~Ricky Martin",
       "lang": "en",
       "id": 139,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 29",
+      "source": "https://www.youtube.com/watch?v=vqJNdpmi5pw"
     },
     {
-      "word": "Heart",
+      "word": "Wrong",
       "hint": "What Is Love~Haddaway",
       "lang": "en",
       "id": 140,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Rhythm",
+      "word": "Lyrics",
       "hint": "U Can't Touch This~MC Hammer",
       "lang": "en",
       "id": 141,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 29",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-mc-hammer/paroles-u-can-t-touch-this.html"
     },
     {
-      "word": "Microphone",
+      "word": "Mushroom",
       "hint": "Ice Ice Baby~Vanilla Ice",
       "lang": "en",
       "id": 142,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 29",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-vanilla-ice/paroles-ice-ice-baby.html"
     },
     {
-      "word": "Dance",
+      "word": "Groove",
       "hint": "Gonna Make You Sweat~C+C Music Factory",
       "lang": "en",
       "id": 143,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Forehead",
@@ -1013,18 +1081,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Paranoid",
+      "word": "Tricks",
       "hint": "Basket Case~Green Day",
       "lang": "en",
       "id": 145,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 16",
+      "source": "https://www.greendayauthority.com/music/song/235/basket-case/"
     },
     {
-      "word": "Loser",
+      "word": "Yard",
       "hint": "When I Come Around~Green Day",
       "lang": "en",
       "id": 146,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 28",
+      "source": "https://greenday.fm/music/songs/when-i-come-around/"
     },
     {
       "word": "Restaurant",
@@ -1048,27 +1118,30 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Mountain",
+      "word": "Velvet",
       "hint": "Truly Madly Deeply~Savage Garden",
       "lang": "en",
       "id": 150,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 31",
+      "source": "https://vagalume.mamutecdn.com/savage-garden/truly-madly-deeply.html"
     }
   ],
   "Annees_2000": [
     {
-      "word": "Clock",
+      "word": "Rhyme",
       "hint": "In the End~Linkin Park",
       "lang": "en",
       "id": 151,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 16",
+      "source": "https://lyrics.github.io/db/L/Linkin%20Park/Hybrid%20Theory/In%20the%20End/"
     },
     {
-      "word": "Pressure",
+      "word": "Tightly",
       "hint": "Numb~Linkin Park",
       "lang": "en",
       "id": 152,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 30",
+      "source": "https://www.ohhla.com/anonymous/linkpark/meteora/numb.prk.txt"
     },
     {
       "word": "Tides",
@@ -1078,32 +1151,35 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Stars",
+      "word": "Shine",
       "hint": "Yellow~Coldplay",
       "lang": "en",
       "id": 154,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://www.coldplay.com/song/yellow/"
     },
     {
-      "word": "Kingdom",
+      "word": "King",
       "hint": "Viva la Vida~Coldplay",
       "lang": "en",
       "id": 155,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://www.coldplay.com/song/viva-la-vida/"
     },
     {
-      "word": "Neighbors",
+      "word": "Neighbor",
       "hint": "Hey Ya!~OutKast",
       "lang": "en",
       "id": 156,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://lyricsweb.com/song/outkast/outkast-hey-ya"
     },
     {
-      "word": "Planète",
+      "word": "Survivant",
       "hint": "Plus rien~Les Cowboys Fringants",
       "lang": "fr",
       "id": 157,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Igloos",
@@ -1120,25 +1196,26 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Enfants",
+      "word": "Caissière",
       "hint": "Dégénérations~Mes Aïeux",
       "lang": "fr",
       "id": 160,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.guitar-jam.ca/partition/mes-aieux/degeneration"
     },
     {
-      "word": "Palms",
+      "word": "Arms",
       "hint": "Lose Yourself~Eminem",
       "lang": "en",
       "id": 161,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Together",
+      "word": "Shining",
       "hint": "Umbrella~Rihanna",
       "lang": "en",
       "id": 162,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Party",
@@ -1148,11 +1225,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Sugar",
+      "word": "Champion",
       "hint": "Womanizer~Britney Spears",
       "lang": "en",
       "id": 164,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Telephone",
@@ -1162,46 +1239,48 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Face",
+      "word": "Subway",
       "hint": "You're Beautiful~James Blunt",
       "lang": "en",
       "id": 166,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 31",
+      "source": "https://www.youtube.com/watch?v=yJYcrYnAEoU"
     },
     {
-      "word": "Heart",
+      "word": "Closed",
       "hint": "Bleeding Love~Leona Lewis",
       "lang": "en",
       "id": 167,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Tears",
+      "word": "Smile",
       "hint": "Better in Time~Leona Lewis",
       "lang": "en",
       "id": 168,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Drink",
+      "word": "Shirt",
       "hint": "Just Dance~Lady Gaga",
       "lang": "en",
       "id": 169,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Cards",
+      "word": "Roulette",
       "hint": "Poker Face~Lady Gaga",
       "lang": "en",
       "id": 170,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 30",
+      "source": "https://grammymuseum.s3.amazonaws.com/doc/The_Women_of_Motown_%28MS%29.pdf#page=10"
     },
     {
-      "word": "Bandana",
+      "word": "Louisiana",
       "hint": "Dani California~Red Hot Chili Peppers",
       "lang": "en",
       "id": 171,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Superman",
@@ -1211,11 +1290,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "School",
+      "word": "Arcade",
       "hint": "Photograph~Nickelback",
       "lang": "en",
       "id": 173,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 19",
+      "source": "https://www.youtube.com/watch?v=T3rXdeOvhNE"
     },
     {
       "word": "Heaven",
@@ -1309,11 +1389,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Money",
+      "word": "Monday",
       "hint": "I Gotta Feeling~Black Eyed Peas",
       "lang": "en",
       "id": 187,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Mama",
@@ -1330,11 +1410,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Mirror",
+      "word": "Hesitate",
       "hint": "I'm Yours~Jason Mraz",
       "lang": "en",
       "id": 190,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Guitar",
@@ -1344,32 +1424,35 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Terre",
+      "word": "Sagesse",
       "hint": "Je veux tout~Ariane Moffatt",
       "lang": "fr",
       "id": 192,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.paroles.net/ariane-moffatt/paroles-je-veux-tout"
     },
     {
-      "word": "Garçon",
+      "word": "Langue",
       "hint": "Moi… Lolita~Alizée",
       "lang": "fr",
       "id": 193,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://www.paroles.net/alizee/paroles-moi-lolita"
     },
     {
-      "word": "Force",
+      "word": "Souffle",
       "hint": "Sous le vent~Garou et Céline Dion",
       "lang": "fr",
       "id": 194,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Corps",
+      "word": "Abîme",
       "hint": "Seul~Garou",
       "lang": "fr",
       "id": 195,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.youtube.com/watch?v=-F6W4SK_N7k"
     },
     {
       "word": "Pluie",
@@ -1386,18 +1469,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Visage",
+      "word": "Mensonges",
       "hint": "Le chemin~Kyo et Sita",
       "lang": "fr",
       "id": 198,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Soleil",
+      "word": "Habitude",
       "hint": "J'ai demandé à la lune~Indochine",
       "lang": "fr",
       "id": 199,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Formes",
@@ -1409,18 +1492,18 @@
   ],
   "Annees_2010": [
     {
-      "word": "Scars",
+      "word": "Treasure",
       "hint": "Rolling in the Deep~Adele",
       "lang": "en",
       "id": 201,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Dreams",
+      "word": "Married",
       "hint": "Someone Like You~Adele",
       "lang": "en",
       "id": 202,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "California",
@@ -1430,11 +1513,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Shoes",
+      "word": "Ice",
       "hint": "Uptown Funk~Mark Ronson et Bruno Mars",
       "lang": "en",
       "id": 204,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Paradise",
@@ -1444,18 +1527,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Lingerie",
+      "word": "Sheets",
       "hint": "That's What I Like~Bruno Mars",
       "lang": "en",
       "id": 206,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Maman",
+      "word": "Père",
       "hint": "Papaoutai~Stromae",
       "lang": "fr",
       "id": 207,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Célibataire",
@@ -1465,11 +1548,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Haters",
+      "word": "Late",
       "hint": "Shake It Off~Taylor Swift",
       "lang": "en",
       "id": 209,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Magic",
@@ -1500,18 +1583,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Plastic",
+      "word": "Bag",
       "hint": "Firework~Katy Perry",
       "lang": "en",
       "id": 214,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Tiger",
+      "word": "Tongue",
       "hint": "Roar~Katy Perry",
       "lang": "en",
       "id": 215,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Beach",
@@ -1528,11 +1611,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Phone",
+      "word": "Number",
       "hint": "Call Me Maybe~Carly Rae Jepsen",
       "lang": "en",
       "id": 218,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Mistakes",
@@ -1542,11 +1625,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Mama",
+      "word": "Opinion",
       "hint": "Love Yourself~Justin Bieber",
       "lang": "en",
       "id": 220,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Death",
@@ -1556,18 +1639,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Touch",
+      "word": "Sleep",
       "hint": "Blinding Lights~The Weeknd",
       "lang": "en",
       "id": 222,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Money",
+      "word": "Lately",
       "hint": "Counting Stars~OneRepublic",
       "lang": "en",
       "id": 223,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Bones",
@@ -1584,18 +1667,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Clouds",
+      "word": "Lightning",
       "hint": "Thunder~Imagine Dragons",
       "lang": "en",
       "id": 226,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Heart",
+      "word": "Star",
       "hint": "A Sky Full of Stars~Coldplay",
       "lang": "en",
       "id": 227,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Bird",
@@ -1612,11 +1695,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Room",
+      "word": "Happiness",
       "hint": "Happy~Pharrell Williams",
       "lang": "en",
       "id": 230,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Darkness",
@@ -1696,11 +1779,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Fire",
+      "word": "Phoenix",
       "hint": "Get Lucky~Daft Punk",
       "lang": "en",
       "id": 242,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Curves",
@@ -1710,11 +1793,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Vent",
+      "word": "Souffrance",
       "hint": "Dernière danse~Indila",
       "lang": "fr",
       "id": 244,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Pierre",
@@ -1745,18 +1828,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Vieux",
+      "word": "Doutes",
       "hint": "On va s'aimer encore~Vincent Vallières",
       "lang": "fr",
       "id": 249,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Camion",
+      "word": "Rétroviseur",
       "hint": "L'Amérique pleure~Les Cowboys Fringants",
       "lang": "fr",
       "id": 250,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     }
   ],
   "Annees_2020": [
@@ -1768,18 +1851,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Guitar",
+      "word": "Lipstick",
       "hint": "Shivers~Ed Sheeran",
       "lang": "en",
       "id": 252,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.youtube.com/watch?v=z2_Lrg6rRks"
     },
     {
-      "word": "Floor",
+      "word": "Pretend",
       "hint": "Eyes Closed~Ed Sheeran",
       "lang": "en",
       "id": 253,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.musicchartsarchive.com/singles/ed-sheeran/eyes-closed"
     },
     {
       "word": "Galaxy",
@@ -1831,11 +1916,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Alcohol",
+      "word": "Alcoholic",
       "hint": "Fortnight~Taylor Swift",
       "lang": "en",
       "id": 261,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Pills",
@@ -1859,11 +1944,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Sand",
+      "word": "Hours",
       "hint": "Flowers~Miley Cyrus",
       "lang": "en",
       "id": 265,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Crazy",
@@ -1887,18 +1972,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Blood",
+      "word": "Fame",
       "hint": "Vampire~Olivia Rodrigo",
       "lang": "en",
       "id": 269,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Friends",
+      "word": "Friend",
       "hint": "Bad Idea Right?~Olivia Rodrigo",
       "lang": "en",
       "id": 270,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "June",
@@ -1908,18 +1993,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Drunk",
+      "word": "Wasted",
       "hint": "Stay~The Kid LAROI et Justin Bieber",
       "lang": "en",
       "id": 272,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "California",
+      "word": "Georgia",
       "hint": "Peaches~Justin Bieber",
       "lang": "en",
       "id": 273,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Memory",
@@ -1929,11 +2014,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Room",
+      "word": "Crowded",
       "hint": "Save Your Tears~The Weeknd",
       "lang": "en",
       "id": 275,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Lie",
@@ -1943,11 +2028,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Love",
+      "word": "Compromise",
       "hint": "Sacrifice~The Weeknd",
       "lang": "en",
       "id": 277,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Shop",
@@ -1957,18 +2042,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Selfish",
+      "word": "Escape",
       "hint": "Greedy~Tate McRae",
       "lang": "en",
       "id": 279,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Dreams",
+      "word": "Coffee",
       "hint": "Espresso~Sabrina Carpenter",
       "lang": "en",
       "id": 280,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://lyricsweb.com/song/sabrina-carpenter/sabrina-carpenter-espresso"
     },
     {
       "word": "Makeup",
@@ -1978,11 +2064,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Kiss",
+      "word": "Lips",
       "hint": "Taste~Sabrina Carpenter",
       "lang": "en",
       "id": 282,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Family",
@@ -1992,11 +2078,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Party",
+      "word": "Staircase",
       "hint": "Slow It Down~Benson Boone",
       "lang": "en",
       "id": 284,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Dollar",
@@ -2006,18 +2092,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Boots",
+      "word": "Tires",
       "hint": "Austin~Dasha",
       "lang": "en",
       "id": 286,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Heaven",
+      "word": "Problematic",
       "hint": "Lose Control~Teddy Swims",
       "lang": "en",
       "id": 287,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Vermont",
@@ -2027,18 +2113,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Whiskey",
+      "word": "Neat",
       "hint": "Too Sweet~Hozier",
       "lang": "en",
       "id": 289,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Soul",
+      "word": "Souls",
       "hint": "Stargazing~Myles Smith",
       "lang": "en",
       "id": 290,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Grave",
@@ -2048,11 +2134,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Car",
+      "word": "Sad",
       "hint": "What Was I Made For?~Billie Eilish",
       "lang": "en",
       "id": 292,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Solitude",
@@ -2083,11 +2169,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Nuit",
+      "word": "Corps",
       "hint": "Respire encore~Clara Luciani",
       "lang": "fr",
       "id": 297,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Lien",
@@ -2097,18 +2183,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Rideau",
+      "word": "Ferme",
       "hint": "La fin du show~Les Cowboys Fringants",
       "lang": "fr",
       "id": 299,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.guitar-jam.ca/partition/les-cowboys-fringants/la-fin-du-show"
     },
     {
-      "word": "Head",
+      "word": "Covered",
       "hint": "Confetti~Charlotte Cardin",
       "lang": "en",
       "id": 300,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://charlottecardin.bandcamp.com/track/confetti"
     }
   ],
   "Oldies_60_70": [
@@ -2120,18 +2208,19 @@
       "controle": "source antérieure non revérifiée"
     },
     {
-      "word": "Aquarelle",
+      "word": "Robe",
       "hint": "L'été indien~Joe Dassin",
       "lang": "fr",
       "id": 302,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Sirènes",
+      "word": "Barques",
       "hint": "Alexandrie Alexandra~Claude François",
       "lang": "fr",
       "id": 303,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/claude-francois/alexandrie-alexandra/"
     },
     {
       "word": "Fenêtres",
@@ -2148,18 +2237,19 @@
       "controle": "source antérieure non revérifiée"
     },
     {
-      "word": "Mother",
+      "word": "Mary",
       "hint": "Let It Be~The Beatles",
       "lang": "en",
       "id": 306,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Shadow",
+      "word": "Troubles",
       "hint": "Yesterday~The Beatles",
       "lang": "en",
       "id": 307,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://dmbeatles.com/song.php?song=307"
     },
     {
       "word": "Game",
@@ -2169,18 +2259,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Winter",
+      "word": "Smiles",
       "hint": "Here Comes the Sun~The Beatles",
       "lang": "en",
       "id": 309,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://www.thebeatles.com/here-comes-sun"
     },
     {
-      "word": "Thunder",
+      "word": "Fandango",
       "hint": "Bohemian Rhapsody~Queen",
       "lang": "en",
       "id": 310,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Buddy",
@@ -2190,25 +2281,27 @@
       "controle": "source antérieure non revérifiée"
     },
     {
-      "word": "Mistakes",
+      "word": "Sentence",
       "hint": "We Are the Champions~Queen",
       "lang": "en",
       "id": 312,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Tambourine",
+      "word": "Swing",
       "hint": "Dancing Queen~ABBA",
       "lang": "en",
       "id": 313,
-      "controle": "source antérieure non revérifiée"
+      "controle": "source consultée V30",
+      "source": "https://abbasite.com/discography/"
     },
     {
-      "word": "Honey",
+      "word": "Cheated",
       "hint": "Mamma Mia~ABBA",
       "lang": "en",
       "id": 314,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://abbasite.com/tracks/mamma-mia-2/"
     },
     {
       "word": "Guns",
@@ -2218,18 +2311,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Music",
+      "word": "Walking",
       "hint": "Stayin' Alive~Bee Gees",
       "lang": "en",
       "id": 316,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Eyes",
+      "word": "Warm",
       "hint": "How Deep Is Your Love~Bee Gees",
       "lang": "en",
       "id": 317,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Motion",
@@ -2239,18 +2332,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Heaven",
+      "word": "Greed",
       "hint": "Imagine~John Lennon",
       "lang": "en",
       "id": 319,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://www.johnlennon.com/music/singles/imagine/"
     },
     {
-      "word": "Helmet",
+      "word": "Planet",
       "hint": "Space Oddity~David Bowie",
       "lang": "en",
       "id": 320,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Dolphins",
@@ -2260,11 +2354,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Highway",
+      "word": "Beast",
       "hint": "Hotel California~Eagles",
       "lang": "en",
       "id": 322,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Corner",
@@ -2274,18 +2368,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Drums",
+      "word": "Gold",
       "hint": "Brown Sugar~The Rolling Stones",
       "lang": "en",
       "id": 324,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Darkness",
+      "word": "Red",
       "hint": "Paint It Black~The Rolling Stones",
       "lang": "en",
       "id": 325,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Funeral",
@@ -2302,11 +2396,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "River",
+      "word": "Rolling",
       "hint": "Proud Mary~Creedence Clearwater Revival",
       "lang": "en",
       "id": 328,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Sunny",
@@ -2316,46 +2410,49 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Mountain",
+      "word": "Miner",
       "hint": "Take Me Home, Country Roads~John Denver",
       "lang": "en",
       "id": 330,
-      "controle": "source antérieure non revérifiée"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Forever",
+      "word": "Beginning",
       "hint": "You Are the Sunshine of My Life~Stevie Wonder",
       "lang": "en",
       "id": 331,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-stevie-wonder/paroles-you-are-the-sunshine-of-my-life.html"
     },
     {
-      "word": "Ladder",
+      "word": "Ladders",
       "hint": "Superstition~Stevie Wonder",
       "lang": "en",
       "id": 332,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Trees",
+      "word": "Babies",
       "hint": "What a Wonderful World~Louis Armstrong",
       "lang": "en",
       "id": 333,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-louis-armstrong/paroles-what-a-wonderful-world.html"
     },
     {
-      "word": "Touch",
+      "word": "Slowly",
       "hint": "Unchained Melody~The Righteous Brothers",
       "lang": "en",
       "id": 334,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.lacoccinelle.net/242585-the-righteous-brothers-unchained-melody.html"
     },
     {
-      "word": "Fool",
+      "word": "Fools",
       "hint": "Can't Help Falling in Love~Elvis Presley",
       "lang": "en",
       "id": 335,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Trap",
@@ -2365,81 +2462,83 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Town",
+      "word": "Meal",
       "hint": "YMCA~Village People",
       "lang": "en",
       "id": 337,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Chain",
+      "word": "Lock",
       "hint": "I Will Survive~Gloria Gaynor",
       "lang": "en",
       "id": 338,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Dance",
+      "word": "Street",
       "hint": "Le Freak~Chic",
       "lang": "en",
       "id": 339,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Hiver",
+      "word": "Glace",
       "hint": "Mon pays~Gilles Vigneault",
       "lang": "fr",
       "id": 340,
-      "controle": "source antérieure non revérifiée"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Parler",
+      "word": "Silences",
       "hint": "Les gens de mon pays~Gilles Vigneault",
       "lang": "fr",
       "id": 341,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Glacier",
+      "word": "Blonde",
       "hint": "La complainte du phoque en Alaska~Beau Dommage",
       "lang": "fr",
       "id": 342,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Histoire",
+      "word": "Miroir",
       "hint": "Pour un instant~Harmonium",
       "lang": "fr",
       "id": 343,
-      "controle": "source antérieure non revérifiée"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Misère",
+      "word": "Charbon",
       "hint": "Emmenez-moi~Charles Aznavour",
       "lang": "fr",
       "id": 344,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/charles-aznavour/paroles-emmenez-moi"
     },
     {
-      "word": "Faim",
+      "word": "Ventre",
       "hint": "La Bohème~Charles Aznavour",
       "lang": "fr",
       "id": 345,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Rivière",
+      "word": "Innocents",
       "hint": "La maladie d'amour~Michel Sardou",
       "lang": "fr",
       "id": 346,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Enfants",
+      "word": "Avocat",
       "hint": "Les divorcés~Michel Delpech",
       "lang": "fr",
       "id": 347,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.karafun.com/fr-ca/karaoke/michel-delpech/les-divorces/"
     },
     {
       "word": "Village",
@@ -2472,18 +2571,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Coquillages",
+      "word": "Baisers",
       "hint": "L'amour à la plage~Niagara",
       "lang": "fr",
       "id": 352,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/niagara/paroles-l-amour-a-la-plage"
     },
     {
-      "word": "Guerre",
+      "word": "Bannières",
       "hint": "J'ai vu~Niagara",
       "lang": "fr",
       "id": 353,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Hasard",
@@ -2500,11 +2600,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Misères",
+      "word": "Ignorance",
       "hint": "Envole-moi~Jean-Jacques Goldman",
       "lang": "fr",
       "id": 356,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.paroles.net/jean-jacques-goldman/paroles-envole-moi"
     },
     {
       "word": "Différences",
@@ -2521,11 +2622,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Suitcase",
+      "word": "Windows",
       "hint": "Time After Time~Cyndi Lauper",
       "lang": "en",
       "id": 359,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 30",
+      "source": "https://www.youtube.com/watch?v=wdqDfzUUyTE"
     },
     {
       "word": "Rainbow",
@@ -2584,11 +2686,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Union",
+      "word": "Gina",
       "hint": "Livin' on a Prayer~Bon Jovi",
       "lang": "en",
       "id": 368,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Cowboy",
@@ -2598,11 +2700,11 @@
       "controle": "source antérieure non revérifiée"
     },
     {
-      "word": "Smile",
+      "word": "Promise",
       "hint": "You Give Love a Bad Name~Bon Jovi",
       "lang": "en",
       "id": 370,
-      "controle": "à confirmer"
+      "controle": "remplacement candidat — paroles à confirmer"
     },
     {
       "word": "Words",
@@ -2612,18 +2714,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Tears",
+      "word": "Sparks",
       "hint": "Total Eclipse of the Heart~Bonnie Tyler",
       "lang": "en",
       "id": 372,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Hero",
+      "word": "Simply",
       "hint": "The Best~Tina Turner",
       "lang": "en",
       "id": 373,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Emotion",
@@ -2633,11 +2735,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Radio",
+      "word": "Hungry",
       "hint": "Dancing in the Dark~Bruce Springsteen",
       "lang": "en",
       "id": 375,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Rifle",
@@ -2654,11 +2756,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Mountains",
+      "word": "Fields",
       "hint": "I Still Haven't Found What I'm Looking For~U2",
       "lang": "en",
       "id": 378,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.u2.com/pages/song/i-still-haven-t-found-what-i-m-looking-for"
     },
     {
       "word": "Umbrella",
@@ -2675,11 +2778,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Guitar",
+      "word": "Six-string",
       "hint": "Summer of '69~Bryan Adams",
       "lang": "en",
       "id": 381,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Baby",
@@ -2717,46 +2820,47 @@
       "controle": "à confirmer"
     },
     {
-      "word": "World",
+      "word": "Use",
       "hint": "Sweet Dreams (Are Made of This)~Eurythmics",
       "lang": "en",
       "id": 387,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Pain",
+      "word": "Run",
       "hint": "Tainted Love~Soft Cell",
       "lang": "en",
       "id": 388,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Rival",
+      "word": "Glory",
       "hint": "Eye of the Tiger~Survivor",
       "lang": "en",
       "id": 389,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Train",
+      "word": "Streetlight",
       "hint": "Don't Stop Believin'~Journey",
       "lang": "en",
       "id": 390,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Diamond",
+      "word": "Morning",
       "hint": "The Power of Love~Huey Lewis and the News",
       "lang": "en",
       "id": 391,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Frontières",
+      "word": "Marécages",
       "hint": "Voyage, voyage~Desireless",
       "lang": "fr",
       "id": 392,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/desireless/paroles-voyage-voyage"
     },
     {
       "word": "Ennui",
@@ -2780,11 +2884,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Liberté",
+      "word": "Musicien",
       "hint": "Il jouait du piano debout~France Gall",
       "lang": "fr",
       "id": 396,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Danse",
@@ -2794,18 +2898,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Terre",
+      "word": "Landes",
       "hint": "Les lacs du Connemara~Michel Sardou",
       "lang": "fr",
       "id": 398,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Soleil",
+      "word": "Chaînes",
       "hint": "L'encre de tes yeux~Francis Cabrel",
       "lang": "fr",
       "id": 399,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://www.paroles.net/francis-cabrel/paroles-l-encre-de-tes-yeux"
     },
     {
       "word": "Garçon",
@@ -2859,11 +2964,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Voyage",
+      "word": "Sort",
       "hint": "Il était un petit navire~Traditionnel",
       "lang": "fr",
       "id": 407,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Culotte",
@@ -2901,11 +3006,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Pain",
+      "word": "Picote",
       "hint": "Une poule sur un mur~Traditionnel",
       "lang": "fr",
       "id": 413,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Coucou",
@@ -2922,18 +3027,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Pied",
+      "word": "Nous",
       "hint": "Savez-vous planter les choux ?~Traditionnel",
       "lang": "fr",
       "id": 416,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Moulin",
+      "word": "Fort",
       "hint": "Meunier, tu dors~Traditionnel",
       "lang": "fr",
       "id": 417,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Mironton",
@@ -3083,11 +3188,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Vert",
+      "word": "Rampe",
       "hint": "Le petit ver de terre~Traditionnel",
       "lang": "fr",
       "id": 439,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Nagent",
@@ -3097,11 +3202,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Fenêtre",
+      "word": "Porte",
       "hint": "Dans sa maison un grand cerf~Traditionnel",
       "lang": "fr",
       "id": 441,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Cheval",
@@ -3111,11 +3216,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Éléphants",
+      "word": "Éléphant",
       "hint": "Ah ! Les crocodiles~Traditionnel",
       "lang": "fr",
       "id": 443,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Beurre",
@@ -3160,20 +3265,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Troupeaux",
+      "word": "Tonnerre",
       "hint": "Il pleut, il pleut, bergère~Traditionnel",
       "lang": "fr",
       "id": 450,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     }
   ],
   "Dessins_animes": [
     {
-      "word": "Soleil",
+      "word": "Loin",
       "hint": "Les mystérieuses cités d'or~Générique français",
       "lang": "fr",
       "id": 451,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Robot",
@@ -3183,18 +3288,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Champion",
+      "word": "Dresseur",
       "hint": "Pokémon~Générique français",
       "lang": "fr",
       "id": 453,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Pirate",
+      "word": "Vaisseau",
       "hint": "Albator~Générique français",
       "lang": "fr",
       "id": 454,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Univers",
@@ -3218,18 +3323,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Chapeau",
+      "word": "Toujours",
       "hint": "Inspecteur Gadget~Générique français",
       "lang": "fr",
       "id": 458,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Liberté",
+      "word": "Amérique",
       "hint": "Tom Sawyer~Générique français",
       "lang": "fr",
       "id": 459,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Montagne",
@@ -3253,11 +3358,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Forêt",
+      "word": "Petit",
       "hint": "Bouba~Générique français",
       "lang": "fr",
       "id": 463,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Ami",
@@ -3274,11 +3379,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Magie",
+      "word": "Joie",
       "hint": "Les Schtroumpfs~Générique français",
       "lang": "fr",
       "id": 466,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Tendresse",
@@ -3330,32 +3435,32 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Ancien",
+      "word": "Jungle",
       "hint": "Denver, le dernier dinosaure~Générique français",
       "lang": "fr",
       "id": 474,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Pizza",
+      "word": "Panique",
       "hint": "Les Tortues Ninja~Générique français",
       "lang": "fr",
       "id": 475,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Pouvoir",
+      "word": "Pouvoirs",
       "hint": "Les Maîtres de l'Univers~Générique français",
       "lang": "fr",
       "id": 476,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Éclair",
+      "word": "Extraterrestres",
       "hint": "Cosmocats~Générique français",
       "lang": "fr",
       "id": 477,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Océan",
@@ -3379,11 +3484,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Merveilles",
+      "word": "Secret",
       "hint": "Les mondes engloutis~Générique français",
       "lang": "fr",
       "id": 481,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Bateau",
@@ -3407,11 +3512,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Tristesse",
+      "word": "Sourire",
       "hint": "Princesse Sarah~Générique français",
       "lang": "fr",
       "id": 485,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Volley",
@@ -3521,11 +3626,11 @@
   ],
   "Films_series": [
     {
-      "word": "Job",
+      "word": "Year",
       "hint": "I'll Be There for You~The Rembrandts (Friends)",
       "lang": "en",
       "id": 501,
-      "controle": "source antérieure non revérifiée"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Worries",
@@ -3549,11 +3654,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Heart",
+      "word": "Confidant",
       "hint": "Thank You for Being a Friend~Cynthia Fee (Les Craquantes)",
       "lang": "en",
       "id": 505,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Milkman",
@@ -3626,11 +3731,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Sun",
+      "word": "Driving",
       "hint": "California~Phantom Planet (Newport Beach)",
       "lang": "en",
       "id": 516,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Peace",
@@ -3640,11 +3745,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Room",
+      "word": "Type",
       "hint": "Bad Things~Jace Everett (True Blood)",
       "lang": "en",
       "id": 518,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Water",
@@ -3654,11 +3759,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Prison",
+      "word": "Identity",
       "hint": "I Don't Want to Be~Gavin DeGraw (Les frères Scott)",
       "lang": "en",
       "id": 520,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Lives",
@@ -3696,11 +3801,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Soul",
+      "word": "Lass",
       "hint": "The Skye Boat Song~Bear McCreary (Outlander)",
       "lang": "en",
       "id": 526,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.lyricdown.com/lrc/bear-mccreary-outlander-the-skye-boat-song-extended-feat-raya-yarbrough-12499905"
     },
     {
       "word": "Ghost",
@@ -3745,18 +3851,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Time",
+      "word": "Long",
       "hint": "We Used to Be Friends~The Dandy Warhols (Veronica Mars)",
       "lang": "en",
       "id": 533,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Money",
+      "word": "Bean",
       "hint": "Greenback Boogie~Ima Robot (Suits)",
       "lang": "en",
       "id": 534,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Hillside",
@@ -3908,18 +4014,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Soul",
+      "word": "Worth",
       "hint": "(Everything I Do) I Do It for You~Bryan Adams (Robin des Bois)",
       "lang": "en",
       "id": 556,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Memories",
+      "word": "Bittersweet",
       "hint": "I Will Always Love You~Whitney Houston (Le garde du corps)",
       "lang": "en",
       "id": 557,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Door",
@@ -3936,18 +4042,18 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Sky",
+      "word": "Arizona",
       "hint": "Always Remember Us This Way~Lady Gaga (Une étoile est née)",
       "lang": "en",
       "id": 560,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Touch",
+      "word": "Hungered",
       "hint": "Unchained Melody~The Righteous Brothers (Ghost)",
       "lang": "en",
       "id": 561,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Wings",
@@ -3957,18 +4063,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Palms",
+      "word": "Knees",
       "hint": "Lose Yourself~Eminem (8 Mile)",
       "lang": "en",
       "id": 563,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Dream",
+      "word": "Silent",
       "hint": "Flashdance… What a Feeling~Irene Cara (Flashdance)",
       "lang": "en",
       "id": 564,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Steel",
@@ -3985,18 +4091,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Eyes",
+      "word": "Cool",
       "hint": "She's Like the Wind~Patrick Swayze (Danse lascive)",
       "lang": "en",
       "id": 567,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Motion",
+      "word": "Hourglass",
       "hint": "Take My Breath Away~Berlin (Top Gun)",
       "lang": "en",
       "id": 568,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-berlin/paroles-take-my-breath-away.html"
     },
     {
       "word": "Blood",
@@ -4020,18 +4127,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Music",
+      "word": "Kicked",
       "hint": "Stayin' Alive~Bee Gees (La fièvre du samedi soir)",
       "lang": "en",
       "id": 572,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Car",
+      "word": "Chrome",
       "hint": "Greased Lightnin'~John Travolta (Grease)",
       "lang": "en",
       "id": 573,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Electrifying",
@@ -4097,18 +4204,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Mountains",
+      "word": "Fate",
       "hint": "Rewrite the Stars~Zac Efron et Zendaya (The Greatest Showman)",
       "lang": "en",
       "id": 583,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://thegreatestshowman.fandom.com/wiki/Rewrite_the_Stars"
     },
     {
-      "word": "World",
+      "word": "Colors",
       "hint": "A Million Dreams~Ziv Zaifman (The Greatest Showman)",
       "lang": "en",
       "id": 584,
-      "controle": "à confirmer"
+      "controle": "source consultée",
+      "source": "https://www.ceder.net/recorddb/lyrics.php?LyricsId=3379"
     },
     {
       "word": "Spotlights",
@@ -4125,18 +4234,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Heart",
+      "word": "Crumbles",
       "hint": "Skyfall~Adele (Skyfall)",
       "lang": "en",
       "id": 587,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-adele/paroles-skyfall.html"
     },
     {
-      "word": "Glass",
+      "word": "Storm",
       "hint": "Writing's on the Wall~Sam Smith (Spectre)",
       "lang": "en",
       "id": 588,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Fool",
@@ -4160,25 +4270,25 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Paradise",
+      "word": "Creation",
       "hint": "Pure Imagination~Gene Wilder (Charlie et la chocolaterie)",
       "lang": "en",
       "id": 592,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Pocket",
+      "word": "Phenomenal",
       "hint": "Can't Stop the Feeling!~Justin Timberlake (Les Trolls)",
       "lang": "en",
       "id": 593,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Room",
+      "word": "Clap",
       "hint": "Happy~Pharrell Williams (Détestable moi 2)",
       "lang": "en",
       "id": 594,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Strawberry",
@@ -4188,11 +4298,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Forehead",
+      "word": "Shed",
       "hint": "All Star~Smash Mouth (Shrek)",
       "lang": "en",
       "id": 596,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Chord",
@@ -4216,11 +4326,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Diamond",
+      "word": "Tough",
       "hint": "The Power of Love~Huey Lewis and the News (Retour vers le futur)",
       "lang": "en",
       "id": 600,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     }
   ],
   "Disney": [
@@ -4295,11 +4405,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Musique",
+      "word": "Lagon",
       "hint": "Embrasse-la~La Petite Sirène",
       "lang": "fr",
       "id": 611,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "source consultée lot 21 — mot exact",
+      "source": "https://www.paroles-musique.com/paroles-Disney-Embrasse-la-La-Petite-Sirene-lyrics%2Cp27862"
     },
     {
       "word": "Sorcière",
@@ -4351,11 +4462,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Tambours",
+      "word": "Démons",
       "hint": "Des sauvages~Pocahontas",
       "lang": "fr",
       "id": 619,
-      "controle": "à confirmer"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Corneille",
@@ -4386,11 +4497,12 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Chance",
+      "word": "Hyènes",
       "hint": "Soyez prêtes~Le Roi Lion",
       "lang": "fr",
       "id": 624,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.paroles.net/le-roi-lion/paroles-soyez-pretes"
     },
     {
       "word": "Boulanger",
@@ -4526,11 +4638,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Distance",
+      "word": "Gloire",
       "hint": "Le monde qui est le mien~Hercule",
       "lang": "fr",
       "id": 644,
-      "controle": "à confirmer"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Jugement",
@@ -4540,11 +4652,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Mer",
+      "word": "Horizon",
       "hint": "Le bleu lumière~Vaiana",
       "lang": "fr",
       "id": 646,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Îles",
@@ -4554,11 +4666,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Chat",
+      "word": "Bottines",
       "hint": "Tout le monde veut devenir un cat~Les Aristochats",
       "lang": "fr",
       "id": 648,
-      "controle": "à confirmer"
+      "controle": "source consultée lot 21 — mot exact",
+      "source": "https://www.paroles.net/les-aristochats/paroles-tout-le-monde-veut-devenir-un-cat"
     },
     {
       "word": "Diamants",
@@ -4577,11 +4690,12 @@
   ],
   "Comedies_musicales": [
     {
-      "word": "Pierre",
+      "word": "Verre",
       "hint": "Le temps des cathédrales~Notre-Dame de Paris",
       "lang": "fr",
       "id": 651,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.lacoccinelle.net/1342795-bruno-pelletier-le-temps-des-cathedrales.html"
     },
     {
       "word": "Enfer",
@@ -4605,11 +4719,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Pluie",
+      "word": "Libre",
       "hint": "Vivre~Notre-Dame de Paris",
       "lang": "fr",
       "id": 655,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Désir",
@@ -4619,11 +4733,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Route",
+      "word": "Andalousie",
       "hint": "Bohémienne~Notre-Dame de Paris",
       "lang": "fr",
       "id": 657,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Volcan",
@@ -4633,11 +4747,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Danse",
+      "word": "Sommeil",
       "hint": "Les rois du monde~Roméo et Juliette",
       "lang": "fr",
       "id": 659,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Haine",
@@ -4647,18 +4761,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Ange",
+      "word": "Fils",
       "hint": "On dit dans la rue~Roméo et Juliette",
       "lang": "fr",
       "id": 661,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Aveugle",
+      "word": "Cœurs",
       "hint": "Les beaux, les laids~Roméo et Juliette",
       "lang": "fr",
       "id": 662,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Étoile",
@@ -4682,11 +4796,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Terre",
+      "word": "Boulot",
       "hint": "SOS d'un terrien en détresse~Starmania",
       "lang": "fr",
       "id": 666,
-      "controle": "à confirmer"
+      "controle": "source consultée — lot 09",
+      "source": "https://www.le-chansonnier.com/chanson/starmania/sos-d-un-terrien-en-detresse/"
     },
     {
       "word": "Guitare",
@@ -4717,11 +4832,12 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Insomnie",
+      "word": "Folie",
       "hint": "L'Assasymphonie~Mozart, l'opéra rock",
       "lang": "fr",
       "id": 671,
-      "controle": "à confirmer"
+      "controle": "source consultée — lot 09",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-mozart-l-opera-rock/paroles-l-assasymphonie.html"
     },
     {
       "word": "Lèvres",
@@ -4759,11 +4875,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Révolte",
+      "word": "Nuits",
       "hint": "Ça ira mon amour~1789 : Les Amants de la Bastille",
       "lang": "fr",
       "id": 677,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Sens",
@@ -4850,11 +4966,11 @@
       "controle": "correction conversationnelle non revérifiée"
     },
     {
-      "word": "Pari",
+      "word": "Envie",
       "hint": "Laisse mon peuple s’en aller~Les Dix Commandements",
       "lang": "fr",
       "id": 690,
-      "controle": "correction conversationnelle non revérifiée"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Tigers",
@@ -4864,11 +4980,11 @@
       "controle": "à confirmer"
     },
     {
-      "word": "River",
+      "word": "Pavement",
       "hint": "On My Own~Les Misérables",
       "lang": "en",
       "id": 692,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Wine",
@@ -4885,18 +5001,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Voice",
+      "word": "Spirit",
       "hint": "The Phantom of the Opera~Le Fantôme de l'Opéra",
       "lang": "en",
       "id": 695,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Darkness",
+      "word": "Imagination",
       "hint": "The Music of the Night~Le Fantôme de l'Opéra",
       "lang": "en",
       "id": 696,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Flowers",
@@ -4929,39 +5045,39 @@
   ],
   "Rock": [
     {
-      "word": "Thunder",
+      "word": "Trigger",
       "hint": "Bohemian Rhapsody~Queen",
       "lang": "en",
       "id": 701,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Buddy",
+      "word": "Disgrace",
       "hint": "We Will Rock You~Queen",
       "lang": "en",
       "id": 702,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Tiger",
+      "word": "Gravity",
       "hint": "Don't Stop Me Now~Queen",
       "lang": "en",
       "id": 703,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Season",
+      "word": "Limit",
       "hint": "Highway to Hell~AC/DC",
       "lang": "en",
       "id": 704,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Machine",
+      "word": "Knocking",
       "hint": "You Shook Me All Night Long~AC/DC",
       "lang": "en",
       "id": 705,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Bell",
@@ -4971,18 +5087,19 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Mosquito",
+      "word": "Albino",
       "hint": "Smells Like Teen Spirit~Nirvana",
       "lang": "en",
       "id": 707,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Friend",
+      "word": "Choice",
       "hint": "Come as You Are~Nirvana",
       "lang": "en",
       "id": 708,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.livenirvana.com/songguide/come-as-you-are.html"
     },
     {
       "word": "Cancer",
@@ -4992,53 +5109,55 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Union",
+      "word": "Shot",
       "hint": "Livin' on a Prayer~Bon Jovi",
       "lang": "en",
       "id": 710,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Cowboy",
+      "word": "Loaded",
       "hint": "Wanted Dead or Alive~Bon Jovi",
       "lang": "en",
       "id": 711,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Whiskey",
+      "word": "Vodka",
       "hint": "Bed of Roses~Bon Jovi",
       "lang": "en",
       "id": 712,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.followlyrics.com/lyrics/3338389/Bed-of-Roses"
     },
     {
-      "word": "Smile",
+      "word": "Skies",
       "hint": "Sweet Child o' Mine~Guns N' Roses",
       "lang": "en",
       "id": 713,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Candle",
+      "word": "Restrain",
       "hint": "November Rain~Guns N' Roses",
       "lang": "en",
       "id": 714,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Grass",
+      "word": "Girls",
       "hint": "Paradise City~Guns N' Roses",
       "lang": "en",
       "id": 715,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Darkness",
+      "word": "Newborn",
       "hint": "Paint It Black~The Rolling Stones",
       "lang": "en",
       "id": 716,
-      "controle": "à confirmer"
+      "controle": "source consultée — lot 09",
+      "source": "https://www.euphoriamedia.co.uk/song/The%20Rolling%20Stones/Paint%20It%2C%20Black"
     },
     {
       "word": "Gentleman",
@@ -5048,18 +5167,18 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Radio",
+      "word": "Information",
       "hint": "(I Can't Get No) Satisfaction~The Rolling Stones",
       "lang": "en",
       "id": 718,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Gold",
+      "word": "Piper",
       "hint": "Stairway to Heaven~Led Zeppelin",
       "lang": "en",
       "id": 719,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "word": "Hammer",
@@ -5083,60 +5202,63 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Fish",
+      "word": "Fishbowl",
       "hint": "Wish You Were Here~Pink Floyd",
       "lang": "en",
       "id": 723,
-      "controle": "à confirmer"
+      "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Fever",
+      "word": "Pinprick",
       "hint": "Comfortably Numb~Pink Floyd",
       "lang": "en",
       "id": 724,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Highway",
+      "word": "Hell",
       "hint": "Hotel California~Eagles",
       "lang": "en",
       "id": 725,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Corner",
+      "word": "Flatbed",
       "hint": "Take It Easy~Eagles",
       "lang": "en",
       "id": 726,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Guitar",
+      "word": "Dime",
       "hint": "Summer of '69~Bryan Adams",
       "lang": "en",
       "id": 727,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot exact",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-bryan-adams/paroles-summer-of-69.html"
     },
     {
-      "word": "Baby",
+      "word": "Nothing",
       "hint": "Heaven~Bryan Adams",
       "lang": "en",
       "id": 728,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Mountains",
+      "word": "Devil",
       "hint": "I Still Haven't Found What I'm Looking For~U2",
       "lang": "en",
       "id": 729,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.u2.com/pages/song/i-still-haven-t-found-what-i-m-looking-for"
     },
     {
-      "word": "Thorns",
+      "word": "Shore",
       "hint": "With or Without You~U2",
       "lang": "en",
       "id": 730,
-      "controle": "à confirmer"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.u2.com/pages/song/with-or-without-you"
     },
     {
       "word": "Dust",
@@ -5146,53 +5268,54 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Tanks",
+      "word": "Bombs",
       "hint": "Zombie~The Cranberries",
       "lang": "en",
       "id": 732,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Angel",
+      "word": "Feather",
       "hint": "Creep~Radiohead",
       "lang": "en",
       "id": 733,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Snake",
+      "word": "Stench",
       "hint": "Black Hole Sun~Soundgarden",
       "lang": "en",
       "id": 734,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Superman",
+      "word": "Side",
       "hint": "Kryptonite~3 Doors Down",
       "lang": "en",
       "id": 735,
-      "controle": "à confirmer"
+      "controle": "source consultée — lot 09",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-3-doors-down/paroles-kryptonite.html"
     },
     {
-      "word": "Clock",
+      "word": "Valuable",
       "hint": "In the End~Linkin Park",
       "lang": "en",
       "id": 736,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Pressure",
+      "word": "Smothering",
       "hint": "Numb~Linkin Park",
       "lang": "en",
       "id": 737,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Nightmare",
+      "word": "Grains",
       "hint": "Enter Sandman~Metallica",
       "lang": "en",
       "id": 738,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Trust",
@@ -5202,132 +5325,135 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Loser",
+      "word": "Accuse",
       "hint": "When I Come Around~Green Day",
       "lang": "en",
       "id": 740,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Paranoid",
+      "word": "Whining",
       "hint": "Basket Case~Green Day",
       "lang": "en",
       "id": 741,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Shadow",
+      "word": "Border",
       "hint": "Boulevard of Broken Dreams~Green Day",
       "lang": "en",
       "id": 742,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Eyes",
+      "word": "Save",
       "hint": "Bring Me to Life~Evanescence",
       "lang": "en",
       "id": 743,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     },
     {
-      "word": "Wounds",
+      "word": "Fears",
       "hint": "My Immortal~Evanescence",
       "lang": "en",
       "id": 744,
-      "controle": "à confirmer"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Fire",
+      "word": "Backbeat",
       "hint": "Wonderwall~Oasis",
       "lang": "en",
       "id": 745,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://oasisinet.com/lyrics/wonderwall-2/"
     },
     {
-      "word": "Bed",
+      "word": "Slides",
       "hint": "Don't Look Back in Anger~Oasis",
       "lang": "en",
       "id": 746,
-      "controle": "à confirmer"
+      "controle": "source consultée V29.2",
+      "source": "https://oasisinet.com/lyrics/dont-look-back-in-anger-3/"
     },
     {
-      "word": "Train",
+      "word": "Shadows",
       "hint": "Don't Stop Believin'~Journey",
       "lang": "en",
       "id": 747,
-      "controle": "à confirmer"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Mirror",
+      "word": "Lines",
       "hint": "Dream On~Aerosmith",
       "lang": "en",
       "id": 748,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Sister",
+      "word": "Schoolgirl",
       "hint": "Walk This Way~Aerosmith",
       "lang": "en",
       "id": 749,
-      "controle": "à confirmer"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "River",
+      "word": "Memphis",
       "hint": "Proud Mary~Creedence Clearwater Revival",
       "lang": "en",
       "id": 750,
-      "controle": "à confirmer"
+      "controle": "proposition — paroles à confirmer"
     }
   ],
   "Pop": [
     {
       "id": 751,
-      "word": "Kid",
+      "word": "Round",
       "hint": "Billie Jean~Michael Jackson",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "id": 752,
-      "word": "Midnight",
+      "word": "Creature",
       "hint": "Thriller~Michael Jackson",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 753,
-      "word": "Fight",
+      "word": "Show",
       "hint": "Beat It~Michael Jackson",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 754,
-      "word": "Voice",
+      "word": "Mystery",
       "hint": "Like a Prayer~Madonna",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 755,
-      "word": "Wilderness",
+      "word": "Shiny",
       "hint": "Like a Virgin~Madonna",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 756,
-      "word": "Credit",
+      "word": "Experience",
       "hint": "Material Girl~Madonna",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 757,
-      "word": "Tambourine",
+      "word": "Mood",
       "hint": "Dancing Queen~ABBA",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "source consultée V30",
+      "source": "https://abbasite.com/discography/"
     },
     {
       "id": 758,
@@ -5338,17 +5464,17 @@
     },
     {
       "id": 759,
-      "word": "Guns",
+      "word": "Rio",
       "hint": "Fernando~ABBA",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 760,
-      "word": "Loneliness",
+      "word": "Sign",
       "hint": "…Baby One More Time~Britney Spears",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 761,
@@ -5359,38 +5485,38 @@
     },
     {
       "id": 762,
-      "word": "Poison",
+      "word": "Danger",
       "hint": "Toxic~Britney Spears",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 763,
-      "word": "Scars",
+      "word": "Crystal",
       "hint": "Rolling in the Deep~Adele",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 764,
-      "word": "Dreams",
+      "word": "Settled",
       "hint": "Someone Like You~Adele",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition — paroles à confirmer"
     },
     {
       "id": 765,
-      "word": "California",
+      "word": "Million",
       "hint": "Hello~Adele",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 766,
-      "word": "River",
+      "word": "Changing",
       "hint": "Easy on Me~Adele",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 767,
@@ -5401,108 +5527,112 @@
     },
     {
       "id": 768,
-      "word": "Magic",
+      "word": "Insane",
       "hint": "Blank Space~Taylor Swift",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://taylorswiftswitzerland.ch/index.php/albums/1989-album/1989-songs/blank-space/"
     },
     {
       "id": 769,
-      "word": "Monster",
+      "word": "Tea",
       "hint": "Anti-Hero~Taylor Swift",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "id": 770,
-      "word": "Sapphire",
+      "word": "Polish",
       "hint": "Bejeweled~Taylor Swift",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 771,
-      "word": "Bar",
+      "word": "Conversation",
       "hint": "Shape of You~Ed Sheeran",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.lyricdown.com/lrc/ed-sheeran-ed-sheeran-shape-of-you-official-lyric-video-12443809"
     },
     {
       "id": 772,
-      "word": "Grass",
+      "word": "Barefoot",
       "hint": "Perfect~Ed Sheeran",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 773,
-      "word": "Stranger",
+      "word": "Conversations",
       "hint": "Bad Habits~Ed Sheeran",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 774,
-      "word": "Saturday",
+      "word": "Stretch",
       "hint": "Uptown Funk~Mark Ronson et Bruno Mars",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 775,
-      "word": "Jewelry",
+      "word": "Silk",
       "hint": "That's What I Like~Bruno Mars",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 776,
-      "word": "Paradise",
+      "word": "Testify",
       "hint": "Locked Out of Heaven~Bruno Mars",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://www.lyricdown.com/lrc/bruno-mars-locked-out-of-heaven-9160692"
     },
     {
       "id": 777,
-      "word": "Plastic",
+      "word": "Thin",
       "hint": "Firework~Katy Perry",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "id": 778,
-      "word": "Tiger",
+      "word": "Thunder",
       "hint": "Roar~Katy Perry",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "id": 779,
-      "word": "Cherry",
+      "word": "Chapstick",
       "hint": "I Kissed a Girl~Katy Perry",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "id": 780,
-      "word": "Walls",
+      "word": "Ashes",
       "hint": "Wrecking Ball~Miley Cyrus",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "source consultée — lot 09",
+      "source": "https://lyrics.az/miley-cyrus/bangerz/wrecking-ball.html"
     },
     {
       "id": 781,
-      "word": "Sand",
+      "word": "Paint",
       "hint": "Flowers~Miley Cyrus",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 782,
-      "word": "Galaxy",
+      "word": "Milky",
       "hint": "Levitating~Dua Lipa",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 783,
@@ -5513,31 +5643,32 @@
     },
     {
       "id": 784,
-      "word": "Desire",
+      "word": "Apart",
       "hint": "I Want It That Way~Backstreet Boys",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "source consultée",
+      "source": "https://readdork.com/lyrics/backstreet-boys-i-want-it-that-way-1999"
     },
     {
       "id": 785,
-      "word": "Friends",
+      "word": "Easy",
       "hint": "Wannabe~Spice Girls",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 786,
-      "word": "Love",
+      "word": "Inside",
       "hint": "Believe~Cher",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "id": 787,
-      "word": "Together",
+      "word": "Articles",
       "hint": "Umbrella~Rihanna",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 788,
@@ -5548,59 +5679,59 @@
     },
     {
       "id": 789,
-      "word": "Drink",
+      "word": "Record",
       "hint": "Just Dance~Lady Gaga",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "id": 790,
-      "word": "Cigarette",
+      "word": "Fernando",
       "hint": "Alejandro~Lady Gaga",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 791,
-      "word": "Tattoo",
+      "word": "Mattress",
       "hint": "Closer~The Chainsmokers et Halsey",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 792,
-      "word": "Cash",
+      "word": "Bills",
       "hint": "Cheap Thrills~Sia",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 793,
-      "word": "Bird",
+      "word": "Doorbell",
       "hint": "Chandelier~Sia",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "id": 794,
-      "word": "Number",
+      "word": "Jeans",
       "hint": "Call Me Maybe~Carly Rae Jepsen",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 795,
-      "word": "Nights",
+      "word": "Flashes",
       "hint": "It's All Coming Back to Me Now~Céline Dion",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 796,
-      "word": "Distance",
+      "word": "Spaces",
       "hint": "My Heart Will Go On~Céline Dion",
       "lang": "en",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "id": 797,
@@ -5611,24 +5742,24 @@
     },
     {
       "id": 798,
-      "word": "Maman",
+      "word": "Papa",
       "hint": "Papaoutai~Stromae",
       "lang": "fr",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "id": 799,
-      "word": "Vent",
+      "word": "Douce",
       "hint": "Dernière danse~Indila",
       "lang": "fr",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "id": 800,
-      "word": "Langue",
+      "word": "Faute",
       "hint": "Moi… Lolita~Alizée",
       "lang": "fr",
-      "controle": "suivi conversation, non revérifié"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     }
   ],
   "Country": [
@@ -5647,25 +5778,25 @@
       "controle": "Vér. [20]"
     },
     {
-      "word": "Memories",
+      "word": "Joy",
       "hint": "I Will Always Love You~Dolly Parton",
       "lang": "en",
       "id": 803,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Mountain",
+      "word": "Breeze",
       "hint": "Take Me Home, Country Roads~John Denver",
       "lang": "en",
       "id": 804,
-      "controle": "Vér. [12]"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Water",
+      "word": "Lovely",
       "hint": "Sunshine on My Shoulders~John Denver",
       "lang": "en",
       "id": 805,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Train",
@@ -5675,18 +5806,18 @@
       "controle": "Vér. [21]"
     },
     {
-      "word": "Mind",
+      "word": "Close",
       "hint": "I Walk the Line~Johnny Cash",
       "lang": "en",
       "id": 807,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Desire",
+      "word": "Wild",
       "hint": "Ring of Fire~Johnny Cash",
       "lang": "en",
       "id": 808,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Needle",
@@ -5696,25 +5827,25 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Whiskey",
+      "word": "Fold",
       "hint": "The Gambler~Kenny Rogers",
       "lang": "en",
       "id": 810,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Ocean",
+      "word": "Tender",
       "hint": "Islands in the Stream~Kenny Rogers et Dolly Parton",
       "lang": "en",
       "id": 811,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Skirts",
+      "word": "Shirts",
       "hint": "Man! I Feel Like a Woman!~Shania Twain",
       "lang": "en",
       "id": 812,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Rocket",
@@ -5724,11 +5855,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Dreams",
+      "word": "Looks",
       "hint": "You're Still the One~Shania Twain",
       "lang": "en",
       "id": 814,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Reason",
@@ -5745,11 +5876,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Leather",
+      "word": "Headlights",
       "hint": "Before He Cheats~Carrie Underwood",
       "lang": "en",
       "id": 817,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Cincinnati",
@@ -5759,39 +5890,39 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Funeral",
+      "word": "Senator",
       "hint": "Church Bells~Carrie Underwood",
       "lang": "en",
       "id": 819,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Snake",
+      "word": "Disguise",
       "hint": "Cowboy Casanova~Carrie Underwood",
       "lang": "en",
       "id": 820,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Boots",
+      "word": "Oasis",
       "hint": "Friends in Low Places~Garth Brooks",
       "lang": "en",
       "id": 821,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Rain",
+      "word": "Pitch",
       "hint": "The Thunder Rolls~Garth Brooks",
       "lang": "en",
       "id": 822,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Stars",
+      "word": "Knowing",
       "hint": "The Dance~Garth Brooks",
       "lang": "en",
       "id": 823,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Rodeo",
@@ -5801,11 +5932,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Horse",
+      "word": "Sidekick",
       "hint": "Should've Been a Cowboy~Toby Keith",
       "lang": "en",
       "id": 825,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Flag",
@@ -5822,25 +5953,25 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Freedom",
+      "word": "Pecan",
       "hint": "Chicken Fried~Zac Brown Band",
       "lang": "en",
       "id": 828,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Paradise",
+      "word": "Chair",
       "hint": "Knee Deep~Zac Brown Band",
       "lang": "en",
       "id": 829,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Sand",
+      "word": "Ass",
       "hint": "Toes~Zac Brown Band",
       "lang": "en",
       "id": 830,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Field",
@@ -5850,18 +5981,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Sun",
+      "word": "Towel",
       "hint": "No Shoes, No Shirt, No Problems~Kenny Chesney",
       "lang": "en",
       "id": 832,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://readdork.com/lyrics/kenny-chesney-no-shoes-no-shirt-no-problems-2003"
     },
     {
-      "word": "Bar",
+      "word": "Laugh",
       "hint": "Somewhere with You~Kenny Chesney",
       "lang": "en",
       "id": 833,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Bull",
@@ -5878,18 +6010,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Phone",
+      "word": "Picture",
       "hint": "Need You Now~Lady A",
       "lang": "en",
       "id": 836,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Summer",
+      "word": "Honeysuckle",
       "hint": "American Honey~Lady A",
       "lang": "en",
       "id": 837,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Moonlight",
@@ -5899,18 +6031,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Eyes",
+      "word": "Everywhere",
       "hint": "Amazed~Lonestar",
       "lang": "en",
       "id": 839,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Hair",
+      "word": "Pigtails",
       "hint": "My Front Porch Looking In~Lonestar",
       "lang": "en",
       "id": 840,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Brandy",
@@ -5920,18 +6052,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Wind",
+      "word": "Fall",
       "hint": "Parachute~Chris Stapleton",
       "lang": "en",
       "id": 842,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Coffee",
+      "word": "Plans",
       "hint": "Beautiful Crazy~Luke Combs",
       "lang": "en",
       "id": 843,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Lottery",
@@ -5962,18 +6094,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Curves",
+      "word": "Thirty",
       "hint": "Body Like a Back Road~Sam Hunt",
       "lang": "en",
       "id": 848,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Dollar",
+      "word": "Birkin",
       "hint": "A Bar Song (Tipsy)~Shaboozey",
       "lang": "en",
       "id": 849,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
       "word": "Truck",
@@ -5985,46 +6117,48 @@
   ],
   "Disco": [
     {
-      "word": "Tambourine",
+      "word": "Friday",
       "hint": "Dancing Queen~ABBA",
       "lang": "en",
       "id": 851,
-      "controle": "Vér. [11]"
+      "controle": "source consultée V30",
+      "source": "https://abbasite.com/discography/"
     },
     {
-      "word": "Midnight",
+      "word": "Apartment",
       "hint": "Gimme! Gimme! Gimme!~ABBA",
       "lang": "en",
       "id": 852,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Room",
+      "word": "Master",
       "hint": "Voulez-Vous~ABBA",
       "lang": "en",
       "id": 853,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Morning",
+      "word": "Sunrise",
       "hint": "Summer Night City~ABBA",
       "lang": "en",
       "id": 854,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot confirmé",
+      "source": "https://abbasite.com/tracks/1-summer-night-city-2/"
     },
     {
-      "word": "Music",
+      "word": "Newspaper",
       "hint": "Stayin' Alive~Bee Gees",
       "lang": "en",
       "id": 855,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Motion",
+      "word": "Control",
       "hint": "Night Fever~Bee Gees",
       "lang": "en",
       "id": 856,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Woman",
@@ -6034,25 +6168,27 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Heaven",
+      "word": "Story",
       "hint": "More Than a Woman~Bee Gees",
       "lang": "en",
       "id": 858,
-      "controle": "À vérifier"
+      "controle": "proposition issue de la connaissance des paroles — à confirmer"
     },
     {
-      "word": "Body",
+      "word": "Favorite",
       "hint": "Boogie Shoes~KC and the Sunshine Band",
       "lang": "en",
       "id": 859,
-      "controle": "À vérifier"
+      "controle": "source consultée lot 21 — mot exact",
+      "source": "https://www.lyricdown.com/lrc/kc-the-sunshine-band-boogie-shoes-1978-18075099"
     },
     {
-      "word": "Baby",
+      "word": "Little",
       "hint": "Get Down Tonight~KC and the Sunshine Band",
       "lang": "en",
       "id": 860,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/DSCOYEAR_003/DSCOYEAR_003-02.html"
     },
     {
       "word": "Love",
@@ -6062,18 +6198,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Dance",
+      "word": "Everybody",
       "hint": "Shake Your Booty~KC and the Sunshine Band",
       "lang": "en",
       "id": 862,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Street",
+      "word": "Spinning",
       "hint": "Le Freak~Chic",
       "lang": "en",
       "id": 863,
-      "controle": "À vérifier"
+      "controle": "source consultée lot 22 — mot exact",
+      "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/ESSENTLS_003/ESSENTLS_003-07.html"
     },
     {
       "word": "Stress",
@@ -6083,32 +6220,36 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Hands",
+      "word": "Tune",
       "hint": "Everybody Dance~Chic",
       "lang": "en",
       "id": 865,
-      "controle": "À vérifier"
+      "controle": "source consultée lot 22 — mot exact",
+      "source": "https://readdork.com/lyrics/chic-everybody-dance"
     },
     {
-      "word": "Telephone",
+      "word": "Numbers",
       "hint": "Hot Stuff~Donna Summer",
       "lang": "en",
       "id": 866,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/CASBLNCA_GH1/CASBLNCA_GH1-01.html"
     },
     {
-      "word": "Chance",
+      "word": "Beside",
       "hint": "Last Dance~Donna Summer",
       "lang": "en",
       "id": 867,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://readdork.com/lyrics/donna-summer-last-dance-1978"
     },
     {
-      "word": "Good",
+      "word": "Knows",
       "hint": "I Feel Love~Donna Summer",
       "lang": "en",
       "id": 868,
-      "controle": "À vérifier"
+      "controle": "Paroles vérifiées",
+      "source": "https://www.lyrics.me/en/lyrics/donna-summer/i-feel-love"
     },
     {
       "word": "Cake",
@@ -6125,18 +6266,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Chain",
+      "word": "Alive",
       "hint": "I Will Survive~Gloria Gaynor",
       "lang": "en",
       "id": 871,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Pain",
+      "word": "Dizzy",
       "hint": "Never Can Say Goodbye~Gloria Gaynor",
       "lang": "en",
       "id": 872,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://readdork.com/lyrics/gloria-gaynor-never-can-say-goodbye-1974"
     },
     {
       "word": "Town",
@@ -6146,11 +6288,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Ocean",
+      "word": "Sail",
       "hint": "In the Navy~Village People",
       "lang": "en",
       "id": 874,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Muscles",
@@ -6167,11 +6309,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Bells",
+      "word": "Minds",
       "hint": "September~Earth, Wind & Fire",
       "lang": "en",
       "id": 877,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://readdork.com/lyrics/earth-wind-and-fire-september-1978"
     },
     {
       "word": "Clouds",
@@ -6181,11 +6324,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Crazy",
+      "word": "Believes",
       "hint": "Daddy Cool~Boney M.",
       "lang": "en",
       "id": 879,
-      "controle": "À vérifier"
+      "controle": "source consultée lot 22 — mot exact",
+      "source": "https://www.youtube.com/watch?v=2tS-DKcpUWQ"
     },
     {
       "word": "Russia",
@@ -6202,39 +6346,41 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Rain",
+      "word": "Bouquet",
       "hint": "Sunny~Boney M.",
       "lang": "en",
       "id": 882,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://cs.uwaterloo.ca/~dtompkin/music/track/BONEYM___GH1/BONEYM___GH1-03.html"
     },
     {
-      "word": "Time",
+      "word": "Settle",
       "hint": "Born to Be Alive~Patrick Hernandez",
       "lang": "en",
       "id": 883,
-      "controle": "À vérifier"
+      "controle": "source consultée lot 22 — mot exact",
+      "source": "https://www.paroles.net/patrick-hernandez/paroles-born-to-be-alive"
     },
     {
-      "word": "Fire",
+      "word": "Burn",
       "hint": "Disco Inferno~The Trammps",
       "lang": "en",
       "id": 884,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Heart",
+      "word": "Satisfy",
       "hint": "Don't Leave Me This Way~Thelma Houston",
       "lang": "en",
       "id": 885,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Lightning",
+      "word": "Frightening",
       "hint": "Knock on Wood~Amii Stewart",
       "lang": "en",
       "id": 886,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Night",
@@ -6258,11 +6404,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Rhythm",
+      "word": "Funky",
       "hint": "Shake Your Groove Thing~Peaches & Herb",
       "lang": "en",
       "id": 890,
-      "controle": "À vérifier"
+      "controle": "Paroles vérifiées",
+      "source": "https://lyricsweb.com/song/peaches-herb/peaches-and-herb-shake-your-groove-thing"
     },
     {
       "word": "Spring",
@@ -6286,18 +6433,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "World",
+      "word": "Reveal",
       "hint": "I'm Coming Out~Diana Ross",
       "lang": "en",
       "id": 894,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Sirènes",
+      "word": "Voiles",
       "hint": "Alexandrie Alexandra~Claude François",
       "lang": "fr",
       "id": 895,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Rock",
@@ -6328,55 +6475,58 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Birds",
+      "word": "Sisters",
       "hint": "We Are Family~Sister Sledge",
       "lang": "en",
       "id": 900,
-      "controle": "À vérifier"
+      "controle": "correction éditoriale à vérifier"
     }
   ],
   "Dance_Eurodance": [
     {
-      "word": "Air",
+      "word": "Sensation",
       "hint": "Rhythm Is a Dancer~Snap!",
       "lang": "en",
       "id": 901,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Brain",
+      "word": "Microphone",
       "hint": "The Power~Snap!",
       "lang": "en",
       "id": 902,
-      "controle": "À vérifier"
+      "controle": "paroles officielles vérifiées lot 24",
+      "source": "https://www.youtube.com/watch?v=0WupBjrFD_Q"
     },
     {
-      "word": "Heart",
+      "word": "Right",
       "hint": "What Is Love~Haddaway",
       "lang": "en",
       "id": 903,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "House",
+      "word": "Corvette",
       "hint": "Blue (Da Ba Dee)~Eiffel 65",
       "lang": "en",
       "id": 904,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "People",
+      "word": "Somebody",
       "hint": "Move Your Body~Eiffel 65",
       "lang": "en",
       "id": 905,
-      "controle": "À vérifier"
+      "controle": "paroles consultées lot 25",
+      "source": "https://www.paroles.net/eiffel-65/paroles-move-your-body"
     },
     {
-      "word": "Dream",
+      "word": "Squeeze",
       "hint": "Mr. Vain~Culture Beat",
       "lang": "en",
       "id": 906,
-      "controle": "À vérifier"
+      "controle": "paroles consultées lot 25",
+      "source": "https://www.youtube.com/watch?v=ZMtf_ouMTHw"
     },
     {
       "word": "Vision",
@@ -6393,18 +6543,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Face",
+      "word": "Sorrow",
       "hint": "The Rhythm of the Night~Corona",
       "lang": "en",
       "id": 909,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Music",
+      "word": "Secure",
       "hint": "Be My Lover~La Bouche",
       "lang": "en",
       "id": 910,
-      "controle": "À vérifier"
+      "controle": "Paroles vérifiées",
+      "source": "https://www.youtube.com/watch?v=nzyYm47sbpM"
     },
     {
       "word": "Passion",
@@ -6428,11 +6579,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Feet",
+      "word": "Stompin",
       "hint": "Pump Up the Jam~Technotronic",
       "lang": "en",
       "id": 914,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Dance",
@@ -6449,18 +6600,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Words",
+      "word": "Heartbreaks",
       "hint": "Show Me Love~Robin S.",
       "lang": "en",
       "id": 917,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "Smile",
+      "word": "Brown",
       "hint": "Finally~CeCe Peniston",
       "lang": "en",
       "id": 918,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Mind",
@@ -6470,11 +6621,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Together",
+      "word": "Pretty",
       "hint": "Saturday Night~Whigfield",
       "lang": "en",
       "id": 920,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Talk",
@@ -6491,11 +6642,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Wings",
+      "word": "Fast",
       "hint": "Everytime We Touch~Cascada",
       "lang": "en",
       "id": 923,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://www.allthelyrics.com/lyrics/cascada/everytime_we_touch-lyrics-518465.html"
     },
     {
       "word": "Beat",
@@ -6540,11 +6692,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Club",
+      "word": "Description",
       "hint": "Sexy Bitch~David Guetta et Akon",
       "lang": "en",
       "id": 930,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Overload",
@@ -6561,18 +6713,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Darkness",
+      "word": "Journey",
       "hint": "Wake Me Up~Avicii",
       "lang": "en",
       "id": 933,
-      "controle": "À vérifier"
+      "controle": "paroles consultées lot 25",
+      "source": "https://www.youtube.com/watch?v=IcrbM1l_BoI"
     },
     {
-      "word": "Father",
+      "word": "Younger",
       "hint": "The Nights~Avicii",
       "lang": "en",
       "id": 934,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Feeling",
@@ -6603,11 +6756,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Tattoo",
+      "word": "Rover",
       "hint": "Closer~The Chainsmokers et Halsey",
       "lang": "en",
       "id": 939,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Crash",
@@ -6631,11 +6784,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Lightning",
+      "word": "Watching",
       "hint": "This Is What You Came For~Calvin Harris et Rihanna",
       "lang": "en",
       "id": 943,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Possibilities",
@@ -6645,11 +6798,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Galaxy",
+      "word": "Starlight",
       "hint": "Levitating~Dua Lipa",
       "lang": "en",
       "id": 945,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://www.lyricdown.com/lrc/dua-lipa-dua-lipa-levitating-official-lyrics-video-9955136"
     },
     {
       "word": "Dancefloor",
@@ -6731,18 +6885,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Rhythm",
+      "word": "Fresh",
       "hint": "U Can't Touch This~MC Hammer",
       "lang": "en",
       "id": 957,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Microphone",
+      "word": "Melody",
       "hint": "Ice Ice Baby~Vanilla Ice",
       "lang": "en",
       "id": 958,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://ohhla.com/anonymous/van_fake/extreme/ice_baby.van.txt"
     },
     {
       "word": "Clothes",
@@ -6766,11 +6921,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "City",
+      "word": "Compton",
       "hint": "California Love~2Pac",
       "lang": "en",
       "id": 962,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Mother",
@@ -6794,11 +6949,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Money",
+      "word": "Versace",
       "hint": "Hypnotize~The Notorious B.I.G.",
       "lang": "en",
       "id": 966,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Champagne",
@@ -6843,11 +6998,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Ice",
+      "word": "Pimp",
       "hint": "Drop It Like It's Hot~Snoop Dogg",
       "lang": "en",
       "id": 973,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Party",
@@ -6864,18 +7019,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Jungle",
+      "word": "Roaches",
       "hint": "The Message~Grandmaster Flash and the Furious Five",
       "lang": "en",
       "id": 976,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
-      "word": "School",
+      "word": "Sister",
       "hint": "Walk This Way~Run-DMC",
       "lang": "en",
       "id": 977,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Time",
@@ -6885,11 +7040,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Robot",
+      "word": "Planetary",
       "hint": "Intergalactic~Beastie Boys",
       "lang": "en",
       "id": 979,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Mirage",
@@ -6906,11 +7061,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Neighbors",
+      "word": "Polaroid",
       "hint": "Hey Ya!~OutKast",
       "lang": "en",
       "id": 982,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Feet",
@@ -6920,11 +7075,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Mama",
+      "word": "Terrorism",
       "hint": "Where Is the Love?~Black Eyed Peas",
       "lang": "en",
       "id": 984,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Mazel",
@@ -7011,11 +7166,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Enfance",
+      "word": "Bagnoles",
       "hint": "Petit frère~IAM",
       "lang": "fr",
       "id": 997,
-      "controle": "À vérifier"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Soirée",
@@ -7041,46 +7196,48 @@
   ],
   "Party_karaoke": [
     {
-      "word": "Terre",
+      "word": "Mariage",
       "hint": "Les lacs du Connemara~Michel Sardou",
       "lang": "fr",
       "id": 1001,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Tambourine",
+      "word": "Scene",
       "hint": "Dancing Queen~ABBA",
       "lang": "en",
       "id": 1002,
-      "controle": "Vér. [11]"
+      "controle": "source consultée V30",
+      "source": "https://abbasite.com/discography/"
     },
     {
-      "word": "Honey",
+      "word": "Parted",
       "hint": "Mamma Mia~ABBA",
       "lang": "en",
       "id": 1003,
-      "controle": "À vérifier"
+      "controle": "source consultée V29.2",
+      "source": "https://abbasite.com/tracks/mamma-mia-2/"
     },
     {
-      "word": "Town",
+      "word": "Hang",
       "hint": "YMCA~Village People",
       "lang": "en",
       "id": 1004,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Buddy",
+      "word": "Noise",
       "hint": "We Will Rock You~Queen",
       "lang": "en",
       "id": 1005,
-      "controle": "Ant. [10]"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Thunder",
+      "word": "Reality",
       "hint": "Bohemian Rhapsody~Queen",
       "lang": "en",
       "id": 1006,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Tiger",
@@ -7090,46 +7247,46 @@
       "controle": "Ant. [15]"
     },
     {
-      "word": "Union",
+      "word": "Luck",
       "hint": "Livin' on a Prayer~Bon Jovi",
       "lang": "en",
       "id": 1008,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Train",
+      "word": "Streetlights",
       "hint": "Don't Stop Believin'~Journey",
       "lang": "en",
       "id": 1009,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Hands",
+      "word": "Reaching",
       "hint": "Sweet Caroline~Neil Diamond",
       "lang": "en",
       "id": 1010,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Shoes",
+      "word": "Michelle",
       "hint": "Uptown Funk~Mark Ronson et Bruno Mars",
       "lang": "en",
       "id": 1011,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Friends",
+      "word": "Future",
       "hint": "Wannabe~Spice Girls",
       "lang": "en",
       "id": 1012,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Desire",
+      "word": "Heartache",
       "hint": "I Want It That Way~Backstreet Boys",
       "lang": "en",
       "id": 1013,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Plastic",
@@ -7139,11 +7296,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Trumpet",
+      "word": "Monica",
       "hint": "Mambo No. 5~Lou Bega",
       "lang": "en",
       "id": 1015,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
       "word": "Heart",
@@ -7160,11 +7317,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Microphone",
+      "word": "Collaborate",
       "hint": "Ice Ice Baby~Vanilla Ice",
       "lang": "en",
       "id": 1018,
-      "controle": "À vérifier"
+      "controle": "remplacement proposé — paroles à confirmer"
     },
     {
       "word": "Skirts",
@@ -7174,11 +7331,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Whiskey",
+      "word": "Leather",
       "hint": "Before He Cheats~Carrie Underwood",
       "lang": "en",
       "id": 1020,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Candlelight",
@@ -7202,18 +7359,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Pocket",
+      "word": "Electric",
       "hint": "Can't Stop the Feeling!~Justin Timberlake",
       "lang": "en",
       "id": 1024,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Haters",
+      "word": "Dates",
       "hint": "Shake It Off~Taylor Swift",
       "lang": "en",
       "id": 1025,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Music",
@@ -7223,18 +7380,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Bell",
+      "word": "Hearse",
       "hint": "Back in Black~AC/DC",
       "lang": "en",
       "id": 1027,
-      "controle": "À vérifier"
+      "controle": "candidat — paroles à confirmer"
     },
     {
-      "word": "Highway",
+      "word": "Voices",
       "hint": "Hotel California~Eagles",
       "lang": "en",
       "id": 1028,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Rainbow",
@@ -7244,18 +7401,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Radio",
+      "word": "Tired",
       "hint": "Dancing in the Dark~Bruce Springsteen",
       "lang": "en",
       "id": 1030,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Magasin",
+      "word": "Motel",
       "hint": "La rue principale~Les Colocs",
       "lang": "fr",
       "id": 1031,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://lyricsweb.com/song/les-colocs/les-colocs-la-rue-principale"
     },
     {
       "word": "Dépanneur",
@@ -7265,18 +7423,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Igloos",
+      "word": "Billes",
       "hint": "Les étoiles filantes~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1033,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/les-cowboys-fringants/les-etoiles-filantes/"
     },
     {
-      "word": "Police",
+      "word": "Policiers",
       "hint": "La manifestation~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1034,
-      "controle": "À vérifier"
+      "controle": "correction éditoriale à vérifier"
     },
     {
       "word": "Bière",
@@ -7293,11 +7452,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Glacier",
+      "word": "Cirque",
       "hint": "La complainte du phoque en Alaska~Beau Dommage",
       "lang": "fr",
       "id": 1037,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Guerre",
@@ -7314,11 +7473,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Sirènes",
+      "word": "Barracuda",
       "hint": "Alexandrie Alexandra~Claude François",
       "lang": "fr",
       "id": 1040,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/claude-francois/alexandrie-alexandra/"
     },
     {
       "word": "Inconnus",
@@ -7342,18 +7502,19 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Différences",
+      "word": "Force",
       "hint": "Je te donne~Jean-Jacques Goldman et Michael Jones",
       "lang": "fr",
       "id": 1044,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Coquillages",
+      "word": "Mambo",
       "hint": "L'amour à la plage~Niagara",
       "lang": "fr",
       "id": 1045,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/niagara/paroles-l-amour-a-la-plage"
     },
     {
       "word": "Couronne",
@@ -7370,11 +7531,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Misère",
+      "word": "Colliers",
       "hint": "Emmenez-moi~Charles Aznavour",
       "lang": "fr",
       "id": 1048,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/charles-aznavour/paroles-emmenez-moi"
     },
     {
       "word": "Carnaval",
@@ -7407,18 +7569,18 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Aquarelle",
+      "word": "Automne",
       "hint": "L'été indien~Joe Dassin",
       "lang": "fr",
       "id": 1053,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Inconnus",
+      "word": "Midi",
       "hint": "Les Champs-Élysées~Joe Dassin",
       "lang": "fr",
       "id": 1054,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Voix",
@@ -7435,11 +7597,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Soleil",
+      "word": "Regrets",
       "hint": "L'encre de tes yeux~Francis Cabrel",
       "lang": "fr",
       "id": 1057,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://www.paroles.net/francis-cabrel/paroles-l-encre-de-tes-yeux"
     },
     {
       "word": "Vérité",
@@ -7449,11 +7612,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Sirènes",
+      "word": "Draps",
       "hint": "Alexandrie Alexandra~Claude François",
       "lang": "fr",
       "id": 1059,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/claude-francois/alexandrie-alexandra/"
     },
     {
       "word": "Peur",
@@ -7477,25 +7641,25 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Rivière",
+      "word": "Chanson",
       "hint": "La maladie d'amour~Michel Sardou",
       "lang": "fr",
       "id": 1063,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Terre",
+      "word": "Brûlée",
       "hint": "Les lacs du Connemara~Michel Sardou",
       "lang": "fr",
       "id": 1064,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Différences",
+      "word": "Notes",
       "hint": "Je te donne~Jean-Jacques Goldman et Michael Jones",
       "lang": "fr",
       "id": 1065,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Blues",
@@ -7547,18 +7711,20 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Coquillages",
+      "word": "Casino",
       "hint": "L'amour à la plage~Niagara",
       "lang": "fr",
       "id": 1073,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/niagara/paroles-l-amour-a-la-plage"
     },
     {
-      "word": "Frontières",
+      "word": "Capitales",
       "hint": "Voyage, voyage~Desireless",
       "lang": "fr",
       "id": 1074,
-      "controle": "À vérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/desireless/paroles-voyage-voyage"
     },
     {
       "word": "Ennui",
@@ -7589,11 +7755,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Perles",
+      "word": "Roi",
       "hint": "Ne me quitte pas~Jacques Brel",
       "lang": "fr",
       "id": 1079,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Paris",
@@ -7603,11 +7769,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Chagrins",
+      "word": "Rire",
       "hint": "La Vie en rose~Édith Piaf",
       "lang": "fr",
       "id": 1081,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Souvenirs",
@@ -7617,11 +7783,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Ciel",
+      "word": "Fortune",
       "hint": "L'Hymne à l'amour~Édith Piaf",
       "lang": "fr",
       "id": 1083,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Maman",
@@ -7638,11 +7804,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Crédit",
+      "word": "Dette",
       "hint": "Alors on danse~Stromae",
       "lang": "fr",
       "id": 1086,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Verres",
@@ -7652,11 +7818,11 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Vent",
+      "word": "Miel",
       "hint": "Dernière danse~Indila",
       "lang": "fr",
       "id": 1088,
-      "controle": "À vérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Chaos",
@@ -7673,11 +7839,12 @@
       "controle": "À vérifier"
     },
     {
-      "word": "Garçon",
+      "word": "Langue",
       "hint": "Moi… Lolita~Alizée",
       "lang": "fr",
       "id": 1091,
-      "controle": "À vérifier"
+      "controle": "source consultée",
+      "source": "https://www.paroles.net/alizee/paroles-moi-lolita"
     },
     {
       "word": "Formes",
@@ -7745,11 +7912,11 @@
   ],
   "Amour": [
     {
-      "word": "Flammes",
+      "word": "Valises",
       "hint": "Pour que tu m'aimes encore~Céline Dion",
       "lang": "fr",
       "id": 1101,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Histoire",
@@ -7773,18 +7940,20 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Kiss",
+      "word": "Awake",
       "hint": "I Don't Want to Miss a Thing~Aerosmith",
       "lang": "en",
       "id": 1105,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée",
+      "source": "https://readdork.com/lyrics/aerosmith-i-dont-want-to-miss-a-thing"
     },
     {
-      "word": "Soleil",
+      "word": "Venise",
       "hint": "L'encre de tes yeux~Francis Cabrel",
       "lang": "fr",
       "id": 1106,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée",
+      "source": "https://www.paroles.net/francis-cabrel/paroles-l-encre-de-tes-yeux"
     },
     {
       "word": "River",
@@ -7836,11 +8005,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Crazy",
+      "word": "Edges",
       "hint": "All of Me~John Legend",
       "lang": "en",
       "id": 1114,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée",
+      "source": "https://www.allthelyrics.com/lyrics/john_legend-all_of_me"
     },
     {
       "word": "Dreams",
@@ -7878,11 +8048,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Apple",
+      "word": "Rescue",
       "hint": "You Are the Sunshine of My Life~Stevie Wonder",
       "lang": "en",
       "id": 1120,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-stevie-wonder/paroles-you-are-the-sunshine-of-my-life.html"
     },
     {
       "word": "Perles",
@@ -7899,11 +8070,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Hunger",
+      "word": "Open",
       "hint": "Unchained Melody~The Righteous Brothers",
       "lang": "en",
       "id": 1123,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.lacoccinelle.net/242585-the-righteous-brothers-unchained-melody.html"
     },
     {
       "word": "Heart",
@@ -7920,11 +8092,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Stars",
+      "word": "Jumped",
       "hint": "Yellow~Coldplay",
       "lang": "en",
       "id": 1126,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée",
+      "source": "https://timeline.coldplay.com/lyrics/yellow/"
     },
     {
       "word": "Road",
@@ -8097,11 +8270,11 @@
   ],
   "One Hit Wonders": [
     {
-      "word": "Talking",
+      "word": "Things",
       "hint": "Take On Me~a-ha",
       "lang": "en",
       "id": 1151,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Pain",
@@ -8335,11 +8508,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Cuerpo",
+      "word": "Alegría",
       "hint": "Macarena~Los del Río",
       "lang": "es",
       "id": 1185,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Song",
@@ -8582,11 +8755,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Dimanche",
+      "word": "Saint-Dilon",
       "hint": "La danse à Saint-Dilon~La Bottine Souriante",
       "lang": "fr",
       "id": 1220,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Foin",
@@ -8687,11 +8860,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Glace",
+      "word": "Saisons",
       "hint": "Mon pays~Gilles Vigneault",
       "lang": "fr",
       "id": 1235,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "École",
@@ -8808,25 +8981,27 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Coquillages",
+      "word": "Lambris",
       "hint": "L'amour à la plage~Niagara",
       "lang": "fr",
       "id": 1252,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/niagara/paroles-l-amour-a-la-plage"
     },
     {
-      "word": "Sirènes",
+      "word": "Fièvre",
       "hint": "Alexandrie Alexandra~Claude François",
       "lang": "fr",
       "id": 1253,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/claude-francois/alexandrie-alexandra/"
     },
     {
-      "word": "Inconnus",
+      "word": "Inconnu",
       "hint": "Les Champs-Élysées~Joe Dassin",
       "lang": "fr",
       "id": 1254,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Weather",
@@ -8871,11 +9046,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Baby",
+      "word": "Good",
       "hint": "Walking on Sunshine~Katrina and the Waves",
       "lang": "en",
       "id": 1261,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Danser",
@@ -8906,11 +9081,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Water",
+      "word": "Sand",
       "hint": "Toes~Zac Brown Band",
       "lang": "en",
       "id": 1266,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Sandals",
@@ -8983,11 +9158,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Remember",
+      "word": "Dancing",
       "hint": "September~Earth, Wind & Fire",
       "lang": "en",
       "id": 1277,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Father",
@@ -9004,11 +9179,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Mountain",
+      "word": "Moonshine",
       "hint": "Take Me Home, Country Roads~John Denver",
       "lang": "en",
       "id": 1280,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Temps",
@@ -9137,11 +9312,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Band",
+      "word": "Evenings",
       "hint": "Summer of '69~Bryan Adams",
       "lang": "en",
       "id": 1299,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-bryan-adams/paroles-summer-of-69.html"
     },
     {
       "word": "Forêt",
@@ -9519,11 +9695,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Llorar",
+      "word": "Lluvia",
       "hint": "Vivir mi vida~Marc Anthony",
       "lang": "es",
       "id": 1353,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Labios",
@@ -9864,11 +10040,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Magasin",
+      "word": "Cousines",
       "hint": "La rue principale~Les Colocs",
       "lang": "fr",
       "id": 1402,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://lyricsweb.com/song/les-colocs/les-colocs-la-rue-principale"
     },
     {
       "word": "Miroir",
@@ -9878,11 +10055,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Souvenirs",
+      "word": "Trésor",
       "hint": "Les étoiles filantes~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1404,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/les-cowboys-fringants/les-etoiles-filantes/"
     },
     {
       "word": "Cigarette",
@@ -9899,11 +10077,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Terre",
+      "word": "Planète",
       "hint": "Plus rien~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1407,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Visage",
@@ -9948,11 +10126,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Cirque",
+      "word": "Ennuie",
       "hint": "La complainte du phoque en Alaska~Beau Dommage",
       "lang": "fr",
       "id": 1414,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Frigidaire",
@@ -9969,11 +10147,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Valise",
+      "word": "Bière",
       "hint": "Le shack à Hector~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1417,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Genoux",
@@ -10046,11 +10224,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Cocotiers",
+      "word": "Hawaï",
       "hint": "Hawaïenne~Les Trois Accords",
       "lang": "fr",
       "id": 1428,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Barrières",
@@ -10130,11 +10308,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Guerre",
+      "word": "Policiers",
       "hint": "La manifestation~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1440,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Fille",
@@ -10216,11 +10394,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Différences",
+      "word": "Voix",
       "hint": "Je te donne~Jean-Jacques Goldman et Michael Jones",
       "lang": "fr",
       "id": 1452,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Caramels",
@@ -10321,11 +10499,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Diamond",
+      "word": "Wonder",
       "hint": "A Whole New World~Peabo Bryson et Regina Belle",
       "lang": "en",
       "id": 1467,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Breathe",
@@ -10356,11 +10534,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Change",
+      "word": "Tale",
       "hint": "Beauty and the Beast~Céline Dion et Peabo Bryson",
       "lang": "en",
       "id": 1472,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Voile",
@@ -10568,11 +10746,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Train",
+      "word": "Boulevard",
       "hint": "Don't Stop Believin'~Journey",
       "lang": "en",
       "id": 1502,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Venus",
@@ -10589,11 +10767,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Floor",
+      "word": "Kid",
       "hint": "Billie Jean~Michael Jackson",
       "lang": "en",
       "id": 1505,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Midnight",
@@ -10743,11 +10921,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Money",
+      "word": "Mazel",
       "hint": "I Gotta Feeling~The Black Eyed Peas",
       "lang": "en",
       "id": 1527,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Taxi",
@@ -10792,11 +10970,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Souvenirs",
+      "word": "Bedaine",
       "hint": "Les étoiles filantes~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1534,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/les-cowboys-fringants/les-etoiles-filantes/"
     },
     {
       "word": "Cocotiers",
@@ -10813,11 +10992,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Flammes",
+      "word": "Bouquets",
       "hint": "Pour que tu m'aimes encore~Céline Dion",
       "lang": "fr",
       "id": 1537,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Cigarette",
@@ -10897,11 +11076,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Mind",
+      "word": "Paranoid",
       "hint": "Basket Case~Green Day",
       "lang": "en",
       "id": 1549,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Candle",
@@ -10913,11 +11092,11 @@
   ],
   "Mariage et piste de danse": [
     {
-      "word": "Grass",
+      "word": "Dad",
       "hint": "Perfect~Ed Sheeran",
       "lang": "en",
       "id": 1551,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Curves",
@@ -10941,18 +11120,20 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Music",
+      "word": "Seventeen",
       "hint": "Dancing Queen~ABBA",
       "lang": "en",
       "id": 1555,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée V30",
+      "source": "https://abbasite.com/discography/"
     },
     {
-      "word": "Remember",
+      "word": "Pretender",
       "hint": "September~Earth, Wind & Fire",
       "lang": "en",
       "id": 1556,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://readdork.com/lyrics/earth-wind-and-fire-september-1978"
     },
     {
       "word": "Hunger",
@@ -10976,11 +11157,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Heart",
+      "word": "Reason",
       "hint": "From This Moment On~Shania Twain et Bryan White",
       "lang": "en",
       "id": 1560,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Shoes",
@@ -10997,11 +11178,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Strong",
+      "word": "Chain",
       "hint": "I Will Survive~Gloria Gaynor",
       "lang": "en",
       "id": 1563,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Angry",
@@ -11193,11 +11374,12 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Sirènes",
+      "word": "Phare",
       "hint": "Alexandrie Alexandra~Claude François",
       "lang": "fr",
       "id": 1591,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/claude-francois/alexandrie-alexandra/"
     },
     {
       "word": "Taste",
@@ -11214,11 +11396,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Voile",
+      "word": "Instant",
       "hint": "Sous le vent~Garou et Céline Dion",
       "lang": "fr",
       "id": 1594,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Town",
@@ -11235,11 +11417,11 @@
       "controle": "révision conversationnelle à consolider"
     },
     {
-      "word": "Chagrins",
+      "word": "Mots",
       "hint": "La Vie en rose~Édith Piaf",
       "lang": "fr",
       "id": 1597,
-      "controle": "révision conversationnelle à consolider"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Apple",
@@ -11293,11 +11475,11 @@
       "controle": "proposition à vérifier dans les paroles"
     },
     {
-      "word": "Mountains",
+      "word": "Trees",
       "hint": "Take Me Home, Country Roads~John Denver",
       "lang": "en",
       "id": 1605,
-      "controle": "proposition à vérifier dans les paroles"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "City",
@@ -11307,11 +11489,11 @@
       "controle": "proposition à vérifier dans les paroles"
     },
     {
-      "word": "Desert",
+      "word": "Pink",
       "hint": "Hotel California~Eagles",
       "lang": "en",
       "id": 1607,
-      "controle": "proposition à vérifier dans les paroles"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Highway",
@@ -11363,11 +11545,11 @@
       "controle": "proposition à vérifier dans les paroles"
     },
     {
-      "word": "Sun",
+      "word": "Dreaming",
       "hint": "California Dreamin’~The Mamas & the Papas",
       "lang": "en",
       "id": 1615,
-      "controle": "proposition à vérifier dans les paroles"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Ocean",
@@ -11384,11 +11566,11 @@
       "controle": "proposition à vérifier dans les paroles"
     },
     {
-      "word": "Midnight",
+      "word": "People",
       "hint": "Don't Stop Believin’~Journey",
       "lang": "en",
       "id": 1618,
-      "controle": "proposition à vérifier dans les paroles"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "River",
@@ -11426,25 +11608,26 @@
       "controle": "proposition à vérifier dans les paroles"
     },
     {
-      "word": "Soleil",
+      "word": "Argent",
       "hint": "Santiano~Hugues Aufray",
       "lang": "fr",
       "id": 1624,
-      "controle": "proposition à vérifier dans les paroles"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Pays",
+      "word": "Fruits",
       "hint": "Emmenez-moi~Charles Aznavour",
       "lang": "fr",
       "id": 1625,
-      "controle": "proposition à vérifier dans les paroles"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.paroles.net/charles-aznavour/paroles-emmenez-moi"
     },
     {
-      "word": "Pluie",
+      "word": "Sourire",
       "hint": "Les Champs-Élysées~Joe Dassin",
       "lang": "fr",
       "id": 1626,
-      "controle": "proposition à vérifier dans les paroles"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Chaussettes",
@@ -11475,11 +11658,11 @@
       "controle": "contrôle antérieur rapporté; à revérifier"
     },
     {
-      "word": "Mer",
+      "word": "Bistrot",
       "hint": "Dès que le vent soufflera~Renaud",
       "lang": "fr",
       "id": 1681,
-      "controle": "contrôle antérieur rapporté; à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Enfants",
@@ -11601,11 +11784,11 @@
       "controle": "contrôle antérieur rapporté; à revérifier"
     },
     {
-      "word": "Drums",
+      "word": "Moonlit",
       "hint": "Africa~Toto",
       "lang": "en",
       "id": 1699,
-      "controle": "contrôle antérieur rapporté; à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Town",
@@ -11631,18 +11814,19 @@
       "controle": "à revérifier"
     },
     {
-      "word": "Remember",
+      "word": "Ringing",
       "hint": "September~Earth, Wind & Fire",
       "lang": "en",
       "id": 1632,
-      "controle": "à revérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://readdork.com/lyrics/earth-wind-and-fire-september-1978"
     },
     {
-      "word": "Floor",
+      "word": "Movie",
       "hint": "Billie Jean~Michael Jackson",
       "lang": "en",
       "id": 1633,
-      "controle": "à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "River",
@@ -11799,11 +11983,11 @@
       "controle": "à revérifier"
     },
     {
-      "word": "Scars",
+      "word": "Dark",
       "hint": "Rolling in the Deep~Adele",
       "lang": "en",
       "id": 1656,
-      "controle": "à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Stars",
@@ -12384,11 +12568,11 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Clothes",
+      "word": "Chill",
       "hint": "Complicated~Avril Lavigne",
       "lang": "en",
       "id": 1760,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Dad",
@@ -12694,11 +12878,11 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Corner",
+      "word": "Spotlight",
       "hint": "Losing My Religion~R.E.M.",
       "lang": "en",
       "id": 1804,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Sky",
@@ -13032,18 +13216,18 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Pillow",
+      "word": "Nightmare",
       "hint": "Enter Sandman~Metallica",
       "lang": "en",
       "id": 1852,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Memories",
+      "word": "Childhood",
       "hint": "Sweet Child O' Mine~Guns N' Roses",
       "lang": "en",
       "id": 1853,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Union",
@@ -13074,18 +13258,19 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Heart",
+      "word": "Trust",
       "hint": "Nothing Else Matters~Metallica",
       "lang": "en",
       "id": 1858,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Grass",
+      "word": "Captain",
       "hint": "Paradise City~Guns N' Roses",
       "lang": "en",
       "id": 1859,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "source consultée",
+      "source": "https://lyricsweb.com/song/guns-n-roses/guns-n-roses-paradise-city"
     },
     {
       "word": "Smile",
@@ -13496,11 +13681,11 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Ojos",
+      "word": "Bendición",
       "hint": "Valió la Pena~Marc Anthony",
       "lang": "es",
       "id": 1918,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Bed",
@@ -13771,25 +13956,26 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Chum",
+      "word": "Ami",
       "hint": "Tassez-vous de d'là~Les Colocs",
       "lang": "fr",
       "id": 1957,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Tambourine",
       "hint": "Dancing Queen~ABBA",
       "lang": "en",
       "id": 1958,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "source consultée V30",
+      "source": "https://abbasite.com/discography/"
     },
     {
-      "word": "Hands",
+      "word": "Summer",
       "hint": "Sweet Caroline~Neil Diamond",
       "lang": "en",
       "id": 1959,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Tommy",
@@ -13834,18 +14020,19 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Souvenirs",
+      "word": "Hypothèque",
       "hint": "Les étoiles filantes~Les Cowboys Fringants",
       "lang": "fr",
       "id": 1966,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "source consultée — mot exact",
+      "source": "https://www.karafun.com/fr-ca/karaoke/les-cowboys-fringants/les-etoiles-filantes/"
     },
     {
-      "word": "Magasin",
+      "word": "Centre",
       "hint": "La rue principale~Les Colocs",
       "lang": "fr",
       "id": 1967,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Time",
@@ -13855,11 +14042,11 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Midnight",
+      "word": "Wine",
       "hint": "Don't Stop Believin'~Journey",
       "lang": "en",
       "id": 1969,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Door",
@@ -13932,11 +14119,11 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Mama",
+      "word": "Galileo",
       "hint": "Bohemian Rhapsody~Queen",
       "lang": "en",
       "id": 1980,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Seas",
@@ -13946,11 +14133,11 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Good",
+      "word": "Weekend",
       "hint": "Walking on Sunshine~Katrina & The Waves",
       "lang": "en",
       "id": 1982,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Water",
@@ -14023,18 +14210,18 @@
       "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
     },
     {
-      "word": "Maison",
+      "word": "Menton",
       "hint": "La Ziguezon~La Bottine Souriante",
       "lang": "fr",
       "id": 1993,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Fleurs",
+      "word": "Trésors",
       "hint": "Pour que tu m'aimes encore~Céline Dion",
       "lang": "fr",
       "id": 1994,
-      "controle": "proposition issue des lots antérieurs; paroles et genre à revérifier"
+      "controle": "candidat historique — paroles à vérifier"
     },
     {
       "word": "Band",

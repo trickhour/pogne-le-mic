@@ -1,0 +1,1 @@
+2000 associations, 1280 mots distincts, 720 répétitions. 50 remplacements; 11 sources consultées, 39 à confirmer. Banque JSON et intégration HTML synchronisées. Pas de test navigateur.

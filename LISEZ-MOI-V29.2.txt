@@ -1,0 +1,1 @@
+Contrôle partiel : 2000 associations, 1064 mots distincts avant, 1080 après. 16 remplacements sourcés. Ne constitue pas une certification complète.
