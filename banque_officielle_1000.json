@@ -391,7 +391,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Était mal faite pis j'avais frette-ette",
-    "spotify": "https://open.spotify.com/search/23%20D%C3%A9cembre%20Beau%20Dommage",
+    "spotify": "https://open.spotify.com/track/1CHfc4n8adHnVKCovZiyno",
     "id": 26
   },
   {
@@ -406,7 +406,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Plus la soirée allait",
-    "spotify": "https://open.spotify.com/search/Le%20shack%20%C3%A0%20Hector%20Les%20Cowboys%20Fringants",
+    "spotify": "https://open.spotify.com/track/7iTMoOFlfycfC7d0bQQasQ",
     "id": 27
   },
   {
@@ -421,7 +421,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Mon frère est mort hier au milieu du désert",
-    "spotify": "https://open.spotify.com/search/Plus%20rien%20Les%20Cowboys%20Fringants",
+    "spotify": "https://open.spotify.com/track/5n6rZTnbvFABpuU9cgicDi",
     "id": 28
   },
   {
@@ -436,23 +436,24 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Se gelant l'cul avec une poignée de comparses",
-    "spotify": "https://open.spotify.com/search/La%20manifestation%20Les%20Cowboys%20Fringants",
+    "spotify": "https://open.spotify.com/track/3yVF7harOZSkGCRuRtxdzz",
     "id": 29
   },
   {
     "category": "qc",
-    "word": "CAMION",
+    "word": "CHAGRINS",
     "songs": [
       [
-        "L'Amérique pleure",
-        "Les Cowboys Fringants"
+        "Sèche tes pleurs",
+        "Daniel Bélanger"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Et que j'park mon vieux camion",
-    "spotify": "https://open.spotify.com/search/L%27Am%C3%A9rique%20pleure%20Les%20Cowboys%20Fringants",
-    "id": 30
+    "phrase": "Ses chagrins le jour",
+    "spotify": "https://open.spotify.com/track/3DlTgKZMiNkPa96dbLlfYO",
+    "id": 30,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
@@ -466,7 +467,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Trop d'attentes vaines rendent la vie morose",
-    "spotify": "https://open.spotify.com/search/Tant%20qu%27on%20aura%20de%20l%27amour%20Les%20Cowboys%20Fringants",
+    "spotify": "https://open.spotify.com/track/5AKWl0XiXESwB2zLJiqlQ4",
     "id": 31
   },
   {
@@ -481,23 +482,24 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Y faut que j'voye mon chum",
-    "spotify": "https://open.spotify.com/search/Tassez-vous%20de%20d%27l%C3%A0%20Les%20Colocs",
+    "spotify": "https://open.spotify.com/track/3w5bSQlQzKFUE3osgrMRBT",
     "id": 32
   },
   {
     "category": "qc",
-    "word": "JOB",
+    "word": "BIZARRES",
     "songs": [
       [
-        "Bonyeu",
-        "Les Colocs"
+        "Dis tout sans rien dire",
+        "Daniel Bélanger"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Bonyeu donne-moé une job",
-    "spotify": "https://open.spotify.com/search/Bonyeu%20Les%20Colocs",
-    "id": 33
+    "phrase": "Des histoires bizarres",
+    "spotify": "https://open.spotify.com/track/4A9EmvdM7paBloEQ7u7jVd",
+    "id": 33,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
@@ -511,7 +513,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Je cours plus vite qu'le désespoir",
-    "spotify": "https://open.spotify.com/search/Belz%C3%A9buth%20Les%20Colocs",
+    "spotify": "https://open.spotify.com/track/3nSWM1tOZFZkfG8Tq6JO0t",
     "id": 34
   },
   {
@@ -526,7 +528,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "J'ai perdu mon temps à gagner du temps",
-    "spotify": "https://open.spotify.com/search/Pour%20un%20instant%20Harmonium",
+    "spotify": "https://open.spotify.com/track/0qMGClL4HU13555I805Rno",
     "id": 35
   },
   {
@@ -541,38 +543,40 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Qui avait quelque chose à raconter",
-    "spotify": "https://open.spotify.com/search/Un%20musicien%20parmi%20tant%20d%27autres%20Harmonium",
+    "spotify": "https://open.spotify.com/track/1rAD1fKpVTtdYFyvHVYNAe",
     "id": 36
   },
   {
     "category": "qc",
-    "word": "DANSER",
+    "word": "OIGNONS",
     "songs": [
       [
-        "Ginette",
-        "Beau Dommage"
+        "Toune d’automne",
+        "Les Cowboys Fringants"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "A m'a demandé \"Sais-tu danser?\"",
-    "spotify": "https://open.spotify.com/search/Ginette%20Beau%20Dommage",
-    "id": 37
+    "phrase": "Aux p’tits oignons",
+    "spotify": "https://open.spotify.com/track/6blXidByxxEP8flcxmW1wo",
+    "id": 37,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
-    "word": "BIÈRE",
+    "word": "CAMISOLE",
     "songs": [
       [
-        "Le blues d'la métropole",
-        "Beau Dommage"
+        "Sous-sol",
+        "Les Cowboys Fringants"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Quand y a pus l'goût de boire sa bière",
-    "spotify": "https://open.spotify.com/search/Le%20blues%20d%27la%20m%C3%A9tropole%20Beau%20Dommage",
-    "id": 38
+    "phrase": "Tu chill en camisole",
+    "spotify": "https://open.spotify.com/track/35KvANI1YqXUqC6BtdU0qE",
+    "id": 38,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
@@ -586,23 +590,24 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Gens du pays, c'est votre tour",
-    "spotify": "https://open.spotify.com/search/Gens%20du%20pays%20Gilles%20Vigneault",
+    "spotify": "https://open.spotify.com/track/3N0YhfEdpz30FQb3fvveph",
     "id": 39
   },
   {
     "category": "qc",
-    "word": "BRAS",
+    "word": "PRISONNIER",
     "songs": [
       [
-        "D'amour ou d'amitié",
-        "Céline Dion"
+        "Te quitter",
+        "Daniel Bélanger"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Je rêve de ses bras",
-    "spotify": "https://open.spotify.com/search/D%27amour%20ou%20d%27amiti%C3%A9%20C%C3%A9line%20Dion",
-    "id": 40
+    "phrase": "Prisonnier de mon bonheur infini",
+    "spotify": "https://open.spotify.com/track/5c7uWHYGveyOWqip7T8HCA",
+    "id": 40,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
@@ -616,7 +621,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Un petit qui nous ressemble",
-    "spotify": "https://open.spotify.com/search/On%20ne%20change%20pas%20C%C3%A9line%20Dion",
+    "spotify": "https://open.spotify.com/track/2n9YKMDzUlb3SshoPDSCs9",
     "id": 41
   },
   {
@@ -631,23 +636,24 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Rien qu'en aimant donner",
-    "spotify": "https://open.spotify.com/search/S%27il%20suffisait%20d%27aimer%20C%C3%A9line%20Dion",
+    "spotify": "https://open.spotify.com/track/2xwzMjHJyAzTteuggB72SA",
     "id": 42
   },
   {
     "category": "qc",
-    "word": "ATTENTION",
+    "word": "SATELLITE",
     "songs": [
       [
-        "1990",
-        "Jean Leloup"
+        "Dans un spoutnik",
+        "Daniel Bélanger"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Mesdames et messieurs attention",
-    "spotify": "https://open.spotify.com/search/1990%20Jean%20Leloup",
-    "id": 43
+    "phrase": "Poser là mon satellite",
+    "spotify": "https://open.spotify.com/track/0lxeuVFECdmYqKc4TI6xRW",
+    "id": 43,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
@@ -661,68 +667,72 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "C'est pas facile quand Isabelle te laisse tomber",
-    "spotify": "https://open.spotify.com/search/Isabelle%20Jean%20Leloup",
+    "spotify": "https://open.spotify.com/track/3JeI4tUr2gqkUChQO9iIAj",
     "id": 44
   },
   {
     "category": "qc",
-    "word": "VIVRE",
+    "word": "CERCEAU",
     "songs": [
       [
-        "I Lost My Baby",
-        "Jean Leloup"
+        "Ginette",
+        "Les Trois Accords"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Ah je ne peux vivre sans toi",
-    "spotify": "https://open.spotify.com/search/I%20Lost%20My%20Baby%20Jean%20Leloup",
-    "id": 45
+    "phrase": "Fais-moi sauter dans ton cerceau",
+    "spotify": "https://open.spotify.com/track/52LfoZ8rzbvgwO0CEdQInc",
+    "id": 45,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
-    "word": "PATRON",
+    "word": "MOUCHOIRS",
     "songs": [
       [
-        "La vie est laide",
-        "Jean Leloup"
+        "Chanteur pop",
+        "Les Cowboys Fringants"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Au cou du patron se jeter",
-    "spotify": "https://open.spotify.com/search/La%20vie%20est%20laide%20Jean%20Leloup",
-    "id": 46
+    "phrase": "les mêmes histoires, mouchoirs",
+    "spotify": "https://open.spotify.com/track/1MxHoAUT0P50H0pCNZirrd",
+    "id": 46,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
-    "word": "ÉPAULE",
+    "word": "CHAUFFEUR",
     "songs": [
       [
-        "Rêver mieux",
+        "Les routes du bonheur",
+        "Les Cowboys Fringants"
+      ]
+    ],
+    "lang": "fr",
+    "hintLanguage": "Français",
+    "phrase": "Je suis un chauffeur de van",
+    "spotify": "https://open.spotify.com/track/0O5HQseM3LsE5tRxkbJaJc",
+    "id": 47,
+    "wordValidation": "provisoire : source à revérifier"
+  },
+  {
+    "category": "qc",
+    "word": "CHAMBRE",
+    "songs": [
+      [
+        "Céleste",
         "Daniel Bélanger"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Tu ne demandais qu'une épaule",
-    "spotify": "https://open.spotify.com/search/R%C3%AAver%20mieux%20Daniel%20B%C3%A9langer",
-    "id": 47
-  },
-  {
-    "category": "qc",
-    "word": "AMOUREUX",
-    "songs": [
-      [
-        "Fous n'importe où",
-        "Daniel Bélanger"
-      ]
-    ],
-    "lang": "fr",
-    "hintLanguage": "Français",
-    "phrase": "Tous les deux amoureux fous",
-    "spotify": "https://open.spotify.com/search/Fous%20n%27importe%20o%C3%B9%20Daniel%20B%C3%A9langer",
-    "id": 48
+    "phrase": "Seule dans sa chambre",
+    "spotify": "https://open.spotify.com/track/7JQPZ3XjaQp8w6qWbSurTL",
+    "id": 48,
+    "wordValidation": "provisoire : source à revérifier"
   },
   {
     "category": "qc",
@@ -736,7 +746,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Poussé par le vent",
-    "spotify": "https://open.spotify.com/search/Terre%20promise%20%C3%89ric%20Lapointe",
+    "spotify": "https://open.spotify.com/track/52tKniNLU0f1OwBUBqWwM1",
     "id": 49
   },
   {
@@ -751,7 +761,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Ou bien je me ferme les yeux",
-    "spotify": "https://open.spotify.com/search/Le%20petit%20bonheur%20F%C3%A9lix%20Leclerc",
+    "spotify": "https://open.spotify.com/track/7A1VZ0Oosii5KDeV5XX1qo",
     "id": 50
   },
   {
@@ -831,17 +841,17 @@
   },
   {
     "category": "90",
-    "word": "LARMES",
+    "word": "ATTENTION",
     "songs": [
       [
-        "Sèche tes pleurs",
-        "Daniel Bélanger"
+        "1990",
+        "Jean Leloup"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Toutes les larmes qui tombent",
-    "spotify": "https://open.spotify.com/search/S%C3%A8che%20tes%20pleurs%20Daniel%20B%C3%A9langer",
+    "phrase": "Mesdames et messieurs attention",
+    "spotify": "https://open.spotify.com/search/1990%20Jean%20Leloup",
     "id": 56
   },
   {
