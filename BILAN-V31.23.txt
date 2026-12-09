@@ -1,0 +1,3 @@
+{'christmas': 25, 'qc': 25, '90': 25, '2000': 25, '2010': 25, 'pop': 1, 'cartoon': 25, '2020': 25, 'oldies': 25, 'kids': 25, '80': 25, 'disney': 25}
+Lignes: 276; URL distinctes: 276; mots manquants: 7; mots distincts répétés: 9.
+Aucune nouvelle validation externe. Banque active inchangée (130 selon bilan précédent).

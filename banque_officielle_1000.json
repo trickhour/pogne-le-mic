@@ -90,7 +90,9 @@
     "hintLanguage": "Anglais",
     "phrase": "Decorations of red on a green Christmastree",
     "spotify": "https://open.spotify.com/track/7HpIhKPpjcZFdV0cGuKtiW",
-    "id": 6
+    "id": 6,
+    "wordValidation": "confirmé par source consultée",
+    "lyricsSource": "https://paroles2chansons.lemonde.fr/paroles-elvis-presley/paroles-blue-christmas.html"
   },
   {
     "category": "christmas",
@@ -197,7 +199,9 @@
     "hintLanguage": "Anglais",
     "phrase": "Had a very shiny nose",
     "spotify": "https://open.spotify.com/track/5GX3JGER27DjqsGJKiprbh",
-    "id": 13
+    "id": 13,
+    "wordValidation": "confirmé par source consultée",
+    "lyricsSource": "https://www.autry.com/clubhouse/christmas/geneautry_rudolphsong.php"
   },
   {
     "category": "christmas",
@@ -212,7 +216,9 @@
     "hintLanguage": "Anglais",
     "phrase": "Cause Santa Claus comes tonight",
     "spotify": "https://open.spotify.com/track/505kxhZk6PqZzJIOfitAvh",
-    "id": 14
+    "id": 14,
+    "wordValidation": "confirmé par source consultée",
+    "lyricsSource": "https://www.geneautry.com/clubhouse/christmas/geneautry_hcscsong.php"
   },
   {
     "category": "christmas",
@@ -242,7 +248,9 @@
     "hintLanguage": "Anglais",
     "phrase": "Jingle bells swing and jingle bells ring",
     "spotify": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-    "id": 16
+    "id": 16,
+    "wordValidation": "confirmé par source consultée",
+    "lyricsSource": "https://www.springsteenlyrics.com/lyrics.php?song=jinglebellrock_original"
   },
   {
     "category": "christmas",
@@ -272,7 +280,9 @@
     "hintLanguage": "Anglais",
     "phrase": "Let's hope it's a good one",
     "spotify": "https://open.spotify.com/track/6E2IlhIZDuSM2YKa1YcLSa",
-    "id": 18
+    "id": 18,
+    "wordValidation": "confirmé par source consultée",
+    "lyricsSource": "https://www.johnlennon.com/music/singles/happy-xmas-war-is-over/"
   },
   {
     "category": "christmas",
@@ -287,7 +297,9 @@
     "hintLanguage": "Anglais",
     "phrase": "Simply having a wonderful Christmastime",
     "spotify": "https://open.spotify.com/track/0V1rFqPoyVQGEbtVLv9ev6",
-    "id": 19
+    "id": 19,
+    "wordValidation": "confirmé par source consultée",
+    "lyricsSource": "https://www.paulmccartney.com/discography/songs/all/wonderful-christmastime"
   },
   {
     "category": "christmas",
@@ -347,7 +359,9 @@
     "hintLanguage": "Anglais",
     "phrase": "You better watch out",
     "spotify": "https://open.spotify.com/track/3544cWe94iB2jfu2YiGTzi",
-    "id": 23
+    "id": 23,
+    "wordValidation": "confirmé par source consultée",
+    "lyricsSource": "https://www.springsteenlyrics.com/lyrics.php?song=santaclausiscomintotown"
   },
   {
     "category": "christmas",
@@ -1531,8 +1545,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "When your legs don't work like they used to before",
-    "spotify": "https://open.spotify.com/track/7Fq0BH9zIoMILeKk3QvGEc",
-    "id": 101
+    "spotify": "https://open.spotify.com/track/34gCuhDGsG4bRPIf9bb02f",
+    "id": 101,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1546,8 +1561,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Do you ever feel like a plastic bag?",
-    "spotify": "https://open.spotify.com/track/2B1UU7jdqEtuvFTXPpaiv9",
-    "id": 102
+    "spotify": "https://open.spotify.com/track/4VOW8ttAgUKRkZ5DqZpbH0",
+    "id": 102,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1561,8 +1577,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I got the eye of the tiger, a fighter",
-    "spotify": "https://open.spotify.com/track/3bDGwl0X3EjQmIyFD1uif5",
-    "id": 103
+    "spotify": "https://open.spotify.com/track/27tNWlhdAryQY04Gb2ZhUI",
+    "id": 103,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1577,7 +1594,8 @@
     "hintLanguage": "Anglais",
     "phrase": "never came to the beach or stood by the ocean",
     "spotify": "https://open.spotify.com/track/1UZOjK1BwmwWU14Erba9CZ",
-    "id": 104
+    "id": 104,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1591,8 +1609,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I know you know that I made those mistakes",
-    "spotify": "https://open.spotify.com/track/0JBq4P9Jpp37F1PteCgGL1",
-    "id": 105
+    "spotify": "https://open.spotify.com/track/09CtPGIpYB4BrO8qb1RGsF",
+    "id": 105,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1607,7 +1626,8 @@
     "hintLanguage": "Anglais",
     "phrase": "I never like to admit that I was wrong",
     "spotify": "https://open.spotify.com/track/50kpGaPAhYJ3sGmk6vplg0",
-    "id": 106
+    "id": 106,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1621,8 +1641,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I know she'll be the death of me",
-    "spotify": "https://open.spotify.com/track/3FMrG970E1kUAz2THg91ds",
-    "id": 107
+    "spotify": "https://open.spotify.com/track/64bYIchESwtANfBlwJoK1e",
+    "id": 107,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1637,7 +1658,8 @@
     "hintLanguage": "Anglais",
     "phrase": "I can't sleep until I feel your touch",
     "spotify": "https://open.spotify.com/track/0sf12qNH5qcw8qpgymFOqD",
-    "id": 108
+    "id": 108,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1652,7 +1674,8 @@
     "hintLanguage": "Anglais",
     "phrase": "No more counting dollars, we'll be counting stars",
     "spotify": "https://open.spotify.com/track/18FOej1fd97hYW9aeOrP5M",
-    "id": 109
+    "id": 109,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1667,7 +1690,8 @@
     "hintLanguage": "Anglais",
     "phrase": "I'm waking up to ash and dust",
     "spotify": "https://open.spotify.com/track/2UcidtQue7yZCa6uS2458t",
-    "id": 110
+    "id": 110,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1681,8 +1705,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "You break me down, you build me up, believer",
-    "spotify": "https://open.spotify.com/track/0pqnGHJpmpxLKifKRmU6WP",
-    "id": 111
+    "spotify": "https://open.spotify.com/track/3SUzsJj2KBBbOShwxy7W3w",
+    "id": 111,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1697,7 +1722,8 @@
     "hintLanguage": "Anglais",
     "phrase": "Thunder, feel the thunder, lightning and the thunder",
     "spotify": "https://open.spotify.com/track/1zB4vmk8tFRmM9UULNzbLB",
-    "id": 112
+    "id": 112,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1711,8 +1737,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Cause you light up the path",
-    "spotify": "https://open.spotify.com/track/5t6XqscndyHDRDchPIFLf4",
-    "id": 113
+    "spotify": "https://open.spotify.com/track/7uQvSLhuEEYv9uV3hmr2tv",
+    "id": 113,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1726,8 +1753,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I'm gonna fly like a bird through the night",
-    "spotify": "https://open.spotify.com/track/6rInMYEMt6FKLP1XZoAoqo",
-    "id": 114
+    "spotify": "https://open.spotify.com/track/2s1sdSqGcKxpPr5lCl7jAV",
+    "id": 114,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1742,7 +1770,8 @@
     "hintLanguage": "Anglais",
     "phrase": "I don't need no money",
     "spotify": "https://open.spotify.com/track/7BPw9h8vCIX94N0rjFU12S",
-    "id": 115
+    "id": 115,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1756,8 +1785,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "My father told me",
-    "spotify": "https://open.spotify.com/track/0gQuMoffsOCMfwr2D8FZGf",
-    "id": 116
+    "spotify": "https://open.spotify.com/track/2EVackTHZNT88v6EIzW5NO",
+    "id": 116,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1771,8 +1801,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "My name's Blurryface and I care what you think",
-    "spotify": "https://open.spotify.com/track/5j4aFSx7RQcrh1PXKuesTg",
-    "id": 117
+    "spotify": "https://open.spotify.com/track/2IlMqsfzqzr5S6vGYEduIx",
+    "id": 117,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1786,8 +1817,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I was scared of dentists and the dark",
-    "spotify": "https://open.spotify.com/track/1vKRlgQrvi0Pntf5VqQ3qp",
-    "id": 118
+    "spotify": "https://open.spotify.com/track/40ewcYemYHFAG4CGc1KtPK",
+    "id": 118,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1801,8 +1833,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "worship like a dog at the shrine of your lies",
-    "spotify": "https://open.spotify.com/track/1CS7Sd1u5tWkstBhpssyjP",
-    "id": 119
+    "spotify": "https://open.spotify.com/track/5hRNtgdE7K47IbFsNVConB",
+    "id": 119,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1816,8 +1849,9 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "My house in Budapest, my hidden treasure chest",
-    "spotify": "https://open.spotify.com/track/01oR91e0LAcZRiKYWq3zX8",
-    "id": 120
+    "spotify": "https://open.spotify.com/track/7JQj7yK0fylI4NdmR6nX6X",
+    "id": 120,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1832,7 +1866,8 @@
     "hintLanguage": "Anglais",
     "phrase": "We're up all night to get lucky",
     "spotify": "https://open.spotify.com/track/69kOkLUCkxIZYexIgSG8rq",
-    "id": 121
+    "id": 121,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1847,7 +1882,8 @@
     "hintLanguage": "Français",
     "phrase": "Il était brun, le teint basané",
     "spotify": "https://open.spotify.com/track/1MqzIgGsHP4cNjPboevsfq",
-    "id": 122
+    "id": 122,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1862,7 +1898,8 @@
     "hintLanguage": "Français",
     "phrase": "Y’a des signes d’espoir dans les regards",
     "spotify": "https://open.spotify.com/track/3DHi3fz6yRG8Z3ssWotC0d",
-    "id": 123
+    "id": 123,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
@@ -1877,22 +1914,25 @@
     "hintLanguage": "Français",
     "phrase": "Les habits qui brillent",
     "spotify": "https://open.spotify.com/track/1zI5FmHNmrIVKj3KhlZNdZ",
-    "id": 124
+    "id": 124,
+    "spotifyValidation": "Lien recensé dans la conversation, à vérifier"
   },
   {
     "category": "2010",
-    "word": "DOUTES",
+    "word": "CADILLACS",
     "songs": [
       [
-        "On va s'aimer encore",
-        "Vincent Vallières"
+        "Royals",
+        "Lorde"
       ]
     ],
-    "lang": "fr",
-    "hintLanguage": "Français",
-    "phrase": "Au travers des doutes",
-    "spotify": "https://open.spotify.com/track/3WUMhxfVpHWgXonyjwRds0",
-    "id": 125
+    "lang": "en",
+    "hintLanguage": "Anglais",
+    "phrase": "Royals — Lorde",
+    "spotify": "https://open.spotify.com/track/3l6dT7jxtG5tMaB1Qv5Ppn",
+    "id": 125,
+    "sourceParoles": "https://paroles2chansons.lemonde.fr/paroles-lorde/paroles-royals.html",
+    "spotifyValidation": "Lien recensé, non revérifié en ligne"
   },
   {
     "category": "2020",
@@ -1906,7 +1946,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I took an arrow to the heart",
-    "spotify": "https://open.spotify.com/track/78iTcR76y0HtG0aFmO1M7l",
+    "spotify": "https://open.spotify.com/search/Shivers%20Ed%20Sheeran",
     "id": 126
   },
   {
@@ -1921,7 +1961,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Just dancing with my eyes closed",
-    "spotify": "https://open.spotify.com/track/7zDjUS4239G06Rgt1kilo5",
+    "spotify": "https://open.spotify.com/search/Eyes%20Closed%20Ed%20Sheeran",
     "id": 127
   },
   {
@@ -1936,7 +1976,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Gravity's holding me back",
-    "spotify": "https://open.spotify.com/track/4LRPiXqCikLlN15c3yImP7",
+    "spotify": "https://open.spotify.com/search/As%20It%20Was%20Harry%20Styles",
     "id": 128
   },
   {
@@ -1951,7 +1991,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I drove through the suburbs",
-    "spotify": "https://open.spotify.com/track/6LH3tFNCs5nbOgtYKh7Bpz",
+    "spotify": "https://open.spotify.com/search/Drivers%20License%20Olivia%20Rodrigo",
     "id": 129
   },
   {
@@ -1966,7 +2006,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Bloodsucker",
-    "spotify": "https://open.spotify.com/track/4Lq9OK2zvk5ioJTkuKutiU",
+    "spotify": "https://open.spotify.com/search/Vampire%20Olivia%20Rodrigo",
     "id": 130
   },
   {
@@ -1981,7 +2021,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "about is you, late nights in the middle of June",
-    "spotify": "https://open.spotify.com/track/1USDlQomyDvFLN5hEFKVdo",
+    "spotify": "https://open.spotify.com/search/Heat%20Waves%20Glass%20Animals",
     "id": 131
   },
   {
@@ -1996,7 +2036,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I get drunk, wake up, I'm wasted still",
-    "spotify": "https://open.spotify.com/track/5HCyWlXZPP0y6Gqq8TgA20",
+    "spotify": "https://open.spotify.com/search/Stay%20The%20Kid%20LAROI%20et%20Justin%20Bieber",
     "id": 132
   },
   {
@@ -2011,7 +2051,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I got my peaches out in Georgia",
-    "spotify": "https://open.spotify.com/track/0DC9rezXYy5AIi3SWbtD2t",
+    "spotify": "https://open.spotify.com/search/Peaches%20Justin%20Bieber",
     "id": 133
   },
   {
@@ -2026,7 +2066,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I miss you more than life",
-    "spotify": "https://open.spotify.com/track/3mVZMDBFT5EjUut8wcRFHx",
+    "spotify": "https://open.spotify.com/search/Ghost%20Justin%20Bieber",
     "id": 134
   },
   {
@@ -2041,7 +2081,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Save your tears for another day",
-    "spotify": "https://open.spotify.com/track/7L5044KC4NiPzls0zQ7Fqt",
+    "spotify": "https://open.spotify.com/search/Save%20Your%20Tears%20The%20Weeknd",
     "id": 135
   },
   {
@@ -2056,7 +2096,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I'm blind, I'm blind",
-    "spotify": "https://open.spotify.com/track/7szuecWAPwGoV1e5vGu8tl",
+    "spotify": "https://open.spotify.com/search/In%20Your%20Eyes%20The%20Weeknd",
     "id": 136
   },
   {
@@ -2071,7 +2111,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Mummy don't know Daddy's getting hot",
-    "spotify": "https://open.spotify.com/track/28mWjudmjh5E4GSqL899qj",
+    "spotify": "https://open.spotify.com/search/Unholy%20Sam%20Smith%20et%20Kim%20Petras",
     "id": 137
   },
   {
@@ -2086,7 +2126,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I would want myself",
-    "spotify": "https://open.spotify.com/track/3rUGC1vUpkDG9CZFHMur1t",
+    "spotify": "https://open.spotify.com/search/Greedy%20Tate%20McRae",
     "id": 138
   },
   {
@@ -2101,7 +2141,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Say you can't sleep, baby, I know",
-    "spotify": "https://open.spotify.com/track/4Rb95OxMhBXRnCiFC843OR",
+    "spotify": "https://open.spotify.com/search/Espresso%20Sabrina%20Carpenter",
     "id": 139
   },
   {
@@ -2116,7 +2156,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Heartbreak is one thing, my ego's another",
-    "spotify": "https://open.spotify.com/track/4MGWdPBsghVz4tH4gdStQe",
+    "spotify": "https://open.spotify.com/search/Please%20Please%20Please%20Sabrina%20Carpenter",
     "id": 140
   },
   {
@@ -2131,7 +2171,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Somebody pour me up a double shot of whiskey",
-    "spotify": "https://open.spotify.com/track/5fZJQrFKWQLb7FpJXZ1g7K",
+    "spotify": "https://open.spotify.com/search/A%20Bar%20Song%20%28Tipsy%29%20Shaboozey",
     "id": 141
   },
   {
@@ -2146,7 +2186,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Did your truck break down?",
-    "spotify": "https://open.spotify.com/track/5g1uw6VYdYPxw1eLsUtzjM",
+    "spotify": "https://open.spotify.com/search/Austin%20Dasha",
     "id": 142
   },
   {
@@ -2161,7 +2201,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "And I love Vermont, but it's the season of the",
-    "spotify": "https://open.spotify.com/track/0mflMxspEfB0VbI1kyLiAv",
+    "spotify": "https://open.spotify.com/search/Stick%20Season%20Noah%20Kahan",
     "id": 143
   },
   {
@@ -2176,7 +2216,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I take my whiskey neat",
-    "spotify": "https://open.spotify.com/track/6LwdQsg68Z1g1wIfGVM5Le",
+    "spotify": "https://open.spotify.com/search/Too%20Sweet%20Hozier",
     "id": 144
   },
   {
@@ -2191,7 +2231,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Love me to my bones",
-    "spotify": "https://open.spotify.com/track/3Vr3zh0r7ALn8VLqCiRR10",
+    "spotify": "https://open.spotify.com/search/Stargazing%20Myles%20Smith",
     "id": 145
   },
   {
@@ -2206,7 +2246,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "We should stick together",
-    "spotify": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB",
+    "spotify": "https://open.spotify.com/search/Birds%20of%20a%20Feather%20Billie%20Eilish",
     "id": 146
   },
   {
@@ -2221,7 +2261,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Sur ton pouce et la peau de ton dos",
-    "spotify": "https://open.spotify.com/track/47mbSlJWpLhj82JEO2yhtJ",
+    "spotify": "https://open.spotify.com/search/Le%20reste%20Clara%20Luciani",
     "id": 147
   },
   {
@@ -2236,7 +2276,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Et si l’averse nous touche toi et moi",
-    "spotify": "https://open.spotify.com/track/5wXkbtZO1HsOQ1P75zi35p",
+    "spotify": "https://open.spotify.com/search/Beau-papa%20Vianney",
     "id": 148
   },
   {
@@ -2251,7 +2291,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Déposant doucement le micro",
-    "spotify": "https://open.spotify.com/track/5UrNvwWNKGhpfuI6c1kH58",
+    "spotify": "https://open.spotify.com/search/La%20fin%20du%20show%20Les%20Cowboys%20Fringants",
     "id": 149
   },
   {
@@ -2266,7 +2306,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I feel like a zombie",
-    "spotify": "https://open.spotify.com/track/3sUqZOj8G1yKvHEzEZQqtb",
+    "spotify": "https://open.spotify.com/search/Confetti%20Charlotte%20Cardin",
     "id": 150
   },
   {
@@ -2281,7 +2321,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Almost heaven, West Virginia",
-    "spotify": "https://open.spotify.com/track/1YYhDizHx7PnDhAhko6cDS",
+    "spotify": "https://open.spotify.com/search/Take%20Me%20Home%2C%20Country%20Roads%20John%20Denver",
     "id": 151
   },
   {
@@ -2296,7 +2336,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "It'll rain a sunny day",
-    "spotify": "https://open.spotify.com/track/4K5VK3eLs1uUGCSwYUfQV3",
+    "spotify": "https://open.spotify.com/search/Have%20You%20Ever%20Seen%20the%20Rain%20Creedence%20Clearwater%20Revival",
     "id": 152
   },
   {
@@ -2311,7 +2351,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "On aimerait mieux cueillir le raisin",
-    "spotify": "https://open.spotify.com/track/1zkkFplEmSpTLueASowOTl",
+    "spotify": "https://open.spotify.com/search/Le%20lundi%20au%20soleil%20Claude%20Fran%C3%A7ois",
     "id": 153
   },
   {
@@ -2326,7 +2366,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Take a sad song and make it better",
-    "spotify": "https://open.spotify.com/track/1eT2CjXwFXNx6oY5ydvzKU",
+    "spotify": "https://open.spotify.com/search/Hey%20Jude%20The%20Beatles",
     "id": 154
   },
   {
@@ -2341,7 +2381,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Mother Mary comes to me",
-    "spotify": "https://open.spotify.com/track/5V1AHQugSTASVez5ffJtFo",
+    "spotify": "https://open.spotify.com/search/Let%20It%20Be%20The%20Beatles",
     "id": 155
   },
   {
@@ -2356,7 +2396,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "All my troubles seemed so far away",
-    "spotify": "https://open.spotify.com/track/3BQHpFgAp4l80e1XslIjNI",
+    "spotify": "https://open.spotify.com/search/Yesterday%20The%20Beatles",
     "id": 156
   },
   {
@@ -2371,7 +2411,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "It's easy",
-    "spotify": "https://open.spotify.com/track/0BWoyGLDhDwvFtTOntc6ko",
+    "spotify": "https://open.spotify.com/search/All%20You%20Need%20Is%20Love%20The%20Beatles",
     "id": 157
   },
   {
@@ -2386,7 +2426,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Little darling, it's been a long cold lonely winter",
-    "spotify": "https://open.spotify.com/track/2lpzszb00J977krNrv6VhF",
+    "spotify": "https://open.spotify.com/search/Here%20Comes%20the%20Sun%20The%20Beatles",
     "id": 158
   },
   {
@@ -2401,7 +2441,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "No time for losers",
-    "spotify": "https://open.spotify.com/track/088irNe7lnmQLZ3c4Vkqf2",
+    "spotify": "https://open.spotify.com/search/We%20Are%20the%20Champions%20Queen",
     "id": 159
   },
   {
@@ -2416,7 +2456,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "You come to me on a summer breeze",
-    "spotify": "https://open.spotify.com/track/4TdSHAU1DTYRKSreiTIPcU",
+    "spotify": "https://open.spotify.com/search/How%20Deep%20Is%20Your%20Love%20Bee%20Gees",
     "id": 160
   },
   {
@@ -2431,7 +2471,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "there is movement all around",
-    "spotify": "https://open.spotify.com/track/0oUm4SzZ3ZMGFrBDhM6qsh",
+    "spotify": "https://open.spotify.com/search/Night%20Fever%20Bee%20Gees",
     "id": 161
   },
   {
@@ -2446,7 +2486,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Imagine there's no heaven",
-    "spotify": "https://open.spotify.com/track/6FB1DztAAnPJFhRFUOgHME",
+    "spotify": "https://open.spotify.com/search/Imagine%20John%20Lennon",
     "id": 162
   },
   {
@@ -2461,7 +2501,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Ground Control to Major Tom",
-    "spotify": "https://open.spotify.com/track/6Of2pmhidAo1cveRkhoQOe",
+    "spotify": "https://open.spotify.com/search/Space%20Oddity%20David%20Bowie",
     "id": 163
   },
   {
@@ -2476,7 +2516,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I, I will be king",
-    "spotify": "https://open.spotify.com/track/6JiyyPHmzvcsNW0M9u0Oxn",
+    "spotify": "https://open.spotify.com/search/Heroes%20David%20Bowie",
     "id": 164
   },
   {
@@ -2491,7 +2531,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Gold Coast slave ship bound for cotton fields",
-    "spotify": "https://open.spotify.com/track/34K7nU8EWQIRI93RfqhdRJ",
+    "spotify": "https://open.spotify.com/search/Brown%20Sugar%20The%20Rolling%20Stones",
     "id": 165
   },
   {
@@ -2506,7 +2546,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "And our love become a funeral pyre",
-    "spotify": "https://open.spotify.com/track/7e5phZXSPhkBvAusWRUdvZ",
+    "spotify": "https://open.spotify.com/search/Light%20My%20Fire%20The%20Doors",
     "id": 166
   },
   {
@@ -2521,7 +2561,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "There's a killer on the road",
-    "spotify": "https://open.spotify.com/track/7AfeYUHeZLHgoyBDauhUG2",
+    "spotify": "https://open.spotify.com/search/Riders%20on%20the%20Storm%20The%20Doors",
     "id": 167
   },
   {
@@ -2536,7 +2576,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Rolling on the river",
-    "spotify": "https://open.spotify.com/track/6yJrKmoexuAfYicHMxWMmM",
+    "spotify": "https://open.spotify.com/search/Proud%20Mary%20Creedence%20Clearwater%20Revival",
     "id": 168
   },
   {
@@ -2551,7 +2591,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "I see trees of green",
-    "spotify": "https://open.spotify.com/track/3q5GFPmdC1aziciIgXIWP4",
+    "spotify": "https://open.spotify.com/search/What%20a%20Wonderful%20World%20Louis%20Armstrong",
     "id": 169
   },
   {
@@ -2566,7 +2606,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "Wise men say only fools rush in",
-    "spotify": "https://open.spotify.com/track/44AyOl4qVkzS48vBsbNXaC",
+    "spotify": "https://open.spotify.com/search/Can%27t%20Help%20Falling%20in%20Love%20Elvis%20Presley",
     "id": 170
   },
   {
@@ -2581,7 +2621,7 @@
     "lang": "en",
     "hintLanguage": "Anglais",
     "phrase": "We're caught in a trap",
-    "spotify": "https://open.spotify.com/track/3lc0Cn04AOVG0oev4n2001",
+    "spotify": "https://open.spotify.com/search/Suspicious%20Minds%20Elvis%20Presley",
     "id": 171
   },
   {
@@ -2596,26 +2636,23 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Mon pays ce n'est pas un pays, c'est l'hiver",
-    "spotify": "https://open.spotify.com/track/50Kn09Gl3s9ixAS3xZXtnd",
+    "spotify": "https://open.spotify.com/search/Mon%20pays%20Gilles%20Vigneault",
     "id": 172
   },
   {
     "category": "oldies",
-    "word": "CAILLOUX",
+    "word": "PAROLES",
     "songs": [
       [
-        "Gros Pierre",
+        "Les gens de mon pays",
         "Gilles Vigneault"
       ]
     ],
     "lang": "fr",
     "hintLanguage": "Français",
-    "phrase": "Dans le chemin des cailloux",
-    "spotify": "https://open.spotify.com/track/1Rc8WTpfjODahAD5W9IwKF",
-    "id": 173,
-    "phraseType": "extrait",
-    "wordValidation": "confirmé",
-    "lyricsSource": "https://www.paroles.net/gilles-vigneault/paroles-gros-pierre"
+    "phrase": "Ce sont gens de paroles",
+    "spotify": "https://open.spotify.com/search/Les%20gens%20de%20mon%20pays%20Gilles%20Vigneault",
+    "id": 173
   },
   {
     "category": "oldies",
@@ -2629,7 +2666,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Si tu voyais mon avocat",
-    "spotify": "https://open.spotify.com/track/71vMzLnLUgmaVXIPh4JNmW",
+    "spotify": "https://open.spotify.com/search/Les%20divorc%C3%A9s%20Michel%20Delpech",
     "id": 174
   },
   {
@@ -2644,7 +2681,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Caramels, bonbons et chocolats",
-    "spotify": "https://open.spotify.com/track/23qEZIpU5HEbaoN5chm2cF",
+    "spotify": "https://open.spotify.com/search/Paroles%2C%20paroles%20Dalida",
     "id": 175
   },
   {
@@ -3424,7 +3461,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Goldorak, c’est lui le prince du ciel",
-    "spotify": "https://open.spotify.com/search/Goldorak%20G%C3%A9n%C3%A9rique%20fran%C3%A7ais",
+    "spotify": "https://open.spotify.com/track/5ssQcgllRUnp4CXKtMdLUJ",
     "id": 227
   },
   {
@@ -3439,7 +3476,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "des méchants et des gentils",
-    "spotify": "https://open.spotify.com/search/Candy%20G%C3%A9n%C3%A9rique%20fran%C3%A7ais",
+    "spotify": "https://open.spotify.com/track/4X2dXpzKy8kJTLNevUvjMj",
     "id": 228
   },
   {
@@ -3589,7 +3626,7 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Jusqu’au creux de la Terre",
-    "spotify": "https://open.spotify.com/search/Les%20mondes%20engloutis%20G%C3%A9n%C3%A9rique%20fran%C3%A7ais",
+    "spotify": "https://open.spotify.com/track/5YSAMSXFBdoy5J5IFuzB3Z",
     "id": 238
   },
   {
@@ -3769,8 +3806,9 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "Un jour je serai le meilleur dresseur",
-    "spotify": "https://open.spotify.com/search/Pok%C3%A9mon%20%E2%80%93%20Attrapez-les%20tous%20%21%20Jean-Marc%20Anthony%20Kabeya%20%28g%C3%A9n%C3%A9rique%20fran%C3%A7ais%29",
-    "id": 250
+    "spotify": "https://open.spotify.com/track/6PRujzKEGE28nbTCUSefgm",
+    "id": 250,
+    "spotifyValidation": "Lien récupéré du suivi V31.16, non vérifié en ligne"
   },
   {
     "category": "series",
@@ -6004,8 +6042,9 @@
     "lang": "fr",
     "hintLanguage": "Français",
     "phrase": "que j’ai compté mes doigts",
-    "spotify": "https://open.spotify.com/search/Papaoutai%20Stromae",
-    "id": 399
+    "spotify": "https://open.spotify.com/track/2HzeNKASsJiGOH5TLsS8yH",
+    "id": 399,
+    "spotifyValidation": "Piste identifiée sur Spotify"
   },
   {
     "category": "pop",

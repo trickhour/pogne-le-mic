@@ -87,11 +87,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Enfants",
+      "word": "Boucher",
       "hint": "La légende de saint Nicolas~Traditionnel",
       "lang": "fr",
       "id": 13,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.07; mot unique",
+      "source": "https://www.paroles.net/chants-de-noel/paroles-la-legende-de-saint-nicolas"
     },
     {
       "word": "Chantons",
@@ -106,7 +107,8 @@
       "hint": "White Christmas~Bing Crosby",
       "lang": "en",
       "id": 15,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.07; mot unique",
+      "source": "https://www.lyricdown.com/lrc/bing-crosby-white-christmas-from-holiday-inn-9749660"
     },
     {
       "word": "Toys",
@@ -120,7 +122,8 @@
       "hint": "I'll Be Home for Christmas~Bing Crosby",
       "lang": "en",
       "id": 17,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.07; mot unique",
+      "source": "https://www.muzikum.eu/en/bing-crosby/ill-be-home-for-christmas-lyrics"
     },
     {
       "word": "Signs",
@@ -135,7 +138,8 @@
       "hint": "Winter Wonderland~Dean Martin",
       "lang": "en",
       "id": 19,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.07; mot unique",
+      "source": "https://www.lyricdown.com/lrc/dean-martin-winter-wonderland-18880588"
     },
     {
       "word": "Drink",
@@ -477,11 +481,12 @@
       "source": "https://www.karafun.com/fr-ca/karaoke/harmonium/un-musicien-parmi-tant-d-autres/"
     },
     {
-      "word": "Soleil",
+      "word": "Oreilles",
       "hint": "Dixie~Harmonium",
       "lang": "fr",
       "id": 65,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.08; mot unique",
+      "source": "https://www.recifra.com/harmonium/dixie/"
     },
     {
       "word": "Glacier",
@@ -548,12 +553,12 @@
       "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Télévision",
+      "word": "Studio",
       "hint": "Des mots qui sonnent~Céline Dion",
       "lang": "fr",
       "id": 75,
-      "controle": "source consultée lot 27",
-      "source": "https://www.celinedion.com/discography/on-ne-change-pas/"
+      "controle": "source consultée V31.08; mot unique",
+      "source": "https://www.celinedion.com/fr/discography/dion-chante-plamondon-fr/"
     },
     {
       "word": "Rêve",
@@ -663,11 +668,12 @@
       "source": "https://www.paroles.net/ariane-moffatt/paroles-je-veux-tout"
     },
     {
-      "word": "Nuit",
+      "word": "Plancher",
       "hint": "Réverbère~Ariane Moffatt",
       "lang": "fr",
       "id": 90,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.08; mot unique",
+      "source": "https://www.paroles.net/ariane-moffatt/paroles-reverbere"
     },
     {
       "word": "Vieux",
@@ -677,11 +683,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Prison",
+      "word": "Jaloux",
       "hint": "N'importe quoi~Éric Lapointe",
       "lang": "fr",
       "id": 92,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.08; mot unique",
+      "source": "https://www.paroles.net/eric-lapointe/paroles-n-importe-quoi-eri"
     },
     {
       "word": "Route",
@@ -698,18 +705,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Minuit",
+      "word": "Invisible",
       "hint": "Les yeux du cœur~Gerry Boulet",
       "lang": "fr",
       "id": 95,
-      "controle": "candidat historique — paroles à vérifier"
+      "controle": "source consultée V31.08; mot unique",
+      "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/les-yeux-du-coeur/"
     },
     {
-      "word": "Vagues",
+      "word": "Poire",
       "hint": "Un beau grand bateau~Gerry Boulet",
       "lang": "fr",
       "id": 96,
-      "controle": "candidat historique — paroles à vérifier"
+      "controle": "source consultée V31.08; mot unique",
+      "source": "https://www.gerryboulet.qc.ca/music/rendez-vous-doux/track/un-beau-grand-bateau/"
     },
     {
       "word": "Chanteur",
@@ -719,11 +728,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Avion",
+      "word": "Parachute",
       "hint": "Lindberg~Robert Charlebois",
       "lang": "fr",
       "id": 98,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.15",
+      "source": "https://www.youtube.com/watch?v=FXxefMwZCZ4"
     },
     {
       "word": "Fossé",
@@ -733,20 +743,22 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Chemin",
+      "word": "Rochers",
       "hint": "Moi mes souliers~Félix Leclerc",
       "lang": "fr",
       "id": 100,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.09",
+      "source": "https://www.paroles-musique.com/paroles-Felix-Leclerc-Moi-mes-souliers-lyrics%2Cp022055741"
     }
   ],
   "Annees_90": [
     {
-      "word": "Chaos",
+      "word": "Innocence",
       "hint": "Désenchantée~Mylène Farmer",
       "lang": "fr",
       "id": 101,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.09",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-mylene-farmer/paroles-desenchantee.html"
     },
     {
       "word": "Lifetime",
@@ -1218,11 +1230,12 @@
       "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Party",
+      "word": "Private",
       "hint": "Don't Stop the Music~Rihanna",
       "lang": "en",
       "id": 163,
-      "controle": "à confirmer"
+      "controle": "source consultée V31.11; mot unique",
+      "source": "https://www.youtube.com/watch?v=OfWIGJpOih8"
     },
     {
       "word": "Champion",
@@ -1254,11 +1267,12 @@
       "controle": "remplacement candidat — paroles à confirmer"
     },
     {
-      "word": "Smile",
+      "word": "Knock",
       "hint": "Better in Time~Leona Lewis",
       "lang": "en",
       "id": 168,
-      "controle": "correction éditoriale à vérifier"
+      "controle": "confirmé V31.10",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-leona-lewis/paroles-better-in-time.html"
     },
     {
       "word": "Shirt",
@@ -1298,11 +1312,12 @@
       "source": "https://www.youtube.com/watch?v=T3rXdeOvhNE"
     },
     {
-      "word": "Heaven",
+      "word": "Atmosphere",
       "hint": "Drops of Jupiter~Train",
       "lang": "en",
       "id": 174,
-      "controle": "à confirmer"
+      "controle": "confirmé V31.10",
+      "source": "https://www.youtube.com/watch?v=F4Yy3oVdMMI"
     },
     {
       "word": "Shadow",
@@ -1319,11 +1334,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Head",
+      "word": "Alley",
       "hint": "Sex on Fire~Kings of Leon",
       "lang": "en",
       "id": 177,
-      "controle": "à confirmer"
+      "controle": "confirmé V31.12",
+      "source": "https://www.youtube.com/watch?v=RF0HhrwIwp0"
     },
     {
       "word": "Room",
@@ -1618,11 +1634,12 @@
       "controle": "candidat historique — paroles à vérifier"
     },
     {
-      "word": "Mistakes",
+      "word": "Forgiveness",
       "hint": "Sorry~Justin Bieber",
       "lang": "en",
       "id": 219,
-      "controle": "à confirmer"
+      "controle": "confirmé",
+      "source": "https://gist.github.com/faizaaulia/86e755e7ea6b915e01e5931d4dbc8b02"
     },
     {
       "word": "Opinion",
@@ -1667,11 +1684,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Lightning",
+      "word": "Classes",
       "hint": "Thunder~Imagine Dragons",
       "lang": "en",
       "id": 226,
-      "controle": "correction éditoriale à vérifier"
+      "controle": "confirmé",
+      "source": "https://jillness.github.io/sentiment_data.html"
     },
     {
       "word": "Star",
@@ -1730,11 +1748,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Candle",
+      "word": "Chords",
       "hint": "Stressed Out~Twenty One Pilots",
       "lang": "en",
       "id": 235,
-      "controle": "à confirmer"
+      "controle": "confirmé",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-twenty-one-pilots/paroles-stressed-out.html"
     },
     {
       "word": "Magician",
@@ -1744,11 +1763,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Sun",
+      "word": "Ceiling",
       "hint": "Let Her Go~Passenger",
       "lang": "en",
       "id": 237,
-      "controle": "à confirmer"
+      "controle": "confirmé",
+      "source": "https://www.lyricdown.com/lyrics/passenger-passenger-let-her-go-6920254"
     },
     {
       "word": "Shrine",
@@ -1881,18 +1901,20 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Time",
+      "word": "Eclipse",
       "hint": "Houdini~Dua Lipa",
       "lang": "en",
       "id": 256,
-      "controle": "à confirmer"
+      "controle": "confirmé",
+      "source": "https://www.scribd.com/document/861164211/Radical-Optimism"
     },
     {
-      "word": "Diamonds",
+      "word": "Outfit",
       "hint": "Dance the Night~Dua Lipa",
       "lang": "en",
       "id": 257,
-      "controle": "à confirmer"
+      "controle": "confirmé",
+      "source": "https://www.scribd.com/document/861164211/Radical-Optimism"
     },
     {
       "word": "River",
@@ -2049,12 +2071,12 @@
       "controle": "correction éditoriale à vérifier"
     },
     {
-      "word": "Coffee",
+      "word": "Vacation",
       "hint": "Espresso~Sabrina Carpenter",
       "lang": "en",
       "id": 280,
-      "controle": "source consultée",
-      "source": "https://lyricsweb.com/song/sabrina-carpenter/sabrina-carpenter-espresso"
+      "controle": "confirmé",
+      "source": "https://paroles2chansons.lemonde.fr/paroles-sabrina-carpenter/paroles-espresso.html"
     },
     {
       "word": "Makeup",
@@ -2806,11 +2828,12 @@
       "controle": "à confirmer"
     },
     {
-      "word": "Feet",
+      "word": "Guilty",
       "hint": "Careless Whisper~George Michael",
       "lang": "en",
       "id": 385,
-      "controle": "à confirmer"
+      "controle": "confirmé",
+      "source": "https://www.youtube.com/watch?v=W94hAT6RV1U"
     },
     {
       "word": "Rules",

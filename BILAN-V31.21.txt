@@ -1,0 +1,1 @@
+V31.21 : Pokémon ajouté à la banque active avec le lien du suivi antérieur, non revérifié. Les 25 pistes de dessins animés recensées sont conservées dans SUIVI-DESSINS-ANIMES-V31.16.csv. Seules quatre correspondent aux titres actifs; les 21 autres nécessitent une association mot/paroles et un remplacement contrôlé. Aucun lien déclaré vérifié en ligne. Aucun test navigateur.
