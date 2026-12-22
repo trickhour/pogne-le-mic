@@ -76,3 +76,73 @@
 
 #p33App .p33stage>h2,#p33App .p33stage>p,#p33App .p33stage>.p33word{filter:drop-shadow(0 2px 5px #13051e);text-shadow:0 2px 8px #10031b}
 #p33App .p33stage .p33answer{background:#160e23df}
+
+/* V33.2 — le sélecteur devient un véritable plateau de jeu disco. */
+#p33App.p33hub{
+ background:radial-gradient(ellipse at 50% 39%,#13031f8c 0%,#13031f38 48%,transparent 78%),url('stage.jpg') center center/cover fixed;
+}
+#p33App.p33hub .p33wrap{max-width:1070px;padding:12px clamp(14px,4vw,56px) 22px;}
+#p33App.p33hub .p33hubnav{background:none;box-shadow:none;border:0;border-radius:0;padding:0!important;justify-content:space-between;flex-wrap:nowrap;}
+#p33App.p33hub .p33hubnav button{
+ background:linear-gradient(180deg,#4d145be8,#20092fee);border:1px solid #ffce74;border-radius:100px;
+ color:#fff3d4;box-shadow:0 0 12px #ec3edb6b,inset 0 1px 1px #ffffff48;font-size:13px;min-height:38px;padding:8px 16px;
+}
+#p33App.p33hub .p33toast{position:fixed;left:50%;top:3px;transform:translateX(-50%);z-index:2;background:#24102c;border-radius:12px;padding:7px 14px;max-width:70vw;box-shadow:0 0 15px #f6c56f66}
+#p33App.p33hub .p33toast:empty{display:none}
+#p33App.p33hub .p33hubhero{display:grid;justify-items:center;text-align:center;gap:4px;margin:0 auto 15px}
+#p33App.p33hub .p33hublogo{width:min(100%,560px);height:auto;display:block;filter:drop-shadow(0 0 16px #f523cb7d);border-radius:20px}
+#p33App.p33hub .p33hubhero h1{
+ font:900 clamp(23px,3.5vw,36px)/1.15 'Bowlby One SC','Arial Black',system-ui,sans-serif;text-transform:uppercase;
+ letter-spacing:1px;color:#ffe29b;text-shadow:0 2px 0 #853313,0 3px 0 #4e1130,0 0 18px #ff4397;
+}
+#p33App.p33hub .p33hubsubtitle{color:#fff4ff;font-size:12px;font-weight:900;letter-spacing:.20em;text-shadow:0 0 10px #fc27f4;}
+#p33App.p33hub .p33modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px;}
+#p33App.p33hub button.p33mode{
+ --light:#ff58ce;--deep:#7c225f;--dark:#340a36;
+ position:relative;display:grid;grid-template-columns:62px minmax(0,1fr) 19px;align-items:center;justify-items:start;gap:14px;
+ text-align:left;min-height:106px;padding:12px 16px;border:2px solid #ffdb89;border-radius:20px;
+ background:linear-gradient(180deg,#ffffff30 0%,transparent 29%),linear-gradient(125deg,var(--deep),var(--dark) 75%);
+ color:#fff8ef;box-shadow:0 4px 0 #4e1d17,0 6px 0 #b16e33,0 0 22px var(--light),inset 0 0 15px var(--light),inset 0 2px 1px #fff7c982;
+ overflow:hidden;transition:transform .17s,box-shadow .17s;
+}
+#p33App.p33hub button[data-id="time"]{--light:#49dfff;--deep:#13518b;--dark:#161e54}
+#p33App.p33hub button[data-id="duel"]{--light:#ff7059;--deep:#9b254a;--dark:#4e1435}
+#p33App.p33hub button[data-id="jackpot"]{--light:#ffc04c;--deep:#934318;--dark:#472321}
+#p33App.p33hub button[data-id="wild"]{--light:#c47aff;--deep:#7835a3;--dark:#3d1357}
+#p33App.p33hub button[data-id="recognize"]{--light:#4bffc6;--deep:#1a7666;--dark:#13363d}
+#p33App.p33hub button.p33mode::before{content:"";position:absolute;inset:4px;border:1px solid #ffe1a03f;border-radius:15px;pointer-events:none;}
+#p33App.p33hub button.p33mode:hover,#p33App.p33hub button.p33mode:focus-visible{transform:translateY(-2px);box-shadow:0 5px 0 #673019,0 7px 0 #d89546,0 0 35px var(--light),inset 0 0 25px var(--light);border-color:#fff5c9}
+#p33App.p33hub button.p33mode:active{transform:translateY(3px);box-shadow:0 1px 0 #673019,0 2px 0 #d89546,0 0 15px var(--light)}
+#p33App.p33hub .p33modeicon{
+ display:grid;place-items:center;width:62px;height:62px;border:2px solid #ffe19a;border-radius:50%;
+ font-size:33px;line-height:1;background:radial-gradient(circle at 35% 25%,var(--deep),#1e092e 80%);
+ box-shadow:0 0 14px var(--light),inset 0 0 10px #ffdab668;text-shadow:0 3px 5px #13051b;
+}
+#p33App.p33hub button.p33mode .p33modecopy{display:grid;gap:5px;min-height:0;padding:0;background:none;width:100%;position:relative}
+#p33App.p33hub .p33modecopy strong{
+ font:900 clamp(17px,2.15vw,22px)/1.15 'Bowlby One SC','Arial Black',system-ui,sans-serif;
+ text-transform:uppercase;letter-spacing:-.015em;color:#fff1b6;text-shadow:0 2px 0 #69292b,0 0 8px var(--light);overflow-wrap:anywhere;
+}
+#p33App.p33hub .p33modecopy span{font:650 13px/1.32 system-ui,sans-serif;color:#fff6fb;text-shadow:0 1px 2px #20072b}
+#p33App.p33hub .p33modearrow{font:900 34px/1 system-ui;color:#ffe19a;text-shadow:0 0 12px var(--light)}
+#p33App.p33hub .p33hubresume{display:flex;justify-content:center;margin:0 0 13px;}
+#p33App.p33hub .p33hubfoot{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px 0 9px;}
+#p33App.p33hub .p33hubfoot button,#p33App.p33hub .p33hubresume button{
+ border:2px solid #fff0b4;border-radius:100px;padding:11px 20px;min-height:44px;font-weight:900;
+ background:linear-gradient(180deg,#fff0ad,#ffc347 48%,#dd8e24);color:#35102e;box-shadow:0 3px 0 #934718,0 0 18px #ffb1387a;
+}
+#p33App.p33hub .p33hubfoot .p33records{background:linear-gradient(180deg,#68246e,#2e0f43);color:#fff0b4;box-shadow:0 3px 0 #7e3e68,0 0 18px #ec3edb88}
+#p33App.p33hub .p33hubcount{font-size:13px;font-weight:700;text-align:center;color:#fff1c9;text-shadow:0 1px 6px #160320}
+@media(max-width:650px){
+ #p33App.p33hub .p33wrap{max-width:480px;padding:10px 15px 22px}
+ #p33App.p33hub .p33hubhero{margin:7px auto 12px}
+ #p33App.p33hub .p33hublogo{width:min(100%,420px)}
+ #p33App.p33hub .p33modes{grid-template-columns:1fr;gap:11px}
+ #p33App.p33hub button.p33mode{min-height:83px;padding:9px 13px;gap:11px;grid-template-columns:50px minmax(0,1fr) 14px;border-radius:17px}
+ #p33App.p33hub .p33modeicon{width:50px;height:50px;font-size:27px}
+ #p33App.p33hub .p33modecopy strong{font-size:17px}
+ #p33App.p33hub .p33modecopy span{font-size:12px}
+ #p33App.p33hub .p33modearrow{font-size:29px}
+ #p33App.p33hub .p33hubfoot{gap:10px;margin-top:19px;}
+ #p33App.p33hub .p33hubfoot button{font-size:13px;padding:10px 14px;}
+}
