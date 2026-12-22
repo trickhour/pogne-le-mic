@@ -685,7 +685,7 @@
   {
     "id": 41,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "par",
     "songs": [
       [
@@ -702,7 +702,7 @@
   {
     "id": 42,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "épaules",
     "songs": [
       [
@@ -719,7 +719,7 @@
   {
     "id": 43,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "fortune",
     "songs": [
       [
@@ -736,7 +736,7 @@
   {
     "id": 44,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "reine",
     "songs": [
       [
@@ -753,7 +753,7 @@
   {
     "id": 45,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "tambour",
     "songs": [
       [
@@ -770,7 +770,7 @@
   {
     "id": 46,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "gens",
     "songs": [
       [
@@ -787,7 +787,7 @@
   {
     "id": 47,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "nez",
     "songs": [
       [
@@ -804,7 +804,7 @@
   {
     "id": 48,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "phrase",
     "songs": [
       [
@@ -821,7 +821,7 @@
   {
     "id": 49,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "bras",
     "songs": [
       [
@@ -838,7 +838,7 @@
   {
     "id": 50,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "voyageur",
     "songs": [
       [
@@ -855,7 +855,7 @@
   {
     "id": 51,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "rendu",
     "songs": [
       [
@@ -872,7 +872,7 @@
   {
     "id": 52,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "frère",
     "songs": [
       [
@@ -889,7 +889,7 @@
   {
     "id": 53,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "ballon",
     "songs": [
       [
@@ -906,7 +906,7 @@
   {
     "id": 54,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "belle",
     "songs": [
       [
@@ -923,7 +923,7 @@
   {
     "id": 55,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "semaine",
     "songs": [
       [
@@ -940,7 +940,7 @@
   {
     "id": 56,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "premier",
     "songs": [
       [
@@ -957,7 +957,7 @@
   {
     "id": 57,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "poème",
     "songs": [
       [
@@ -974,7 +974,7 @@
   {
     "id": 58,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "joli",
     "songs": [
       [
@@ -991,7 +991,7 @@
   {
     "id": 59,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "début",
     "songs": [
       [
@@ -1008,7 +1008,7 @@
   {
     "id": 60,
     "category": "cat003",
-    "categoryLabel": "Succès 1950-1959 — FR",
+    "categoryLabel": "50",
     "word": "perroquet",
     "songs": [
       [
@@ -1024,8 +1024,8 @@
   },
   {
     "id": 61,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "rabbit",
     "songs": [
       [
@@ -1041,8 +1041,8 @@
   },
   {
     "id": 62,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "band",
     "songs": [
       [
@@ -1058,8 +1058,8 @@
   },
   {
     "id": 63,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "drivers",
     "songs": [
       [
@@ -1075,8 +1075,8 @@
   },
   {
     "id": 64,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "heaven",
     "songs": [
       [
@@ -1092,8 +1092,8 @@
   },
   {
     "id": 65,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "cookie",
     "songs": [
       [
@@ -1109,8 +1109,8 @@
   },
   {
     "id": 66,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "man",
     "songs": [
       [
@@ -1126,8 +1126,8 @@
   },
   {
     "id": 67,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "true",
     "songs": [
       [
@@ -1143,8 +1143,8 @@
   },
   {
     "id": 68,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "romance",
     "songs": [
       [
@@ -1160,8 +1160,8 @@
   },
   {
     "id": 69,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "destiny",
     "songs": [
       [
@@ -1177,8 +1177,8 @@
   },
   {
     "id": 70,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "clown",
     "songs": [
       [
@@ -1194,8 +1194,8 @@
   },
   {
     "id": 71,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "darling",
     "songs": [
       [
@@ -1211,8 +1211,8 @@
   },
   {
     "id": 72,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "kiss",
     "songs": [
       [
@@ -1228,8 +1228,8 @@
   },
   {
     "id": 73,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "left",
     "songs": [
       [
@@ -1245,8 +1245,8 @@
   },
   {
     "id": 74,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "moon",
     "songs": [
       [
@@ -1262,8 +1262,8 @@
   },
   {
     "id": 75,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "choice",
     "songs": [
       [
@@ -1279,8 +1279,8 @@
   },
   {
     "id": 76,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "beam",
     "songs": [
       [
@@ -1296,8 +1296,8 @@
   },
   {
     "id": 77,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "rainbows",
     "songs": [
       [
@@ -1313,8 +1313,8 @@
   },
   {
     "id": 78,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "hearts",
     "songs": [
       [
@@ -1330,8 +1330,8 @@
   },
   {
     "id": 79,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "shark",
     "songs": [
       [
@@ -1347,8 +1347,8 @@
   },
   {
     "id": 80,
-    "category": "cat004",
-    "categoryLabel": "Succès 1950-1959 — EN",
+    "category": "cat003",
+    "categoryLabel": "50",
     "word": "kitchen",
     "songs": [
       [
@@ -1365,7 +1365,7 @@
   {
     "id": 81,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "passé",
     "songs": [
       [
@@ -1382,7 +1382,7 @@
   {
     "id": 82,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "nid",
     "songs": [
       [
@@ -1399,7 +1399,7 @@
   {
     "id": 83,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "parfum",
     "songs": [
       [
@@ -1416,7 +1416,7 @@
   {
     "id": 84,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "santé",
     "songs": [
       [
@@ -1433,7 +1433,7 @@
   {
     "id": 85,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "dimanche",
     "songs": [
       [
@@ -1450,7 +1450,7 @@
   {
     "id": 86,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "rose",
     "songs": [
       [
@@ -1467,7 +1467,7 @@
   {
     "id": 87,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "jours",
     "songs": [
       [
@@ -1484,7 +1484,7 @@
   {
     "id": 88,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "serai",
     "songs": [
       [
@@ -1501,7 +1501,7 @@
   {
     "id": 89,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "course",
     "songs": [
       [
@@ -1518,7 +1518,7 @@
   {
     "id": 90,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "caresse",
     "songs": [
       [
@@ -1535,7 +1535,7 @@
   {
     "id": 91,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "rêve",
     "songs": [
       [
@@ -1552,7 +1552,7 @@
   {
     "id": 92,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "embrasser",
     "songs": [
       [
@@ -1569,7 +1569,7 @@
   {
     "id": 93,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "blanc",
     "songs": [
       [
@@ -1586,7 +1586,7 @@
   {
     "id": 94,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "jolie",
     "songs": [
       [
@@ -1603,7 +1603,7 @@
   {
     "id": 95,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "sommeil",
     "songs": [
       [
@@ -1620,7 +1620,7 @@
   {
     "id": 96,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "jardin",
     "songs": [
       [
@@ -1637,7 +1637,7 @@
   {
     "id": 97,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "sud",
     "songs": [
       [
@@ -1654,7 +1654,7 @@
   {
     "id": 98,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "maman",
     "songs": [
       [
@@ -1671,7 +1671,7 @@
   {
     "id": 99,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "bleu",
     "songs": [
       [
@@ -1688,7 +1688,7 @@
   {
     "id": 100,
     "category": "cat005",
-    "categoryLabel": "Succès 1960-1969 — FR",
+    "categoryLabel": "60",
     "word": "coton",
     "songs": [
       [
@@ -1704,8 +1704,8 @@
   },
   {
     "id": 101,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "wrong",
     "songs": [
       [
@@ -1721,8 +1721,8 @@
   },
   {
     "id": 102,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "toe",
     "songs": [
       [
@@ -1738,8 +1738,8 @@
   },
   {
     "id": 103,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "car",
     "songs": [
       [
@@ -1755,8 +1755,8 @@
   },
   {
     "id": 104,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "sunlight",
     "songs": [
       [
@@ -1772,8 +1772,8 @@
   },
   {
     "id": 105,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "foot",
     "songs": [
       [
@@ -1789,8 +1789,8 @@
   },
   {
     "id": 106,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "sunshine",
     "songs": [
       [
@@ -1806,8 +1806,8 @@
   },
   {
     "id": 107,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "strength",
     "songs": [
       [
@@ -1823,8 +1823,8 @@
   },
   {
     "id": 108,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "kisses",
     "songs": [
       [
@@ -1840,8 +1840,8 @@
   },
   {
     "id": 109,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "land",
     "songs": [
       [
@@ -1857,8 +1857,8 @@
   },
   {
     "id": 110,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "sea",
     "songs": [
       [
@@ -1874,8 +1874,8 @@
   },
   {
     "id": 111,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "hearing",
     "songs": [
       [
@@ -1891,8 +1891,8 @@
   },
   {
     "id": 112,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "brown",
     "songs": [
       [
@@ -1908,8 +1908,8 @@
   },
   {
     "id": 113,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "walkin",
     "songs": [
       [
@@ -1925,8 +1925,8 @@
   },
   {
     "id": 114,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "losing",
     "songs": [
       [
@@ -1942,8 +1942,8 @@
   },
   {
     "id": 115,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "higher",
     "songs": [
       [
@@ -1959,8 +1959,8 @@
   },
   {
     "id": 116,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "rage",
     "songs": [
       [
@@ -1976,8 +1976,8 @@
   },
   {
     "id": 117,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "sweeter",
     "songs": [
       [
@@ -1993,8 +1993,8 @@
   },
   {
     "id": 118,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "took",
     "songs": [
       [
@@ -2010,8 +2010,8 @@
   },
   {
     "id": 119,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "loved",
     "songs": [
       [
@@ -2027,8 +2027,8 @@
   },
   {
     "id": 120,
-    "category": "cat006",
-    "categoryLabel": "Succès 1960-1969 — EN",
+    "category": "cat005",
+    "categoryLabel": "60",
     "word": "night",
     "songs": [
       [
@@ -2045,7 +2045,7 @@
   {
     "id": 121,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "robe",
     "songs": [
       [
@@ -2062,7 +2062,7 @@
   {
     "id": 122,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "couleurs",
     "songs": [
       [
@@ -2079,7 +2079,7 @@
   {
     "id": 123,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "voile",
     "songs": [
       [
@@ -2096,7 +2096,7 @@
   {
     "id": 124,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "classe",
     "songs": [
       [
@@ -2113,7 +2113,7 @@
   {
     "id": 125,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "danse",
     "songs": [
       [
@@ -2130,7 +2130,7 @@
   {
     "id": 126,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "battre",
     "songs": [
       [
@@ -2147,7 +2147,7 @@
   {
     "id": 127,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "brouillard",
     "songs": [
       [
@@ -2164,7 +2164,7 @@
   {
     "id": 128,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "herbe",
     "songs": [
       [
@@ -2181,7 +2181,7 @@
   {
     "id": 129,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "rire",
     "songs": [
       [
@@ -2198,7 +2198,7 @@
   {
     "id": 130,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "bottes",
     "songs": [
       [
@@ -2215,7 +2215,7 @@
   {
     "id": 131,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "école",
     "songs": [
       [
@@ -2232,7 +2232,7 @@
   {
     "id": 132,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "lit",
     "songs": [
       [
@@ -2249,7 +2249,7 @@
   {
     "id": 133,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "froid",
     "songs": [
       [
@@ -2266,7 +2266,7 @@
   {
     "id": 134,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "vent",
     "songs": [
       [
@@ -2283,7 +2283,7 @@
   {
     "id": 135,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "sens",
     "songs": [
       [
@@ -2300,7 +2300,7 @@
   {
     "id": 136,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "campagne",
     "songs": [
       [
@@ -2317,7 +2317,7 @@
   {
     "id": 137,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "corde",
     "songs": [
       [
@@ -2335,7 +2335,7 @@
   {
     "id": 138,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "diable",
     "songs": [
       [
@@ -2352,7 +2352,7 @@
   {
     "id": 139,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "changer",
     "songs": [
       [
@@ -2369,7 +2369,7 @@
   {
     "id": 140,
     "category": "cat007",
-    "categoryLabel": "Succès 1970-1979 — FR",
+    "categoryLabel": "70",
     "word": "mère",
     "songs": [
       [
@@ -2385,8 +2385,8 @@
   },
   {
     "id": 141,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "woman",
     "songs": [
       [
@@ -2402,8 +2402,8 @@
   },
   {
     "id": 142,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "mud",
     "songs": [
       [
@@ -2419,8 +2419,8 @@
   },
   {
     "id": 143,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "turned",
     "songs": [
       [
@@ -2436,8 +2436,8 @@
   },
   {
     "id": 144,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "dreamer",
     "songs": [
       [
@@ -2453,8 +2453,8 @@
   },
   {
     "id": 145,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "word",
     "songs": [
       [
@@ -2470,8 +2470,8 @@
   },
   {
     "id": 146,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "making",
     "songs": [
       [
@@ -2487,8 +2487,8 @@
   },
   {
     "id": 147,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "different",
     "songs": [
       [
@@ -2504,8 +2504,8 @@
   },
   {
     "id": 148,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "blues",
     "songs": [
       [
@@ -2521,8 +2521,8 @@
   },
   {
     "id": 149,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "drinking",
     "songs": [
       [
@@ -2538,8 +2538,8 @@
   },
   {
     "id": 150,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "dancin",
     "songs": [
       [
@@ -2555,8 +2555,8 @@
   },
   {
     "id": 151,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "souls",
     "songs": [
       [
@@ -2572,8 +2572,8 @@
   },
   {
     "id": 152,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "looked",
     "songs": [
       [
@@ -2589,8 +2589,8 @@
   },
   {
     "id": 153,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "magical",
     "songs": [
       [
@@ -2606,8 +2606,8 @@
   },
   {
     "id": 154,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "magic",
     "songs": [
       [
@@ -2623,8 +2623,8 @@
   },
   {
     "id": 155,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "riding",
     "songs": [
       [
@@ -2640,8 +2640,8 @@
   },
   {
     "id": 156,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "bring",
     "songs": [
       [
@@ -2657,8 +2657,8 @@
   },
   {
     "id": 157,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "mirror",
     "songs": [
       [
@@ -2674,8 +2674,8 @@
   },
   {
     "id": 158,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "motor",
     "songs": [
       [
@@ -2691,8 +2691,8 @@
   },
   {
     "id": 159,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "outside",
     "songs": [
       [
@@ -2708,8 +2708,8 @@
   },
   {
     "id": 160,
-    "category": "cat008",
-    "categoryLabel": "Succès 1970-1979 — EN",
+    "category": "cat007",
+    "categoryLabel": "70",
     "word": "month",
     "songs": [
       [
@@ -2726,7 +2726,7 @@
   {
     "id": 161,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "héros",
     "songs": [
       [
@@ -2743,7 +2743,7 @@
   {
     "id": 162,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "chaleur",
     "songs": [
       [
@@ -2760,7 +2760,7 @@
   {
     "id": 163,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "danseur",
     "songs": [
       [
@@ -2777,7 +2777,7 @@
   {
     "id": 164,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "ailes",
     "songs": [
       [
@@ -2794,7 +2794,7 @@
   {
     "id": 165,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "peuple",
     "songs": [
       [
@@ -2811,7 +2811,7 @@
   {
     "id": 166,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "jaune",
     "songs": [
       [
@@ -2828,7 +2828,7 @@
   {
     "id": 167,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "dire",
     "songs": [
       [
@@ -2845,7 +2845,7 @@
   {
     "id": 168,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "espace",
     "songs": [
       [
@@ -2862,7 +2862,7 @@
   {
     "id": 169,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "rester",
     "songs": [
       [
@@ -2879,7 +2879,7 @@
   {
     "id": 170,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "bouche",
     "songs": [
       [
@@ -2896,7 +2896,7 @@
   {
     "id": 171,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "cinq",
     "songs": [
       [
@@ -2913,7 +2913,7 @@
   {
     "id": 172,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "film",
     "songs": [
       [
@@ -2930,7 +2930,7 @@
   {
     "id": 173,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "nuages",
     "songs": [
       [
@@ -2947,7 +2947,7 @@
   {
     "id": 174,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "île",
     "songs": [
       [
@@ -2964,7 +2964,7 @@
   {
     "id": 175,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "tendresse",
     "songs": [
       [
@@ -2981,7 +2981,7 @@
   {
     "id": 176,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "vagues",
     "songs": [
       [
@@ -2998,7 +2998,7 @@
   {
     "id": 177,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "serpent",
     "songs": [
       [
@@ -3015,7 +3015,7 @@
   {
     "id": 178,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "chaise",
     "songs": [
       [
@@ -3032,7 +3032,7 @@
   {
     "id": 179,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "baiser",
     "songs": [
       [
@@ -3049,7 +3049,7 @@
   {
     "id": 180,
     "category": "cat009",
-    "categoryLabel": "Succès 1980-1989 — FR",
+    "categoryLabel": "80",
     "word": "balcon",
     "songs": [
       [
@@ -3065,8 +3065,8 @@
   },
   {
     "id": 181,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "midnight",
     "songs": [
       [
@@ -3082,8 +3082,8 @@
   },
   {
     "id": 182,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "changing",
     "songs": [
       [
@@ -3099,8 +3099,8 @@
   },
   {
     "id": 183,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "earth",
     "songs": [
       [
@@ -3116,8 +3116,8 @@
   },
   {
     "id": 184,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "hungry",
     "songs": [
       [
@@ -3133,8 +3133,8 @@
   },
   {
     "id": 185,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "desert",
     "songs": [
       [
@@ -3150,8 +3150,8 @@
   },
   {
     "id": 186,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "looking",
     "songs": [
       [
@@ -3167,8 +3167,8 @@
   },
   {
     "id": 187,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "brain",
     "songs": [
       [
@@ -3184,8 +3184,8 @@
   },
   {
     "id": 188,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "pick",
     "songs": [
       [
@@ -3201,8 +3201,8 @@
   },
   {
     "id": 189,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "nervous",
     "songs": [
       [
@@ -3218,8 +3218,8 @@
   },
   {
     "id": 190,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "aches",
     "songs": [
       [
@@ -3235,8 +3235,8 @@
   },
   {
     "id": 191,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "turning",
     "songs": [
       [
@@ -3252,8 +3252,8 @@
   },
   {
     "id": 192,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "tender",
     "songs": [
       [
@@ -3269,8 +3269,8 @@
   },
   {
     "id": 193,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "messages",
     "songs": [
       [
@@ -3286,8 +3286,8 @@
   },
   {
     "id": 194,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "hours",
     "songs": [
       [
@@ -3303,8 +3303,8 @@
   },
   {
     "id": 195,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "strut",
     "songs": [
       [
@@ -3320,8 +3320,8 @@
   },
   {
     "id": 196,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "hour",
     "songs": [
       [
@@ -3337,8 +3337,8 @@
   },
   {
     "id": 197,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "cat",
     "songs": [
       [
@@ -3354,8 +3354,8 @@
   },
   {
     "id": 198,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "real",
     "songs": [
       [
@@ -3371,8 +3371,8 @@
   },
   {
     "id": 199,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "moment",
     "songs": [
       [
@@ -3388,8 +3388,8 @@
   },
   {
     "id": 200,
-    "category": "cat010",
-    "categoryLabel": "Succès 1980-1989 — EN",
+    "category": "cat009",
+    "categoryLabel": "80",
     "word": "stone",
     "songs": [
       [
@@ -3406,7 +3406,7 @@
   {
     "id": 201,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "télé",
     "songs": [
       [
@@ -3424,7 +3424,7 @@
   {
     "id": 202,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "samedi",
     "songs": [
       [
@@ -3441,7 +3441,7 @@
   {
     "id": 203,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "service",
     "songs": [
       [
@@ -3459,7 +3459,7 @@
   {
     "id": 204,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "lutte",
     "songs": [
       [
@@ -3476,7 +3476,7 @@
   {
     "id": 205,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "péché",
     "songs": [
       [
@@ -3493,7 +3493,7 @@
   {
     "id": 206,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "soldat",
     "songs": [
       [
@@ -3510,7 +3510,7 @@
   {
     "id": 207,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "calme",
     "songs": [
       [
@@ -3527,7 +3527,7 @@
   {
     "id": 208,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "désir",
     "songs": [
       [
@@ -3544,7 +3544,7 @@
   {
     "id": 209,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "armée",
     "songs": [
       [
@@ -3561,7 +3561,7 @@
   {
     "id": 210,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "cousine",
     "songs": [
       [
@@ -3578,7 +3578,7 @@
   {
     "id": 211,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "vallée",
     "songs": [
       [
@@ -3595,7 +3595,7 @@
   {
     "id": 212,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "amour",
     "songs": [
       [
@@ -3612,7 +3612,7 @@
   {
     "id": 213,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "choix",
     "songs": [
       [
@@ -3629,7 +3629,7 @@
   {
     "id": 214,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "soif",
     "songs": [
       [
@@ -3646,7 +3646,7 @@
   {
     "id": 215,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "chapeau",
     "songs": [
       [
@@ -3663,7 +3663,7 @@
   {
     "id": 216,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "anges",
     "songs": [
       [
@@ -3680,7 +3680,7 @@
   {
     "id": 217,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "alcool",
     "songs": [
       [
@@ -3697,7 +3697,7 @@
   {
     "id": 218,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "cuir",
     "songs": [
       [
@@ -3714,7 +3714,7 @@
   {
     "id": 219,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "bain",
     "songs": [
       [
@@ -3732,7 +3732,7 @@
   {
     "id": 220,
     "category": "cat011",
-    "categoryLabel": "Succès 1990-1999 — FR",
+    "categoryLabel": "90",
     "word": "livre",
     "songs": [
       [
@@ -3748,8 +3748,8 @@
   },
   {
     "id": 221,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "gift",
     "songs": [
       [
@@ -3765,8 +3765,8 @@
   },
   {
     "id": 222,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "roads",
     "songs": [
       [
@@ -3782,8 +3782,8 @@
   },
   {
     "id": 223,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "lover",
     "songs": [
       [
@@ -3800,8 +3800,8 @@
   },
   {
     "id": 224,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "fire",
     "songs": [
       [
@@ -3817,8 +3817,8 @@
   },
   {
     "id": 225,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "hit",
     "songs": [
       [
@@ -3835,8 +3835,8 @@
   },
   {
     "id": 226,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "imagination",
     "songs": [
       [
@@ -3853,8 +3853,8 @@
   },
   {
     "id": 227,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "plant",
     "songs": [
       [
@@ -3871,8 +3871,8 @@
   },
   {
     "id": 228,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "distance",
     "songs": [
       [
@@ -3888,8 +3888,8 @@
   },
   {
     "id": 229,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "movies",
     "songs": [
       [
@@ -3905,8 +3905,8 @@
   },
   {
     "id": 230,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "reasons",
     "songs": [
       [
@@ -3923,8 +3923,8 @@
   },
   {
     "id": 231,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "wedding",
     "songs": [
       [
@@ -3941,8 +3941,8 @@
   },
   {
     "id": 232,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "shirts",
     "songs": [
       [
@@ -3959,8 +3959,8 @@
   },
   {
     "id": 233,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "taste",
     "songs": [
       [
@@ -3976,8 +3976,8 @@
   },
   {
     "id": 234,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "feel",
     "songs": [
       [
@@ -3993,8 +3993,8 @@
   },
   {
     "id": 235,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "glad",
     "songs": [
       [
@@ -4010,8 +4010,8 @@
   },
   {
     "id": 236,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "lifetime",
     "songs": [
       [
@@ -4027,8 +4027,8 @@
   },
   {
     "id": 237,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "teach",
     "songs": [
       [
@@ -4045,8 +4045,8 @@
   },
   {
     "id": 238,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "aren",
     "songs": [
       [
@@ -4062,8 +4062,8 @@
   },
   {
     "id": 239,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "silence",
     "songs": [
       [
@@ -4080,8 +4080,8 @@
   },
   {
     "id": 240,
-    "category": "cat012",
-    "categoryLabel": "Succès 1990-1999 — EN",
+    "category": "cat011",
+    "categoryLabel": "90",
     "word": "step",
     "songs": [
       [
@@ -4098,7 +4098,7 @@
   {
     "id": 241,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "soeur",
     "songs": [
       [
@@ -4116,7 +4116,7 @@
   {
     "id": 242,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "garde",
     "songs": [
       [
@@ -4133,7 +4133,7 @@
   {
     "id": 243,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "ami",
     "songs": [
       [
@@ -4150,7 +4150,7 @@
   {
     "id": 244,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "instant",
     "songs": [
       [
@@ -4167,7 +4167,7 @@
   {
     "id": 245,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "pleurer",
     "songs": [
       [
@@ -4184,7 +4184,7 @@
   {
     "id": 246,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "arrêter",
     "songs": [
       [
@@ -4201,7 +4201,7 @@
   {
     "id": 247,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "marcher",
     "songs": [
       [
@@ -4218,7 +4218,7 @@
   {
     "id": 248,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "sourire",
     "songs": [
       [
@@ -4235,7 +4235,7 @@
   {
     "id": 249,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "parfait",
     "songs": [
       [
@@ -4252,7 +4252,7 @@
   {
     "id": 250,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "amoureux",
     "songs": [
       [
@@ -4269,7 +4269,7 @@
   {
     "id": 251,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "jeunesse",
     "songs": [
       [
@@ -4287,7 +4287,7 @@
   {
     "id": 252,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "confiance",
     "songs": [
       [
@@ -4304,7 +4304,7 @@
   {
     "id": 253,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "dame",
     "songs": [
       [
@@ -4321,7 +4321,7 @@
   {
     "id": 254,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "cadeau",
     "songs": [
       [
@@ -4338,7 +4338,7 @@
   {
     "id": 255,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "poussière",
     "songs": [
       [
@@ -4355,7 +4355,7 @@
   {
     "id": 256,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "douleur",
     "songs": [
       [
@@ -4372,7 +4372,7 @@
   {
     "id": 257,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "vois",
     "songs": [
       [
@@ -4389,7 +4389,7 @@
   {
     "id": 258,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "filles",
     "songs": [
       [
@@ -4406,7 +4406,7 @@
   {
     "id": 259,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "fois",
     "songs": [
       [
@@ -4424,7 +4424,7 @@
   {
     "id": 260,
     "category": "cat013",
-    "categoryLabel": "Succès 2000-2009 — FR",
+    "categoryLabel": "2000",
     "word": "vit",
     "songs": [
       [
@@ -4440,8 +4440,8 @@
   },
   {
     "id": 261,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "neighbor",
     "songs": [
       [
@@ -4458,8 +4458,8 @@
   },
   {
     "id": 262,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "round",
     "songs": [
       [
@@ -4475,8 +4475,8 @@
   },
   {
     "id": 263,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "bank",
     "songs": [
       [
@@ -4493,8 +4493,8 @@
   },
   {
     "id": 264,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "funny",
     "songs": [
       [
@@ -4510,8 +4510,8 @@
   },
   {
     "id": 265,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "ropes",
     "songs": [
       [
@@ -4528,8 +4528,8 @@
   },
   {
     "id": 266,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "chest",
     "songs": [
       [
@@ -4545,8 +4545,8 @@
   },
   {
     "id": 267,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "plate",
     "songs": [
       [
@@ -4563,8 +4563,8 @@
   },
   {
     "id": 268,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "rhyme",
     "songs": [
       [
@@ -4581,8 +4581,8 @@
   },
   {
     "id": 269,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "fake",
     "songs": [
       [
@@ -4598,8 +4598,8 @@
   },
   {
     "id": 270,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "cool",
     "songs": [
       [
@@ -4615,8 +4615,8 @@
   },
   {
     "id": 271,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "sofa",
     "songs": [
       [
@@ -4632,8 +4632,8 @@
   },
   {
     "id": 272,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "mum",
     "songs": [
       [
@@ -4649,8 +4649,8 @@
   },
   {
     "id": 273,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "black",
     "songs": [
       [
@@ -4666,8 +4666,8 @@
   },
   {
     "id": 274,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "its",
     "songs": [
       [
@@ -4683,8 +4683,8 @@
   },
   {
     "id": 275,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "notes",
     "songs": [
       [
@@ -4701,8 +4701,8 @@
   },
   {
     "id": 276,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "nation",
     "songs": [
       [
@@ -4719,8 +4719,8 @@
   },
   {
     "id": 277,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "heroes",
     "songs": [
       [
@@ -4736,8 +4736,8 @@
   },
   {
     "id": 278,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "journeys",
     "songs": [
       [
@@ -4753,8 +4753,8 @@
   },
   {
     "id": 279,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "child",
     "songs": [
       [
@@ -4770,8 +4770,8 @@
   },
   {
     "id": 280,
-    "category": "cat014",
-    "categoryLabel": "Succès 2000-2009 — EN",
+    "category": "cat013",
+    "categoryLabel": "2000",
     "word": "husband",
     "songs": [
       [
@@ -4788,7 +4788,7 @@
   {
     "id": 281,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "camion",
     "songs": [
       [
@@ -4805,7 +4805,7 @@
   {
     "id": 282,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "aujourd",
     "songs": [
       [
@@ -4822,7 +4822,7 @@
   {
     "id": 283,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "feu",
     "songs": [
       [
@@ -4839,7 +4839,7 @@
   {
     "id": 284,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "chaîne",
     "songs": [
       [
@@ -4856,7 +4856,7 @@
   {
     "id": 285,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "pire",
     "songs": [
       [
@@ -4873,7 +4873,7 @@
   {
     "id": 286,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "chemise",
     "songs": [
       [
@@ -4890,7 +4890,7 @@
   {
     "id": 287,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "fleuve",
     "songs": [
       [
@@ -4907,7 +4907,7 @@
   {
     "id": 288,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "dos",
     "songs": [
       [
@@ -4924,7 +4924,7 @@
   {
     "id": 289,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "corps",
     "songs": [
       [
@@ -4941,7 +4941,7 @@
   {
     "id": 290,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "croire",
     "songs": [
       [
@@ -4958,7 +4958,7 @@
   {
     "id": 291,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "prend",
     "songs": [
       [
@@ -4975,7 +4975,7 @@
   {
     "id": 292,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "quelque",
     "songs": [
       [
@@ -4992,7 +4992,7 @@
   {
     "id": 293,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "folle",
     "songs": [
       [
@@ -5009,7 +5009,7 @@
   {
     "id": 294,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "delà",
     "songs": [
       [
@@ -5026,7 +5026,7 @@
   {
     "id": 295,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "fer",
     "songs": [
       [
@@ -5043,7 +5043,7 @@
   {
     "id": 296,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "brûler",
     "songs": [
       [
@@ -5060,7 +5060,7 @@
   {
     "id": 297,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "commencer",
     "songs": [
       [
@@ -5077,7 +5077,7 @@
   {
     "id": 298,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "départ",
     "songs": [
       [
@@ -5094,7 +5094,7 @@
   {
     "id": 299,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "papa",
     "songs": [
       [
@@ -5112,7 +5112,7 @@
   {
     "id": 300,
     "category": "cat015",
-    "categoryLabel": "Succès 2010-2019 — FR",
+    "categoryLabel": "2010",
     "word": "vole",
     "songs": [
       [
@@ -5128,8 +5128,8 @@
   },
   {
     "id": 301,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "lasts",
     "songs": [
       [
@@ -5145,8 +5145,8 @@
   },
   {
     "id": 302,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "driver",
     "songs": [
       [
@@ -5162,8 +5162,8 @@
   },
   {
     "id": 303,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "gates",
     "songs": [
       [
@@ -5179,8 +5179,8 @@
   },
   {
     "id": 304,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "dragon",
     "songs": [
       [
@@ -5196,8 +5196,8 @@
   },
   {
     "id": 305,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "late",
     "songs": [
       [
@@ -5213,8 +5213,8 @@
   },
   {
     "id": 306,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "space",
     "songs": [
       [
@@ -5230,8 +5230,8 @@
   },
   {
     "id": 307,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "louder",
     "songs": [
       [
@@ -5248,8 +5248,8 @@
   },
   {
     "id": 308,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "bones",
     "songs": [
       [
@@ -5266,8 +5266,8 @@
   },
   {
     "id": 309,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "swing",
     "songs": [
       [
@@ -5284,8 +5284,8 @@
   },
   {
     "id": 310,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "chances",
     "songs": [
       [
@@ -5302,8 +5302,8 @@
   },
   {
     "id": 311,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "death",
     "songs": [
       [
@@ -5320,8 +5320,8 @@
   },
   {
     "id": 312,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "cups",
     "songs": [
       [
@@ -5337,8 +5337,8 @@
   },
   {
     "id": 313,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "fell",
     "songs": [
       [
@@ -5354,8 +5354,8 @@
   },
   {
     "id": 314,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "tiger",
     "songs": [
       [
@@ -5372,8 +5372,8 @@
   },
   {
     "id": 315,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "two",
     "songs": [
       [
@@ -5389,8 +5389,8 @@
   },
   {
     "id": 316,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "catch",
     "songs": [
       [
@@ -5406,8 +5406,8 @@
   },
   {
     "id": 317,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "needle",
     "songs": [
       [
@@ -5423,8 +5423,8 @@
   },
   {
     "id": 318,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "bad",
     "songs": [
       [
@@ -5440,8 +5440,8 @@
   },
   {
     "id": 319,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "guess",
     "songs": [
       [
@@ -5457,8 +5457,8 @@
   },
   {
     "id": 320,
-    "category": "cat016",
-    "categoryLabel": "Succès 2010-2019 — EN",
+    "category": "cat015",
+    "categoryLabel": "2010",
     "word": "shirt",
     "songs": [
       [
@@ -5475,7 +5475,7 @@
   {
     "id": 321,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "planète",
     "songs": [
       [
@@ -5492,7 +5492,7 @@
   {
     "id": 322,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "route",
     "songs": [
       [
@@ -5509,7 +5509,7 @@
   {
     "id": 323,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "demain",
     "songs": [
       [
@@ -5526,7 +5526,7 @@
   {
     "id": 324,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "vague",
     "songs": [
       [
@@ -5543,7 +5543,7 @@
   {
     "id": 325,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "arrivée",
     "songs": [
       [
@@ -5560,7 +5560,7 @@
   {
     "id": 326,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "souper",
     "songs": [
       [
@@ -5577,7 +5577,7 @@
   {
     "id": 327,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "masques",
     "songs": [
       [
@@ -5594,7 +5594,7 @@
   {
     "id": 328,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "parents",
     "songs": [
       [
@@ -5611,7 +5611,7 @@
   {
     "id": 329,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "longtemps",
     "songs": [
       [
@@ -5628,7 +5628,7 @@
   {
     "id": 330,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "oiseau",
     "songs": [
       [
@@ -5645,7 +5645,7 @@
   {
     "id": 331,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "pont",
     "songs": [
       [
@@ -5662,7 +5662,7 @@
   {
     "id": 332,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "cuillère",
     "songs": [
       [
@@ -5679,7 +5679,7 @@
   {
     "id": 333,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "roche",
     "songs": [
       [
@@ -5696,7 +5696,7 @@
   {
     "id": 334,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "sait",
     "songs": [
       [
@@ -5713,7 +5713,7 @@
   {
     "id": 335,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "ensemble",
     "songs": [
       [
@@ -5730,7 +5730,7 @@
   {
     "id": 336,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "honte",
     "songs": [
       [
@@ -5747,7 +5747,7 @@
   {
     "id": 337,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "ménage",
     "songs": [
       [
@@ -5764,7 +5764,7 @@
   {
     "id": 338,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "verre",
     "songs": [
       [
@@ -5781,7 +5781,7 @@
   {
     "id": 339,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "fier",
     "songs": [
       [
@@ -5798,7 +5798,7 @@
   {
     "id": 340,
     "category": "cat017",
-    "categoryLabel": "Succès 2020-2026 — FR",
+    "categoryLabel": "2020",
     "word": "chercher",
     "songs": [
       [
@@ -5814,8 +5814,8 @@
   },
   {
     "id": 341,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "starlight",
     "songs": [
       [
@@ -5831,8 +5831,8 @@
   },
   {
     "id": 342,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "seems",
     "songs": [
       [
@@ -5848,8 +5848,8 @@
   },
   {
     "id": 343,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "nails",
     "songs": [
       [
@@ -5865,8 +5865,8 @@
   },
   {
     "id": 344,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "problem",
     "songs": [
       [
@@ -5882,8 +5882,8 @@
   },
   {
     "id": 345,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "wrote",
     "songs": [
       [
@@ -5899,8 +5899,8 @@
   },
   {
     "id": 346,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "person",
     "songs": [
       [
@@ -5916,8 +5916,8 @@
   },
   {
     "id": 347,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "broke",
     "songs": [
       [
@@ -5933,8 +5933,8 @@
   },
   {
     "id": 348,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "lead",
     "songs": [
       [
@@ -5950,8 +5950,8 @@
   },
   {
     "id": 349,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "bitch",
     "songs": [
       [
@@ -5967,8 +5967,8 @@
   },
   {
     "id": 350,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "middle",
     "songs": [
       [
@@ -5984,8 +5984,8 @@
   },
   {
     "id": 351,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "told",
     "songs": [
       [
@@ -6001,8 +6001,8 @@
   },
   {
     "id": 352,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "vacation",
     "songs": [
       [
@@ -6018,8 +6018,8 @@
   },
   {
     "id": 353,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "ceiling",
     "songs": [
       [
@@ -6035,8 +6035,8 @@
   },
   {
     "id": 354,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "shit",
     "songs": [
       [
@@ -6052,8 +6052,8 @@
   },
   {
     "id": 355,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "god",
     "songs": [
       [
@@ -6069,8 +6069,8 @@
   },
   {
     "id": 356,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "director",
     "songs": [
       [
@@ -6086,8 +6086,8 @@
   },
   {
     "id": 357,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "stupid",
     "songs": [
       [
@@ -6103,8 +6103,8 @@
   },
   {
     "id": 358,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "party",
     "songs": [
       [
@@ -6120,8 +6120,8 @@
   },
   {
     "id": 359,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "knowing",
     "songs": [
       [
@@ -6137,8 +6137,8 @@
   },
   {
     "id": 360,
-    "category": "cat018",
-    "categoryLabel": "Succès 2020-2026 — EN",
+    "category": "cat017",
+    "categoryLabel": "2020",
     "word": "poem",
     "songs": [
       [

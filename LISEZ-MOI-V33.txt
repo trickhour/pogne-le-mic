@@ -1,0 +1,15 @@
+POGNE LE MIC ! V33 — PARTY MUSICAL ULTIME
+Installation GitHub Desktop :
+1. Décompresser ce ZIP.
+2. Dans GitHub Desktop, Show in Explorer. Copier tous les fichiers du ZIP dans le dossier du dépôt et remplacer les fichiers ayant le même nom. Ne pas supprimer .git.
+3. Commit to main, puis Push origin. Vérifier GitHub Pages et recharger le site (Ctrl+F5).
+Pour jouer en local : ouvrir index.html. Les chansons YouTube nécessitent Internet.
+
+Six modes V33 : Classique+, Machine à remonter le temps (année, décennie et chronologie), Duel musical, Grand jackpot (5 réussites consécutives), Party déchaîné (8 défis, 6 cartes) et Reconnaissance musicale. La version originale avec roue reste accessible.
+2 à 10 équipes; filtres de langue et catégories; objectif et durée de partie; réplique 15 s; minuteurs de défi; pouvoirs; animateur vocal selon le navigateur, effets, podium, sauvegardes, historique des chansons entre parties V33. Le mode reconnaissance nécessite un animateur qui ouvre le lien sans montrer son écran aux joueurs; YouTube peut afficher le titre. Les réponses chantées sont validées manuellement par l'animateur.
+La clé de sauvegarde V33 est distincte des versions précédentes; nouvelles parties à démarrer, anciennes sauvegardes non migrées. Aucun déploiement en ligne effectué.
+
+Banque intégrée : 1 956 entrées, 1 956 mots uniques, 91 catégories (les huit décennies ont chacune 40 entrées, 20 FR + 20 EN, nommées 50, 60, 70, 80, 90, 2000, 2010 et 2020). 1 943 couples titre/artiste distincts selon normalisation; les 13 entrées de chansons répétées entre catégories sont conservées, mais ne peuvent pas être jouées deux fois dans la même partie. 1 955 liens YouTube renseignés, un lien de recherche de secours. 70 liens Spotify hérités. Les sources de paroles sont importées sans certification intégrale à l'écoute. Les liens ne sont pas testés en lecture.
+BILAN-V33-categories.csv donne les effectifs par catégorie et les liens réellement intégrés.
+
+Tests : moteur V33 validé par scénarios des six modes, huit défis, six pouvoirs, réplique, minuterie, finale, filtres, historique et tirages sans répétition. Interface V33 testée en DOM simulé de l'accueil au podium pour les six modes. Banque V33 comparée à V32 : seules les catégories des décennies changent. Une vérification dans un vrai navigateur ou sur téléphone reste nécessaire (le navigateur de test local n'a pas démarré). Tous les fichiers graphiques et sonores de V32 sont préservés.

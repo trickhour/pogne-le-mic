@@ -1,0 +1,75 @@
+/* Interface indépendante : le jeu V32 continue de fonctionner sous le panneau. */
+#p33Launch{position:fixed;z-index:9998;top:max(8px,env(safe-area-inset-top));right:8px;background:linear-gradient(145deg,#ffd878,#b66e26);color:#230d20;border:2px solid #fff1b8;border-radius:999px;box-shadow:0 4px 24px #f0a52a70;font:900 13px/1.2 system-ui;padding:11px 16px;cursor:pointer}
+#p33App[hidden]{display:none!important}
+#p33App{position:fixed;inset:0;z-index:9999;overflow-y:auto;overscroll-behavior:contain;color:#fff7e5;background:linear-gradient(150deg,#160b2af5,#260b2cf0 65%,#411444ed),url('disco.jpg') center/cover fixed;font:500 16px/1.4 system-ui,Arial,sans-serif;text-align:left;isolation:isolate}
+#p33App *{box-sizing:border-box}
+#p33App .p33wrap{max-width:1160px;margin:auto;padding:18px clamp(12px,3vw,28px) 40px}
+#p33App .p33top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 19px;flex-wrap:wrap;border-bottom:1px solid #edba5f5e}
+#p33App .p33brand{font-size:clamp(20px,4vw,32px);font-weight:1000;letter-spacing:-.05em;color:#ffdc91;line-height:1.05}
+#p33App .p33brand small{font-size:11px;display:block;letter-spacing:.15em;color:#ff9bdd;margin-top:5px}
+#p33App h1,#p33App h2,#p33App h3,#p33App p{margin:0;text-transform:none}
+#p33App h1{font-size:clamp(28px,6vw,54px);letter-spacing:-.045em;line-height:1.05}
+#p33App h2{font-size:clamp(20px,4vw,28px);letter-spacing:-.025em}
+#p33App h3{font-size:18px}
+#p33App .p33muted{color:#e3c9e5;font-size:14px}
+#p33App .p33hero{display:grid;gap:12px;padding:28px 0 18px}
+#p33App .p33row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+#p33App .p33grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:13px}
+#p33App .p33modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#p33App button,#p33App a.p33button{border:1px solid #b183b9;background:#351b48;color:#fff5e6;font:800 15px/1.25 system-ui;border-radius:12px;padding:12px 15px;min-height:44px;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:6px;white-space:normal;text-decoration:none;box-shadow:none;text-transform:none}
+#p33App button:hover,#p33App a.p33button:hover{border-color:#ffe4aa;background:#582957}
+#p33App button:focus-visible,#p33App a:focus-visible,#p33App input:focus-visible,#p33App select:focus-visible{outline:3px solid #55d9ff;outline-offset:2px}
+#p33App button:disabled{opacity:.42;cursor:not-allowed}
+#p33App button.p33gold,#p33App a.p33gold{background:linear-gradient(135deg,#ffe7a3,#efad43);color:#341721;border-color:#fff1bc}
+#p33App button.p33ok{background:#136c4f;border-color:#4be5a7}
+#p33App button.p33bad{background:#7e294c;border-color:#ef85a0}
+#p33App button.p33mode{text-align:left;display:flex;align-items:stretch;flex-direction:column;justify-content:flex-end;padding:0;overflow:hidden;border-radius:16px;min-height:180px;background-position:center;background-size:cover;position:relative;border:1px solid #be91c0}
+#p33App button.p33mode .p33modecopy{display:grid;gap:5px;padding:17px;background:linear-gradient(transparent,#180a26 18%);width:100%;min-height:110px;justify-items:start}
+#p33App .p33modecopy strong{font-size:20px;color:#ffe09f}
+#p33App .p33modecopy span{font-size:13px;font-weight:500;color:#f8e0ff}
+#p33App .p33panel{background:#1b112ce8;border:1px solid #8e6295;border-radius:18px;padding:clamp(14px,3vw,24px);display:grid;gap:14px}
+#p33App .p33panel label{display:grid;gap:5px;color:#f4d7f0;font-size:14px;font-weight:800}
+#p33App input,#p33App select{background:#100a20;border:1px solid #9678b0;border-radius:10px;color:#fff;font:600 16px system-ui;padding:10px;min-height:44px;max-width:100%;width:100%}
+#p33App input[type=checkbox]{width:20px;min-height:20px;accent-color:#ffcc72}
+#p33App input[type=range]{padding:0;accent-color:#f4c35f}
+#p33App .p33check{display:flex;align-items:center;gap:10px}
+#p33App .p33cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-height:280px;overflow:auto;padding:3px}
+#p33App .p33cats button{font-size:13px;min-height:46px;padding:8px;text-align:center}
+#p33App .p33cats button[aria-pressed=true]{background:#dcaa5a;color:#25152a;border-color:#ffeab5}
+#p33App .p33scoregrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;padding:15px 0}
+#p33App .p33score{border:1px solid #8c6291;border-radius:13px;padding:10px;background:#201331;min-width:0;text-align:center;display:grid;gap:3px}
+#p33App .p33score.on{border:2px solid #ffcf70;background:#50294a;box-shadow:0 0 15px #ffc65535}
+#p33App .p33score strong{font-size:30px;font-variant-numeric:tabular-nums;color:#ffdf9a}
+#p33App .p33score span{overflow-wrap:anywhere;font-size:14px}
+#p33App .p33stage{background:linear-gradient(#170d24ad,#160e27ed),url('stage.jpg') center/cover;border:2px solid #d0a65d;border-radius:22px;padding:clamp(18px,4vw,36px);text-align:center;display:grid;gap:16px;justify-items:center;box-shadow:0 0 30px #f2b44420}
+#p33App .p33stage h2{color:#ffdb8e}
+#p33App .p33word{font-size:clamp(29px,7.3vw,78px);font-weight:1000;text-transform:uppercase;letter-spacing:-.04em;line-height:1.08;overflow-wrap:anywhere;max-width:100%;color:#fff5d1;text-shadow:0 3px 16px #f2bc5255}
+#p33App .p33clock{font-size:clamp(28px,6vw,45px);font-weight:900;color:#6feeff;font-variant-numeric:tabular-nums;line-height:1}
+#p33App .p33clock.urgent{color:#ff808c}
+#p33App .p33progress{height:8px;background:#1b102d;width:min(360px,100%);border-radius:20px;overflow:hidden}
+#p33App .p33progress>div{height:100%;background:linear-gradient(90deg,#57e1e8,#f0d36c);transition:width .2s;transform-origin:left}
+#p33App .p33answer{display:grid;gap:7px;width:min(100%,700px);text-align:left;background:#160e23dc;border:1px solid #b087c2;border-radius:12px;padding:14px}
+#p33App .p33order{display:grid;gap:8px;width:min(100%,680px)}
+#p33App .p33orderrow{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px;border:1px solid #ab77b0;border-radius:12px;background:#29193f;text-align:left}
+#p33App .p33orderrow>span{flex:1;min-width:0;overflow-wrap:anywhere}
+#p33App .p33orderrow button{min-width:44px;padding:7px}
+#p33App .p33cards{display:flex;gap:8px;overflow-x:auto;padding:4px}
+#p33App .p33card{flex:0 0 145px;min-height:100px;display:grid;gap:5px;justify-items:center;background:linear-gradient(150deg,#561c69,#1e1a38);border:1px solid #ffc66b;border-radius:13px;padding:10px}
+#p33App .p33card small{font-size:11px;font-weight:500}
+#p33App .p33toast{min-height:24px;color:#ffe5a3;font-weight:800;padding:4px 0;}
+#p33App .p33rank{display:flex;gap:10px;align-items:center;border:1px solid #a879a2;border-radius:14px;padding:14px;background:#2a1839}
+#p33App .p33rank strong{flex:1;overflow-wrap:anywhere}
+#p33App .p33rank b{color:#ffe09a;font-size:25px;white-space:nowrap}
+#p33App .p33flash{animation:p33flash .7s ease-out}
+@keyframes p33flash{0%{box-shadow:inset 0 0 90px #ffcf75}100%{box-shadow:inset 0 0 0 transparent}}
+#p33App #p33confetti{position:fixed;pointer-events:none;inset:0;overflow:hidden;z-index:10001}
+#p33App #p33confetti i{position:absolute;top:-15px;width:9px;height:14px;border-radius:2px;animation:p33fall 1.9s ease-in forwards}
+@keyframes p33fall{to{transform:translate(var(--dx),105vh) rotate(650deg);opacity:.1}}
+#p33App details{padding:10px;border:1px solid #805a87;border-radius:12px;background:#221536}
+#p33App summary{cursor:pointer;color:#ffdc9d;font-weight:800}
+#p33App a{color:#80eeff}
+@media(max-width:750px){#p33App .p33modes{grid-template-columns:repeat(2,minmax(0,1fr))}#p33App button.p33mode{min-height:155px}#p33App .p33modecopy strong{font-size:16px}#p33App .p33modecopy span{font-size:12px}}
+@media(max-width:400px){#p33App .p33modes{grid-template-columns:1fr}#p33App .p33cats{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#p33App *,#p33App *::before,#p33App *::after{animation-duration:0s!important;transition:none!important}}
+
+#p33App .p33failflash{animation:p33fail .55s ease-out}@keyframes p33fail{0%{box-shadow:inset 0 0 90px #fa426d99}100%{box-shadow:0 0 30px #f2b44420}}
