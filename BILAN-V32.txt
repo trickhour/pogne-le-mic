@@ -1,0 +1,13 @@
+POGNE LE MIC V32 — Banque Excel
+Base fournie : V31.35. Aucun fichier de la version V31.42 n'a été utilisé.
+1956 entrées, 99 catégories, 1956 mots distincts.
+1943 couples titre/artiste distincts selon normalisation; 13 entrées de chansons répétées entre catégories. Elles sont conservées comme dans Excel mais le tirage interdit les répétitions de mot ou de titre/artiste à l'intérieur d'une partie.
+1955 liens YouTube renseignés, 1 recherche de secours (Sur la rue Tabaga). Les URL sont importées, pas testées en lecture.
+70 URL de pistes Spotify héritées par correspondance de titre/artiste, non testées.
+1956 sources de paroles importées; aucune certification intégrale à l'écoute.
+Indices : langue, année, artiste, titre, YouTube. Roue : 8 thèmes maximum par rotation, le choix est recalculé parmi les catégories sélectionnées.
+Le nouveau fichier utilise une clé de sauvegarde différente pour éviter que les indices de l'ancienne banque pointent vers des chansons incorrectes. Démarrer une nouvelle partie; anciens scores et historique ne sont pas migrés. Les réglages de configuration (équipes, objectif, mode) restent disponibles; les anciens thèmes obsolètes retombent sur Toute la banque.
+La banque active est embarquée dans index.html (jouable hors connexion, liens musicaux nécessitant Internet) et disponible dans banque_1956.json. Les anciennes banques sont archivées.
+Décompressez le ZIP et ouvrez index.html, ou déployez tous les fichiers sur votre hébergement. Aucune publication en ligne effectuée.
+
+Tests : syntaxe JavaScript de tous les scripts validée; comparaison des 1956 lignes du ZIP avec Excel; 99 catégories sélectionnables; couverture de la roue testée; filtres de langue; 100 tirages simulés sans répétition; les 13 paires de chansons en double sont bloquées par le moteur. Les 27 fichiers image/audio d'origine sont identiques. Tous les fichiers du cache sont présents. Le navigateur local n'a pas démarré : la navigation complète, l'affichage et les interactions réelles sur téléphone restent à tester.
