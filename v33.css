@@ -361,3 +361,75 @@ html body #p33App .p33ready button[data-action=draw]::before{
  content:"";display:block;flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:url('wheel-hub.png') center/cover;box-shadow:0 0 0 2px #fff0b4,0 0 12px #c32d84
 }
 html body #p33App button.p33mode[data-id=classic] .p33modeicon{font-size:0;background:url('wheel-hub.png') center/cover;}
+
+/* V35 — FULL SHOW EXPERIENCE */
+html body #p33App{overflow-x:hidden;scroll-behavior:smooth;transition:background-color .45s ease}
+html body #p33App .p33wrap{position:relative;z-index:4;animation:p35pageIn .38s cubic-bezier(.2,.75,.2,1)}
+@keyframes p35pageIn{from{opacity:.35;transform:translateY(12px) scale(.99)}to{opacity:1;transform:none}}
+
+/* Projecteurs de scène qui changent de couleur avec le mode. */
+html body #p33App .p35showfx{position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none;mix-blend-mode:screen}
+html body #p33App .p35showfx>i{position:absolute;top:-18vh;width:22vw;height:125vh;opacity:.22;filter:blur(8px);transform-origin:50% 0;clip-path:polygon(46% 0,54% 0,100% 100%,0 100%);background:linear-gradient(180deg,var(--accent),transparent 86%);animation:p35sweep 7s ease-in-out infinite alternate}
+html body #p33App .p35showfx>i:nth-child(1){left:-3vw;transform:rotate(-21deg);animation-delay:-1.5s}
+html body #p33App .p35showfx>i:nth-child(2){left:22vw;transform:rotate(-8deg);animation-delay:-4s;opacity:.13}
+html body #p33App .p35showfx>i:nth-child(3){right:22vw;transform:rotate(8deg);animation-delay:-2.5s;opacity:.13}
+html body #p33App .p35showfx>i:nth-child(4){right:-3vw;transform:rotate(21deg);animation-delay:-5.5s}
+@keyframes p35sweep{0%{rotate:-9deg;opacity:.08}45%{opacity:.24}100%{rotate:9deg;opacity:.15}}
+html body #p33App .p35bulbs{position:absolute;left:2vw;right:2vw;top:7px;height:9px;border-radius:20px;background:repeating-linear-gradient(90deg,#fff2aa 0 7px,transparent 7px 31px);filter:drop-shadow(0 0 7px #ffd45e);animation:p35marquee 1.2s steps(2) infinite}
+@keyframes p35marquee{50%{opacity:.38;transform:translateX(15px)}}
+html body #p33App .p35equalizer{position:absolute;left:0;right:0;bottom:0;height:62px;display:flex;gap:4px;align-items:flex-end;justify-content:center;opacity:.2;filter:blur(.2px)}
+html body #p33App .p35equalizer b{width:min(3.4vw,40px);height:calc(12px + var(--i)*1.7px);border-radius:4px 4px 0 0;background:linear-gradient(180deg,#50efff,var(--accent),#ffca57);box-shadow:0 0 9px var(--accent);animation:p35eq .72s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.055s);transform-origin:bottom}
+@keyframes p35eq{to{transform:scaleY(.23);filter:hue-rotate(40deg)}}
+
+/* Chaque mode devient une salle différente. */
+html body #p33App[data-mode=classic]{background-image:radial-gradient(circle at 50% 48%,#ff4ac52e,transparent 43%),radial-gradient(ellipse at 50% 10%,#38d9ff20,transparent 58%),url('stage.jpg')}
+html body #p33App[data-mode=time]{background-image:repeating-linear-gradient(90deg,#0c173100 0 11.5%,#53dfff10 12%,#0c173100 12.5%),radial-gradient(circle at 50% 35%,#245dbb68,transparent 55%),url('stage.jpg')}
+html body #p33App[data-mode=duel]{background-image:linear-gradient(108deg,#ec305833 0 49.5%,#ffe6a955 50%,#287ee633 50.5% 100%),url('stage.jpg')}
+html body #p33App[data-mode=jackpot]{background-image:radial-gradient(circle at 50% 30%,#ffcf5968,transparent 35%),repeating-radial-gradient(circle at 50% 30%,transparent 0 48px,#ffd06213 50px,#ffd06213 52px),url('stage.jpg')}
+html body #p33App[data-mode=wild]{background-image:conic-gradient(from 45deg at 50% 50%,#d238d31e,#3dd7ef17,#ffbc431f,#d238d31e),url('stage.jpg')}
+html body #p33App[data-mode=recognize]{background-image:radial-gradient(circle at 50% 46%,#45e5bb40,transparent 38%),repeating-linear-gradient(90deg,transparent 0 4.5%,#51ffd30c 4.8%,transparent 5%),url('stage.jpg')}
+html body #p33App[data-finale=true],html body #p33App[data-screen=podium]{background-image:radial-gradient(circle at 50% 18%,#fff0a878,transparent 24%),radial-gradient(ellipse at 50% 58%,#ffbd3530,transparent 55%),url('stage.jpg')}
+
+/* Écran spectaculaire entre les étapes. */
+html body #p33App .p35bumper{position:fixed;inset:0;z-index:12000;display:grid;place-content:center;justify-items:center;text-align:center;gap:10px;padding:24px;background:radial-gradient(circle at center,#6e1b76ed 0,#1a082ee8 42%,#090310f5 80%);animation:p35bumper 1.5s ease both;overflow:hidden}
+html body #p33App .p35bumper::before,html body #p33App .p35bumper::after{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 9deg,#ffe39622 10deg 12deg,transparent 13deg 28deg,#ff4bd822 29deg 31deg,transparent 32deg);animation:p35spin 7s linear infinite}
+html body #p33App .p35bumper::after{animation-direction:reverse;scale:.72;opacity:.65}
+@keyframes p35spin{to{transform:rotate(1turn)}}
+@keyframes p35bumper{0%{opacity:0}12%,76%{opacity:1}100%{opacity:0;visibility:hidden}}
+html body #p33App .p35bumpericon{position:relative;z-index:2;font-size:clamp(64px,13vw,142px);line-height:1;filter:drop-shadow(0 0 24px #ffd368);animation:p35icon .65s cubic-bezier(.18,.85,.25,1.25)}
+@keyframes p35icon{from{transform:scale(.25) rotate(-14deg)}to{transform:scale(1)}}
+html body #p33App .p35bumper strong{position:relative;z-index:2;max-width:900px;font:900 clamp(28px,7vw,76px)/1.02 'Bowlby One SC','Arial Black',system-ui;color:#fff0ae;text-transform:uppercase;text-shadow:0 3px 0 #c27626,0 6px 0 #662539,0 0 25px #ff56dc;overflow-wrap:anywhere}
+html body #p33App .p35bumper span{position:relative;z-index:2;max-width:90vw;color:#fff;font-size:clamp(12px,2.2vw,22px);font-weight:900;letter-spacing:.16em;text-shadow:0 0 12px #61efff;overflow-wrap:anywhere}
+
+/* Console de son et indicateur permanent. */
+html body #p33App button.p35music:not(:disabled){border-color:#68e9f2!important;background:linear-gradient(180deg,#245f75,#16344f 80%)!important;color:#d9ffff!important;box-shadow:0 3px 0 #17344a,0 0 13px #46e6ef65,inset 0 1px 0 #d8ffff62!important}
+html body #p33App .p35soundboard{position:relative;overflow:hidden}
+html body #p33App .p35soundboard::after{content:"";height:54px;background:repeating-linear-gradient(90deg,#ff62cf 0 8px,transparent 8px 15px,#56e6ff 15px 23px,transparent 23px 31px,#ffd568 31px 39px,transparent 39px 47px);mask:linear-gradient(0deg,#000,transparent);opacity:.3;animation:p35board .8s ease-in-out infinite alternate}
+@keyframes p35board{to{transform:scaleY(.35)}}
+
+/* Plus de réactions visuelles pendant le jeu. */
+html body #p33App .p33score.on{animation:p35activeTeam 1.3s ease-in-out infinite alternate}
+@keyframes p35activeTeam{to{transform:translateY(-3px);filter:brightness(1.15)}}
+html body #p33App .p33active .p33word{animation:p35wordIn .48s cubic-bezier(.16,.84,.2,1.2)}
+@keyframes p35wordIn{from{opacity:0;transform:scale(.62);letter-spacing:.18em}to{opacity:1;transform:none}}
+html body #p33App .p33win{animation:p35win .7s ease-out}
+@keyframes p35win{0%{transform:scale(.82);filter:brightness(2)}60%{transform:scale(1.04)}100%{transform:none}}
+html body #p33App .p33loss{animation:p35loss .36s ease-in-out}
+@keyframes p35loss{25%{transform:translateX(-7px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
+html body #p33App[data-screen=podium] .p33pedestal{animation:p35rise .65s cubic-bezier(.18,.82,.25,1.18) backwards}
+html body #p33App[data-screen=podium] .p33pedestal:nth-child(2){animation-delay:.18s}
+html body #p33App[data-screen=podium] .p33pedestal:nth-child(3){animation-delay:.32s}
+@keyframes p35rise{from{opacity:0;transform:translateY(100px)}}
+
+@media(max-width:650px){
+ html body #p33App .p35showfx>i{width:38vw;opacity:.12}
+ html body #p33App .p35bulbs{background-size:auto 100%}
+ html body #p33App .p35equalizer{height:38px;gap:2px}
+ html body #p33App .p35equalizer b{width:4vw}
+ html body #p33App .p35bumper{padding:16px}
+ html body #p33App button.p35music:not(:disabled){font-size:11px;padding:7px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+ html body #p33App .p35showfx>i,html body #p33App .p35bulbs,html body #p33App .p35equalizer b,html body #p33App .p33score.on,html body #p33App .p35soundboard::after{animation:none!important}
+ html body #p33App .p35bumper{display:none!important}
+}
