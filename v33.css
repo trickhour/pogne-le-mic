@@ -146,3 +146,218 @@
  #p33App.p33hub .p33hubfoot{gap:10px;margin-top:19px;}
  #p33App.p33hub .p33hubfoot button{font-size:13px;padding:10px 14px;}
 }
+
+/* V34 — SHOWTIME : un seul univers graphique, de l'accueil à la finale.
+   Les sélecteurs importants neutralisent les anciennes règles globales du V32. */
+html body #p33App{
+ --gold:#ffd98b;--edge:#f1b956;--ink:#fff6df;--accent:#ff60d1;--accentdeep:#8c225e;
+ --glass:linear-gradient(154deg,#562047ee 0%,#240e37f5 33%,#190b29f5 76%,#3c1649f2);
+ --metal:linear-gradient(180deg,#fff2b7 0%,#ffd782 42%,#e3a13e 54%,#bd6d26 100%);
+ --bevel:0 3px 0 #744019,0 5px 0 #c2823b,0 8px 22px #0c021ba0,inset 0 1px 0 #fff4c88c;
+ font-family:system-ui,Arial,sans-serif;color:var(--ink);
+ background:radial-gradient(ellipse at 50% 45%,#1a082d91 0%,#16082733 43%,transparent 78%),url('stage.jpg') center/cover fixed;
+}
+html body #p33App[data-mode=time]{--accent:#53dfff;--accentdeep:#165a91}
+html body #p33App[data-mode=duel]{--accent:#ff796d;--accentdeep:#902c43}
+html body #p33App[data-mode=jackpot],html body #p33App[data-finale=true],html body #p33App[data-screen=podium]{--accent:#ffcf64;--accentdeep:#9f5d1c}
+html body #p33App[data-mode=wild]{--accent:#d687ff;--accentdeep:#7835a3}
+html body #p33App[data-mode=recognize]{--accent:#4de8bd;--accentdeep:#226c5d}
+html body #p33App .p33wrap{max-width:1080px;padding:12px clamp(12px,3vw,28px) 26px}
+html body #p33App .p33top:not(.p33hubnav){
+ border:1px solid #ffde8859;border-radius:16px;background:linear-gradient(90deg,#2b0b3ce8,#170a2ee0);padding:10px 14px!important;
+ box-shadow:0 4px 20px #17051b90,inset 0 1px 0 #fff0ce30;gap:10px;
+}
+html body #p33App .p33brand img{display:block;width:clamp(175px,27vw,310px);max-width:100%;height:auto;border-radius:9px;filter:drop-shadow(0 0 8px #fc51c56b)}
+html body #p33App .p33top .p33row{justify-content:flex-end;gap:7px}
+html body #p33App .p33top button:not(:disabled){font-size:12px;min-height:38px;padding:8px 11px}
+html body #p33App .p33toast:empty{display:none}
+html body #p33App .p33toast:not(:empty){margin:9px 0;background:#210d35eb;border:1px solid var(--edge);border-radius:12px;text-align:center;padding:9px 13px;color:#fff0b0;box-shadow:0 0 14px #ffcf6466}
+html body #p33App button:not(:disabled),html body #p33App a.p33button{
+ border:1px solid #edbf76!important;border-radius:12px!important;color:#fff4e2!important;
+ background:linear-gradient(180deg,#793c78 0%,#4d205c 12%,#301342 64%,#1a0c2d 100%)!important;
+ box-shadow:0 3px 0 #693b37,0 5px 0 #b7804b,0 7px 15px #10051d99,inset 0 1px 0 #fff1bd55!important;
+ text-shadow:0 1px 3px #23042c!important;transition:filter .18s,transform .18s;min-height:44px;touch-action:manipulation;
+}
+html body #p33App button:not(:disabled):hover,html body #p33App a.p33button:hover{filter:brightness(1.16)}
+html body #p33App button:not(:disabled):active{transform:translateY(2px)!important;box-shadow:inset 0 2px 7px #10041d90!important}
+html body #p33App button.p33gold:not(:disabled),html body #p33App button.p33legacy:not(:disabled){
+ background:var(--metal)!important;color:#43152c!important;border:2px solid #fff0ba!important;box-shadow:var(--bevel),0 0 20px #f7b84777!important;text-shadow:0 1px 0 #fff0ac!important;
+}
+html body #p33App button.p33ok:not(:disabled){background:linear-gradient(180deg,#46c6a0,#1b775e 45%,#104a40)!important;border:2px solid #85ffcf!important;box-shadow:0 4px 0 #17604f,0 0 16px #55ffc855!important;}
+html body #p33App button.p33bad:not(:disabled){background:linear-gradient(180deg,#e75c8e,#9e2f5c 45%,#581b40)!important;border:2px solid #ff9dbb!important;box-shadow:0 4px 0 #852c52,0 0 16px #ff548655!important;}
+html body #p33App .p33hubnav button:not(:disabled){border-radius:999px!important;background:linear-gradient(180deg,#571b6aee,#220c34ee)!important;box-shadow:0 0 14px #ed44d966,inset 0 1px 0 #fff4cc66!important}
+html body #p33App button.p33mode:not(:disabled){
+ border:2px solid #ffdc96!important;border-radius:20px!important;
+ background:linear-gradient(180deg,#ffffff30 0%,transparent 29%),linear-gradient(125deg,var(--deep),var(--dark) 75%)!important;
+ box-shadow:0 4px 0 #4e1d17,0 6px 0 #b16e33,0 0 21px var(--light),inset 0 0 15px var(--light),inset 0 2px 1px #fff7c982!important;
+}
+html body #p33App button.p33mode:not(:disabled):hover{transform:translateY(-2px)!important;filter:brightness(1.1)}
+html body #p33App .p33hubfoot button:not(:disabled),html body #p33App .p33hubresume button:not(:disabled){border-radius:999px!important}
+html body #p33App .p33hero{
+ margin:14px 0 10px;padding:14px 18px!important;text-align:center;justify-items:center;gap:7px;
+ background:linear-gradient(90deg,transparent,#1b092fe8 15%,#1b092fe8 85%,transparent);border-bottom:1px solid #f2c67677;box-shadow:none;
+}
+html body #p33App .p33hero h1,html body #p33App .p33hero h2,html body #p33App .p33victory h1{
+ font-family:'Bowlby One SC','Arial Black',system-ui,sans-serif;font-weight:900;letter-spacing:-.025em;
+ color:#ffe8ad;text-transform:uppercase;text-shadow:0 2px 0 #884231,0 4px 0 #40152b,0 0 20px var(--accent);overflow-wrap:anywhere;
+}
+html body #p33App .p33hero h1{font-size:clamp(25px,4.2vw,42px)}
+html body #p33App .p33hero h2{font-size:clamp(21px,3vw,31px)}
+html body #p33App .p33muted{color:#f1dcef}
+html body #p33App .p33panel{
+ border:1px solid #e5b76a;border-radius:18px;padding:clamp(14px,2vw,22px);background:var(--glass);
+ box-shadow:0 0 0 3px #f0b86924,0 12px 25px #10031c9c,inset 0 1px 0 #ffedbe5c;
+}
+html body #p33App .p33panel h2,html body #p33App .p33panel h3{font-family:'Bowlby One SC','Arial Black',system-ui,sans-serif;font-weight:900;color:var(--gold);text-shadow:0 2px 2px #18051f;font-size:clamp(17px,2.2vw,23px);padding-bottom:8px;border-bottom:1px solid #efc27a4d}
+html body #p33App input,html body #p33App select{background:#170924!important;border:1px solid #a575b1!important;border-radius:10px!important;color:#fff6e5!important;box-shadow:inset 0 2px 5px #0006!important;font-size:16px!important}
+html body #p33App .p33cats{gap:9px;padding:5px 4px 8px;scrollbar-color:#b57eae #190c29}
+html body #p33App .p33cats button[aria-pressed=true]:not(:disabled){background:var(--metal)!important;color:#361127!important;border-color:#fff0b0!important;text-shadow:none!important;box-shadow:0 0 12px #ffc65d77!important}
+html body #p33App[data-screen=setup] .p33grid{align-items:start}
+html body #p33App[data-screen=setup] button[data-action=start]{font-size:clamp(18px,2vw,24px);min-height:56px;flex:1}
+html body #p33App .p33scoregrid{grid-template-columns:repeat(auto-fit,minmax(min(105px,100%),1fr));gap:10px;padding:7px 0 15px}
+html body #p33App .p33score{
+ --team:#ff7cd6;position:relative;border:1px solid #f2c879a0;border-radius:14px;background:linear-gradient(160deg,#59274fee,#1a0b30f5 65%);
+ box-shadow:0 4px 0 #5c3029,0 8px 15px #09031bbe,inset 0 1px 0 #fff0ca55;gap:1px;padding:12px 8px 8px;min-height:90px;overflow:hidden;
+}
+html body #p33App .p33score[data-team-color="1"]{--team:#51dfff}
+html body #p33App .p33score[data-team-color="2"]{--team:#ffc665}
+html body #p33App .p33score[data-team-color="3"]{--team:#60ebbc}
+html body #p33App .p33score[data-team-color="4"]{--team:#bba0ff}
+html body #p33App .p33score::before{content:"";position:absolute;top:0;left:10%;right:10%;height:3px;background:var(--team);box-shadow:0 0 11px var(--team)}
+html body #p33App .p33score.on{border:2px solid #fff3be;box-shadow:0 0 22px var(--team),inset 0 0 20px #ff65d52e,0 3px 0 #9c6730;background:linear-gradient(160deg,#79366c,#2c1447 70%)}
+html body #p33App .p33score .p33teamlabel{font-size:12px;font-weight:800;color:#fff3dd;line-height:1.15}
+html body #p33App .p33score strong{font:900 clamp(25px,3.4vw,42px)/1.1 'Arial Black',system-ui;color:#fff0b8;text-shadow:0 0 12px var(--team);font-variant-numeric:tabular-nums}
+html body #p33App .p33score strong small{font:700 10px system-ui;color:#f6d79d}
+html body #p33App .p33score .p33teamstatus{font-size:12px}
+html body #p33App .p33stage{
+ position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 14%,#57216bd4,#180a30f5 67%);
+ border:2px solid #ffe0a0;border-radius:26px;padding:clamp(15px,3vw,28px);gap:13px;
+ box-shadow:0 5px 0 #6b351c,0 8px 0 #b87c38,0 0 30px var(--accent),inset 0 0 25px #b35fce30;
+}
+html body #p33App .p33stage::before{content:"";position:absolute;inset:5px;border:1px solid #f7ce8c42;border-radius:20px;pointer-events:none}
+html body #p33App .p33stage h2{font:900 clamp(19px,3vw,29px)/1.2 'Bowlby One SC','Arial Black',system-ui;color:#ffe1a2;text-transform:uppercase;letter-spacing:.01em;text-shadow:0 2px 0 #722d39,0 0 15px var(--accent)}
+html body #p33App .p33stage p{max-width:75ch;overflow-wrap:anywhere}
+html body #p33App .p33word{
+ font-family:'Bowlby One SC','Arial Black',system-ui,sans-serif;font-size:clamp(32px,6.6vw,76px);font-weight:900;line-height:1.12;
+ letter-spacing:-.02em;color:#fff3c3;text-shadow:0 2px 0 #c68d3a,0 4px 0 #6e3038,0 6px 0 #3a1031,0 0 22px var(--accent);max-width:100%;
+}
+html body #p33App .p33nextteam{font-size:clamp(32px,5.5vw,62px);}
+html body #p33App .p33ready{min-height:270px;align-content:center}
+html body #p33App .p33ready button[data-action=draw]{font-size:clamp(20px,3vw,32px);min-height:62px;padding:14px 24px;border-radius:18px!important}
+html body #p33App .p33chronometer{width:min(100%,440px);display:grid;justify-items:center;gap:9px}
+html body #p33App .p33clock{
+ display:grid;place-items:center;min-width:118px;min-height:68px;padding:8px 18px;border:2px solid #f6d48d;border-radius:20px;
+ font:900 clamp(25px,4vw,46px)/1.2 'Arial Black',system-ui;color:#9ff7ff;letter-spacing:.01em;
+ background:linear-gradient(180deg,#100a22,#24103e);box-shadow:0 4px 0 #875123,0 0 18px #39cbff6b,inset 0 0 14px #3389bd2e;
+ text-shadow:0 0 14px #4fe9ff;white-space:normal;max-width:100%;
+}
+html body #p33App .p33clock.urgent{color:#ff9caa;border-color:#ff889e;box-shadow:0 0 24px #ff4b8390;text-shadow:0 0 14px #ff4273;animation:p34urgent 1s ease-in-out infinite alternate}
+@keyframes p34urgent{to{box-shadow:0 0 9px #ff4b8355}}
+html body #p33App .p33progress{width:100%;height:11px;background:#10061e;border:1px solid #eac1858a;padding:2px;box-shadow:inset 0 1px 4px #000a}
+html body #p33App .p33progress>div{height:100%;border-radius:20px;background:linear-gradient(90deg,#32e2ff,#bc65f8,#ffdf7e);box-shadow:0 0 10px #54edff}
+html body #p33App .p33timercontrols{justify-content:center}
+html body #p33App .p33timercontrols button{min-height:38px;font-size:12px;padding:8px 13px}
+html body #p33App .p33prompt{
+ width:min(100%,850px);min-height:120px;display:grid;justify-items:center;align-content:center;gap:12px;padding:20px 12px;
+ border-top:1px solid #d8a85988;border-bottom:1px solid #d8a85988;
+ background:radial-gradient(ellipse at center,#a4379538,#160b2f66 70%,transparent);
+}
+html body #p33App .p33actions{display:grid;justify-items:center;gap:12px;width:100%}
+html body #p33App .p33stage .p33row{justify-content:center}
+html body #p33App .p33actions .p33row button.p33ok,html body #p33App .p33actions .p33row button.p33bad{min-height:57px;font-size:clamp(15px,2vw,21px)}
+html body #p33App .p33actions label{width:min(100%,520px);display:grid;gap:6px;font-weight:700}
+html body #p33App .p33answer,html body #p33App details,html body #p33App .p33orderrow{background:linear-gradient(140deg,#391849f0,#1d0e33ee)!important;border:1px solid #d9b5799c;box-shadow:inset 0 1px 0 #ffc97130}
+html body #p33App .p33feedback{font-size:clamp(18px,2.5vw,26px);text-align:center}
+html body #p33App .p33feedback.p33win{border-color:#6cf0b5;background:linear-gradient(120deg,#175e49,#212748)!important;box-shadow:0 0 18px #52efad55}
+html body #p33App .p33feedback.p33loss{border-color:#ff829e;background:linear-gradient(120deg,#5a2042,#2c133b)!important}
+html body #p33App button.p33card:not(:disabled){flex:0 0 152px;min-height:165px;padding:12px;background:radial-gradient(ellipse at 50% 30%,#86458c,#301043 70%)!important;border:2px solid #ffcf76!important;box-shadow:0 4px 0 #89512a,0 0 14px #f589ff7a,inset 0 0 15px #fdb95c35!important;text-align:center;display:grid;align-content:center}
+html body #p33App .p33cardicon{font-size:35px;text-shadow:0 0 16px #f9de82}
+html body #p33App .p33card small{line-height:1.3;color:#ffe7df}
+html body #p33App .p33victory{text-align:center;padding:16px 8px 10px;display:grid;justify-items:center;gap:4px}
+html body #p33App .p33trophy{font-size:clamp(56px,9vw,102px);line-height:1.1;filter:drop-shadow(0 0 25px #ffcb64);animation:p34trophy .65s cubic-bezier(.2,.8,.2,1)}
+@keyframes p34trophy{from{opacity:0;transform:scale(.65)}to{opacity:1;transform:scale(1)}}
+html body #p33App .p33victory h1{font-size:clamp(24px,4.7vw,48px)}
+html body #p33App .p33victory p{font-weight:700;text-shadow:0 2px 5px #1b0727}
+html body #p33App .p33podium{text-align:center;display:grid;gap:14px;justify-items:center}
+html body #p33App .p33podium h2{color:#ffe4a2;font-family:'Bowlby One SC','Arial Black',system-ui;text-transform:uppercase;text-shadow:0 0 14px #ff9e3d;}
+html body #p33App .p33pedestals{width:min(100%,720px);display:flex;align-items:flex-end;justify-content:center;gap:10px}
+html body #p33App .p33pedestal{--ped:#d4b8c2;flex:1;min-width:0;max-width:220px;display:grid;gap:4px;justify-items:center;align-content:end;padding:10px 4px 0;color:#fff1cf;text-shadow:0 2px 5px #20052c}
+html body #p33App .p33pedestal.p33place1{--ped:#ffce65}
+html body #p33App .p33pedestal.p33place3{--ped:#df955c}
+html body #p33App .p33medal{font-size:clamp(25px,5vw,48px);filter:drop-shadow(0 0 12px var(--ped))}
+html body #p33App .p33pedestal strong{font-size:clamp(14px,2vw,23px);overflow-wrap:anywhere;width:100%}
+html body #p33App .p33pedestal b{font:900 clamp(20px,4vw,38px)/1.15 'Arial Black',system-ui;color:var(--ped)}
+html body #p33App .p33pedestal b small{font:700 10px system-ui}
+html body #p33App .p33plinth{width:100%;height:70px;display:grid;place-items:center;border:2px solid var(--ped);border-radius:12px 12px 4px 4px;
+ background:linear-gradient(180deg,#fff1ac45,#542b62 12%,#231438 95%);box-shadow:0 4px 0 #673e31,0 0 16px var(--ped),inset 0 1px 0 #fff9d8;
+ color:var(--ped);font:900 clamp(24px,4vw,44px) 'Arial Black',system-ui;text-shadow:0 0 10px var(--ped)}
+html body #p33App .p33place1 .p33plinth{height:120px;background:linear-gradient(180deg,#fff1ac7a,#805127 15%,#471a37 95%)}
+html body #p33App .p33place3 .p33plinth{height:48px}
+html body #p33App .p33standings{width:min(100%,850px);text-align:left;padding:14px;gap:9px}
+html body #p33App .p33rank{background:linear-gradient(110deg,#48204b,#211034);border-color:#b9906b}
+html body #p33App .p33podiumactions{justify-content:center}
+/* Jeu à roue hérité : même éclairage, même métal, mêmes commandes.
+   L'art de la roue et l'écran d'accueil d'origine ne sont pas modifiés. */
+html body:not(.home18){background:radial-gradient(ellipse at center,#230a3555,transparent 75%),url('stage.jpg') center/cover fixed no-repeat!important}
+html body #setup22:not([hidden]),html body #cards17modal article,html body #rules254,html body dialog.wager43,html body #hall26,html body #sound27{
+ background:linear-gradient(145deg,#50204eea,#231036f7 35%,#190a2bf7)!important;
+ border:2px solid #ffda92!important;box-shadow:0 0 25px #ee54d182,inset 0 1px 0 #fff0be80!important;border-radius:20px!important;
+}
+html body #regiePro #rpteams>*{background:linear-gradient(160deg,#60234eea,#24103cef 70%)!important;border-color:#dfae6a!important;box-shadow:0 4px 0 #67352b,0 8px 15px #10041c8c!important}
+html body #regiePro #rpteams .on{border-color:#fff0bc!important;box-shadow:0 0 23px #ff72d8a0,inset 0 0 15px #fd8ada33!important}
+html body #regiePro #rpword{color:#fff1b9!important;text-shadow:0 3px 0 #8a442f,0 5px 0 #38122d,0 0 22px #f93cc5!important}
+html body #regiePro #rpclock{color:#a6faff!important;text-shadow:0 0 10px #54e6ff!important}
+html body #regiePro #wheelFrame182{box-shadow:0 0 0 2px #fff1bd,0 0 0 5px #906024,0 0 0 8px #d5a650,0 9px 0 8px #4b260e,0 16px 22px 7px #000a,0 0 36px 10px #ff51ca90!important}
+html body #regiePro #tableTurn249,html body #regiePro #modeBanner243{background:linear-gradient(90deg,transparent,#38134ee8 15%,#38134ee8 85%,transparent)!important;color:#fff1b9!important;text-shadow:0 2px 5px #10051b!important}
+html body #regiePro button:not(:disabled),html body #setup22 button:not(:disabled),html body #cards17modal button:not(:disabled),html body dialog button:not(:disabled){
+ background:linear-gradient(180deg,#773b76,#4d205a 20%,#29143f 90%)!important;border:1px solid #f2c278!important;box-shadow:0 3px 0 #74433a,0 5px 0 #b17b4d,0 8px 15px #10051b8a!important;
+}
+html body #regiePro #spin18:not(:disabled),html body #regiePro #rpnext:not(:disabled),html body #regiePro #expressReveal:not(:disabled){background:linear-gradient(180deg,#fff0b8,#ffc967 45%,#ce842c)!important;color:#40132c!important;text-shadow:0 1px 0 #fff0ac!important;border-color:#fff1bc!important}
+html body #regiePro #rpwin:not(:disabled){background:linear-gradient(180deg,#45bf9b,#16654e 85%)!important;border-color:#8bffcf!important}
+html body #regiePro #rplose:not(:disabled){background:linear-gradient(180deg,#e0678c,#8d2951 85%)!important;border-color:#ff9eb8!important}
+html body #modeCards277 button[data-mode="wild"]:not(:disabled){background:linear-gradient(145deg,#843385,#35133f)!important;border-color:#f48ac9!important}
+html body #modeCards277 button[data-mode="simple"]:not(:disabled){background:linear-gradient(145deg,#226885,#232142)!important;border-color:#84eaff!important}
+html body #cards17modal{background:radial-gradient(ellipse at center,#28113c88,#10051bb8),url('stage.jpg') center/cover!important}
+html body #podium14:not([hidden]),html body #final221{background:radial-gradient(ellipse at 50% 20%,#8e4d3333,#130622b8),url('stage.jpg') center/cover!important;border-color:#ffdf91!important}
+html body.home18 #menu225 button:focus-visible{outline:3px solid #fff4bc!important;outline-offset:3px!important}
+html body.home18 #menu225 button:hover{box-shadow:0 0 25px #ffda81b0,inset 0 0 15px #ffda8144!important}
+@media(max-width:650px){
+ html body #p33App .p33wrap{padding:10px 12px 24px}
+ html body #p33App .p33top:not(.p33hubnav){justify-content:center;padding:8px!important}
+ html body #p33App .p33top .p33row{justify-content:center}
+ html body #p33App .p33scoregrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ html body #p33App .p33score{min-height:68px;padding:8px 5px 5px}
+ html body #p33App .p33stage{border-radius:20px;padding:15px 10px;gap:12px}
+ html body #p33App .p33actions .p33row{width:100%}
+ html body #p33App .p33actions .p33row button{flex:1 1 40%}
+ html body #p33App .p33prompt{padding:15px 6px;min-height:105px}
+ html body #p33App .p33pedestals{gap:6px}
+ html body #p33App .p33place1 .p33plinth{height:85px}
+ html body #p33App .p33place3 .p33plinth{height:39px}
+ html body #p33App .p33plinth{height:58px}
+ html body #p33App .p33rank{padding:10px;gap:7px}
+ html body #p33App .p33rank b{font-size:18px}
+ html body #p33App .p33hub .p33mode{min-height:83px}
+}
+@media(prefers-reduced-motion:reduce){html body #p33App *,html body #p33App *::before,html body #p33App *::after{animation:none!important;transition:none!important}}
+html body #p33App button.p33card:not(:disabled){
+ background:linear-gradient(180deg,#2c104b27,#200a32e8 64%,#180923f8),url('card-power.jpg') center 35%/cover!important;
+}
+html body #p33App button.p33card[data-id=jackpot]:not(:disabled){
+ background:linear-gradient(180deg,#3d1a1520,#42202be8 63%,#210a27f8),url('card-jackpot.jpg') center 36%/cover!important;
+}
+html body #p33App .p33cardicon{display:grid;place-items:center;margin:auto;width:54px;height:54px;border:1px solid #ffe0a0;border-radius:50%;background:#250e3cdb;box-shadow:0 0 14px #ffda8e8c;}
+html body #p33App .p33active .p33prompt{animation:p34reveal .25s ease-out}
+@keyframes p34reveal{from{opacity:.55;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
+@media(max-width:650px) and (orientation:portrait){
+ html body #p33App{background:linear-gradient(180deg,#17082711 0%,#17082755 35%,#170827bd 65%,#160926f5 100%),url('stage.jpg') center top/auto 70vh fixed no-repeat,#1a0b2c}
+}
+@media(prefers-reduced-motion:reduce){html body #p33App .p33active .p33prompt{animation:none}}
+/* Le micro d'or original devient le bouton de tirage principal. */
+html body #p33App .p33ready button[data-action=draw]:not(:disabled){
+ gap:14px;min-height:76px;padding:10px 20px;box-shadow:var(--bevel),0 0 28px #ffca5999!important;
+}
+html body #p33App .p33ready button[data-action=draw]::before{
+ content:"";display:block;flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:url('wheel-hub.png') center/cover;box-shadow:0 0 0 2px #fff0b4,0 0 12px #c32d84
+}
+html body #p33App button.p33mode[data-id=classic] .p33modeicon{font-size:0;background:url('wheel-hub.png') center/cover;}
