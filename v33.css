@@ -484,3 +484,35 @@ html body:not(.home18) #regiePro,html body:not(.home18) #panel18,html body:not(.
  html body.home18 #menu225 button,html body.home18 #menu225 button:nth-child(n){grid-column:1!important;min-height:48px!important;font-size:13px!important;border-radius:14px!important}
 }
 @media(prefers-reduced-motion:reduce){html body.home18 #menu225::before{animation:none!important}}
+
+/* V37 — arbitre vocal et console d'IA assistée. */
+html body #p33App .p37mic{width:min(100%,820px);display:grid;gap:12px;padding:16px;border:2px solid #71eaff;border-radius:20px;background:linear-gradient(145deg,#122a49ed,#1b0a35f4 62%,#331243ed);box-shadow:0 5px 0 #18374d,0 0 26px #44e9ff62,inset 0 1px 0 #d8ffff7a;text-align:left;transition:border-color .25s,box-shadow .25s}
+html body #p33App .p37micHead{display:flex;align-items:center;gap:13px}
+html body #p33App .p37micHead>div{display:grid;gap:2px}
+html body #p33App .p37micHead strong{font:900 clamp(16px,2vw,23px)/1.1 'Arial Black',system-ui;color:#bffbff;letter-spacing:.08em;text-shadow:0 0 12px #4deaff}
+html body #p33App .p37micHead span{font-size:13px;color:#eefcff}
+html body #p33App .p37micOrb{flex:0 0 52px;width:52px;height:52px;border:3px solid #a8fbff;border-radius:50%;background:radial-gradient(circle at 42% 35%,#e9ffff 0 5%,#57ecff 8%,#165b8b 35%,#120b2d 72%);box-shadow:0 0 18px #53eaff,inset 0 0 15px #6ef5ff}
+html body #p33App .p37mic[data-state=listening] .p37micOrb{animation:p37listen .65s ease-in-out infinite alternate;box-shadow:0 0 15px #54edff,0 0 34px #ff53d8}
+@keyframes p37listen{to{transform:scale(1.14);filter:hue-rotate(45deg)}}
+html body #p33App .p37heard{min-height:44px;padding:10px 13px;border:1px solid #6487a8;border-radius:12px;background:#080b20a6;color:#e7faff;font-size:clamp(14px,2vw,18px);font-style:italic;overflow-wrap:anywhere}
+html body #p33App .p37verdict{display:grid;gap:3px;min-height:0}
+html body #p33App .p37verdict:empty{display:none}
+html body #p33App .p37verdict strong{font:900 clamp(18px,2.5vw,28px)/1.1 'Arial Black',system-ui}
+html body #p33App .p37verdict span{font-size:13px}
+html body #p33App .p37mic[data-state=confirmed]{border-color:#73ffc4;box-shadow:0 5px 0 #175c4b,0 0 30px #4dffb48a,inset 0 0 22px #36d99526}
+html body #p33App .p37mic[data-state=confirmed] .p37verdict strong{color:#8affce;text-shadow:0 0 14px #3affac}
+html body #p33App .p37mic[data-state=probable]{border-color:#ffdb74;box-shadow:0 5px 0 #714b1c,0 0 28px #ffc94e7a}
+html body #p33App .p37mic[data-state=probable] .p37verdict strong{color:#ffe49b}
+html body #p33App .p37mic[data-state=check]{border-color:#ff83a6;box-shadow:0 5px 0 #71243f,0 0 24px #ff548273}
+html body #p33App .p37mic[data-state=check] .p37verdict strong{color:#ffadc1}
+html body #p33App .p37mic>.p33row{justify-content:center}
+html body #p33App .p37mic>.p33row button{flex:1 1 170px}
+html body #p33App .p37mic small{color:#d3e9f1;text-align:center}
+html body #p33App .p37privacy{display:grid;gap:5px;padding:12px;border:1px solid #bd8fc8;border-radius:12px;background:#150921c2;color:#f0def2}
+html body #p33App .p37privacy strong{color:#ffe29b}
+html body #p33App .p37privacy span{font-size:13px;line-height:1.4}
+html body #p33App .p37avatar{position:absolute;left:7px;top:7px;display:grid;place-items:center;width:27px;height:27px;border:1px solid #ffe2a0;border-radius:50%;background:#210a36d9;box-shadow:0 0 9px var(--team);font-size:15px}
+html body #p33App .p37aiSettings label{padding:9px;border-radius:10px;background:#ffffff08;border:1px solid #ffffff12}
+html body #p33App button.p37micStart:not(:disabled){background:linear-gradient(180deg,#38bdd5,#176681 48%,#123a60)!important;border-color:#a5f8ff!important;box-shadow:0 4px 0 #17475a,0 0 18px #54edff70!important}
+@media(max-width:650px){html body #p33App .p37mic{padding:12px;border-radius:16px}html body #p33App .p37mic>.p33row button{flex:1 1 42%;font-size:12px;padding:8px}html body #p33App .p37micOrb{width:44px;height:44px;flex-basis:44px}}
+@media(prefers-reduced-motion:reduce){html body #p33App .p37mic[data-state=listening] .p37micOrb{animation:none!important}}
