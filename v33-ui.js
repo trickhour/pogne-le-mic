@@ -19,8 +19,8 @@ cfg={...{names:['Équipe 1','Équipe 2'],mode:'classic',categories:[],language:'
 cfg.categories=cfg.categories.filter(k=>cats.some(c=>c[0]===k));
 if(state?.settings&&typeof state.settings.music!=='boolean')state.settings.music=cfg.music!==false;
 let screen='hub',pendingCard=null,toast='',hintCount=0,catSearch='',previousRound=null,lastSound=null,locked=false,audioCtx=null,musicTimer=null,musicStep=0;
-const launcher=document.createElement('button');launcher.id='p33Launch';launcher.textContent='🎤 V35 • Entrer dans le show';launcher.type='button';
-const app=document.createElement('section');app.id='p33App';app.hidden=true;app.setAttribute('aria-label','Pogne le mic V35 — Expérience spectacle');
+const launcher=document.createElement('button');launcher.id='p33Launch';launcher.textContent='🎤 V36 • Entrer dans le show';launcher.type='button';
+const app=document.createElement('section');app.id='p33App';app.hidden=true;app.setAttribute('aria-label','Pogne le mic V36 — Ultra Stage');
 document.body.append(launcher,app);
 const b=(label,action,extra='',cls='')=>`<button type="button" class="${cls}" data-action="${action}" ${extra}>${label}</button>`;
 const musicLink=(x,label)=>`<a class="p33button" href="${escape(youtube(x))}" target="_blank" rel="noopener noreferrer">${escape(label||(x.youtube?'▶ YouTube':'Rechercher sur YouTube'))}</a>`;
