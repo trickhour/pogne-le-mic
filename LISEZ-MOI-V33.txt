@@ -13,3 +13,5 @@ Banque intégrée : 1 956 entrées, 1 956 mots uniques, 91 catégories (les huit
 BILAN-V33-categories.csv donne les effectifs par catégorie et les liens réellement intégrés.
 
 Tests : moteur V33 validé par scénarios des six modes, huit défis, six pouvoirs, réplique, minuterie, finale, filtres, historique et tirages sans répétition. Interface V33 testée en DOM simulé de l'accueil au podium pour les six modes. Banque V33 comparée à V32 : seules les catégories des décennies changent. Une vérification dans un vrai navigateur ou sur téléphone reste nécessaire (le navigateur de test local n'a pas démarré). Tous les fichiers graphiques et sonores de V32 sont préservés.
+
+V33.1 : l’accueil disco illustré original (accueil.jpg) est de nouveau la première page. Le bouton Nouvelle partie ouvre les six modes V33 et propose la roue originale. Le bouton Reprendre reprend une partie V33 sauvegardée si disponible. Le décor de scène original est visible derrière les modes V33. Les trois images originales sont inchangées.

@@ -1,10 +1,10 @@
 /* Interface indépendante : le jeu V32 continue de fonctionner sous le panneau. */
 #p33Launch{position:fixed;z-index:9998;top:max(8px,env(safe-area-inset-top));right:8px;background:linear-gradient(145deg,#ffd878,#b66e26);color:#230d20;border:2px solid #fff1b8;border-radius:999px;box-shadow:0 4px 24px #f0a52a70;font:900 13px/1.2 system-ui;padding:11px 16px;cursor:pointer}
 #p33App[hidden]{display:none!important}
-#p33App{position:fixed;inset:0;z-index:9999;overflow-y:auto;overscroll-behavior:contain;color:#fff7e5;background:linear-gradient(150deg,#160b2af5,#260b2cf0 65%,#411444ed),url('disco.jpg') center/cover fixed;font:500 16px/1.4 system-ui,Arial,sans-serif;text-align:left;isolation:isolate}
+#p33App{position:fixed;inset:0;z-index:9999;overflow-y:auto;overscroll-behavior:contain;color:#fff7e5;background:linear-gradient(90deg,#160b2a24,#260b2c59 50%,#41144424),url('stage.jpg') center/cover fixed;font:500 16px/1.4 system-ui,Arial,sans-serif;text-align:left;isolation:isolate}
 #p33App *{box-sizing:border-box}
-#p33App .p33wrap{max-width:1160px;margin:auto;padding:18px clamp(12px,3vw,28px) 40px}
-#p33App .p33top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 19px;flex-wrap:wrap;border-bottom:1px solid #edba5f5e}
+#p33App .p33wrap{max-width:1050px;margin:auto;padding:18px clamp(12px,3vw,28px) 40px}
+#p33App .p33top{background:#180b28cc;border-radius:16px;padding-inline:14px!important;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 19px;flex-wrap:wrap;border-bottom:1px solid #edba5f5e}
 #p33App .p33brand{font-size:clamp(20px,4vw,32px);font-weight:1000;letter-spacing:-.05em;color:#ffdc91;line-height:1.05}
 #p33App .p33brand small{font-size:11px;display:block;letter-spacing:.15em;color:#ff9bdd;margin-top:5px}
 #p33App h1,#p33App h2,#p33App h3,#p33App p{margin:0;text-transform:none}
@@ -12,7 +12,7 @@
 #p33App h2{font-size:clamp(20px,4vw,28px);letter-spacing:-.025em}
 #p33App h3{font-size:18px}
 #p33App .p33muted{color:#e3c9e5;font-size:14px}
-#p33App .p33hero{display:grid;gap:12px;padding:28px 0 18px}
+#p33App .p33hero{display:grid;gap:12px;padding:22px 14px 18px;text-shadow:0 2px 6px #170922;background:linear-gradient(90deg,#180b287d,transparent);border-radius:14px}
 #p33App .p33row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
 #p33App .p33grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:13px}
 #p33App .p33modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -41,7 +41,7 @@
 #p33App .p33score.on{border:2px solid #ffcf70;background:#50294a;box-shadow:0 0 15px #ffc65535}
 #p33App .p33score strong{font-size:30px;font-variant-numeric:tabular-nums;color:#ffdf9a}
 #p33App .p33score span{overflow-wrap:anywhere;font-size:14px}
-#p33App .p33stage{background:linear-gradient(#170d24ad,#160e27ed),url('stage.jpg') center/cover;border:2px solid #d0a65d;border-radius:22px;padding:clamp(18px,4vw,36px);text-align:center;display:grid;gap:16px;justify-items:center;box-shadow:0 0 30px #f2b44420}
+#p33App .p33stage{background:linear-gradient(#170d2426,#160e273d),url('stage.jpg') center/cover;border:2px solid #d0a65d;border-radius:22px;padding:clamp(18px,4vw,36px);text-align:center;display:grid;gap:16px;justify-items:center;box-shadow:0 0 30px #f2b44420}
 #p33App .p33stage h2{color:#ffdb8e}
 #p33App .p33word{font-size:clamp(29px,7.3vw,78px);font-weight:1000;text-transform:uppercase;letter-spacing:-.04em;line-height:1.08;overflow-wrap:anywhere;max-width:100%;color:#fff5d1;text-shadow:0 3px 16px #f2bc5255}
 #p33App .p33clock{font-size:clamp(28px,6vw,45px);font-weight:900;color:#6feeff;font-variant-numeric:tabular-nums;line-height:1}
@@ -73,3 +73,6 @@
 @media(prefers-reduced-motion:reduce){#p33App *,#p33App *::before,#p33App *::after{animation-duration:0s!important;transition:none!important}}
 
 #p33App .p33failflash{animation:p33fail .55s ease-out}@keyframes p33fail{0%{box-shadow:inset 0 0 90px #fa426d99}100%{box-shadow:0 0 30px #f2b44420}}
+
+#p33App .p33stage>h2,#p33App .p33stage>p,#p33App .p33stage>.p33word{filter:drop-shadow(0 2px 5px #13051e);text-shadow:0 2px 8px #10031b}
+#p33App .p33stage .p33answer{background:#160e23df}
