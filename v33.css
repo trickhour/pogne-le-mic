@@ -687,3 +687,12 @@ html body #p33App .p33stage::after{content:"";position:absolute;inset:0;border-r
 @media(max-width:660px){#p33App .p46wheelStage{grid-template-columns:1fr;padding:12px;gap:12px}.p46wheelFrame{max-width:430px}.p46wheelControls{gap:8px}.p46wheelTitle{font-size:27px}#p33App .p46spinButton{padding:16px}.p46wheelResult{min-height:1.5em}}
 @media(prefers-reduced-motion:reduce){.p46wheelFrame,.p46beam,.p46pointer{animation:none!important}#p46Rotor{transition:none!important}}
 .p46source{display:grid;gap:8px;width:100%}
+/* V48 — effets de grand plateau télévisé */
+.p48show{isolation:isolate;overflow:hidden!important;box-shadow:0 0 42px #ff47d7aa,inset 0 0 90px #ffbf4c55!important}
+.p48show::before,.p48show::after{content:"";position:absolute;inset:6%;border:2px solid #ffe49b88;border-radius:28px;pointer-events:none;animation:p48Frame 1.2s ease-in-out infinite alternate}
+.p48show::after{inset:13%;border-color:#f45cdb66;animation-delay:-.6s}
+.p48laserCurtain{position:absolute;inset:-30%;z-index:-1;opacity:.72;transform:rotate(-12deg);background:repeating-linear-gradient(100deg,transparent 0 10%,#fff4ac44 10.3% 10.8%,transparent 11.2% 18%,#ec58f444 18.4% 18.8%,transparent 19.2% 27%);animation:p48Lasers 2s linear infinite}
+.p48sparkField{position:absolute;inset:0;pointer-events:none;z-index:2}.p48sparkField i{position:absolute;left:calc((var(--i) * 37) % 100 * 1%);top:calc((var(--i) * 61) % 100 * 1%);width:7px;height:7px;border-radius:50%;background:#fff7b0;box-shadow:0 0 13px 5px #ff6ee9;animation:p48Spark 1.4s ease-in-out infinite;animation-delay:calc(var(--i) * -0.07s)}
+.p48bumpericon{position:relative;z-index:3;animation:p48Icon .8s cubic-bezier(.2,1.7,.4,1) both}.p48show strong,.p48show span{position:relative;z-index:3}.p48show strong{font-size:clamp(30px,7vw,76px);text-shadow:0 0 14px #ff55de,0 4px 0 #75263b,0 0 34px #fff0a0;animation:p48Text .7s ease-out both}
+@keyframes p48Frame{to{transform:scale(1.04);opacity:.35}}@keyframes p48Lasers{to{transform:rotate(-12deg) translateX(18%)}}@keyframes p48Spark{0%,100%{transform:scale(.2);opacity:.1}50%{transform:scale(1.5);opacity:1}}@keyframes p48Icon{0%{transform:scale(.2) rotate(-20deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}@keyframes p48Text{0%{transform:translateY(24px);opacity:0}100%{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.p48show::before,.p48show::after,.p48laserCurtain,.p48sparkField i,.p48bumpericon,.p48show strong{animation:none}}
