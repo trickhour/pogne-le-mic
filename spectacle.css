@@ -122,3 +122,9 @@ body.studio .camera{box-shadow:0 0 34px #ff71d26e,0 10px 30px #13051788}
 .p52event[data-kind=wheel] .p52eventIcon{font-size:0;background:url("wheel-hub.png") center/35% no-repeat,url("wheel-rim.png") center/contain no-repeat,conic-gradient(#a33398,#1687b5,#c78b34,#7241b4,#a33398);animation-duration:var(--duration)}
 
 .studio[data-visual=calm] .p52eventBeams,.studio[data-visual=calm] .p52particles{display:none}.studio[data-visual=calm] .p52event *{animation:none!important}
+
+.p53hostCaption{display:flex;gap:13px;align-items:center;justify-content:center;margin:10px auto 14px;width:min(100%,880px);padding:12px 18px;border:1px solid #ffda8899;border-radius:16px;background:linear-gradient(125deg,#421b58f5,#180e32f5);box-shadow:0 0 18px #e667cb55;text-align:left;color:#fff3cd}
+.p53hostCaption[hidden]{display:none!important}.p53hostCaption>span{font-size:clamp(24px,4vw,38px);line-height:1;flex:0 0 auto}.p53hostCaption strong{color:#ffe1a1;font:800 12px/1.25 system-ui;text-transform:uppercase;letter-spacing:.08em}.p53hostCaption p{font:650 clamp(14px,2.2vw,19px)/1.35 system-ui;color:#fff6da;margin:4px 0!important}.studio .p53hostCaption p{font-size:clamp(16px,2vw,26px)}
+@media(max-width:660px){.p53hostCaption{padding:9px 12px;gap:8px;margin:6px auto}.p53hostCaption p{font-size:14px}}
+
+.p53hostCaption>div{flex:1;min-width:0}#p33App .p53skipHost{flex:0 0 auto;min-height:36px;font-size:12px;padding:7px 10px;background:#211035;border:1px solid #dbb677;color:#ffefc6}
