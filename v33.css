@@ -698,3 +698,5 @@ html body #p33App .p33stage::after{content:"";position:absolute;inset:0;border-r
 @media(prefers-reduced-motion:reduce){.p48show::before,.p48show::after,.p48laserCurtain,.p48sparkField i,.p48bumpericon,.p48show strong{animation:none}}
 
 .p50qrGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}.p50qrGrid article{padding:12px;background:#231035;border:1px solid #e9ba67;border-radius:15px;text-align:center;display:grid;gap:7px;justify-items:center}.p50qrGrid img{width:min(100%,180px);aspect-ratio:1;background:white}.p50qrGrid span{color:#d3faff;font-size:.9rem}
+
+#p33App .p46wheelFrame.selected{filter:drop-shadow(0 0 35px #ffe992) drop-shadow(0 0 60px #ff39c6);transition:filter .18s}.p46wheelFrame.selected .p46pointer{animation:p51reveal .65s ease-out both}@keyframes p51reveal{0%{filter:brightness(2.8)}100%{filter:brightness(1)}}@media(prefers-reduced-motion:reduce){.p46wheelFrame.selected .p46pointer{animation:none}}
