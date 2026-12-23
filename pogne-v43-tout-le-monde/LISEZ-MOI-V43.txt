@@ -1,0 +1,38 @@
+POGNE LE MIC! — V43 / PARTY POUR TOUT LE MONDE
+
+INSTALLATION GITHUB DESKTOP (VERSION CLASSIQUE)
+1. Décompresse le ZIP, puis ouvre le dossier pogne-v42-showtime.
+2. Dans GitHub Desktop, clique sur Show in Explorer.
+3. Copie le contenu du dossier V42 dans le dépôt, en remplaçant les fichiers du même nom. Ne supprime pas .git.
+4. Commit to main, Push origin, puis recharge le site avec Ctrl+F5.
+
+NOUVEAUTÉS
+- Nouveau mode Party sans pression : aucune équipe ne gagne contre les autres. Chaque réussite remplit une jauge commune et toutes les équipes peuvent aider.
+- Trois ambiances : tranquille et rassurante, festive, ou complètement déchaînée.
+- Effets de scène améliorés : halos animés, faisceaux doux, révélations avec anneaux lumineux, confettis plus généreux et célébration de groupe. Le réglage de réduction des animations du système est respecté.
+- Cartes bienveillantes automatiques : indice offert, 15 secondes offertes et chœur géant; aucun point compétitif dans Party sans pression.
+- Quatre prix du public attribués par l'animateur après la discussion du groupe : coup de cœur, micro drôle, meilleur duo et esprit d'équipe.
+- Défis accessibles : duo complice, fredonnement solidaire, indice cadeau, mime, danse, chœur géant et micro voyageur.
+- Fin rassembleuse : dernier refrain chanté ensemble, prix du public et récompenses amusantes. Aucune élimination ni podium compétitif dans ce mode.
+- Neuf modes, dont Party sans pression et Soirée complète : six épreuves en rotation, au moins un tour par équipe dans chaque épreuve, événements bonus et finale.
+- Présentation des équipes, générique sonore, compte à rebours, réactions vocales québécoises, cérémonie et prix de la soirée.
+- Les confirmations du jeu principal sont intégrées au décor plutôt que dans les fenêtres grises du navigateur : nouvelle partie, fin de partie et réinitialisation de l'historique.
+- Cartes de pouvoir disponibles dans la Soirée complète, avec vols de points et surprises.
+- L'arbitre vocal suggère un verdict. Entendre un mot ne prouve pas que la chanson est valide : l'animateur confirme. La reconnaissance vocale dépend du navigateur et de son service de transcription; le jeu n'emploie pas une IA générative externe.
+- 1 956 chansons, 91 catégories, fond et logo WOW identiques à V40/V41.
+
+BUZZERS ET TÉLÉ WIFI (OPTIONNEL, ORDINATEUR + TÉLÉPHONES)
+Cette fonction nécessite le serveur local inclus. GitHub Pages ne peut pas le faire fonctionner seul.
+1. Installe Node.js LTS sur l'ordinateur de l'animateur si nécessaire.
+2. Décompresse les fichiers, double-clique sur LANCER-LE-PARTY-WIFI.bat (Windows), ou exécute node party-server.cjs dans le dossier.
+3. Ouvre http://localhost:8787 sur cet ordinateur. Si Windows demande l'accès réseau, autorise uniquement le réseau privé.
+4. Démarre une partie puis ouvre Régie / Buzzers Wi-Fi. Clique sur Activer les buzzers.
+5. Les téléphones sur le même réseau Wi-Fi ouvrent l'adresse affichée, saisissent le code et sélectionnent leur équipe. Le premier appui accepté par le serveur est indiqué dans la régie; l'animateur décide de la suite. La réinitialisation est automatique au prochain défi et peut aussi être manuelle.
+6. Pour une télévision sur le même réseau, ouvre le lien Écran télé Wi-Fi proposé dans la régie. La télé ne montre pas la réponse secrète tant que le défi est actif.
+7. Pour fermer la salle, ferme la fenêtre du serveur avec Ctrl+C. Ne pas utiliser sur un Wi-Fi public; ne pas rediriger le port sur Internet.
+Si aucune adresse Wi-Fi ne s'affiche, repère l'adresse IPv4 avec ipconfig et ouvre http://ADRESSE:8787/buzzer.html sur les téléphones.
+Sur une connexion HTTP locale, le navigateur peut refuser l'accès au micro : le jeu garde ses boutons de validation manuelle. La reconnaissance vocale sur GitHub Pages HTTPS dépend du navigateur.
+
+TESTS
+Moteur : Soirée complète (6 épreuves, 4 événements et finale dans le scénario testé), tournoi complet, non-répétition des mots. Simulation DOM : huit modes, chrono, micro, banque, trophées et régie. API locale : authentification de l'animateur, code, premier buzzer, réinitialisation et télédiffusion testés; deux clients HTTP concurrents réels sur localhost, avec un seul gagnant. Téléphones et téléviseurs physiques non testés. Aucun déploiement automatique sur ton GitHub.
+La banque musicale est conservée sans nouvelle certification des paroles ou des liens externes.
