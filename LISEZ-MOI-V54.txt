@@ -1,0 +1,27 @@
+POGNE LE MIC! — V54 : UN SHOW DIFFÉRENT À CHAQUE PARTIE
+23 décembre 2026
+
+128 répliques vocales, dont 64 nouvelles, avec la voix originale de l'animateur masculin québécois.
+54 contextes d'intervention : accueil (3 variantes), lancement de roue (5), défi du mot (4),
+bonne réponse (8), mauvaise réponse (8), modes et défis spéciaux, transitions et finales (au moins 2).
+Les phrases sont tirées dans des paquets mélangés par contexte. Chaque variante doit être sélectionnée
+avant que le paquet soit renouvelé; la dernière variante ne peut pas être la première du nouveau paquet.
+La mémoire est conservée localement, d'une partie à l'autre et après la fermeture du navigateur.
+Elle est propre au navigateur et à l'adresse du jeu; l'effacement du stockage local la réinitialise.
+Les 128 répliques sont enregistrées d'avance, pas produites par une IA conversationnelle en direct.
+Les noms personnalisés restent affichés. Une partie peut réutiliser des phrases après épuisement
+de la famille correspondante, mais les tirages et combinaisons varient.
+
+Le décor, la roue de 4,82 secondes, les animations, le mix et les dix jingles de V53 sont inchangés.
+Les consignes suspendent le chrono et le micro attend la fin de la voix (selon les réglages existants).
+Les neuf modes, les QR et buzzers locaux et la régie YouTube sont conservés. 
+Banque inchangée : 1 956 entrées musicales, 91 catégories; les liens et paroles n'ont pas été revérifiés.
+
+Installation : extraire le ZIP; copier tout son contenu dans le dépôt GitHub Desktop en remplaçant
+les fichiers existants. Commit puis Push origin. Attendre la publication puis actualiser le site.
+La version V54 s'affiche sur le site.
+
+Contrôles : 1 024 sélections sur les 54 contextes en simulant la fermeture/reprise du stockage;
+neuf modes testés par simulation DOM, synchronisation roue et audio testée;
+présence et décodage des 128 fichiers sonores, durées et niveaux vérifiés.
+Les paroles prononcées et la qualité perceptuelle sont à valider à l'écoute réelle.
