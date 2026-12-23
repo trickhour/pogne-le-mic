@@ -1,0 +1,32 @@
+POGNE LE MIC! — V55 HUMOUR SANS FILTRE (OU PRESQUE!)
+23 décembre 2026
+
+182 interventions vocales ACTIVES : 120 nouvelles et 62 répliques humoristiques sélectionnées
+parmi les 128 de V54. Les 66 anciennes répliques plus neutres sont retirées du jeu.
+L'animateur masculin original québécois reste en place. Les nouvelles répliques ont toutes
+une intention comique, du clin d'œil à la taquinerie plus baveuse. Les annonces des règles
+conservent les consignes nécessaires sans se limiter à un simple texte fonctionnel.
+54 contextes, avec 7 accueils, 7 répliques pour la roue, 11 pour les bonnes réponses,
+10 pour les mauvaises, 5 pour le chrono écoulé, 7 pour les jackpots,
+et entre 2 et 4 répliques pour la plupart des autres contextes.
+Les variantes sont tirées en paquets mélangés sans répétition avant épuisement du paquet
+et sans répétition immédiate entre deux cycles. La mémoire est conservée localement
+d'une partie à l'autre, dans le même navigateur. L'effacement du stockage la réinitialise.
+Les répliques sont préenregistrées; elles ne sont pas improvisées par une IA en direct.
+
+Les dix jingles, le décor disco, la roue de 4,82 secondes, les neuf modes, le buzzer QR local,
+la régie YouTube et la banque de 1 956 chansons et 91 catégories sont inchangés.
+La narration et les effets gardent leur séquencement; la musique baisse pendant la voix;
+les consignes suspendent le chrono avant la reprise. Aucun lien musical ni parole individuelle
+n'a été revérifié dans cette mise à jour.
+
+Installation : décompresser le ZIP, copier son contenu dans le dépôt GitHub puis remplacer
+les fichiers existants. Commit et Push origin dans GitHub Desktop; actualiser le jeu après publication.
+Les vieux fichiers host-*.mp3 absents de V55 peuvent être supprimés, mais ils ne sont plus appelés
+et ne sont plus mis en cache. Ne pas supprimer les fichiers host-script.js et host-rotation.js.
+
+Contrôles : 1 820 tirages pour les 54 contextes, sans répétition immédiate ou prématurée.
+Neuf modes testés via simulation DOM; cycle jingle/voix/roue/chrono testé.
+Les fichiers MP3 et leurs durées et niveaux ont été contrôlés techniquement.
+L'exactitude des mots prononcés, la qualité perceptuelle et l'efficacité des blagues restent
+à confirmer à l'écoute en situation de jeu.
