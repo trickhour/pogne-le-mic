@@ -447,7 +447,7 @@ html body.home18 #menu225{
 }
 html body.home18 #menu225::before{
  content:"";position:absolute;z-index:-1;top:5.5%;left:50%;width:min(62%,900px);height:19%;transform:translateX(-50%);
- background:url('logo.png') center/contain no-repeat;filter:drop-shadow(0 0 18px #ff40d5) drop-shadow(0 8px 3px #421027);
+ background:url('logo-wow.png') center/contain no-repeat;filter:drop-shadow(0 0 18px #ff40d5) drop-shadow(0 8px 3px #421027);
  animation:p35logoFloat 3.2s ease-in-out infinite alternate;
 }
 html body.home18 #menu225::after{
@@ -567,3 +567,34 @@ html body #p33App .p38stats span{font-size:12px;color:#f2dff0;overflow-wrap:anyw
 #p33App .p39hostgrid article,#p33App .p39trophies article{padding:22px;border:2px solid #e8c178;border-radius:20px;background:linear-gradient(135deg,#4f205fe8,#130b2bea);box-shadow:0 6px 0 #613843,0 0 22px #ff3cc955;text-align:center}
 #p33App .p39secret{display:grid;gap:7px;padding:15px;border:1px solid #ffb67b;border-radius:12px;background:#180b2f}#p33App .p39secret small{color:#ffd17b;letter-spacing:.12em}#p33App .p39trophies article{display:grid;gap:8px;justify-items:center}#p33App .p39trophies article span{font-size:64px;filter:drop-shadow(0 0 12px #ffc75b)}#p33App .p39trophies article.locked{opacity:.6;filter:saturate(.45)}#p33App .p39trophies article.unlocked{border-color:#ffefac;box-shadow:0 0 28px #ffce6f99}
 #p33App .p39envelope{min-height:65dvh;display:grid;place-content:center;justify-items:center;text-align:center;gap:12px}#p33App .p39envelope>div{font-size:clamp(90px,20vw,190px);color:#ffe19a;text-shadow:0 0 40px #ffb400;animation:p39envelopepulse 1.6s ease-in-out infinite alternate}#p33App .p39envelope h1{font-size:clamp(35px,6vw,80px);color:#ffe6a7;text-shadow:0 0 28px #ec48c9;margin:0}#p33App .p39envelope button{min-height:65px;font-size:22px}@keyframes p39envelopepulse{to{transform:scale(1.09);filter:drop-shadow(0 0 15px #ffe6a4)}}@media(prefers-reduced-motion:reduce){#p33App .p39envelope>div{animation:none}}
+#p33App .p40bankrows{display:grid;gap:10px;justify-items:stretch}#p33App .p40bankrows .p33answer{width:100%}
+/* V40 — écran d'accueil spectacle, accessible directement au lancement. */
+html body #p33App.p33hub[data-screen=hub]{background:linear-gradient(180deg,#10051a08 0%,transparent 38%,#10051b22 53%,#0b061baf 86%,#10051ce0 100%),url('stage-wow.jpg') center center/cover fixed!important;--accent:#ff50c8;--accentdeep:#85236f;}
+html body #p33App.p33hub[data-screen=hub] .p33wrap{max-width:1500px!important;width:100%;min-height:100dvh;display:flex;flex-direction:column;padding:18px clamp(14px,4vw,70px) 13px!important;animation:none;}
+html body #p33App.p33hub .p40nav{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;z-index:8;width:100%;background:none;border:0;padding:0;}
+#p33App .p40navLeft,#p33App .p40navRight{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+html body #p33App.p33hub .p40nav button:not(:disabled){background:linear-gradient(180deg,#3d174ad9,#170c2be8)!important;border:1px solid #ffd88b9c!important;border-radius:999px!important;box-shadow:0 4px 15px #0700109e,inset 0 1px 0 #ffe9b347!important;font-size:12px!important;min-height:37px!important;padding:8px 14px!important;text-shadow:0 1px 2px #08010c!important}
+html body #p33App.p33hub .p40home{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:clamp(9px,1.5vh,19px);width:100%;min-height:0;margin:0;padding:0;border:none;background:none;}
+html body #p33App.p33hub .p40hero{flex:1;min-height:clamp(190px,35vh,430px);width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;text-align:center;padding:20px 0 8px;}
+html body #p33App.p33hub .p40logo{width:min(75vw,860px);height:auto;max-height:24vh;object-fit:contain;filter:drop-shadow(0 0 16px #ff44c7) drop-shadow(0 10px 12px #10051b);mask-image:none;animation:p40logo 3.8s ease-in-out infinite alternate;}
+html body #p33App.p33hub .p40hero>p{font-weight:900;letter-spacing:clamp(2px,.65vw,9px);font-size:clamp(12px,2vw,21px);color:#ffecb4;text-shadow:0 0 14px #ff53bd,0 2px 4px #11021b;}
+#p33App .p40showline{display:flex;align-items:center;justify-content:center;gap:11px;width:min(45%,360px);height:14px;}
+#p33App .p40showline span{height:2px;flex:1;background:linear-gradient(90deg,transparent,#ffc959);box-shadow:0 0 12px #ffc959;}
+#p33App .p40showline span:last-child{transform:rotate(180deg)}#p33App .p40showline i{width:9px;height:9px;background:#fff1bc;transform:rotate(45deg);box-shadow:0 0 20px 5px #ffbb59;}
+@keyframes p40logo{to{filter:drop-shadow(0 0 24px #ff65d2) drop-shadow(0 12px 13px #10051b);transform:translateY(-3px)}}
+#p33App .p40resume{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap;}
+html body #p33App.p33hub .p40selector{width:min(100%,1000px);display:grid;gap:12px;margin:0 auto;text-align:center;padding:10px 0 0;background:none;border:0;}
+html body #p33App.p33hub .p40selector h1{font:900 clamp(15px,2.1vw,23px)/1.2 system-ui;color:#fff0b2;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 0 16px #f39865,0 2px 8px #08020e;margin:0;}
+html body #p33App.p33hub .p40modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;}
+html body #p33App.p33hub .p40modes button.p33mode:not(:disabled){position:relative;min-height:clamp(105px,14.8vh,150px);grid-template-columns:clamp(40px,5.6vw,70px) minmax(0,1fr) 12px;gap:10px;padding:12px;border:1px solid #ffe0a3!important;border-radius:16px!important;background:radial-gradient(ellipse at 0% 0%,var(--deep),transparent 75%),linear-gradient(125deg,#250e3eeb,#130b29f5)!important;box-shadow:0 4px 0 #9e612b,0 8px 16px #06000c9e,inset 0 0 20px color-mix(in srgb,var(--light) 28%,transparent),0 0 16px color-mix(in srgb,var(--light) 45%,transparent)!important;}
+html body #p33App.p33hub .p40modes button.p33mode::before{inset:4px;border:1px solid color-mix(in srgb,var(--light) 72%,transparent);border-radius:12px;}
+html body #p33App.p33hub .p40modes .p33modeicon{width:clamp(40px,5.6vw,70px);height:clamp(40px,5.6vw,70px);font-size:clamp(25px,3.4vw,44px);border:2px solid var(--light);background:radial-gradient(circle at 35% 25%,#fff3aa35,var(--deep) 45%,#180a2c 80%);box-shadow:0 0 20px color-mix(in srgb,var(--light) 65%,transparent),inset 0 0 14px #ffffff24;}
+html body #p33App.p33hub .p40modes .p33modecopy strong{font:900 clamp(13px,1.7vw,20px)/1.17 system-ui;color:#fff4cb;letter-spacing:.005em;text-transform:uppercase;}
+html body #p33App.p33hub .p40modes .p33modecopy span{font:550 clamp(11px,1.35vw,13px)/1.25 system-ui;color:#f3e3f6;}
+html body #p33App.p33hub .p40modes .p33modearrow{font-size:25px;color:var(--light);}
+html body #p33App.p33hub .p40utility{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;width:min(100%,1160px);padding:8px 0 0;}
+html body #p33App.p33hub .p40utility button:not(:disabled){font:700 12px/1.15 system-ui;min-height:36px;padding:8px 12px;border-radius:999px!important;border:1px solid #cdaae28a!important;background:#1b102bd6!important;box-shadow:0 2px 9px #10051b88!important;color:#fff1cf!important;}
+#p33App .p40version{font-size:11px;font-weight:650;color:#e0c6d9;text-shadow:0 1px 5px #000;}
+@media(max-width:680px){html body #p33App.p33hub[data-screen=hub] .p33wrap{padding:10px 10px 16px!important;}html body #p33App.p33hub .p40nav button:not(:disabled){font-size:10px!important;min-height:34px!important;padding:7px 9px!important}.p40navLeft,.p40navRight{gap:4px!important}html body #p33App.p33hub .p40hero{min-height:24vh;padding:20px 0 8px;flex:0 0 auto;}html body #p33App.p33hub .p40logo{width:94%;max-height:none;}html body #p33App.p33hub .p40modes{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}html body #p33App.p33hub .p40modes button.p33mode:not(:disabled){grid-template-columns:38px minmax(0,1fr);min-height:100px;padding:8px;gap:8px;}html body #p33App.p33hub .p40modes .p33modeicon{width:38px;height:38px;font-size:24px;}html body #p33App.p33hub .p40modes .p33modearrow{display:none;}html body #p33App.p33hub .p40modes .p33modecopy strong{font-size:13px;}html body #p33App.p33hub .p40modes .p33modecopy span{font-size:11px;}html body #p33App.p33hub .p40home{justify-content:flex-start;}html body #p33App.p33hub .p40utility button:not(:disabled){font-size:11px;min-height:35px;}}
+@media(max-width:360px){html body #p33App.p33hub .p40modes{grid-template-columns:1fr;}html body #p33App.p33hub .p40modes button.p33mode:not(:disabled){min-height:77px;}}
+@media(prefers-reduced-motion:reduce){html body #p33App.p33hub .p40logo{animation:none;}}
