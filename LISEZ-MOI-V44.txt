@@ -1,0 +1,10 @@
+POGNE LE MIC! V44 — GRAND SPECTACLE
+Installation : extraire tout le ZIP dans le dossier du dépôt GitHub existant, remplacer les fichiers, commit puis push. Ne pas déposer le ZIP lui-même. index.html doit rester à la racine.
+NOUVEAUTÉS
+- Reconnaissance musicale : « Faire jouer la chanson ici » ouvre un lecteur YouTube intégré (internet requis). Le chrono demeure en pause; fermez le lecteur, puis cliquez Démarrer / reprendre. Pour ne pas dévoiler le titre, tourner l'écran vers l'animateur. Si la vidéo est bloquée en intégration, ouvrir YouTube dans un onglet, ou sélectionner un extrait audio personnel. Spotify est proposé lorsqu'un lien existe.
+- La musique d'ambiance et le micro se taisent durant la lecture. Le micro peut démarrer au lancement du chrono. La reconnaissance de voix dépend du navigateur.
+- Thèmes : soirée libre, Noël, anniversaire, camping, années 80. Nom personnalisé et répertoire sur demande, carte-souvenir personnalisée.
+- Surprises variables (Tous ensemble, Soirée complète), répliques de l'animateur variées, projecteurs animés.
+- Décor et logo V43 conservés à l'identique. Neuf modes. Sons existants conservés; nouveau jingle non intégré (fichier indisponible pour l'export).
+BANQUE : 1956 chansons, 91 catégories, 1956 liens YouTube (dont un lien de recherche), 70 liens Spotify. Les sources et les paroles ne sont pas revérifiées dans cette version. Le bilan V38 reste applicable à la banque inchangée.
+TESTS : simulation DOM des neuf modes et tests moteur; lecture effective des vidéos YouTube et rendu sur téléphone non testés ici. Certains ayants droit interdisent les lecteurs intégrés; aucune garantie de disponibilité pour tous les liens.

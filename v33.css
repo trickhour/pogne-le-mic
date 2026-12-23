@@ -598,3 +598,71 @@ html body #p33App.p33hub .p40utility button:not(:disabled){font:700 12px/1.15 sy
 @media(max-width:680px){html body #p33App.p33hub[data-screen=hub] .p33wrap{padding:10px 10px 16px!important;}html body #p33App.p33hub .p40nav button:not(:disabled){font-size:10px!important;min-height:34px!important;padding:7px 9px!important}.p40navLeft,.p40navRight{gap:4px!important}html body #p33App.p33hub .p40hero{min-height:24vh;padding:20px 0 8px;flex:0 0 auto;}html body #p33App.p33hub .p40logo{width:94%;max-height:none;}html body #p33App.p33hub .p40modes{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}html body #p33App.p33hub .p40modes button.p33mode:not(:disabled){grid-template-columns:38px minmax(0,1fr);min-height:100px;padding:8px;gap:8px;}html body #p33App.p33hub .p40modes .p33modeicon{width:38px;height:38px;font-size:24px;}html body #p33App.p33hub .p40modes .p33modearrow{display:none;}html body #p33App.p33hub .p40modes .p33modecopy strong{font-size:13px;}html body #p33App.p33hub .p40modes .p33modecopy span{font-size:11px;}html body #p33App.p33hub .p40home{justify-content:flex-start;}html body #p33App.p33hub .p40utility button:not(:disabled){font-size:11px;min-height:35px;}}
 @media(max-width:360px){html body #p33App.p33hub .p40modes{grid-template-columns:1fr;}html body #p33App.p33hub .p40modes button.p33mode:not(:disabled){min-height:77px;}}
 @media(prefers-reduced-motion:reduce){html body #p33App.p33hub .p40logo{animation:none;}}
+
+/* V41 — progression et tournoi, sans changement au décor V40. */
+#p33App .p41profile{display:grid;grid-template-columns:auto minmax(90px,230px) auto;align-items:center;gap:9px;padding:7px 12px;border:1px solid #ffe09a;border-radius:999px;background:#170a2bd9;box-shadow:0 0 16px #ff4fc36b;color:#ffe6ad;font-size:11px}
+#p33App .p41profile>span{font-weight:900}#p33App .p41profile>div{height:7px;border-radius:20px;background:#0b0718;overflow:hidden}#p33App .p41profile i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#ff4fc9,#65eaff,#ffd561);box-shadow:0 0 8px #65eaff}#p33App .p41profile small{white-space:nowrap}
+#p33App .p41tournamentNote{display:inline-block;padding:8px 14px;border:1px solid #ffe3a0;border-radius:999px;background:#321046;color:#fff0bd;box-shadow:0 0 15px #ff55cd66}
+#p33App .p41eliminated{filter:grayscale(.85);opacity:.48}#p33App .p41eliminated::after{content:'ÉLIMINÉE';position:absolute;inset:auto 4px 5px;color:#ff9db3;font-size:9px;font-weight:900;letter-spacing:.1em}
+#p33App .p41tournament{background:linear-gradient(110deg,#5d164de8,#241139,#164b73e8);border-color:#ffe18e;box-shadow:0 0 28px #ff52cb66,inset 0 1px 0 #fff3c6}
+html body #p33App[data-mode=tournament]{--accent:#ffcf63;--accentdeep:#6f245e;background-image:radial-gradient(circle at 50% 35%,#ffca4d45,transparent 38%),linear-gradient(110deg,#9c245d22,#184e8b22),url('stage-wow.jpg')}
+html body #p33App.p33hub button[data-id="tournament"]{--light:#ffdf68;--deep:#7f296d;--dark:#182d57}
+@media(max-width:680px){#p33App .p41profile{grid-template-columns:auto 1fr}#p33App .p41profile small{grid-column:1/-1;white-space:normal;text-align:center}}
+
+/* V42 — extensions du plateau V40, sans modifier les images d’origine. */
+#p33App .p42show,#p33App .p42event{border:1px solid #fbd576;background:linear-gradient(110deg,#511d73,#281547);box-shadow:0 0 20px #ff4cc975;color:#fff1c6;border-radius:14px;padding:12px;text-align:center}
+#p33App .p42event{font-weight:900;margin:8px auto;max-width:600px}
+#p33App .p42lan{margin:15px 0;overflow-wrap:anywhere}#p33App .p42lan a{display:block;color:#8af6ff}
+#p33App .p42awards{display:grid;gap:12px;margin:18px auto}#p33App .p42awards>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:12px;border:1px solid #e4b95c;border-radius:12px;background:#2b174c}#p33App .p42awards span{color:#ffdd95}
+#p33App .p42entrance{position:fixed;inset:0;z-index:99999;display:grid;align-content:center;justify-items:center;padding:24px;background:linear-gradient(#160b2bc9,#170a2dcc),url('stage-wow.jpg') center/cover;animation:p42entrance 4.8s both;pointer-events:none}
+#p33App .p42entrance h2{font-size:clamp(32px,7vw,78px);color:#ffdb79;text-shadow:0 0 24px #ff52da;text-align:center;margin:0 0 24px}
+#p33App .p42entrance>div{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:1000px}
+#p33App .p42entrance span{background:linear-gradient(#4b276b,#211337);border:2px solid #ffdc85;border-radius:16px;padding:12px 20px;font-size:clamp(14px,3vw,24px);font-weight:900;box-shadow:0 0 18px #e447c9}
+@keyframes p42entrance{0%,58%{opacity:0}65%,90%{opacity:1}100%{opacity:0}}
+html body #p33App.p33hub .p40modes button[data-id=showtime]{--deep:#6336a8;--light:#ffdf78}
+html body #p33App[data-mode=showtime]{background-image:linear-gradient(#16092766,#170d2eaa),url('stage-wow.jpg')}
+@media(prefers-reduced-motion:reduce){#p33App .p42entrance{display:none}}
+#p33App .p42confirmBackdrop{position:fixed;inset:0;z-index:100001;display:grid;place-items:center;padding:20px;background:#10071cd9;backdrop-filter:blur(7px)}
+#p33App .p42confirm{width:min(100%,460px);text-align:center;padding:30px 22px;border:2px solid #ffdc8e;border-radius:25px;background:radial-gradient(ellipse at top,#62245e,#231039 65%);box-shadow:0 0 42px #fa4dc7a0,inset 0 0 22px #d67caa33;color:#fff1d8}
+#p33App .p42confirmIcon{font-size:54px;line-height:1.1;filter:drop-shadow(0 0 12px #ff57d9)}#p33App .p42confirm h2{color:#ffe599;font-size:clamp(24px,5vw,34px);margin:12px 0}#p33App .p42confirm p{font-size:16px;margin:10px 0 22px}#p33App .p42confirm .p33row{justify-content:center;flex-wrap:wrap}
+
+/* V43 — plaisir collectif et accessibilité sociale. */
+#p33App .p43collective{margin:14px 0;padding:16px;border:2px solid #ffe08d;border-radius:20px;background:linear-gradient(135deg,#4c1e67e8,#191038ed);box-shadow:0 0 26px #ff4fd070;text-align:center}
+#p33App .p43collective>div:first-child{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#fff1ba;font-weight:900}
+#p33App .p43meter{height:22px;margin:12px 0;border-radius:999px;background:#0d0719;overflow:hidden;border:1px solid #fff3c2}
+#p33App .p43meter i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#ff4fc9,#65eaff,#ffd561);box-shadow:0 0 18px #65eaff;transition:width .5s ease}
+#p33App .p43together{border:1px solid #ffe087;background:linear-gradient(110deg,#6a276d,#253d68);box-shadow:0 0 22px #ff51d477;color:#fff2c2}
+#p33App .p43final{text-align:center;padding:28px;border:2px solid #ffe293;border-radius:24px;background:radial-gradient(circle at top,#6a2d6c,#21123d 70%);box-shadow:0 0 34px #ff56d47a}
+#p33App .p43final h1{color:#ffe08b;font-size:clamp(30px,6vw,58px)}#p33App .p43public{text-align:center;margin:18px auto}#p33App .p43public>strong{display:block;margin-top:18px;font-size:clamp(18px,4vw,28px);color:#ffe08b}
+html body #p33App.p33hub .p40modes button[data-id=together]{--deep:#78406f;--light:#8ff9e8}
+html body #p33App[data-mode=together]{background-image:linear-gradient(#180a2860,#17103baa),url('stage-wow.jpg')}
+@media(prefers-reduced-motion:reduce){#p33App .p43meter i{transition:none}}
+/* V43 — spectacle : halo, faisceaux doux et révélation scénique. */
+html body #p33App .p35bumper{animation:p35bumper 1.9s ease both;background:radial-gradient(ellipse at 50% 44%,#a13e887a 0%,#39134fe8 37%,#10051bef 78%);pointer-events:none}
+html body #p33App .p35bumper strong{animation:p43title .66s cubic-bezier(.18,.8,.26,1.1) both;filter:drop-shadow(0 0 16px #ffb944)}
+#p33App .p43rings{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;overflow:hidden}
+#p33App .p43rings i{position:absolute;width:min(62vw,520px);aspect-ratio:1;border-radius:50%;border:2px solid #ffdc83;box-shadow:0 0 28px #ff5dcc,inset 0 0 22px #59e4ff;animation:p43ring 1.8s ease-out both;opacity:0}
+#p33App .p43rings i:nth-child(2){animation-delay:.18s;border-color:#70eaff}
+#p33App .p43rings i:nth-child(3){animation-delay:.36s;border-color:#ff84d2}
+@keyframes p43ring{0%{transform:scale(.35);opacity:0}22%{opacity:.72}100%{transform:scale(2.4);opacity:0}}
+@keyframes p43title{from{transform:translateY(24px) scale(.89);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
+html body #p33App .p33stage{position:relative;isolation:isolate}
+html body #p33App .p33stage::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 0%,#f57dd829,transparent 55%),radial-gradient(ellipse at 85% 100%,#59dfff26,transparent 52%);animation:p43wash 6s ease-in-out infinite alternate}
+@keyframes p43wash{from{opacity:.45}to{opacity:1}}
+#p33App .p43gentle{color:#fff1b8;background:#41254e99;border:1px solid #f3cddc88;border-radius:12px;padding:10px;font-size:14px;text-align:center}
+#p33App .p43final .p33trophy{animation:p43celebrate 2.5s ease-in-out infinite}
+@keyframes p43celebrate{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+#p33App .p43final{background:radial-gradient(circle at 50% 10%,#c1529b55,transparent 52%),radial-gradient(circle at top,#6a2d6c,#21123d 70%)}
+@media(prefers-reduced-motion:reduce){#p33App .p43rings i,#p33App .p43final .p33trophy,html body #p33App .p33stage::after,html body #p33App .p35bumper strong{animation:none!important}}
+/* V44 – lecteur reconnaissance, sans compromettre le décor. */
+.p44listen{width:min(100%,650px);display:grid;gap:12px;text-align:center;margin:0 auto}
+.p44listen details{border:1px solid #d8a75e;border-radius:12px;background:#180a2ddd;padding:12px;text-align:left}
+.p44listen summary{cursor:pointer;color:#ffe8a4;font-weight:700}.p44listen audio{display:block;width:100%;margin:10px 0}.p44listen audio[hidden],.p44player[hidden]{display:none}
+.p44player{padding:8px;background:#130722;border:1px solid #e9bf70;border-radius:16px;box-shadow:0 0 24px #f653cd60}.p44player iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;display:block}.p44player button{margin:8px auto}
+.p44party{margin:18px 0;padding:14px;border:1px solid #ca8b57;border-radius:14px;background:linear-gradient(145deg,#321441dc,#101c42dc);box-shadow:inset 0 0 20px #d25df51e}
+.p44spotlights{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1;isolation:isolate}
+.p44spotlights i{position:absolute;left:50%;top:-28%;height:145%;width:32%;transform-origin:50% 0%;background:linear-gradient(180deg,#fff8cc99,transparent 80%);clip-path:polygon(49% 0%,51% 0%,100% 100%,0 100%);animation:p44Sweep 1.8s cubic-bezier(.22,.7,.4,1) both;mix-blend-mode:screen}
+.p44spotlights i:nth-child(2){left:4%;background:linear-gradient(#f75adb9f,transparent);--s:-1}.p44spotlights i:nth-child(3){left:90%;background:linear-gradient(#86dfff9f,transparent);--s:1}.p44spotlights i:nth-child(4){left:35%;background:linear-gradient(#ffbc659f,transparent);--s:-1}
+.p44bumper[data-effect=gold]{box-shadow:inset 0 0 100px #ffd47175}.p44bumper[data-effect=surprise]{box-shadow:inset 0 0 100px #f54adf75}
+@keyframes p44Sweep{0%{transform:rotate(calc(var(--s,1)*-60deg));opacity:0}35%{opacity:.8}100%{transform:rotate(calc(var(--s,1)*55deg));opacity:0}}
+@media(prefers-reduced-motion:reduce){.p44spotlights{display:none}}
