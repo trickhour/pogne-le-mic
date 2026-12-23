@@ -1,0 +1,23 @@
+POGNE LE MIC! V52 — GRAND SPECTACLE INTERACTIF
+
+VISUELS
+- Fond disco original, logo, images de la roue et décors conservés à l'identique.
+- Nouveaux faisceaux, reflets et scintillements de scène; couleurs propres aux neuf modes, transitions sur changement d'écran, menus et commandes éclairés, halo de la roue, révélation et états du chrono, pointage et podium.
+- Les événements du jeu déclenchent de nouvelles cartes visuelles de plateau TV (victoire, jackpot, réussite, surprise, réplique, catégorie); les animations suivent les jingles V51. Les éléments ne capturent pas les clics.
+- La TV locale et Wi-Fi reçoit les événements visuels publics avec leur durée restante. La télécommande, l'écran d'inscription QR, le photomaton et la régie ont le même habillage. Le délai Wi-Fi peut décaler légèrement les effets; aucun son du jeu n'est dupliqué sur l'écran TV.
+- Réglages > Effets visuels > Grand spectacle ou Plus doux. Le réglage système de mouvement réduit est également pris en compte.
+
+ANIMATEUR
+- Nouvelle voix originale masculine québécoise générée par IA avec neuf courts extraits (accueil, réussites, réplique, erreurs, surprise, jackpot, victoire). L'ancienne voix n'est pas réutilisée.
+- La voix ne parle pas sur le jingle : une séquence commence par le jingle puis l'extrait vocal lorsque pertinent. Ni voix ni musique d'ambiance pendant la reconnaissance au micro. Aucun commentaire vocal pendant la rotation. La roue V51 conserve le même roulement et la même révélation.
+- Réglages > Voix de l'animateur québécois : couper/activer, ajuster le volume, écouter la voix. Il ne s'agit pas d'une conversation IA en direct; la validation automatique par le microphone demeure séparée.
+- Les fichiers audio ont été décodés et contrôlés pour leur durée et leurs silences. La qualité perçue et la prononciation sont à confirmer à l'écoute.
+
+INSTALLATION
+Extraire le ZIP et remplacer les fichiers à la racine du dépôt GitHub; commit et push, actualiser jusqu'à V52.
+Pour les QR et buzzers, lancer LANCER-LE-PARTY-WIFI.bat sur le PC (Node.js LTS), ouvrir http://localhost:8787, démarrer une partie puis Régie > Activer les buzzers. L'écran TV Wi-Fi et les QR sont accessibles depuis la régie. GitHub seul ne fournit pas le serveur Node.js. Consulter la notice V50 pour le réseau et V51 pour les sons (les indications de voix sont remplacées par le présent document).
+La reconnaissance musicale YouTube demeure dans une fenêtre séparée privée.
+
+VÉRIFICATION
+9 modes simulés, roue synchronisée à 4820 ms, jingle terminé avant la voix, test du serveur QR, transmission d'événements publics, fichiers audio décodés et cache complet. Le rendu réel n'a pas pu être inspecté dans un navigateur de cet environnement; les animations et leur fluidité restent à vérifier sur ordinateur, téléphone et téléviseur.
+Banque identique : 1956 chansons/mots, 91 catégories, 1956 entrées YouTube dont une recherche, 70 anciens liens Spotify. Aucun contrôle individuel supplémentaire des paroles/liens. Bilan CSV et audit hérités présents.
