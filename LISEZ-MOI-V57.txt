@@ -1,0 +1,35 @@
+POGNE LE MIC! V57 — BUZZERS EN LIGNE
+23 décembre 2026
+
+Pour le projet Firebase pogne-le-mic fourni par Rémi, connexion anonyme et Realtime Database.
+La V57 conserve les 302 répliques de la V56, les neuf modes, la roue, les 1 956 chansons,
+les 91 catégories, les décors et tous les jingles. Aucun lien ni parole n'a été revérifié.
+
+INSTALLATION (UNE SEULE FOIS)
+1. Firebase Console > Realtime Database > Règles. Copier le contenu intégral de firebase-rules.json,
+   remplacer les règles actuelles, cliquer Publier. Ne pas utiliser le mode test public.
+2. Authentication > Méthode de connexion : Anonyme doit être activé. En cas de problème,
+   Authentication > Paramètres > Domaines autorisés : ajouter trickhour.github.io si nécessaire.
+3. Décompresser le ZIP et copier son contenu dans le dépôt GitHub Desktop existant. Commit puis Push origin.
+   Une fois GitHub Pages publié, faire Ctrl+F5 sur le site. La version V57 apparaît.
+4. Démarrer une partie > Régie animateur > Activer les buzzers > Afficher les QR codes en grand.
+5. Scanner le QR de son équipe avec un téléphone connecté à Internet (Wi-Fi ou données mobiles).
+   Le téléphone rejoint la partie de cette équipe automatiquement. Code à six chiffres accessible
+   comme solution de rechange. Le QR devient obsolète lorsque la partie change.
+6. Lorsqu'une question est ouverte, le premier buzzer accepté par la transaction Firebase est affiché
+   dans la régie. En cas de besoin, Réinitialiser le buzzer rouvre le même défi.
+   L'écran télé et l'inscription utilisent la même salle Firebase.
+   L'animateur doit garder le jeu ouvert et connecté; après une interruption, réactiver si nécessaire.
+   Salle accessible 12 heures maximum; partager le code uniquement avec les invités.
+   Un navigateur anonyme est associé à l'animateur; ne pas effacer ses données pendant la partie.
+   Les noms d'équipe, scores, affichage public et identifiants anonymes sont stockés dans Firebase.
+   Les réponses secrètes et les IDs bruts de question ne sont pas transmis.
+
+L'ancien serveur Node local est toujours utilisable avec le fichier LANCER-LE-PARTY-WIFI.bat.
+Le mode en ligne nécessite Internet et l'accès au SDK Firebase (gstatic.com).
+Tests : protocole Firebase simulé avec deux joueurs, transaction premier buzzer, reset, changement
+de partie, 9 modes et cycle roue/voix/chrono, décodage d'un QR d'équipe par lecteur indépendant.
+Le projet Firebase réel et les règles publiées n'ont pas encore été testés depuis les téléphones :
+faire un essai avec deux appareils avant la soirée. Les règles doivent être acceptées par la console.
+Si Firebase refuse la clé API, envoyer le texte exact de firebaseConfig depuis les paramètres
+de l'application Web (pas de mot de passe, clé de compte de service ni secret d'administration).

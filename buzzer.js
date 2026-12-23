@@ -2,7 +2,7 @@
 const getSaved=()=>{try{return JSON.parse(sessionStorage.getItem('pogne-buzzer-'+code)||'null')}catch{return null}};
 function save(x){try{sessionStorage.setItem('pogne-buzzer-'+code,JSON.stringify(x))}catch{}}
 function forget(){try{sessionStorage.removeItem('pogne-buzzer-'+code)}catch{}}
-async function call(url,options){const r=await fetch(url,options);const data=await r.json();if(!r.ok)throw Error(data.error||'Connexion indisponible');return data}
+async function call(url,options){if(window.PogneCloud?.online)return window.PogneCloud.call(url,options);const r=await fetch(url,options);const data=await r.json();if(!r.ok)throw Error(data.error||'Connexion indisponible');return data}
 const post=(url,data)=>call(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
 function selectTeams(){const sel=$('team'),old=sel.value;sel.replaceChildren();room.teams.forEach((t,i)=>{const o=document.createElement('option');o.value=i;o.textContent=t.name;o.disabled=t.eliminated;sel.append(o)});if(room.teams[Number(old)]&&!room.teams[Number(old)].eliminated)sel.value=old;$('choose').hidden=false;$('confirm-team').disabled=!room.teams.some(t=>!t.eliminated)}
 function render(){if(!room)return;if(!member||member.session!==room.session){member=null;$('login').hidden=false;$('game').hidden=true;selectTeams();$('status').textContent=room.teams.length?'Choisis ton équipe.':'En attente du début de la partie…';return}
