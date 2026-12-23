@@ -52,7 +52,7 @@ function candidateRows(s,bank,archive=[]){
  return bank.filter(x=>(!s.categories.length||s.categories.includes(x.category))&&(s.language==='all'||!s.language||x.lang.split('/').includes(s.language))&&!usedKeys.has(songKey(x))&&!usedWords.has(norm(x.word))&&!arch.has(songKey(x)));
 }
 function reserve(s,x){s.used.push({id:x.id,key:songKey(x),word:norm(x.word)});}
-function draw(s,bank,archive=[],rng=Math.random,now=Date.now()){
+function draw(s,bank,archive=[],rng=Math.random,now=Date.now(),wheelCategory=null){
  if(!['ready','review'].includes(s.phase))return {ok:false,error:'Termine le défi actuel.'};
  const available=candidateRows(s,bank,archive);
  if(!available.length)return {ok:false,error:'Aucune chanson disponible. Élargis les catégories ou réinitialise l’historique.'};
@@ -71,14 +71,15 @@ function draw(s,bank,archive=[],rng=Math.random,now=Date.now()){
  }
 
  if(event?.collective){challenge={type:'word',label:'Défi collectif',mission:event.mission?event.mission+' Trouvez une chanson contenant le mot.':'Toutes les équipes chantent ensemble une chanson contenant le mot.',seconds:30};event.bonus=1}
- let songs=[pick(available,rng)];
+ const wheelPool=wheelCategory?available.filter(x=>x.category===wheelCategory):available;if(!wheelPool.length)return {ok:false,error:'Cette catégorie est épuisée.'};
+ let songs=[pick(wheelPool,rng)];
  if(challenge.type==='order'){const other=shuffle(available.filter(x=>songKey(x)!==songKey(songs[0])&&x.year!==songs[0].year),rng);for(const x of other){if(songs.length===3)break;if(!songs.some(y=>songKey(y)===songKey(x)||y.year===x.year||norm(y.word)===norm(x.word)))songs.push(x)}if(songs.length!==3){songs=songs.slice(0,1);challenge={type:'decade',label:'Quelle décennie?',mission:'Devine la décennie de sortie.',seconds:30}}}
  for(const x of songs)reserve(s,x);
  const team=s.teams[s.active];let seconds=Math.max(10,challenge.seconds-team.sabotage)+(event?.gift==='time'?15:0);team.sabotage=0;
  s.round={...challenge,items:songs.map(x=>x.id),order:shuffle(songs.map(x=>x.id),rng),actor:s.active,starter:s.active,opponent:(s.active+1)%s.teams.length,submissions:[],seconds,remaining:seconds,deadline:challenge.type==='recognition'?null:now+seconds*1000,paused:challenge.type==='recognition',reply:false,replyOffered:false,referenceShown:false,result:null};
  if(challenge.label==='Autre génération')s.round.referenceDecade=Math.floor(songs[0].year/10)*10;
  if(challenge.label==='Tour du monde')s.round.referenceLanguage=songs[0].hintLanguage;
- s.round.showMode=mode;s.round.event=event;s.phase='active';return {ok:true,round:s.round,songs};
+ s.round.showMode=mode;s.round.event=event;s.round.wheelCategory=wheelCategory||songs[0].category;s.phase='active';return {ok:true,round:s.round,songs};
 }
 function addCard(s,index,card){const t=s.teams[index];if(t.cards.length>=5)return null;t.cards.push(card);return card}
 function awardCard(s,i,rng){return addCard(s,i,pick(Object.keys(CARDS),rng))}
