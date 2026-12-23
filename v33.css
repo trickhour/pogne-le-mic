@@ -666,3 +666,10 @@ html body #p33App .p33stage::after{content:"";position:absolute;inset:0;border-r
 .p44bumper[data-effect=gold]{box-shadow:inset 0 0 100px #ffd47175}.p44bumper[data-effect=surprise]{box-shadow:inset 0 0 100px #f54adf75}
 @keyframes p44Sweep{0%{transform:rotate(calc(var(--s,1)*-60deg));opacity:0}35%{opacity:.8}100%{transform:rotate(calc(var(--s,1)*55deg));opacity:0}}
 @media(prefers-reduced-motion:reduce){.p44spotlights{display:none}}
+/* V45 — sauvegardes de soirée, même univers disco */
+.p45saved{display:grid;gap:12px}.p45save{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border:1px solid #e4bd73;padding:14px;border-radius:14px;background:linear-gradient(135deg,#481b5ce8,#122341e8);box-shadow:0 0 12px #e898e12b}.p45save strong{font-weight:900;color:#ffdf9b;font-size:1.1rem}.p45save small{display:block;color:#e1c8e4;margin-top:6px}
+/* V45 — scène d'écoute sans image ni titre */
+.p45blind{width:min(100%,650px);display:grid;gap:12px;text-align:center;margin:0 auto;padding:18px;border-radius:20px;background:radial-gradient(ellipse at center,#522063dd,#140925ee);border:1px solid #e5b967;box-shadow:0 0 30px #c34ddb4d}
+.p45disc{display:grid;place-items:center;width:96px;height:96px;margin:auto;border-radius:50%;border:3px solid #fce0a0;background:repeating-radial-gradient(circle,#251034 0 6px,#431b65 7px 9px);font-size:42px;color:#ffe4a3;box-shadow:0 0 30px #d95ddd;animation:p45glow 3s ease-in-out infinite}
+.p45blind>strong{letter-spacing:.12em;color:#ffe7a1}.p45private{padding:10px;border:1px solid #aa78ad;border-radius:12px;background:#1b0b2f;text-align:left}
+@keyframes p45glow{50%{box-shadow:0 0 44px #e576e3}}@media(prefers-reduced-motion:reduce){.p45disc{animation:none}}
