@@ -1,0 +1,31 @@
+POGNE LE MIC! — V64 • PARTY SURPRISES
+
+Cette mise à jour s'installe par-dessus V60, V61, V62 ou V63.
+Décompresse le ZIP dans le dossier existant, remplace les fichiers,
+puis fais Commit to main et Push origin dans GitHub Desktop.
+
+Nouveautés :
+- six nouveaux moments de party sans point : cri de ralliement, pose de
+  vedette, applaudimètre, chef d'orchestre, ralenti télé et tour de
+  compliments;
+- trois surprises showtime supplémentaires : le public décide, freeze disco
+  et duo surprise;
+- présentation visuelle spéciale pour les moments de party;
+- réponses toujours cachées et aucun abonnement API requis.
+
+Les moments de party sont optionnels et apparaissent dans Soirée complète
+ou Party sans pression lorsque les surprises sont activées. Ils servent à
+faire rire et participer tout le monde : ils ne modifient pas le pointage.
+Le pilote automatique V63 demeure optionnel.
+
+Conservés : décor disco, roue, neuf modes, voix et effets préenregistrés,
+buzzers QR, télé, banque de 1 956 chansons et 91 catégories.
+
+Limite connue : les réponses et la banque existent encore dans le code
+public du site et peuvent être consultées par inspection technique. Cette
+version masque les réponses dans l'interface de jeu, mais ne fournit pas
+une protection anti-triche absolue.
+
+Validation : syntaxe JavaScript, neuf modes, roue et synchronisation voix
+réussis; nouveau moment de party testé avec le moteur. Aucun déploiement
+GitHub réel n'a été effectué depuis cet espace.
