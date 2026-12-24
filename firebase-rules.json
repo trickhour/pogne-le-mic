@@ -110,6 +110,24 @@
             },
             "$other": {
               ".validate": "false"
+            },
+            "activity": {
+              ".validate": "newData.hasChildren(['id','kind','open'])",
+              "id": {
+                ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9-]{1,60}$/)"
+              },
+              "kind": {
+                ".validate": "newData.isString() && newData.val().matches(/^(vote|mission|collective)$/)"
+              },
+              "open": {
+                ".validate": "newData.isBoolean()"
+              },
+              "$other": {
+                ".validate": "false"
+              }
+            },
+            "award": {
+              ".validate": "newData.isString() && newData.val().length <= 180"
             }
           },
           "$other": {
@@ -128,6 +146,21 @@
             },
             "$other": {
               ".validate": "false"
+            },
+            "nick": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 24"
+            },
+            "interaction": {
+              ".validate": "newData.hasChildren(['id','choice']) && ((data.exists() && newData.child('id').val() === data.child('id').val() && newData.child('choice').val() === data.child('choice').val()) || (root.child('rooms').child($code).child('state').child('display').child('activity').child('open').val() === true && newData.child('id').val() === root.child('rooms').child($code).child('state').child('display').child('activity').child('id').val() && (root.child('rooms').child($code).child('state').child('display').child('activity').child('kind').val() === 'vote' || newData.child('choice').val() === 0)))",
+              "id": {
+                ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9-]{1,60}$/)"
+              },
+              "choice": {
+                ".validate": "newData.isNumber() && (newData.val() === 0 || newData.val() === 1 || newData.val() === 2)"
+              },
+              "$other": {
+                ".validate": "false"
+              }
             }
           }
         },

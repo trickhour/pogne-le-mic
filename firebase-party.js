@@ -27,7 +27,9 @@ function publicRoom(data){
  if(!data||!data.owner||Number(data.expires)<=Date.now())throw Error('Salle introuvable ou expirée.');
  const s=data.state||{},teams=listTeams(s.teams),session=String(s.session||''),members=Object.values(data.members||{}),joined=teams.map((_,i)=>members.filter(m=>m.session===session&&Number(m.team)===i).length),b=data.buzz;
  const valid=b&&b.epoch===s.epoch&&teams[Number(b.team)];
- return {session,round:s.epoch||'',phase:s.phase||'ready',teams,joined,open:!!s.open&&Date.now()-Number(s.updated||0)<12000,buzz:valid?{team:Number(b.team),name:teams[Number(b.team)].name,at:b.at}:null,display:s.display||{}};
+ const players=Object.entries(data.members||{}).filter(([,m])=>m.session===session&&teams[Number(m.team)]).map(([id,m])=>({id,team:Number(m.team),nick:String(m.nick||'').slice(0,24),interaction:m.interaction||null}));
+ const winner=players.find(p=>p.id===b?.uid);
+ return {session,round:s.epoch||'',phase:s.phase||'ready',teams,joined,open:!!s.open&&Date.now()-Number(s.updated||0)<12000,buzz:valid?{team:Number(b.team),name:teams[Number(b.team)].name,at:b.at,playerId:b.uid,playerName:winner?.nick||''}:null,players,display:s.display||{}};
 }
 async function observe(code){
  const d=await initialize(),key=path(code);let sub=subscriptions.get(code);
@@ -93,6 +95,19 @@ async function join(x){
  }
  return {token:d.uid,team:i,session:room.session,room:publicRoom(await fresh(code))};
 }
+async function profile(x){
+ const d=await initialize(),code=String(x.code),data=await fresh(code),room=publicRoom(data),m=data.members?.[d.uid];
+ if(!m||m.session!==room.session||String(x.session)!==room.session)throw Error('Rejoins la partie.');
+ const nick=String(x.nick||'').trim().replace(/\s+/g,' ').slice(0,24);if(!nick)throw Error('Entre un prénom ou surnom.');
+ await wait(d.set(d.ref(d.db,path(code,'members/'+d.uid)),{...m,nick}));
+ return publicRoom(await fresh(code));
+}
+async function interact(x){
+ const d=await initialize(),code=String(x.code),data=await fresh(code),room=publicRoom(data),m=data.members?.[d.uid],a=room.display?.activity;
+ if(!m||m.session!==room.session||String(x.session)!==room.session||!a?.open||a.id!==x.id||!Number.isInteger(x.choice)||!(a.kind==='vote'?[0,1,2].includes(x.choice):x.choice===0))throw Error('Cette activité est terminée.');
+ await wait(d.set(d.ref(d.db,path(code,'members/'+d.uid)),{...m,interaction:{id:a.id,choice:x.choice}}));
+ return publicRoom(await fresh(code));
+}
 async function buzz(x){
  const d=await initialize(),code=String(x.code),data=await fresh(code),room=publicRoom(data),member=data.members?.[d.uid];
  if(!member||member.session!==room.session||String(x.session)!==room.session||x.round!==room.round||!room.open||!room.teams[Number(member.team)]||room.teams[Number(member.team)].eliminated)throw Error('Buzzer fermé. Attends le prochain défi.');
@@ -110,6 +125,8 @@ async function call(url,opts){
  if(u.pathname==='/api/room')return publicRoom(await observe(u.searchParams.get('code')));
  if(u.pathname==='/api/join')return join(x);
  if(u.pathname==='/api/buzz')return buzz(x);
+ if(u.pathname==='/api/profile')return profile(x);
+ if(u.pathname==='/api/interact')return interact(x);
  if(u.pathname==='/api/leave')return leave(x);
  throw Error('Action inconnue.');
 }

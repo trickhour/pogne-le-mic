@@ -1,0 +1,10 @@
+(function(root){'use strict';
+function ranks(teams,mode){let previous=null,place=0;return (teams||[]).map((t,i)=>({t,i})).sort((a,b)=>(mode==='tournament'?Number(!!a.t.eliminated)-Number(!!b.t.eliminated):0)||Number(b.t.score)-Number(a.t.score)||a.i-b.i).map(({t,i},j)=>{const key=(mode==='tournament'?String(!!t.eliminated)+':':'')+Number(t.score);if(previous!==key)place=j+1;previous=key;return {t,i,place}})}
+function groups(teams,mode){const ranked=ranks(teams,mode);return [...new Set(ranked.map(x=>x.place).filter(p=>p<=3))].sort((a,b)=>b-a).map(place=>({place,entries:ranked.filter(x=>x.place===place)}))}
+function view(s){const g=groups(s.teams,s.mode),step=s.podiumRevealed?g.length:Math.max(0,Math.min(g.length-1,Number(s.p60Step)||0)),shown=g.slice(0,step),current=shown[shown.length-1]||null;return {groups:g,step,shown,current,next:g[step]||null,done:!!s.podiumRevealed}}
+function label(place){return place===1?'PREMIÈRE PLACE':place===2?'DEUXIÈME PLACE':'TROISIÈME PLACE'}
+function medal(place){return place===1?'🥇':place===2?'🥈':'🥉'}
+function names(g){return g?.entries?.map(x=>x.t.name).join(' · ')||''}
+function message(s){if(s.mode==='together')return {title:'🎉 TOUT LE MONDE A GAGNÉ!',sub:s.p60Encore?'Debout, tout le monde chante!':'Dernier refrain : chantez tous ensemble!'};const v=view(s);if(s.p60Encore&&v.done)return {title:'🎤 TOUS ENSEMBLE!',sub:'Debout, tout le monde chante!'};if(v.done)return {title:v.current?.entries.length>1?'🏆 ÉGALITÉ AU SOMMET!':'🏆 '+names(v.current),sub:'Félicitations à toutes les équipes!'+(v.current?.entries.length>1?' '+names(v.current):'')};if(v.current)return {title:medal(v.current.place)+' '+label(v.current.place),sub:names(v.current)+' · '+v.current.entries[0].t.score+' pts'};return {title:'✉ LE MOMENT DE VÉRITÉ',sub:'Qui montera sur le podium? Applaudissez toutes les équipes!'}}
+const api={ranks,groups,view,label,medal,names,message};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.PogneFinale=api;
+})(typeof window!=='undefined'?window:this);
