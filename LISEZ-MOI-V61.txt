@@ -1,0 +1,73 @@
+POGNE LE MIC! — V61 • ANIMATEUR IA EN DIRECT
+MISE À JOUR DE LA V60 (ne pas effacer les autres fichiers de ton jeu)
+========================================================
+
+1. CRÉER UNE CLÉ OPENAI
+   Ouvre https://platform.openai.com/api-keys.
+   Configure ton projet API et sa facturation/limites d'usage.
+   Crée une clé et garde-la privée. Ne l'envoie pas dans une conversation,
+   ne la mets jamais dans GitHub, Firebase ou le JavaScript public.
+   L'API Realtime peut être facturée séparément de ChatGPT Plus.
+
+2. CRÉER LE SERVEUR PRIVÉ
+   Ouvre https://dash.cloudflare.com/ et crée un compte si nécessaire.
+   Workers & Pages > Create application > Create Worker > Deploy.
+   Ouvre le Worker, puis Edit code. Remplace intégralement le code d'exemple
+   avec le contenu du fichier séparé Serveur_IA_Pogne_le_mic_V61.txt.
+   Clique Deploy.
+   Dans Settings > Variables and Secrets, ajoute deux secrets :
+     OPENAI_API_KEY : ta clé du projet OpenAI
+     AI_ACCESS_CODE : un mot de passe aléatoire d'au moins 24 caractères,
+                      généré avec ton gestionnaire de mots de passe.
+   Conserve ce code confidentiel et déploie les changements.
+   Copie l'adresse https://....workers.dev de ton Worker.
+   Le domaine public autorisé par défaut est https://trickhour.github.io.
+   Si le domaine change, configure ALLOWED_ORIGIN (origine exacte, sans / final).
+   Le fichier serveur contient la banque privée : NE PAS LE METTRE SUR GITHUB.
+
+3. INSTALLER LE ZIP SUR GITHUB
+   Extrais les fichiers du ZIP dans ton dossier local V60 et remplace les
+   fichiers homonymes. Garde tous les autres fichiers, images et sons V60.
+   Dans GitHub Desktop : Commit to main, puis Push origin.
+   Attends la publication GitHub Pages, puis actualise (Ctrl+F5).
+   Ne publie que les fichiers du ZIP, jamais le fichier serveur séparé.
+   Aucune modification des règles Firebase n'est nécessaire.
+
+4. JOUER
+   Dans le menu principal, ouvre Animateur IA en direct.
+   Entre l'adresse du Worker et le code confidentiel de régie.
+   Précise les équipes, l'épreuve et le nombre de défis.
+   Avec l'accord des participants, active le microphone, puis lance.
+   Le mode est conçu pour un navigateur sur ordinateur ou tablette, avec
+   micro et haut-parleur. Affichage télé via un appareil compatible ou casting.
+   Utilise un micro près des joueurs; coupe-le ou arrête la session à tout moment.
+   La session Realtime est limitée dans le temps (jusqu'à 60 minutes).
+   Arrête l'IA à la fin de la partie afin de limiter l'usage API.
+
+CE QUI EST INCLUS
+- Animateur conversationnel OpenAI Realtime (voix originale, consignes
+  d'humour québécois; pas une imitation d'un humoriste connu).
+- Mode autonome : mots (titres reconnus dans la banque), année, décennie,
+  chronologie et mélange; rotation des équipes, chrono et pointage automatiques.
+- Corrigé conservé par l'arbitre privé; seul le verdict arrive à l'écran et
+  au modèle vocal. L'état privé est chiffré et expire après trois heures.
+- Le mode classique V60 conserve ses neuf modes, son décor, sa roue, ses
+  buzzers QR et les répliques existantes. Une régie IA textuelle est ajoutée.
+
+LIMITES IMPORTANTES
+- La banque d'origine comprend 1 956 entrées / 91 catégories; elle n'a pas
+  été revalidée dans cette mise à jour. Le mode mot utilise des associations
+  existantes, sans vérifier les paroles chantées. Un titre inconnu est
+  non confirmé, pas automatiquement faux.
+- Le mode autonome ne joue pas de musique et n'utilise pas encore les
+  téléphones QR, les neuf modes classiques ou la reconnaissance du chant.
+- L'ancien mode public conserve sa banque consultable dans le code GitHub.
+  La nouvelle page autonome n'en charge pas de copie et ne reçoit pas
+  son corrigé. Le modèle vocal peut néanmoins produire une erreur ou une
+  réponse inventée; ses consignes lui interdisent de révéler les réponses.
+- Jeu autonome conçu pour une soirée entre amis, non un tournoi sécurisé :
+  jetons chiffrés rejouables par le détenteur du code de régie; limite
+  de requêtes locale au Worker, non un plafond global de dépenses.
+- Les tests de logique et de connexion simulée ont réussi. La connexion
+  réelle à l'API, la qualité vocale, le micro, la TV et le déploiement
+  nécessitent ton compte configuré et un essai réel.
