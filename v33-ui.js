@@ -311,6 +311,9 @@ function game(){const r=state.round,m=E.MODES[state.mode];const t=state.teams[st
  if(state.phase==='ready'||state.phase==='review'){
   let result='';
   if(r?.result){const rr=r.result;result=`<div class="p33answer p33feedback ${rr.win?'p33win':'p33loss'}"><strong>${rr.collective?(rr.win?'⭐ Réussite collective! La jauge monte.':'💛 Beau moment! On continue ensemble.'):(rr.win?'✅ '+escape(state.teams[rr.winner].name)+' : +'+rr.score+' point(s)':'✕ Défi terminé — aucun point')}</strong>${r.event&&rr.win&&state.mode!=='together'?'<div>✨ Bonus surprise : +'+r.event.bonus+' pt(s)</div>':''}${rr.card?'<div>🃏 Carte gagnée : '+escape(E.CARDS[rr.card].name)+'</div>':''}</div>`}
+  if(screen==='game'&&state.phase==='review'&&r?.type==='recognition'&&r.result&&!r.localManual){
+   const correct=byId.get(r.items[0]);if(correct)result+='<details class="p33answer"><summary>Voir la réponse (facultatif)</summary><p>'+info(correct)+'</p></details>';
+  }
   let title=state.mode==='tournament'?({'qualifications':'Qualifications','demi-finale':'Demi-finale','finale':'Grande finale'}[state.tournament?.stage]||'Tournoi')+' — '+state.teams.filter(t=>!t.eliminated).length+' équipe(s)':state.finale?'Grande finale — '+state.finaleLeft+' équipe(s) à jouer':state.mode==='jackpot'?'Série : '+state.jackpotStreak+' / 5':'Prêt pour le prochain défi?';
   body=`<section class="p33stage p33ready"><h2>${escape(title)}</h2><div class="p33word p33nextteam">${escape(t.name)}</div><p>${state.rounds} défi(s) joué(s) · ${E.candidateRows(state,bank,archive).length} chansons disponibles</p> ${wheelStage()}${result}<div class="p33row">${!state.finale&&!['tournament','together'].includes(state.mode)?b('Grande finale','finale'):''}${b('Terminer la partie','finish')}</div></section>`;
  }else if(state.phase==='active'){
@@ -358,11 +361,11 @@ function openPrivatePlayer(){
  if(state?.phase!=='active'||state.round?.type!=='recognition')return;
  quietForClip();pauseClip();E.pause(state);persist();updateListenPause();
  privateRound=privateToken();
- const url='lecture-privee.html?id='+encodeURIComponent(state.round.items[0])+'&token='+encodeURIComponent(privateRound);
+ const url='lecture-privee.html?v=71&id='+encodeURIComponent(state.round.items[0])+'&token='+encodeURIComponent(privateRound);
  try{privatePlayer=window.open(url,'pogne-lecteur-prive','popup,width=900,height=720,resizable=yes,scrollbars=yes')}catch{privatePlayer=null}
  if(!privatePlayer){clipStatus('Fenêtre bloquée. Autorise les fenêtres contextuelles pour ce jeu, puis réessaie.');return}
  try{privatePlayer.focus()}catch{}
- clipStatus('Régie privée ouverte. Ouvre Spotify ou YouTube Music depuis cette fenêtre, puis démarre le chrono après avoir arrêté la lecture externe.');
+ clipStatus('Régie aveugle ouverte. Aucun titre affiché. Choisis une plateforme, puis démarre le chrono après avoir arrêté la lecture externe.');
 }
 window.addEventListener('message',e=>{
  if(e.origin!==location.origin||e.source!==privatePlayer||e.data?.token!==privateRound||privateRound!==privateToken()||state?.phase!=='active'||state.round?.type!=='recognition')return;
@@ -389,7 +392,7 @@ function openMysteryPlatform(platform){
 }
 function recognitionPlayer(x){
  const hasLocal=clipSong===x?.id&&!!clipFile;
- return '<section class="p45blind"><div class="p45disc" aria-hidden="true">♫</div><strong>EXTRAIT MYSTÈRE</strong><div id="p45ClipStatus" role="status">Choisis une plateforme. L’onglet musical est réservé à l’animateur et le chrono attend ton retour.</div><div class="p33row">'+b('▶ Écouter sur Spotify','clip-spotify','','p33gold')+b('▶ Écouter sur YouTube Music','clip-ytmusic','','p33gold')+'</div><div class="p33row">'+b('🎧 Régie privée','clip-youtube')+'</div>'+(hasLocal||screen==='host'?'<div class="p33row">'+b('▶ Extrait audio local','clip-play','','p33gold')+(hasLocal?b('Ⅱ Pause audio local','clip-pause')+b('↺ Réécouter l’extrait local','clip-replay'):'')+'</div>':'')+(screen==='host'?'<div class="p45private"><label>Ajouter un fichier audio autorisé (MP3, M4A, WAV)<input id="p44LocalAudio" type="file" accept="audio/*"></label><p>Le fichier local peut être écouté dans le jeu.</p><div class="p33row">'+b('📺 Ouvrir l’écran joueurs','tv')+'</div></div>':'<div class="p46source">'+b('📺 Ouvrir l’écran joueurs','tv')+b('🎛 Ajouter un extrait local','host')+'</div>')+'<p class="p33muted">Les plateformes s’ouvrent à part. Ne partage pas leur onglet avec les joueurs. Arrête la lecture avant de démarrer le chrono.</p></section>'
+ return '<section class="p45blind"><div class="p45disc" aria-hidden="true">♫</div><strong>EXTRAIT MYSTÈRE</strong><div id="p45ClipStatus" role="status">Choisis une plateforme. L’onglet musical est réservé à l’animateur et le chrono attend ton retour.</div><div class="p33row">'+b('▶ Écouter sur Spotify','clip-spotify','','p33gold')+b('▶ Écouter sur YouTube Music','clip-ytmusic','','p33gold')+'</div><div class="p33row">'+b('🎧 Régie sans réponses','clip-youtube')+'</div>'+(hasLocal||screen==='host'?'<div class="p33row">'+b('▶ Extrait audio local','clip-play','','p33gold')+(hasLocal?b('Ⅱ Pause audio local','clip-pause')+b('↺ Réécouter l’extrait local','clip-replay'):'')+'</div>':'')+(screen==='host'?'<div class="p45private"><label>Ajouter un fichier audio autorisé (MP3, M4A, WAV)<input id="p44LocalAudio" type="file" accept="audio/*"></label><p>Le fichier local peut être écouté dans le jeu.</p><div class="p33row">'+b('📺 Ouvrir l’écran joueurs','tv')+'</div></div>':'<div class="p46source">'+b('📺 Ouvrir l’écran joueurs','tv')+b('🎛 Ajouter un extrait local','host')+'</div>')+'<p class="p33muted">Les plateformes s’ouvrent à part. Ne partage pas leur onglet avec les joueurs. Arrête la lecture avant de démarrer le chrono.</p></section>'
 }
 let localClipURL=null,clipAudio=null,clipTimer=null,clipFile=null,clipSong=null;
 function clipStatus(t){const el=$('p45ClipStatus');if(el)el.textContent=t}
