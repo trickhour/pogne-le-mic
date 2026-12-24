@@ -1,0 +1,33 @@
+POGNE LE MIC! — V67 · MODULE MARIUS
+Ce correctif se superpose à ton dépôt GitHub existant (V66). Ne supprime
+pas les anciens fichiers : cette archive ne contient pas tous les éléments
+du jeu d'origine (images, voix historiques, Firebase, banque, etc.).
+
+1. Pour vérifier le son sans installation, ouvre test-voix-marius.html.
+2. Copie tout le contenu du ZIP dans le dossier GitHub du jeu, en
+   remplaçant les fichiers existants du même nom. Conserve les autres.
+3. Commit puis Push. Actualise la page avec Ctrl+F5.
+4. Réglages du spectacle > Écouter Marius. C'est ton MP3 original.
+
+Les 600 textes numérotés sont dans REPLIQUES-600.txt. Le navigateur ne
+peut pas transformer un MP3 de 10 secondes en 600 nouvelles phrases
+avec cette même voix. Il faut disposer des enregistrements de Marius.
+Les phrases sont affichées après le défi, sans répétition avant les 600.
+L'ancienne animation reste en place. Les nouvelles interventions MP3
+se jouent après les annonces, pas par-dessus elles. Le secours vocal
+du navigateur est désactivé par défaut; il peut être réactivé aux réglages.
+
+AJOUTER LA VOIX AUX 600 RÉPLIQUES (aucune API pendant le jeu)
+- Obtiens les MP3 des phrases dans la voix autorisée, dans le bon ordre.
+- Nomme chaque MP3 roast-001.mp3, roast-002.mp3 ... roast-600.mp3,
+  d'après le numéro dans REPLIQUES-600.txt.
+- Dépose-les dans voix-marius/. Dans test-voix-marius.html, sélectionne
+  TOUS les MP3 disponibles et télécharge roast-audio-manifest.js.
+- Remplace le manifeste à la racine du jeu et republie. Les MP3
+  sont lus au fur et à mesure. Tu peux commencer avec un seul.
+- Le MP3 fourni est un extrait de référence; il ne compte pas comme
+  une réplique enregistrée. Ne le renomme pas en roast-001 sauf si
+  son contenu correspond exactement à cette phrase.
+
+Vérifié : syntaxe JavaScript, 600 textes uniques, fichier MP3 décodable.
+Le fonctionnement complet sur ton GitHub n'a pas été vérifié ici.
