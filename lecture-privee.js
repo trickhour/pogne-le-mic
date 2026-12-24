@@ -21,9 +21,11 @@
  }
  function tell(type){if(token&&window.opener&&!window.opener.closed){try{window.opener.postMessage({type,token},location.origin)}catch{}}}
  function stopPreview(){if(audio){audio.pause();audio.currentTime=0} $('stopPreview').disabled=true;}
- function playPreview(){
+ async function playPreview(){
   if(!current?.previewUrl||ended)return;
-  stopPreview(); audio=new Audio(current.previewUrl);
+  stopPreview(); let url=current.previewUrl;
+  if(current.previewSource==='Deezer'){try{const q=encodeURIComponent((current.previewArtist||current.songs[0][1])+' '+(current.previewTitle||current.songs[0][0]));const res=await fetch('https://api.deezer.com/search?q='+q+'&limit=5');const data=await res.json();url=data.data?.find(x=>x.preview)?.preview||url}catch{}}
+  audio=new Audio(url);
   audio.onended=()=>{$('source').textContent='Extrait terminé. Tu peux démarrer le chrono.';$('stopPreview').disabled=true};
   audio.onerror=()=>{$('source').textContent='Préécoute indisponible. Utilise un bouton de secours.';$('stopPreview').disabled=true};
   audio.play().then(()=>{$('source').textContent='Extrait en cours. Le titre reste masqué.';$('stopPreview').disabled=false}).catch(()=>{$('source').textContent='Lecture bloquée par le navigateur. Clique encore une fois.'});

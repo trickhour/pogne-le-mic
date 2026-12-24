@@ -403,13 +403,18 @@ function updateListenPause(){const el=app.querySelector('[data-action="pause"]')
 function pauseClip(){if(clipTimer){clearTimeout(clipTimer);clipTimer=null}if(clipAudio)clipAudio.pause();clipStatus('Extrait en pause.')}
 function clearClip(){pauseClip();if(localClipURL){URL.revokeObjectURL(localClipURL);localClipURL=null}clipAudio=null}
 function quietForClip(){stopListening(false);stopMusic();stopEffect();stopHost();}
+async function freshPreviewURL(x){
+ if(!x?.previewUrl)return '';
+ if(x.previewSource!=='Deezer')return x.previewUrl;
+ try{const q=encodeURIComponent((x.previewArtist||x.songs[0][1])+' '+(x.previewTitle||x.songs[0][0]));const res=await fetch('https://api.deezer.com/search?q='+q+'&limit=5');const data=await res.json();return data.data?.find(t=>t.preview)?.preview||x.previewUrl}catch{return x.previewUrl}
+}
 async function playMystery(restart=false){
  if(state?.phase!=='active'||state.round?.type!=='recognition')return;
  const r=state.round,id=r.items[0];stopPrivatePlayer();quietForClip();E.pause(state);persist();updateListenPause();
  try{
   if(clipSong!==id||!clipFile){clipFile=await clipDB('readonly',id);clipSong=id}
   if(state?.round!==r||state.phase!=='active'||!['game','host'].includes(screen))return;
-  const source=clipFile||byId.get(id)?.previewUrl;
+  const source=clipFile||await freshPreviewURL(byId.get(id));
   if(!source){clipStatus('Aucun extrait audio associé à cette chanson.');return}
   if(!clipAudio){localClipURL=clipFile?URL.createObjectURL(clipFile):source;clipAudio=new Audio(localClipURL);clipAudio.onended=()=>{pauseClip();clipStatus('Extrait terminé. À vous de jouer!')};clipAudio.onerror=()=>clipStatus('Préécoute indisponible. Essaie un autre extrait.')}
   if(restart||clipAudio.ended)clipAudio.currentTime=0;
