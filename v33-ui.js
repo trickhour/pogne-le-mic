@@ -369,8 +369,27 @@ window.addEventListener('message',e=>{
  if(e.data.type==='pogne-private-ready'){clipStatus('Extrait terminé. Tu peux lancer le chrono.')}
  if(e.data.type==='pogne-private-start'){pauseClip();if(state.round.paused&&E.resume(state)){persist();const el=app.querySelector('[data-action="pause"]');if(el)el.textContent='Ⅱ Pause';clipStatus('À vous de jouer!');setToast('Chrono démarré depuis le lecteur privé.')} }
 });
+// V70 : les boutons de plateforme se trouvent là où était le bouton MP3.
+function mysteryPlatformLink(song,platform){
+ if(!song||!Array.isArray(song.songs?.[0]))return '';
+ const host=platform==='spotify'?'open.spotify.com':'music.youtube.com';
+ const raw=platform==='spotify'?song.spotify:song.youtubeMusic;
+ try{const u=new URL(raw);if(u.protocol==='https:'&&u.hostname===host&&!u.username&&!u.password)return u.href}catch{}
+ const query=encodeURIComponent(song.songs[0].slice().reverse().join(' '));
+ return platform==='spotify'?'https://open.spotify.com/search/'+query:'https://music.youtube.com/search?q='+query;
+}
+function openMysteryPlatform(platform){
+ if(state?.phase!=='active'||state.round?.type!=='recognition')return;
+ const song=byId.get(state.round.items[0]),url=mysteryPlatformLink(song,platform);
+ if(!url){clipStatus('Lien indisponible pour cette chanson.');return}
+ stopPrivatePlayer();quietForClip();pauseClip();E.pause(state);persist();updateListenPause();
+ // Navigation déclenchée uniquement par le clic de l’animateur, pas de lecteur intégré.
+ const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';document.body.append(a);a.click();a.remove();
+ clipStatus('Onglet '+(platform==='spotify'?'Spotify':'YouTube Music')+' ouvert. Lance et arrête la musique dans cet onglet. Reviens ici pour démarrer le chrono.');
+}
 function recognitionPlayer(x){
- return '<section class="p45blind"><div class="p45disc" aria-hidden="true">♫</div><strong>EXTRAIT MYSTÈRE</strong><div id="p45ClipStatus" role="status">Ouvre la régie privée ou choisis un extrait local. Sur la télé, affiche uniquement l’écran joueurs.</div><div class="p33row">'+b('▶ Écouter l’extrait audio local','clip-play','','p33gold')+b('Ⅱ Pause audio','clip-pause')+b('↺ Réécouter','clip-replay')+b('🎧 Régie privée Spotify / YouTube Music','clip-youtube')+'</div>'+(screen==='host'?'<div class="p45private"><label>Ajouter un fichier audio ou vidéo que tu possèdes (MP3, M4A, WAV, MP4)<input id="p44LocalAudio" type="file" accept="audio/*,video/*"></label><p>Seul le son sera joué. Un nouvel extrait reste en mémoire pour ce défi et nécessite une validation manuelle.</p><div class="p33row">'+b('📺 Ouvrir l’écran joueurs','tv')+'</div><small>Choisis le fichier hors de la vue des joueurs. La régie privée ouvre une page musicale externe; ne partage pas cette fenêtre.</small></div>':'<div class="p46source">'+b('📺 Ouvrir l’écran joueurs','tv')+b('🎛 Ajouter un extrait en régie','host')+'</div>')+'<p class="p33muted">Aucun titre, aucune vidéo, aucune pochette sur l’écran joueurs. Arrête la lecture externe avant de démarrer le chrono.</p></section>'
+ const hasLocal=clipSong===x?.id&&!!clipFile;
+ return '<section class="p45blind"><div class="p45disc" aria-hidden="true">♫</div><strong>EXTRAIT MYSTÈRE</strong><div id="p45ClipStatus" role="status">Choisis une plateforme. L’onglet musical est réservé à l’animateur et le chrono attend ton retour.</div><div class="p33row">'+b('▶ Écouter sur Spotify','clip-spotify','','p33gold')+b('▶ Écouter sur YouTube Music','clip-ytmusic','','p33gold')+'</div><div class="p33row">'+b('🎧 Régie privée','clip-youtube')+'</div>'+(hasLocal||screen==='host'?'<div class="p33row">'+b('▶ Extrait audio local','clip-play','','p33gold')+(hasLocal?b('Ⅱ Pause audio local','clip-pause')+b('↺ Réécouter l’extrait local','clip-replay'):'')+'</div>':'')+(screen==='host'?'<div class="p45private"><label>Ajouter un fichier audio autorisé (MP3, M4A, WAV)<input id="p44LocalAudio" type="file" accept="audio/*"></label><p>Le fichier local peut être écouté dans le jeu.</p><div class="p33row">'+b('📺 Ouvrir l’écran joueurs','tv')+'</div></div>':'<div class="p46source">'+b('📺 Ouvrir l’écran joueurs','tv')+b('🎛 Ajouter un extrait local','host')+'</div>')+'<p class="p33muted">Les plateformes s’ouvrent à part. Ne partage pas leur onglet avec les joueurs. Arrête la lecture avant de démarrer le chrono.</p></section>'
 }
 let localClipURL=null,clipAudio=null,clipTimer=null,clipFile=null,clipSong=null;
 function clipStatus(t){const el=$('p45ClipStatus');if(el)el.textContent=t}
@@ -460,6 +479,7 @@ app.addEventListener('click',e=>{
  if((a==='reveal-podium'||a==='p60-skip')&&state.phase==='podium'&&state.mode!=='together'&&!state.podiumRevealed){const F=window.PogneFinale,v=F.view(state);if(a==='p60-skip'||v.next?.place===1){state.podiumRevealed=true;state.p60Step=v.groups.length}else state.p60Step=v.step+1;const scene=F.message(state);persist();render();if(state.podiumRevealed){confetti();playCue('victory',()=>publishFx('victory','🏆',scene.title,scene.sub,3800),()=>{},'end')}else{playCue('reveal',()=>publishFx('gold',F.medal(F.view(state).current.place),scene.title,scene.sub,2600))}if(lan)lanSync();return}
  if(a==='p60-encore'&&state.phase==='podium'){state.p60Encore=true;state.p60LastAward='';persist();render();confetti();playCue('victory',()=>publishFx('victory','🎉','TOUS ENSEMBLE!','UN DERNIER REFRAIN!',4200),()=>{},'together-end');if(lan)lanSync();return}
  if(a==='souvenir'){downloadSouvenir();return}
+ if(a==='clip-spotify'||a==='clip-ytmusic'){openMysteryPlatform(a==='clip-spotify'?'spotify':'ytmusic');return}
  if(a==='clip-youtube'){openPrivatePlayer();return}
  if(a==='clip-play'){playMystery();return}
  if(a==='clip-pause'){pauseClip();return}
