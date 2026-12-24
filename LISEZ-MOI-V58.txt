@@ -1,0 +1,25 @@
+POGNE LE MIC V58 — QR UNIQUE ET ÉQUIPES AUTOMATIQUES
+
+Mise à jour pour V57 ou V57.1 (pas une installation complète).
+Décompressez ce ZIP et remplacez les fichiers de même nom dans votre dépôt GitHub Desktop.
+Commit to main, Push origin, puis actualisez le site après publication (Ctrl+F5).
+La V58 inclut la correction de la clé Firebase de la V57.1.
+Les règles Firebase déjà publiées restent exactement les mêmes.
+
+Démarrez une partie, choisissez le nombre d’équipes et ouvrez la régie.
+Activez les buzzers, puis affichez le code QR en grand.
+Tous les invités scannent le même QR. Le jeu choisit automatiquement
+une équipe non éliminée ayant le moins de membres inscrits, avec tirage
+au sort en cas d’égalité. Le nom et le buzzer s’affichent sur le téléphone.
+La reconnexion au même navigateur conserve l’équipe. Quitter la salle
+libère la place. Le nombre de connectés est le nombre d’inscrits, pas une
+mesure exacte de présence instantanée.
+Les inscriptions simultanées dans Firebase peuvent occasionner un léger
+déséquilibre (répartition non transactionnelle). Le serveur local répartit
+les inscriptions de façon séquentielle.
+
+Vérifications : 6 arrivées Firebase simulées (3 + 3), retour à la même équipe,
+9 arrivées simultanées serveur local (3 + 3 + 3), premier buzzer, neuf modes,
+roue, chrono et voix. Connexion au projet réel à tester sur les téléphones.
+Banque, décors, sons, règles, 302 répliques et 91 catégories inchangés.
+Aucune nouvelle validation des paroles ou liens YouTube/Spotify.

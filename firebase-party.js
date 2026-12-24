@@ -66,10 +66,31 @@ async function state(x){
  return publicRoom(data);
 }
 async function join(x){
- const d=await initialize(),code=String(x.code),data=await fresh(code),room=publicRoom(data),i=Number(x.team);
- if(String(x.session)!==room.session||!room.session||!Number.isInteger(i)||!room.teams[i]||room.teams[i].eliminated)throw Error('Cette équipe ou cette partie n’est plus disponible. Scanne le nouveau QR.');
- const old=data.members?.[d.uid];if(old?.session===room.session&&Number(old.team)!==i)throw Error('Ce téléphone est déjà inscrit à une autre équipe. Quitte la salle avant de changer.');
- await wait(d.set(d.ref(d.db,path(code,'members/'+d.uid)),{team:String(i),session:room.session}));
+ const d=await initialize(),code=String(x.code),auto=x.team==null||x.team==='auto';
+ // Stagger simultaneous arrivals, then use the latest room roster.
+ if(auto)await new Promise(resolve=>setTimeout(resolve,100+crypto.getRandomValues(new Uint32Array(1))[0]%650));
+ const data=await fresh(code),room=publicRoom(data);
+ if(String(x.session)!==room.session||!room.session)throw Error('La partie a changé. Réessaie.');
+ const old=data.members?.[d.uid];
+ if(old?.session===room.session){
+  if(!auto&&Number(old.team)!==Number(x.team))throw Error('Ce téléphone est déjà inscrit à une autre équipe.');
+  if(room.teams[Number(old.team)])return {token:d.uid,team:Number(old.team),session:room.session,room};
+ }
+ let i=Number(x.team);
+ if(auto){
+  const available=room.teams.map((t,i)=>({i,count:room.joined[i]||0,eliminated:t.eliminated})).filter(t=>!t.eliminated);
+  if(!available.length)throw Error('Aucune équipe disponible. Attends la prochaine partie.');
+  const min=Math.min(...available.map(t=>t.count)),ties=available.filter(t=>t.count===min);
+  i=ties[crypto.getRandomValues(new Uint32Array(1))[0]%ties.length].i;
+ }
+ if(!Number.isInteger(i)||!room.teams[i]||room.teams[i].eliminated)throw Error('Équipe indisponible.');
+ try{await wait(d.set(d.ref(d.db,path(code,'members/'+d.uid)),{team:String(i),session:room.session}))}
+ catch(e){
+  if(!auto)throw e;
+  const current=await fresh(code),m=current?.members?.[d.uid],r=publicRoom(current);
+  if(m?.session===room.session&&r.session===room.session)return {token:d.uid,team:Number(m.team),session:r.session,room:r};
+  throw e;
+ }
  return {token:d.uid,team:i,session:room.session,room:publicRoom(await fresh(code))};
 }
 async function buzz(x){
@@ -92,6 +113,6 @@ async function call(url,opts){
  if(u.pathname==='/api/leave')return leave(x);
  throw Error('Action inconnue.');
 }
-function qr(code,team,session){const u=new URL('buzzer.html',base+'/');u.searchParams.set('code',code);u.searchParams.set('team',team);u.searchParams.set('s',session);return root.PogneQR.url(u.href)}
+function qr(code,team,session){const u=new URL('buzzer.html',base+'/');u.searchParams.set('code',code);if(team!=null){u.searchParams.set('team',team);u.searchParams.set('s',session);}return root.PogneQR.url(u.href)}
 root.PogneCloud={online,call,qr,base};
 })(window);

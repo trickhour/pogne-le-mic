@@ -27,8 +27,11 @@ const server=http.createServer(async(req,res)=>{
   if(route==='/api/join'&&req.method==='POST'){
    const x=await body(req);if(x.code!==code)return send(res,403,{error:'Code incorrect'});
    if(!room.session||String(x.session)!==room.session)return send(res,409,{error:'La partie a changé. Scanne le nouveau code.'});
-   const i=Number(x.team);if(!Number.isInteger(i)||!room.teams[i]||room.teams[i].eliminated)return send(res,409,{error:'Équipe indisponible'});
-   let token=String(x.token||'');const member=members.get(token);
+   const auto=x.team==null||x.team==='auto';let token=String(x.token||'');const member=members.get(token);
+   if(member&&auto)return send(res,200,{token,team:member.team,session:room.session,room:publicRoom()});
+   let i=Number(x.team);
+   if(auto){const counts=roster(),available=room.teams.map((t,i)=>({i,count:counts[i],eliminated:t.eliminated})).filter(t=>!t.eliminated);if(!available.length)return send(res,409,{error:'Aucune équipe disponible'});const min=Math.min(...available.map(t=>t.count)),ties=available.filter(t=>t.count===min);i=ties[crypto.randomInt(ties.length)].i}
+   if(!Number.isInteger(i)||!room.teams[i]||room.teams[i].eliminated)return send(res,409,{error:'Équipe indisponible'});
    if(member&&member.team!==i)return send(res,409,{error:'Ce téléphone est déjà associé à une autre équipe.'});
    if(!member){if(members.size>=200)return send(res,409,{error:'Salle complète'});token=crypto.randomBytes(18).toString('hex');members.set(token,{team:i})}
    return send(res,200,{token,team:i,session:room.session,room:publicRoom()});
