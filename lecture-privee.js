@@ -1,35 +1,29 @@
 'use strict';
 (function(){
- const rows=window.POGNE_YOUTUBE_CATALOGUE||[], bank=window.POGNE33_DATA||[];
- const q=new URLSearchParams(location.search),token=q.get('token'),id=q.get('id');
+ const rows=window.POGNE33_DATA||[],q=new URLSearchParams(location.search),token=q.get('token'),id=q.get('id');
  const $=s=>document.getElementById(s);
- const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
- const key=(title,artist)=>norm(title)+'|'+norm(artist);
- const search=(title,artist)=>'https://www.youtube.com/results?search_query='+encodeURIComponent(title+' '+artist);
- function safe(url){try{const u=new URL(url),v=u.searchParams.get('v');return u.protocol==='https:'&&['www.youtube.com','youtube.com'].includes(u.hostname)&&u.pathname==='/watch'&&/^[\w-]{11}$/.test(v||'')?'https://www.youtube.com/watch?v='+v:''}catch{return ''}}
- function match(title,artist,year){
-  const matches=rows.filter(r=>key(r.title,r.artist)===key(title,artist)&&r.url);
-  const exact=matches.filter(r=>String(r.year)===String(year));
-  const subset=exact.length?exact:matches;
-  return new Set(subset.map(r=>r.url)).size===1?subset[0].url:'';
- }
+ const norm=s=>String(s??'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const search=(host,query)=>host==='open.spotify.com'?'https://open.spotify.com/search/'+encodeURIComponent(query):'https://music.youtube.com/search?q='+encodeURIComponent(query);
+ function safe(url,host){try{const u=new URL(url);return u.protocol==='https:'&&u.hostname===host?u.href:''}catch{return ''}}
  function tell(type){if(token&&window.opener&&!window.opener.closed){try{window.opener.postMessage({type,token},location.origin)}catch{}}}
- const current=bank.find(x=>String(x.id)===id);
  function show(r){
-  $('songTitle').textContent=r.title;$('artist').textContent=r.artist+(r.year?' · '+r.year:'');
-  const direct=safe(r.url);$('open').href=direct||search(r.title,r.artist);$('open').textContent=direct?'Ouvrir la chanson sur YouTube':'Rechercher la chanson sur YouTube';
-  $('source').textContent=direct?'Lien direct fourni dans la banque.':'Lien direct manquant ou ambigu : vérifie le résultat.';
+  const [title,artist]=r.songs[0],query=artist+' '+title;
+  $('songTitle').textContent=title;$('artist').textContent=artist+' · '+(r.year??'Année à confirmer')+(r.date?' · '+r.date:'');
+  $('spotify').href=safe(r.spotify,'open.spotify.com')||search('open.spotify.com',query);
+  $('spotify').textContent=r.spotifyType?.startsWith('Recherche')?'Rechercher sur Spotify':'Ouvrir sur Spotify';
+  $('open').href=safe(r.youtubeMusic,'music.youtube.com')||search('music.youtube.com',query);
+  $('open').textContent=r.youtubeMusicType?.startsWith('Recherche')?'Rechercher sur YouTube Music':'Ouvrir sur YouTube Music';
+  $('source').textContent=(r.wordStatus||'Refrain à confirmer')+' • '+(r.yearStatus||'Année à confirmer')+' • Vérifie le résultat avant de faire jouer la chanson.';
   $('current').hidden=false;
  }
- if(current&&current.songs?.[0]){
-  const [title,artist]=current.songs[0];
-  show({title,artist,year:current.year,url:match(title,artist,current.year)||safe(current.youtube)});
-  $('catalogue').hidden=true;$('start').hidden=!token;
- } else if(id){$('source').textContent='Chanson non trouvée dans la banque du jeu. Recherche le titre ci-dessous.';$('source').hidden=false}
+ const current=rows.find(x=>String(x.id)===id);
+ if(current){show(current);$('catalogue').hidden=true;$('start').hidden=!token;}
+ else if(id){$('source').textContent='Chanson non trouvée.';$('current').hidden=false;}
  function render(){
-  const value=norm($('query').value),limit=80;const found=rows.filter(r=>norm(r.title+' '+r.artist+' '+r.year+' '+r.category).includes(value));
+  const value=norm($('query').value),limit=80;
+  const found=rows.filter(r=>norm(r.songs[0].join(' ')+' '+r.year+' '+r.categoryLabel+' '+r.word).includes(value));
   $('count').textContent=found.length+' résultats'+(found.length>limit?' · '+limit+' affichés, précise la recherche':'');
-  $('results').replaceChildren(...found.slice(0,limit).map(r=>{const li=document.createElement('li'),button=document.createElement('button');button.type='button';button.textContent=r.title+' — '+r.artist+' ('+r.year+')';button.onclick=()=>{show(r);$('current').scrollIntoView({block:'nearest'});};li.append(button);return li}));
+  $('results').replaceChildren(...found.slice(0,limit).map(r=>{const li=document.createElement('li'),button=document.createElement('button');button.type='button';button.textContent=r.songs[0].join(' — ')+' ('+(r.year??'année à confirmer')+')';button.onclick=()=>{show(r);$('current').scrollIntoView({block:'nearest'});};li.append(button);return li}));
  }
  $('query').addEventListener('input',render);$('start').addEventListener('click',()=>{tell('pogne-private-start');$('start').textContent='Chrono demandé';$('start').disabled=true;});
  $('close').addEventListener('click',()=>window.close());
