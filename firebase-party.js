@@ -1,7 +1,7 @@
 /* Online buzzer transport for Pogne le mic. The local Node server remains supported. */
 (function(root){
 'use strict';
-const config={apiKey:"AIzaSyCrhkzD3u0ozPE9_C87ji0G9rgl_AR58Qc",authDomain:"pogne-le-mic.firebaseapp.com",databaseURL:"https://pogne-le-mic-default-rtdb.firebaseio.com",projectId:"pogne-le-mic",storageBucket:"pogne-le-mic.firebasestorage.app",messagingSenderId:"995297735089",appId:"1:995297735089:web:5908db686fc89a71990d90"};
+const config={apiKey:"AIzaSyCrhkzD3uOozPE9_C87jiOG9rgl_AR58Qc",authDomain:"pogne-le-mic.firebaseapp.com",databaseURL:"https://pogne-le-mic-default-rtdb.firebaseio.com",projectId:"pogne-le-mic",storageBucket:"pogne-le-mic.firebasestorage.app",messagingSenderId:"995297735089",appId:"1:995297735089:web:5908db686fc89a71990d90"};
 const online=location.protocol==='https:'&&!['localhost','127.0.0.1'].includes(location.hostname);
 const base=new URL('.',location.href).href.replace(/\/$/,'');
 const codePattern=/^\d{6}$/;
