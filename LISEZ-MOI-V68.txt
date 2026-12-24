@@ -1,0 +1,33 @@
+POGNE LE MIC! • V68 — RÉGIE PRIVÉE ET CATALOGUE
+Correctif à superposer au dépôt GitHub V66/V67 existant, pas une
+installation complète. Ne supprime pas les anciens fichiers : la banque,
+les images, les scripts Firebase et les sons originaux restent nécessaires.
+
+1. Décompresse le ZIP dans ton dossier du jeu et remplace les fichiers
+   du même nom. Commit puis Push; recharge avec Ctrl+F5.
+2. Ouvre le mode Reconnaissance musicale et lance un défi.
+3. Clique sur « Régie privée YouTube ». La fenêtre affiche le titre
+   uniquement pour l'animateur, et le chrono reste arrêté.
+4. Clique sur le lien YouTube dans cette fenêtre. Utilise YouTube dans
+   son onglet normal; arrête la lecture toi-même, puis reviens à la
+   régie et clique sur « Démarrer le chrono ».
+5. Sur la TV, n'affiche que l'écran joueurs. Ne duplique pas le bureau
+   ou l'onglet de la régie/YouTube. La fenêtre privée n'est pas un
+   mécanisme d'authentification; garde-la hors de la vue des joueurs.
+
+Catalogue : 2 000 lignes de l'Excel; 1 935 liens directs et 65 entrées
+sans lien direct. Les paramètres radio/playlist ont été enlevés des URL.
+Le rapprochement se fait par titre et artiste normalisés, puis année
+si nécessaire. Si un lien est absent ou ambigu, le catalogue propose
+une recherche sur YouTube (ou un lien déjà fourni par la banque du jeu).
+Aucun MP3 de chanson n'est téléchargé et aucune musique ne joue
+automatiquement dans ce correctif. Internet reste nécessaire pour YouTube.
+Les liens n'ont pas été testés individuellement en ligne.
+
+V67 : les fichiers de la voix Marius et les 600 textes sont inclus dans
+le correctif pour conserver les modifications précédentes. Le MP3
+Marius est un extrait de référence et non une banque de 600 voix.
+
+Tests effectués : syntaxe, catalogue 2000/1935, rapprochement sur un titre,
+recherche en cas de lien manquant et événement de démarrage du chrono.
+Déploiement GitHub et écran TV non testés sur ton installation.
