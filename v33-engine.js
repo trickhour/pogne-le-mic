@@ -33,7 +33,7 @@ const CARDS={
 const CHALLENGES=[
  {type:'word',label:'Duo improvisé',mission:'Chantez ensemble un passage contenant le mot.',seconds:30},
  {type:'word',label:'Éclair',mission:'Trouve une chanson contenant le mot en 10 secondes!',seconds:10},
- {type:'hum',label:'Sans paroles',mission:'Fredonne la chanson de référence; ton équipe doit la reconnaître.',seconds:30},
+ {type:'hum',label:'Sans paroles',mission:'Choisis une chanson de la catégorie en secret; ton équipe doit la reconnaître en t’écoutant fredonner.',seconds:30},
  {type:'word',label:'Autre génération',mission:'Chante une chanson contenant le mot, mais d’une autre décennie que celle affichée.',seconds:30},
  {type:'word',label:'L’imitateur',mission:'Chante une chanson contenant le mot avec une imitation d’artiste.',seconds:30},
  {type:'word',label:'Tour du monde',mission:'Chante une chanson dans une autre langue avec une traduction du mot. L’animateur valide librement.',seconds:30},
@@ -108,10 +108,10 @@ function reply(s,accept,now=Date.now()){
 }
 function answer(s,value,bank,rng=Math.random){
  if(s.phase!=='active')return {ok:false};const r=s.round;const items=r.items.map(id=>bank.find(x=>x.id===id));let good=false,reason='';
- if(r.type==='year'){good=Number(value)===items[0].year;reason='Année : '+items[0].year}
- else if(r.type==='decade'){good=Number(value)===Math.floor(items[0].year/10)*10;reason='Décennie : '+Math.floor(items[0].year/10)*10}
- else if(r.type==='order'){const expected=items.slice().sort((a,b)=>a.year-b.year).map(x=>x.id);good=JSON.stringify(value)===JSON.stringify(expected);reason=items.slice().sort((a,b)=>a.year-b.year).map(x=>x.year+' — '+x.songs[0][0]).join(' • ')}
- else if(r.type==='recognition'){good=norm(value)===norm(items[0].songs[0][0]);reason='Titre : '+items[0].songs[0][0]}
+ if(r.type==='year'){good=Number(value)===items[0].year;reason=''}
+ else if(r.type==='decade'){good=Number(value)===Math.floor(items[0].year/10)*10;reason=''}
+ else if(r.type==='order'){const expected=items.slice().sort((a,b)=>a.year-b.year).map(x=>x.id);good=JSON.stringify(value)===JSON.stringify(expected);reason=''}
+ else if(r.type==='recognition'){good=norm(value)===norm(items[0].songs[0][0]);reason=''}
  else return {ok:false};
  return settle(s,good,r.actor,bank,rng,reason);
 }

@@ -1,0 +1,132 @@
+POGNE LE MIC! — V62 • RÉPONSES CACHÉES
+
+MISE À JOUR POUR V60 OU V61 DÉJÀ INSTALLÉE
+Décompresser dans le dossier GitHub existant et remplacer les fichiers.
+Ne pas effacer les autres fichiers (images, sons, banque, Firebase).
+Commit to main, Push origin, puis Ctrl+F5 dans le navigateur.
+Aucun changement des règles Firebase. Aucun accès OpenAI ni Worker requis.
+Le fichier ia-spectacle.html de V61 redirige au menu normal.
+
+Les réponses de référence ne sont plus affichées dans la régie,
+le résultat de défi, les indices détaillés ou l’historique.
+Le micro facultatif du navigateur ne montre plus les transcriptions.
+Les neuf modes, la roue moderne, le décor, la voix préenregistrée,
+les buzzers QR et la finale restent en place. L’ancienne roue historique
+est redirigée vers la configuration du mode classique et sa roue moderne.
+La banque affiche uniquement les catégories et le nombre de chansons.
+Les défis d’année et d’ordre chronologique montrent les questions,
+pas leur corrigé. Le fredonnement devient une chanson libre choisie
+en secret dans la catégorie (validation humaine).
+
+Reconnaissance musicale : le lecteur externe YouTube est désactivé
+car il peut révéler la chanson. Utiliser ses propres fichiers locaux.
+Un extrait précédemment associé à la chanson peut être validé par
+le titre attendu; un nouveau fichier choisi en régie nécessite une
+validation manuelle (le jeu ne sait pas automatiquement quel titre
+correspond au fichier). Le choix de fichier doit rester à l'abri des
+regards. Le jeu ne fournit aucun extrait musical supplémentaire.
+
+IMPORTANT : c’est une protection de l’interface, pas un système
+anti-triche sécurisé. La banque de données et les références restent
+dans le code du site GitHub et peuvent être consultées par un
+utilisateur qui inspecte les fichiers ou les outils développeur.
+Le fichier de vérification historique hors jeu n'est plus lié au menu.
+La clé API peut être révoquée depuis OpenAI et le Worker poignelemic
+supprimé séparément si désiré; ne pas toucher aux autres Workers.
+
+TESTS : neuf modes en simulation DOM, roue et voix synchronisées.
+Déploiement GitHub, micro réel, téléphone et télé non testés en direct.
+Aucun fichier de banque, audio ou image n’est inclus dans ce correctif :
+ils restent ceux de la V60. État de la banque locale utilisée pour test :
+1956 entrées, 91 catégories, contenu inchangé, paroles et liens non revérifiés.
+- 2000: 40
+- 2010: 40
+- 2020: 40
+- 50: 40
+- 60: 40
+- 70: 40
+- 80: 40
+- 90: 40
+- Ballades anglaises: 20
+- Ballades françaises: 20
+- Blues: 20
+- British invasion: 20
+- Chanson à texte: 20
+- Chansons acadiennes: 16
+- Chansons de Broadway: 20
+- Chansons de cabane à sucre: 16
+- Chansons de camping: 14
+- Chansons de concours télévisés: 19
+- Chansons de danse en ligne: 20
+- Chansons de films: 20
+- Chansons de films d’animation: 20
+- Chansons de la Saint-Jean: 20
+- Chansons de mariage: 20
+- Chansons de rupture: 20
+- Chansons de sport: 20
+- Chansons de téléromans: 20
+- Chansons de voyage: 20
+- Chansons d’amour: 20
+- Chansons estivales: 20
+- Chansons virales: 20
+- Comédies musicales: 20
+- Country classique: 20
+- Country moderne: 20
+- Country québécois: 19
+- Dance: 20
+- Dessins animés: 20
+- Disco: 20
+- Disney anglais: 20
+- Disney français: 20
+- Divas anglophones: 20
+- Divas francophones: 20
+- Duos anglophones: 20
+- Duos francophones: 20
+- Eurodance: 20
+- Folk anglophone: 20
+- Folk québécois: 20
+- Folklore québécois: 20
+- Funk: 20
+- Glam rock: 20
+- Groupes féminins: 20
+- Groupes masculins: 20
+- Grunge: 20
+- Génériques jeunesse internationaux: 19
+- Génériques jeunesse québécois: 16
+- Hard rock: 20
+- Hip-hop américain: 20
+- Humour québécois: 18
+- Incontournables internationaux: 20
+- Incontournables québécois: 20
+- Indie pop: 20
+- Jazz vocal: 20
+- Karaoké anglophone: 20
+- Latino: 20
+- Metal: 20
+- Motown: 20
+- New wave: 20
+- Noël anglophone: 20
+- Noël francophone: 19
+- One hit wonders: 20
+- Party québécois: 20
+- Pop canadienne: 20
+- Pop française: 20
+- Pop internationale: 20
+- Pop punk: 20
+- Pop québécoise: 20
+- Punk rock: 20
+- R&B: 20
+- Rap français: 20
+- Rap québécois: 20
+- Reggae: 20
+- Rock alternatif: 20
+- Rock canadien: 20
+- Rock classique: 20
+- Rock progressif: 20
+- Rock québécois: 20
+- Ska: 20
+- Soul: 20
+- Succès de discothèque: 20
+- Synthpop: 20
+- Séries télévisées: 20
+- Électropop: 20
