@@ -392,7 +392,8 @@ function openMysteryPlatform(platform){
 }
 function recognitionPlayer(x){
  const hasLocal=clipSong===x?.id&&!!clipFile;
- return '<section class="p45blind"><div class="p45disc" aria-hidden="true">♫</div><strong>EXTRAIT MYSTÈRE</strong><div id="p45ClipStatus" role="status">Choisis une plateforme. L’onglet musical est réservé à l’animateur et le chrono attend ton retour.</div><div class="p33row">'+b('▶ Écouter sur Spotify','clip-spotify','','p33gold')+b('▶ Écouter sur YouTube Music','clip-ytmusic','','p33gold')+'</div><div class="p33row">'+b('🎧 Régie sans réponses','clip-youtube')+'</div>'+(hasLocal||screen==='host'?'<div class="p33row">'+b('▶ Extrait audio local','clip-play','','p33gold')+(hasLocal?b('Ⅱ Pause audio local','clip-pause')+b('↺ Réécouter l’extrait local','clip-replay'):'')+'</div>':'')+(screen==='host'?'<div class="p45private"><label>Ajouter un fichier audio autorisé (MP3, M4A, WAV)<input id="p44LocalAudio" type="file" accept="audio/*"></label><p>Le fichier local peut être écouté dans le jeu.</p><div class="p33row">'+b('📺 Ouvrir l’écran joueurs','tv')+'</div></div>':'<div class="p46source">'+b('📺 Ouvrir l’écran joueurs','tv')+b('🎛 Ajouter un extrait local','host')+'</div>')+'<p class="p33muted">Les plateformes s’ouvrent à part. Ne partage pas leur onglet avec les joueurs. Arrête la lecture avant de démarrer le chrono.</p></section>'
+ const hasPreview=!!x?.previewUrl;
+ return '<section class="p45blind"><div class="p45disc" aria-hidden="true">♫</div><strong>EXTRAIT MYSTÈRE</strong><div id="p45ClipStatus" role="status">'+(hasPreview?'Prêt à jouer. Le titre reste caché.':'Aucun extrait direct pour cette chanson.')+'</div><div class="p33row">'+b('▶ Écouter l’extrait mystère','clip-play',hasPreview?'':'disabled','p33gold')+(hasPreview?b('Ⅱ Pause','clip-pause')+b('↺ Réécouter','clip-replay'):'')+'</div><div class="p33row">'+b('🎧 Régie sans réponses','clip-youtube')+'</div>'+(hasLocal||screen==='host'?'<div class="p45private"><label>Ajouter un extrait autorisé (MP3, M4A, WAV)<input id="p44LocalAudio" type="file" accept="audio/*"></label><p>Un fichier local peut remplacer l’extrait en ligne.</p></div>':'')+'<p class="p33muted">L’extrait mystère joue directement dans le jeu sans afficher le titre. Les boutons de secours peuvent révéler le titre.</p></section>'
 }
 let localClipURL=null,clipAudio=null,clipTimer=null,clipFile=null,clipSong=null;
 function clipStatus(t){const el=$('p45ClipStatus');if(el)el.textContent=t}
@@ -408,8 +409,9 @@ async function playMystery(restart=false){
  try{
   if(clipSong!==id||!clipFile){clipFile=await clipDB('readonly',id);clipSong=id}
   if(state?.round!==r||state.phase!=='active'||!['game','host'].includes(screen))return;
-  if(!clipFile){clipStatus('Aucun extrait audio associé. Ajoute un fichier local en régie.');return}
-  if(!clipAudio){localClipURL=URL.createObjectURL(clipFile);clipAudio=new Audio(localClipURL);clipAudio.onended=()=>{pauseClip();clipStatus('Extrait terminé. À vous de jouer!')};clipAudio.onerror=()=>clipStatus('Format non compatible. Essaie un fichier MP3, M4A ou WAV.')}
+  const source=clipFile||byId.get(id)?.previewUrl;
+  if(!source){clipStatus('Aucun extrait audio associé à cette chanson.');return}
+  if(!clipAudio){localClipURL=clipFile?URL.createObjectURL(clipFile):source;clipAudio=new Audio(localClipURL);clipAudio.onended=()=>{pauseClip();clipStatus('Extrait terminé. À vous de jouer!')};clipAudio.onerror=()=>clipStatus('Préécoute indisponible. Essaie un autre extrait.')}
   if(restart||clipAudio.ended)clipAudio.currentTime=0;
   await clipAudio.play();clipStatus('♫ Écoute en cours…');if(clipTimer)clearTimeout(clipTimer);clipTimer=setTimeout(()=>{pauseClip();clipStatus('Extrait terminé. À vous de jouer!')},20000)
  }catch{clipStatus('Pas d’extrait audio disponible. Ajoute un fichier local en régie.')}

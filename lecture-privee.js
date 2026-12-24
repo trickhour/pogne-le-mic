@@ -4,7 +4,7 @@
  const rows=window.POGNE33_DATA||[],q=new URLSearchParams(location.search),token=q.get('token'),id=q.get('id');
  const $=s=>document.getElementById(s);
  const current=id?rows.find(x=>String(x.id)===id):null;
- let ended=false;
+ let ended=false, audio=null;
  function platformURL(song,platform){
   if(!song)return '';
   const host=platform==='spotify'?'open.spotify.com':'music.youtube.com';
@@ -20,14 +20,24 @@
   $('source').textContent='Onglet musical ouvert. Reviens ici après avoir arrêté la lecture.';
  }
  function tell(type){if(token&&window.opener&&!window.opener.closed){try{window.opener.postMessage({type,token},location.origin)}catch{}}}
+ function stopPreview(){if(audio){audio.pause();audio.currentTime=0} $('stopPreview').disabled=true;}
+ function playPreview(){
+  if(!current?.previewUrl||ended)return;
+  stopPreview(); audio=new Audio(current.previewUrl);
+  audio.onended=()=>{$('source').textContent='Extrait terminé. Tu peux démarrer le chrono.';$('stopPreview').disabled=true};
+  audio.onerror=()=>{$('source').textContent='Préécoute indisponible. Utilise un bouton de secours.';$('stopPreview').disabled=true};
+  audio.play().then(()=>{$('source').textContent='Extrait en cours. Le titre reste masqué.';$('stopPreview').disabled=false}).catch(()=>{$('source').textContent='Lecture bloquée par le navigateur. Clique encore une fois.'});
+ }
  $('spotify').disabled=!current;$('open').disabled=!current;
+ $('preview').disabled=!current?.previewUrl;$('stopPreview').disabled=true;
  $('start').hidden=!(current&&token);
  $('source').textContent=current?'Extrait prêt. Choisis une plateforme. Aucune réponse affichée.':'Ouvre un défi de reconnaissance musicale dans le jeu.';
  $('spotify').addEventListener('click',()=>openPlatform('spotify'));
  $('open').addEventListener('click',()=>openPlatform('ytmusic'));
+ $('preview').addEventListener('click',playPreview); $('stopPreview').addEventListener('click',stopPreview);
  $('start').addEventListener('click',()=>{if(!current||ended)return;tell('pogne-private-start');$('start').textContent='Chrono demandé';$('start').disabled=true;});
  $('close').addEventListener('click',()=>window.close());
  window.addEventListener('message',e=>{if(e.origin===location.origin&&e.source===window.opener&&e.data?.token===token&&e.data?.type==='pogne-private-stop'){
-  ended=true;$('spotify').disabled=true;$('open').disabled=true;$('start').disabled=true;$('source').textContent='Ce défi est terminé.';window.close();
+  ended=true;stopPreview();$('preview').disabled=true;$('spotify').disabled=true;$('open').disabled=true;$('start').disabled=true;$('source').textContent='Ce défi est terminé.';window.close();
  }});
 })();
