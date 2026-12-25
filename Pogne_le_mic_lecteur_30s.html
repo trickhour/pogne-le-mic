@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pogne le mic! — Lecteur d’extraits</title>
+<style>
+:root{--bg:#120b24;--panel:#211536;--gold:#ffe28b;--pink:#ff4fa3;--cyan:#66f4df;--muted:#cbb9d8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font:16px system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 15% 0,#6b286e,transparent 38%),radial-gradient(circle at 95% 25%,#124d61,transparent 32%),var(--bg)}
+main{width:min(1050px,94vw);margin:0 auto;padding:28px 0 50px}.hero{text-align:center;padding:22px 18px 12px}.hero h1{margin:0;color:var(--gold);font-size:clamp(32px,6vw,64px);letter-spacing:-.04em}.hero p{margin:8px auto;color:var(--muted);max-width:680px}.panel{background:#211536eF;border:1px solid #8e5ca8;border-radius:24px;box-shadow:0 18px 55px #0007;padding:20px;margin:16px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.drop{border:2px dashed #9e72b7;border-radius:18px;padding:20px;text-align:center;min-height:125px;display:grid;place-items:center;background:#160d2b}.drop:hover{border-color:var(--gold)}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #a579bd;border-radius:14px;padding:11px 16px;background:linear-gradient(135deg,#57306a,#2a1a44);color:#fff;font-weight:800}button.primary{background:linear-gradient(110deg,var(--pink),#ffb95d);color:#241129;border:0}button:disabled{opacity:.45;cursor:not-allowed}input[type=file]{max-width:100%}.search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #8e5ca8;background:#120b24;color:#fff}.list{max-height:330px;overflow:auto;margin-top:12px;display:grid;gap:7px}.song{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border:1px solid #4e3764;border-radius:12px;background:#1b102e}.song small{color:var(--muted)}.song button{padding:7px 10px}.now{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}.now h2{margin:0;color:var(--gold)}.now p{margin:4px 0;color:var(--muted)}.bar{display:flex;align-items:center;gap:12px;margin-top:15px}.bar input{flex:1;accent-color:var(--pink)}.time{font-variant-numeric:tabular-nums;min-width:115px;text-align:right;color:var(--cyan)}.status{color:var(--cyan);font-weight:700}.warning{color:#ffd0da}.word{font-size:clamp(28px,5vw,52px);font-weight:950;color:var(--gold);letter-spacing:-.03em}.stats{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted)}.stats b{color:#fff}.hidden{display:none!important}
+</style>
+</head>
+<body><main>
+<header class="hero"><h1>🎤 Pogne le mic!</h1><p>Lecteur local d’extraits — chaque lecture s’arrête automatiquement après <b>30 secondes maximum</b>.</p></header>
+<section class="panel grid">
+ <div class="drop"><div><b>🎵 Musiques locales</b><p><small>Choisis le dossier contenant tes MP3.</small></p><input id="audioFiles" type="file" accept="audio/*" webkitdirectory multiple></div></div>
+ <div class="drop"><div><b>🧩 Banque de chansons</b><p><small>Ajoute un ou plusieurs CSV de mots proposés.</small></p><input id="csvFiles" type="file" accept=".csv,text/csv" multiple></div></div>
+</section>
+<section class="panel"><div class="stats"><span>Chansons : <b id="songCount">0</b></span><span>Audio lié : <b id="audioCount">0</b></span><span>Mots utilisés ≤ 5 fois : <b id="wordCount">0</b></span></div></section>
+<section class="panel"><input id="search" class="search" placeholder="Rechercher une chanson ou un artiste…"><div id="list" class="list"></div></section>
+<section class="panel"><div class="now"><div><h2 id="title">Aucune chanson sélectionnée</h2><p id="artist">Choisis une chanson dans la liste.</p><div id="word" class="word"></div></div><span id="status" class="status">Prêt</span></div>
+ <div class="bar"><button id="play" class="primary" disabled>▶ Écouter l’extrait</button><button id="pause" disabled>Ⅱ Pause</button><button id="stop" disabled>■ Arrêter</button><input id="seek" type="range" min="0" max="30" value="0" step="0.1" disabled><span id="time" class="time">0:00 / 0:30</span></div>
+ <audio id="audio" preload="metadata"></audio>
+</section>
+<section class="panel"><p class="warning">Les fichiers audio restent sur ton ordinateur. Le lecteur ne téléverse rien et ne joue jamais plus de 30 secondes.</p></section>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id), state={songs:[],files:new Map(),words:new Map(),current:null,url:null};
+const norm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").trim();
+const key=(a,t)=>norm(a)+'|'+norm(t);
+function parseName(name){let b=name.replace(/\.[^.]+$/,'').replace(/\s*\([^)]*\)\s*$/,'').trim();let p=b.split(/\s+-\s+/);return p.length>1?{artist:p[0].trim(),title:p.slice(1).join(' - ').trim()}:{artist:'',title:b}}
+function parseCsv(text){let lines=text.replace(/^\uFEFF/,'').split(/\r?\n/).filter(Boolean);if(!lines.length)return;let h=lines[0].split(',').map(x=>x.trim().toLowerCase());let ix=x=>h.indexOf(x);let fi=ix('fichier'),ai=ix('artiste'),ti=ix('chanson'),wi=ix('mot_propose');for(const line of lines.slice(1)){let c=[],cur='',q=false;for(const ch of line){if(ch==='"')q=!q;else if(ch===','&&!q){c.push(cur);cur=''}else cur+=ch}c.push(cur);let f=c[fi]||'',a=c[ai]||'',t=c[ti]||'',w=c[wi]||'';if(!t)continue;let old=state.songs.find(s=>key(s.artist,s.title)===key(a,t));if(old){if(w&&!old.word)old.word=w;old.fileName=old.fileName||f}else state.songs.push({artist:a,title:t,word:w,fileName:f})}}
+function rebalance(){let counts=new Map();for(const s of state.songs){let w=(s.word||'').trim();if(!w)w='à chanter';let base=w;let n=counts.get(base)||0;if(n>=5){let toks=s.title.split(/[^\p{L}\p{N}']+/u).filter(x=>x.length>2);let alt=toks.find(x=>(counts.get(norm(x))||0)<5);w=alt||base}w=w.trim();counts.set(norm(w),(counts.get(norm(w))||0)+1);s.word=w}state.words=counts}
+function render(){let q=norm($('search').value), list=$('list');let arr=state.songs.filter(s=>!q||norm(s.title+' '+s.artist+' '+s.word).includes(q));list.replaceChildren(...arr.slice(0,500).map(s=>{let d=document.createElement('div');d.className='song';let span=document.createElement('span');span.innerHTML='<b></b><br><small></small>';span.querySelector('b').textContent=s.title;span.querySelector('small').textContent=(s.artist||'Artiste inconnu')+' · mot : '+(s.word||'—');let b=document.createElement('button');b.textContent='▶';b.onclick=()=>select(s);d.append(span,b);return d}));$('songCount').textContent=state.songs.length;$('audioCount').textContent=state.files.size;$('wordCount').textContent=[...state.words.values()].filter(n=>n<=5).length}
+function select(s){state.current=s;$('title').textContent=s.title;$('artist').textContent=s.artist||'Artiste inconnu';$('word').textContent=s.word||'';let f=state.files.get(key(s.artist,s.title))||[...state.files].find(([k])=>norm(k).includes(norm(s.title)))?.[1];if(state.url)URL.revokeObjectURL(state.url);state.url=f?URL.createObjectURL(f):null;$('audio').src=state.url||'';$('play').disabled=!state.url;$('pause').disabled=true;$('stop').disabled=true;$('seek').disabled=!state.url;$('status').textContent=state.url?'Audio prêt':'Audio local non trouvé';$('status').className=state.url?'status':'status warning';updateTime(0)}
+function updateTime(v){$('seek').value=Math.min(30,v||0);$('time').textContent='0:'+String(Math.floor(v||0)).padStart(2,'0')+' / 0:30'}
+function stop(){let a=$('audio');a.pause();a.currentTime=0;updateTime(0);$('pause').disabled=true;$('stop').disabled=true}
+$('audioFiles').onchange=e=>{state.files.clear();for(const f of e.target.files){let p=parseName(f.name);state.files.set(key(p.artist,p.title),f)}render();if(state.current)select(state.current)};
+$('csvFiles').onchange=async e=>{state.songs=[];for(const f of e.target.files)parseCsv(await f.text());rebalance();render()};$('search').oninput=render;
+$('play').onclick=()=>{let a=$('audio');a.play();$('pause').disabled=false;$('stop').disabled=false;$('status').textContent='Extrait en cours — arrêt à 30 s';};$('pause').onclick=()=>{$('audio').pause()};$('stop').onclick=stop;
+$('seek').oninput=e=>{$('audio').currentTime=Math.min(30,Number(e.target.value))};$('audio').ontimeupdate=()=>{let a=$('audio');if(a.currentTime>=30){stop();$('status').textContent='Extrait terminé (30 s maximum)'}else updateTime(a.currentTime)};$('audio').onended=stop;
+render();
+})();
+</script></body></html>
