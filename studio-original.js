@@ -38,7 +38,9 @@
     @keyframes pmFloorMove{from{background-position:0 0,0 0}to{background-position:0 28px,42px 0}}
     @keyframes pmBeam{from{opacity:.18;filter:blur(22px)}to{opacity:.42;filter:blur(12px)}}
     input,select{background:#0f0920!important;border-color:#7b4be8!important;color:#fff!important}
-    .wheelMain13,#panel18{display:none!important}
+    .wheelMain13,#panel18,.p46wheelStage{display:none!important}
+    .p46directStage{display:grid;place-items:center;gap:14px;min-height:240px;padding:30px;border:1px solid #ffce72;border-radius:24px;background:radial-gradient(circle at 50% 15%,#ff2aa833,transparent 55%),linear-gradient(145deg,#28104a,#120a25);box-shadow:inset 0 0 35px #47f4ff12,0 0 28px #ff2aa82b;text-align:center}
+    .p46directMark{width:82px;height:82px;border:3px solid #ffe27a;border-radius:50%;background:radial-gradient(circle,#47f4ff 0 7%,transparent 8% 25%,#ff2aa8 26% 29%,transparent 30%);box-shadow:0 0 0 8px #ff2aa822,0 0 32px #47f4ff;animation:pmPulse 2s ease-in-out infinite}
     @media(max-width:650px){#word{font-size:clamp(23px,10vw,64px)!important;letter-spacing:-.065em!important}}
   `;
   document.head.append(style);
