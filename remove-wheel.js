@@ -9,5 +9,6 @@
     document.querySelectorAll('button,summary').forEach(el=>{if(/roue des thèmes|roue musicale|faire tourner la roue|^roue$/i.test(el.textContent.trim()))el.style.display='none';});
   };
   hideWheelChoice();
-  new MutationObserver(hideWheelChoice).observe(document.body,{childList:true,subtree:true});
+  // Une seule vérification après le rendu initial : pas de surveillance permanente qui ralentit le jeu.
+  setTimeout(hideWheelChoice,800);
 })();
