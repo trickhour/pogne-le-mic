@@ -64,6 +64,31 @@
     #p33App.p33hub .p40modes .p33modecopy strong{font:900 clamp(13px,1.7vw,20px)/1.12 system-ui,sans-serif!important;color:#fff4cb!important;letter-spacing:.005em!important;text-transform:uppercase!important}
     #p33App.p33hub .p40modes .p33modecopy span{font:550 clamp(11px,1.35vw,13px)/1.25 system-ui,sans-serif!important;color:#f3e3f6!important}
     #p33App.p33hub .p40modes .p33modearrow{display:block!important;font:900 28px/1 system-ui!important;color:var(--light,#ffe19a)!important;text-shadow:0 0 12px var(--light,#ffe19a)!important}
+    /* Cartes propres : pas d’images avec du texte intégré dans les cartes. */
+    #p33App.p33hub .p40modes button.p33mode,
+    #p33App.p33hub .p40modes button.p33mode[data-id]{background-image:linear-gradient(145deg,#321351f5,#170c31f5)!important;background-color:#21103d!important}
+    #p33App.p33hub .p40modes button[data-id="classic"]{--light:#ff68d4!important}
+    #p33App.p33hub .p40modes button[data-id="time"]{--light:#55dcff!important}
+    #p33App.p33hub .p40modes button[data-id="duel"]{--light:#ff7d73!important}
+    #p33App.p33hub .p40modes button[data-id="jackpot"]{--light:#ffd166!important}
+    #p33App.p33hub .p40modes button[data-id="wild"]{--light:#b99cff!important}
+    #p33App.p33hub .p40modes button[data-id="recognition"]{--light:#65efbd!important}
+    #p33App.p33hub .p40modes button[data-id="tournament"]{--light:#ff68d4!important}
+    #p33App.p33hub .p40modes button[data-id="showtime"]{--light:#ffd166!important}
+    #p33App.p33hub .p40modes button[data-id="together"]{--light:#8ff9e8!important}
+    /* Visuels abstraits propres à chaque mode, sans cartes de défis ni texte intégré. */
+    #p33App.p33hub .p40modes button.p33mode:before{inset:0!important;border:0!important;border-radius:inherit!important;opacity:.9;z-index:0!important;pointer-events:none}
+    #p33App.p33hub .p40modes button[data-id="classic"]:before{background:radial-gradient(circle at 78% 22%,#ff68d455 0 7%,transparent 8%),radial-gradient(circle at 80% 22%,transparent 0 17%,#ff68d433 18% 19%,transparent 20%),linear-gradient(135deg,#3a135f,#190c33)}
+    #p33App.p33hub .p40modes button[data-id="time"]:before{background:repeating-conic-gradient(from 0deg at 82% 22%,#55dcff25 0 9deg,transparent 10deg 24deg),radial-gradient(circle at 82% 22%,#55dcff44 0 5%,transparent 6%),linear-gradient(135deg,#142c58,#15102f)}
+    #p33App.p33hub .p40modes button[data-id="duel"]:before{background:linear-gradient(110deg,#ff7d7330 0 48%,#55dcff30 49% 100%),linear-gradient(135deg,#40143b,#171335)}
+    #p33App.p33hub .p40modes button[data-id="jackpot"]:before{background:radial-gradient(circle at 80% 22%,#ffd16666 0 4%,transparent 5% 11%,#ffd16633 12% 13%,transparent 14%),conic-gradient(from 12deg at 80% 22%,#ffd16633,transparent 12%,#ffd16622 25%,transparent 38%,#ffd16633 50%,transparent 65%),linear-gradient(135deg,#3b2415,#1e102f)}
+    #p33App.p33hub .p40modes button[data-id="wild"]:before{background:radial-gradient(ellipse at 80% 22%,#b99cff66 0 6%,transparent 7% 12%,#ff68d433 13% 14%,transparent 15%),linear-gradient(145deg,#3b1457,#24102d)}
+    #p33App.p33hub .p40modes button[data-id="recognition"]:before{background:repeating-linear-gradient(90deg,transparent 0 10px,#65efbd33 11px 13px,transparent 14px 22px),linear-gradient(135deg,#123c45,#15102f)}
+    #p33App.p33hub .p40modes button[data-id="tournament"]:before{background:linear-gradient(90deg,transparent 0 24%,#ff68d444 25% 27%,transparent 28% 48%,#ffd16644 49% 51%,transparent 52% 73%,#ff68d444 74% 76%,transparent 77%),linear-gradient(135deg,#40104f,#170c32)}
+    #p33App.p33hub .p40modes button[data-id="showtime"]:before{background:radial-gradient(ellipse at 50% 105%,#ffd16655 0 18%,transparent 19%),linear-gradient(110deg,transparent 36%,#ffd16633 37% 39%,transparent 40% 60%,#ffd16633 61% 63%,transparent 64%),linear-gradient(135deg,#35144f,#130d2d)}
+    #p33App.p33hub .p40modes button[data-id="together"]:before{background:linear-gradient(90deg,#8ff9e822 0 33%,#b99cff22 34% 66%,#ff68d422 67%),radial-gradient(circle at 50% 50%,#8ff9e833,transparent 45%),linear-gradient(135deg,#123b42,#170d32)}
+    #p33App.p33hub .p40modes .p33modeicon{position:relative;z-index:2}
+    #p33App.p33hub .p40modes .p33modecopy,#p33App.p33hub .p40modes .p33modearrow{position:relative;z-index:2}
     @media(max-width:680px){#p33App.p33hub .p40modes{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}#p33App.p33hub .p40modes button.p33mode{grid-template-columns:40px minmax(0,1fr)!important;min-height:104px!important;padding:9px!important;gap:8px!important}#p33App.p33hub .p40modes .p33modeicon{width:38px!important;height:38px!important}#p33App.p33hub .p40modes .p33modearrow{display:none!important}}
     @media(max-width:380px){#p33App.p33hub .p40modes{grid-template-columns:1fr!important}}
     .p33modecopy{position:relative!important;z-index:2;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;min-height:148px!important;padding:18px!important;text-shadow:0 2px 6px #000!important}
