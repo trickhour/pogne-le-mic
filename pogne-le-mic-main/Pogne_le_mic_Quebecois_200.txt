@@ -1,0 +1,200 @@
+fr|Phoque|La complainte du phoque en Alaska~Beau Dommage
+fr|Alaska|La complainte du phoque en Alaska~Beau Dommage
+fr|Cirque|La complainte du phoque en Alaska~Beau Dommage
+fr|Ennui|La complainte du phoque en Alaska~Beau Dommage
+fr|Clown|La complainte du phoque en Alaska~Beau Dommage
+fr|Fleurs|Pour un instant~Harmonium
+fr|Peur|Pour un instant~Harmonium
+fr|Histoire|Pour un instant~Harmonium
+fr|Silence|Pour un instant~Harmonium
+fr|Instant|Pour un instant~Harmonium
+fr|Cœur|Les étoiles filantes~Les Cowboys Fringants
+fr|Temps|Les étoiles filantes~Les Cowboys Fringants
+fr|Vie|Les étoiles filantes~Les Cowboys Fringants
+fr|Souvenirs|Les étoiles filantes~Les Cowboys Fringants
+fr|Bière|Les étoiles filantes~Les Cowboys Fringants
+fr|Terre|Plus rien~Les Cowboys Fringants
+fr|Enfants|Plus rien~Les Cowboys Fringants
+fr|Argent|Plus rien~Les Cowboys Fringants
+fr|Air|Plus rien~Les Cowboys Fringants
+fr|Planète|Plus rien~Les Cowboys Fringants
+fr|Pays|Mon pays~Gilles Vigneault
+fr|Hiver|Mon pays~Gilles Vigneault
+fr|Neige|Mon pays~Gilles Vigneault
+fr|Maison|Mon pays~Gilles Vigneault
+fr|Père|Mon pays~Gilles Vigneault
+fr|Amour|D'amour ou d'amitié~Céline Dion
+fr|Amitié|D'amour ou d'amitié~Céline Dion
+fr|Nuit|D'amour ou d'amitié~Céline Dion
+fr|Garçon|D'amour ou d'amitié~Céline Dion
+fr|Rêve|D'amour ou d'amitié~Céline Dion
+fr|Langage|Pour que tu m'aimes encore~Céline Dion
+fr|Bagages|Pour que tu m'aimes encore~Céline Dion
+fr|Magie|Pour que tu m'aimes encore~Céline Dion
+fr|Or|Pour que tu m'aimes encore~Céline Dion
+fr|Formules|Pour que tu m'aimes encore~Céline Dion
+fr|Promenade|Le petit bonheur~Félix Leclerc
+fr|Bonheur|Le petit bonheur~Félix Leclerc
+fr|Fossé|Le petit bonheur~Félix Leclerc
+fr|Chemin|Le petit bonheur~Félix Leclerc
+fr|Malheur|Le petit bonheur~Félix Leclerc
+fr|Monde|Le monde est stone~Fabienne Thibeault
+fr|Tête|Le monde est stone~Fabienne Thibeault
+fr|Couleurs|Le monde est stone~Fabienne Thibeault
+fr|Ciel|Le monde est stone~Fabienne Thibeault
+fr|Bataille|Le monde est stone~Fabienne Thibeault
+fr|Chambre|Je voudrais voir la mer~Michel Rivard
+fr|Mer|Je voudrais voir la mer~Michel Rivard
+fr|Baleines|Je voudrais voir la mer~Michel Rivard
+fr|Brouillard|Je voudrais voir la mer~Michel Rivard
+fr|Rivière|Je voudrais voir la mer~Michel Rivard
+fr|Train|Le train~Vilain Pingouin
+fr|Route|Le train~Vilain Pingouin
+fr|Loin|Le train~Vilain Pingouin
+fr|Guerre|Le train~Vilain Pingouin
+fr|Partir|Le train~Vilain Pingouin
+fr|Arrière-grand-père|Dégénérations~Mes Aïeux
+fr|Cennes|Dégénérations~Mes Aïeux
+fr|Appartement|Dégénérations~Mes Aïeux
+fr|Télévision|Dégénérations~Mes Aïeux
+fr|Enfant|Dégénérations~Mes Aïeux
+fr|Village|La rue principale~Les Colocs
+fr|Magasin|La rue principale~Les Colocs
+fr|Centre|La rue principale~Les Colocs
+fr|Commerce|La rue principale~Les Colocs
+fr|Cinéma|La rue principale~Les Colocs
+fr|Répondeur|Le répondeur~Les Colocs
+fr|Téléphone|Le répondeur~Les Colocs
+fr|Voix|Le répondeur~Les Colocs
+fr|Message|Le répondeur~Les Colocs
+fr|Réponse|Le répondeur~Les Colocs
+fr|Lune|La lune pleure~Okoumé
+fr|Larmes|La lune pleure~Okoumé
+fr|Matin|La lune pleure~Okoumé
+fr|Espoir|La lune pleure~Okoumé
+fr|Solitude|La lune pleure~Okoumé
+fr|Musique|Je chante comme un coyote~Offenbach
+fr|Coyote|Je chante comme un coyote~Offenbach
+fr|Blues|Je chante comme un coyote~Offenbach
+fr|Cri|Je chante comme un coyote~Offenbach
+fr|Chante|Je chante comme un coyote~Offenbach
+fr|Femme|Femme de rêve~Claude Dubois
+fr|Désir|Femme de rêve~Claude Dubois
+fr|Corps|Femme de rêve~Claude Dubois
+fr|Peau|Femme de rêve~Claude Dubois
+fr|Douceur|Femme de rêve~Claude Dubois
+fr|Piano|Le blues d'la métropole~Beau Dommage
+fr|Métropole|Le blues d'la métropole~Beau Dommage
+fr|Taverne|Le blues d'la métropole~Beau Dommage
+fr|Montréal|Le blues d'la métropole~Beau Dommage
+fr|Guitare|Le blues d'la métropole~Beau Dommage
+fr|Printemps|Heureux d'un printemps~Paul Piché
+fr|Saison|Heureux d'un printemps~Paul Piché
+fr|Heureux|Heureux d'un printemps~Paul Piché
+fr|Beau|Heureux d'un printemps~Paul Piché
+fr|Chanson|Heureux d'un printemps~Paul Piché
+fr|Paroles|Les gens de mon pays~Gilles Vigneault
+fr|Gens|Les gens de mon pays~Gilles Vigneault
+fr|Visage|Les gens de mon pays~Gilles Vigneault
+fr|Vent|Les gens de mon pays~Gilles Vigneault
+fr|Parler|Les gens de mon pays~Gilles Vigneault
+fr|Froid|Le monde est stone~Fabienne Thibeault
+fr|Dormir|Le monde est stone~Fabienne Thibeault
+fr|Sang|Le monde est stone~Fabienne Thibeault
+fr|Coucher|Le monde est stone~Fabienne Thibeault
+fr|Envie|Le monde est stone~Fabienne Thibeault
+fr|Lumière|Pour que tu m'aimes encore~Céline Dion
+fr|Reine|Pour que tu m'aimes encore~Céline Dion
+fr|Danse|Pour que tu m'aimes encore~Céline Dion
+fr|Feux|Pour que tu m'aimes encore~Céline Dion
+fr|Faire|Pour que tu m'aimes encore~Céline Dion
+fr|Oiseaux|L'hymne au printemps~Félix Leclerc
+fr|Grenouilles|L'hymne au printemps~Félix Leclerc
+fr|Jardin|L'hymne au printemps~Félix Leclerc
+fr|Patins|L'hymne au printemps~Félix Leclerc
+fr|Grange|L'hymne au printemps~Félix Leclerc
+fr|Pommes|La rue principale~Les Colocs
+fr|Coop|La rue principale~Les Colocs
+fr|Restaurant|La rue principale~Les Colocs
+fr|Épicerie|La rue principale~Les Colocs
+fr|Rue|La rue principale~Les Colocs
+fr|Bonhomme|Dégénérations~Mes Aïeux
+fr|Famille|Dégénérations~Mes Aïeux
+fr|Hypothèque|Dégénérations~Mes Aïeux
+fr|Héritage|Dégénérations~Mes Aïeux
+fr|Cimetière|Dégénérations~Mes Aïeux
+fr|École|Les étoiles filantes~Les Cowboys Fringants
+fr|Poussière|Les étoiles filantes~Les Cowboys Fringants
+fr|Jeunesse|Les étoiles filantes~Les Cowboys Fringants
+fr|Sable|Les étoiles filantes~Les Cowboys Fringants
+fr|Seconde|Les étoiles filantes~Les Cowboys Fringants
+fr|Banlieue|La manifestation~Les Cowboys Fringants
+fr|Bottines|La manifestation~Les Cowboys Fringants
+fr|Police|La manifestation~Les Cowboys Fringants
+fr|Liberté|La manifestation~Les Cowboys Fringants
+fr|Chum|La manifestation~Les Cowboys Fringants
+fr|Orange|Ginette~Beau Dommage
+fr|Rideaux|Ginette~Beau Dommage
+fr|Miroir|Ginette~Beau Dommage
+fr|Vedette|Ginette~Beau Dommage
+fr|Bijoux|Ginette~Beau Dommage
+fr|Île|Le tour de l'île~Félix Leclerc
+fr|Fleuve|Le tour de l'île~Félix Leclerc
+fr|Clôture|Le tour de l'île~Félix Leclerc
+fr|Ancêtres|Le tour de l'île~Félix Leclerc
+fr|Îles|Le tour de l'île~Félix Leclerc
+fr|Rire|Si Dieu existe~Claude Dubois
+fr|Nuages|Si Dieu existe~Claude Dubois
+fr|Dieu|Si Dieu existe~Claude Dubois
+fr|Silencieux|Si Dieu existe~Claude Dubois
+fr|Envoler|Si Dieu existe~Claude Dubois
+fr|Drapeaux|Le cœur est un oiseau~Richard Desjardins
+fr|Oiseau|Le cœur est un oiseau~Richard Desjardins
+fr|Prison|Le cœur est un oiseau~Richard Desjardins
+fr|Ailes|Le cœur est un oiseau~Richard Desjardins
+fr|Libre|Le cœur est un oiseau~Richard Desjardins
+fr|Bottes|La ziguezon~La Bottine Souriante
+fr|Marraine|La ziguezon~La Bottine Souriante
+fr|Fontaine|La ziguezon~La Bottine Souriante
+fr|Canard|La ziguezon~La Bottine Souriante
+fr|Plumes|La ziguezon~La Bottine Souriante
+fr|Pieds|Julie~Les Colocs
+fr|Jambes|Julie~Les Colocs
+fr|Parents|Julie~Les Colocs
+fr|Julie|Julie~Les Colocs
+fr|Petite|Julie~Les Colocs
+fr|Vivant|Encore vivant~Gerry Boulet
+fr|Debout|Encore vivant~Gerry Boulet
+fr|Travers|Encore vivant~Gerry Boulet
+fr|Encore|Encore vivant~Gerry Boulet
+fr|Malgré|Encore vivant~Gerry Boulet
+fr|Robes|Incognito~Céline Dion
+fr|Photo|Incognito~Céline Dion
+fr|Journal|Incognito~Céline Dion
+fr|Inconnue|Incognito~Céline Dion
+fr|Cheveux|Incognito~Céline Dion
+fr|Sourire|Tu m'aimes-tu~Richard Desjardins
+fr|Chien|Tu m'aimes-tu~Richard Desjardins
+fr|Trésor|Tu m'aimes-tu~Richard Desjardins
+fr|Bijou|Tu m'aimes-tu~Richard Desjardins
+fr|Doux|Tu m'aimes-tu~Richard Desjardins
+fr|Hawaï|Hawaïenne~Les Trois Accords
+fr|Jupe|Hawaïenne~Les Trois Accords
+fr|Fleur|Hawaïenne~Les Trois Accords
+fr|Chemise|Hawaïenne~Les Trois Accords
+fr|Hawaïenne|Hawaïenne~Les Trois Accords
+fr|Saskatchewan|Saskatchewan~Les Trois Accords
+fr|Tracteur|Saskatchewan~Les Trois Accords
+fr|Blé|Saskatchewan~Les Trois Accords
+fr|Prairies|Saskatchewan~Les Trois Accords
+fr|Champs|Saskatchewan~Les Trois Accords
+fr|Porte|Le petit bonheur~Félix Leclerc
+fr|Chagrin|Le petit bonheur~Félix Leclerc
+fr|Guérir|Le petit bonheur~Félix Leclerc
+fr|Mendier|Le petit bonheur~Félix Leclerc
+fr|Fusil|Le petit bonheur~Félix Leclerc
+fr|Géant|Le géant Beaupré~Beau Dommage
+fr|Taille|Le géant Beaupré~Beau Dommage
+fr|Spectacle|Le géant Beaupré~Beau Dommage
+fr|Fort|Le géant Beaupré~Beau Dommage
+fr|Grand|Le géant Beaupré~Beau Dommage

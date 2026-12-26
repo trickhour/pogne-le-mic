@@ -1,0 +1,1 @@
+Finale: mises, mots, résultats et temps restant sauvegardés; reprise en pause; confirmation unique. Tests navigateur non effectués.

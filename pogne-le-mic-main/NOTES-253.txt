@@ -1,0 +1,1 @@
+V25.3 : suspension de quatre actualisations visuelles en arrière-plan, reprise immédiate au retour, contrôle affichage 250 ms, inventaires non construits en Classique. Chronomètres et sauvegardes inchangés. Aucun test interactif ni mesure de performance.

@@ -1,0 +1,1 @@
+V24.9 TABLE PARTY — tablette partagée, décisions collectives, indication de l’équipe, commandes tactiles. Validation adverse sur le même écran, sans contrôle d’identité. Tests navigateur à effectuer.

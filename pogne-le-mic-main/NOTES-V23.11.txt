@@ -1,0 +1,1 @@
+Suggestions et indices filtrés par catégorie, dédoublonnés, historique local des suggestions et exclusion des chansons inscrites. Pas de vérification externe des paroles.

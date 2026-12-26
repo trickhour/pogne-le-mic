@@ -1,0 +1,1 @@
+V27.4 : rotation limitée au groupe SVG des secteurs. Microphone, couronne et lumières fixes. SVG carré. Tests syntaxiques uniquement.

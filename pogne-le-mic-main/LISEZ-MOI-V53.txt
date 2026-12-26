@@ -1,0 +1,30 @@
+POGNE LE MIC ! — V53 MAÎTRE DE CÉRÉMONIE
+23 décembre 2026
+
+Nouveau : 64 interventions vocales préenregistrées d'un animateur original masculin québécois.
+Accueil et présentation de chacun des neuf modes, roue, consignes propres aux défis,
+surprises, droit de réplique, duel, carte spéciale, indice, réactions, finale et podium.
+Les groupes de réactions disposent d'un tirage sans répétition immédiate.
+La durée du roulement visuel et sonore de la roue demeure 4,82 secondes.
+La musique d'ambiance s'atténue durant les jingles et les annonces. Les consignes
+mettent le chronomètre en attente. Le micro automatique attend la fin de la narration.
+Les sous-titres de l'annonce sont également transmis à l'affichage TV. Le bouton Passer
+permet d'écourter une intervention. Les réglages permettent de désactiver la voix ou
+d'en ajuster le volume. Les noms personnalisés d'équipes et catégories restent affichés
+à l'écran; les extraits fixes ne sont pas une synthèse vocale dynamique de ces noms.
+Le décor, les animations, les dix jingles de la V52, la roue, les modes et la banque
+musicale sont conservés. La régie YouTube privée et le buzzer QR sont conservés.
+
+Installation GitHub : extraire le ZIP, copier tout le contenu dans le dépôt existant
+en remplaçant les fichiers du même nom; supprimer les anciens host-*.mp3 absents de
+cette version si désiré. Commit, puis Push origin dans GitHub Desktop. Actualiser le
+site après publication. La version V53 apparaît dans le jeu.
+Réglages > Voix de l'animateur québécois > tester Accueil, Roue, Défi, Bonne ou mauvaise réponse.
+
+Contrôles : neuf modes testés par simulation DOM, cycle roue / jingle / annonce /
+chrono testé, tests serveur QR et buzzer V52 reconduits, fichiers sonores décodables,
+niveaux et durées contrôlés. Qualité perceptuelle, exactitude des paroles prononcées et
+lecture sur TV physique à confirmer à l'écoute; pas de test audio humain effectué.
+Banque héritée : 1 956 entrées, 91 catégories, 1 956 liens YouTube (dont une recherche),
+70 références Spotify héritées. Les paroles et l'accessibilité individuelle des liens
+n'ont pas été revérifiées dans cette mise à jour. Voir les bilans historiques CSV.

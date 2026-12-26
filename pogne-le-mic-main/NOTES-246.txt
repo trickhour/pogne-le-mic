@@ -1,0 +1,1 @@
+V24.6 : choix des thèmes par boutons, résumé dynamique, paramètres recommandés, mémorisation des noms et options après lancement. Tests navigateur non effectués.

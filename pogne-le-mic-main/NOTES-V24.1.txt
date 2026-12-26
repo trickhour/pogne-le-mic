@@ -1,0 +1,1 @@
+Sauvegarde des catégories des mots joués; restauration sans consommer automatiquement de suggestions; nettoyage des catégories lors de la réinitialisation. Tests syntaxiques seulement.

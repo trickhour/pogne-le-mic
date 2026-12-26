@@ -1,0 +1,1 @@
+Publier diagnostic.html dans le même dossier que index.html. Ouvrir diagnostic.html sur GitHub Pages, cliquer Lancer le jeu et le diagnostic, reproduire le problème, copier le rapport. Le diagnostic utilise un cadre srcdoc : certaines fonctions PWA et plein écran peuvent différer du jeu normal. Les paroles et les interactions complètes ne sont pas certifiées.

@@ -1,0 +1,15 @@
+V31.25 — 300 associations. Valeurs distinctes normalisées : {'Mot': 300, 'Chanson': 300, 'Spotify': 300}.
+Hot N Cold : Bipolar, adresse proposée non vérifiée en direct.
+Paroles, variantes et disponibilité Spotify non certifiées. Banque active inchangée.
+christmas: 25/25
+qc: 25/25
+90: 25/25
+2000: 25/25
+2010: 25/25
+pop: 25/25
+cartoon: 25/25
+2020: 25/25
+oldies: 25/25
+kids: 25/25
+80: 25/25
+disney: 25/25

@@ -1,0 +1,130 @@
+/* V52 · A single stage lighting system for every screen. */
+:root{--show-gold:#ffe3a0;--show-pink:#f75fc8;--show-blue:#68e5ff;--show-ink:#180b2a;--show-edge:#ebc578}
+#p33App,.studio,.show-side{--show-a:#f65bcb;--show-b:#63dfff;--show-c:#ffcc71}
+#p33App[data-mode=time],.studio[data-mode=time]{--show-a:#36b8ff;--show-b:#9df6ff;--show-c:#e7eaff}
+#p33App[data-mode=duel],.studio[data-mode=duel]{--show-a:#ff719d;--show-b:#69a9ff;--show-c:#ffc570}
+#p33App[data-mode=jackpot],.studio[data-mode=jackpot],#p33App[data-screen=podium],.studio[data-phase=podium]{--show-a:#ffc15f;--show-b:#fff0a3;--show-c:#f78ed7}
+#p33App[data-mode=wild],.studio[data-mode=wild]{--show-a:#e98aff;--show-b:#71ffe4;--show-c:#ffb759}
+#p33App[data-mode=recognize],.studio[data-mode=recognize]{--show-a:#82eac7;--show-b:#64d9ff;--show-c:#d4b1ff}
+#p33App[data-mode=tournament],.studio[data-mode=tournament]{--show-a:#e1a5ff;--show-b:#f3cc7d;--show-c:#a0b9ff}
+#p33App[data-mode=showtime],.studio[data-mode=showtime]{--show-a:#f6a1f3;--show-b:#ffce72;--show-c:#71e2ff}
+#p33App[data-mode=together],.studio[data-mode=together]{--show-a:#ff9ecb;--show-b:#a4f8d9;--show-c:#ffe3ab}
+.p52ambient{position:fixed;inset:0;z-index:2;overflow:hidden;pointer-events:none;isolation:isolate}
+.p52ambient .p52wash{position:absolute;inset:-10%;background:radial-gradient(ellipse at 5% 65%,var(--show-a),transparent 32%),radial-gradient(ellipse at 95% 65%,var(--show-b),transparent 32%);opacity:.12;animation:p52wash 11s ease-in-out infinite alternate;mix-blend-mode:screen}
+.p52ambient .p52beam{position:absolute;left:var(--x);top:3%;height:95%;width:21%;transform-origin:50% 0;background:linear-gradient(180deg,var(--light) 0%,transparent 83%);clip-path:polygon(49% 0,51% 0,100% 100%,0 100%);transform:rotate(var(--angle));opacity:.19;animation:p52beam 8.5s ease-in-out infinite alternate;animation-delay:var(--delay)}
+.p52ambient .p52beam:nth-of-type(3n){width:16%;opacity:.12}
+.p52ambient .p52glint{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);background:radial-gradient(circle,#fffce8 0%,#fff2a7 18%,transparent 67%);border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 9px #ffe49b66;animation:p52glint 5s ease-in-out infinite;animation-delay:var(--delay);opacity:.05}
+.p52ambient .p52glint::after{content:"";position:absolute;inset:-60%;background:linear-gradient(90deg,transparent 44%,#ffefc8 49%,transparent 54%),linear-gradient(0deg,transparent 44%,#fff8db 49%,transparent 54%);opacity:.35;clip-path:polygon(50% 0,57% 42%,100% 50%,57% 57%,50% 100%,43% 57%,0 50%,43% 43%)}
+.p52ambient .p52rail{position:absolute;bottom:0;left:7%;right:7%;height:3px;background:linear-gradient(90deg,transparent,var(--show-a),var(--show-b),var(--show-c),transparent);box-shadow:0 -2px 35px var(--show-a);opacity:.7}
+@keyframes p52beam{0%{transform:rotate(calc(var(--angle) - 10deg));opacity:.09}60%{opacity:.24}100%{transform:rotate(calc(var(--angle) + 13deg));opacity:.16}}
+@keyframes p52wash{to{transform:translate(2%,-2%) scale(1.08);opacity:.22}}
+@keyframes p52glint{0%,100%{opacity:.12;scale:.65}50%{opacity:.82;scale:1.12}}
+/* Keep the original scenery visible; replace restless/repeated page motion. */
+html body #p33App .p35showfx{display:none!important}
+html body #p33App .p33wrap{animation:none}
+html body #p33App[data-enter=true] .p33wrap{animation:p52enter .46s cubic-bezier(.2,.8,.2,1) both}
+@keyframes p52enter{from{opacity:.35;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+html body #p33App .p33top,html body #p33App .p40nav{border-color:#f5cd7d90!important;box-shadow:0 7px 32px #0c0419a8,inset 0 1px 0 #fff3cd24}
+html body #p33App.p33hub .p40hero{position:relative;isolation:isolate}
+html body #p33App.p33hub .p40hero::before{content:"";position:absolute;inset:3% 8% 9%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,#ff63ca36,transparent 62%);animation:p52halo 5s ease-in-out infinite alternate}
+@keyframes p52halo{from{opacity:.52;scale:.97}to{opacity:1;scale:1.06}}
+html body #p33App.p33hub .p40logo{animation:p52brand 6s ease-in-out infinite;filter:drop-shadow(0 0 10px #fa43b7) drop-shadow(0 9px 14px #10051a)}
+@keyframes p52brand{0%,100%{filter:drop-shadow(0 0 10px #fa43b7) drop-shadow(0 9px 14px #10051a)}50%{filter:drop-shadow(0 0 22px #ffb15e) drop-shadow(0 9px 14px #10051a)}}
+html body #p33App .p40showline{filter:drop-shadow(0 0 9px #ffce67)}
+/* Mode selection: each illuminated station has a different colour and a controlled sheen. */
+html body #p33App.p33hub .p40modes button.p33mode:not(:disabled){overflow:hidden;isolation:isolate;transition:transform .22s ease,filter .22s ease,box-shadow .22s ease;box-shadow:0 4px 0 #805322,0 9px 20px #080314ad,inset 0 0 22px color-mix(in srgb,var(--light) 22%,transparent),0 0 14px color-mix(in srgb,var(--light) 35%,transparent)!important}
+html body #p33App.p33hub .p40modes button.p33mode::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(112deg,transparent 22%,#fff7d820 44%,transparent 63%);transform:translateX(-110%);transition:transform .65s ease}
+html body #p33App.p33hub .p40modes button.p33mode:hover::after,html body #p33App.p33hub .p40modes button.p33mode:focus-visible::after{transform:translateX(110%)}
+html body #p33App.p33hub .p40modes button.p33mode:hover,html body #p33App.p33hub .p40modes button.p33mode:focus-visible{transform:translateY(-3px);filter:brightness(1.14);box-shadow:0 5px 0 #95642a,0 14px 26px #090019aa,0 0 26px color-mix(in srgb,var(--light) 70%,transparent)!important}
+html body #p33App.p33hub .p40modes button.p33mode:active{transform:translateY(2px) scale(.99)}
+html body #p33App[data-enter=true] .p40modes button.p33mode{animation:p52station .45s ease both;animation-delay:calc(var(--stagger,0)*.032s)}
+@keyframes p52station{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:none}}
+html body #p33App button:not(:disabled),html body #p33App a.p33button{transition:filter .18s ease,transform .18s ease,box-shadow .2s ease}
+html body #p33App button:not(:disabled):active{transform:translateY(2px);filter:brightness(1.12)}
+html body #p33App .p33panel,html body #p33App .p33answer,html body #p33App .p39trophies article,html body #p33App .p45save,html body #p33App .p33rank{border-color:color-mix(in srgb,var(--show-c) 54%,#762a7e)!important;box-shadow:0 6px 24px #08021955,inset 0 1px 0 #ffffff19}
+html body #p33App .p33panel h2,html body #p33App .p33hero h1,html body #p33App .p33hero h2{color:#fff1bf;text-shadow:0 2px 3px #170825,0 0 16px color-mix(in srgb,var(--show-a) 30%,transparent)}
+html body #p33App .p33stage{border-color:var(--show-c);box-shadow:0 0 27px color-mix(in srgb,var(--show-a) 30%,transparent),0 12px 35px #090312a0,inset 0 0 18px #fff0c615}
+html body #p33App .p33score.on{border-color:var(--team,var(--show-c));box-shadow:0 0 17px color-mix(in srgb,var(--team,var(--show-c)) 52%,transparent),inset 0 0 14px #ffffff14}
+html body #p33App .p33score.p52earned{animation:p52earned .95s ease-out both}
+@keyframes p52earned{0%{transform:scale(.97)}28%{transform:scale(1.05);box-shadow:0 0 27px #ffe59a}100%{transform:none}}
+html body #p33App .p33clock{min-width:120px;text-shadow:0 0 16px var(--show-b),0 3px 2px #091429}
+html body #p33App[data-urgent=true] .p33clock{color:#ffd699;box-shadow:0 0 18px #ffc77999;text-shadow:0 0 12px #fca957}
+html body #p33App[data-urgent=true] .p33progress>div{background:linear-gradient(90deg,#ffce81,#f98792)}
+html body #p33App[data-urgent=true] .p52ambient .p52wash{background:radial-gradient(ellipse at 5% 65%,#ffab65,transparent 38%),radial-gradient(ellipse at 95% 65%,#ff718a,transparent 38%);opacity:.24}
+html body #p33App[data-enter=true] .p33active .p33word{animation:p52word .62s cubic-bezier(.16,.85,.3,1) both}
+@keyframes p52word{from{opacity:.3;transform:translateY(9px) scale(.96);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+/* Ring lighting follows the actual wheel lifecycle, not an independent animation timer. */
+#p33App .p46wheelFrame::before,#p33App .p46wheelFrame::after{content:"";position:absolute;inset:-2.4%;border-radius:50%;pointer-events:none;z-index:-1;border:2px solid color-mix(in srgb,var(--show-c) 65%,transparent);box-shadow:0 0 18px var(--show-a),inset 0 0 13px var(--show-c)}
+#p33App .p46wheelFrame::after{inset:-5%;border:1px dashed #ffe4a485;box-shadow:none;opacity:.65}
+#p33App .p46wheelFrame.spinning::after{animation:p52ringSpin 4.82s cubic-bezier(.12,.65,.15,1) both;border-color:#fff1c3;box-shadow:0 0 24px var(--show-b)}
+#p33App .p46wheelFrame.spinning::before{animation:p52wheelHalo 4.82s ease-in both}
+#p33App .p46wheelFrame.selected::before{animation:p52wheelReveal 1.2s ease-out both;box-shadow:0 0 50px #ffdb78}
+#p33App .p46wheelFrame.selected+.p46wheelControls .p46wheelResult{animation:p52word .55s ease-out both;color:#fff0bc;text-shadow:0 0 15px #fdd67f}
+#p33App .p46wheelStage{overflow:visible!important}
+@keyframes p52ringSpin{to{transform:rotate(540deg)}}
+@keyframes p52wheelHalo{from{box-shadow:0 0 12px var(--show-a);opacity:.55}to{box-shadow:0 0 38px var(--show-b);opacity:1}}
+@keyframes p52wheelReveal{0%{transform:scale(1);opacity:1}100%{transform:scale(1.16);opacity:0}}
+/* Broadcast-style event graphics. The title is readable; particles and lights stay behind it. */
+.p52event{--event-a:#f36dc9;--event-b:#67dfff;--event-c:#ffdc8a;position:fixed;inset:0;z-index:12010;pointer-events:none;display:grid;place-items:center;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 50%,#311449ef 8%,#170b2ae8 48%,#090513ed 100%);animation:p52eventFade var(--duration,3s) ease both}
+.p52event[data-kind=gold],.p52event[data-kind=jackpot],.p52event[data-kind=victory]{--event-a:#ffb650;--event-b:#f9d893;--event-c:#fff1b0}
+.p52event[data-kind=calm]{--event-a:#d09ae9;--event-b:#8fe1d5;--event-c:#fce3ac}
+.p52event[data-kind=wheel],.p52event[data-kind=category]{--event-a:#f554d2;--event-b:#7de9ff;--event-c:#fff0ad}
+.p52event .p52eventGlow{position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 0 0,var(--event-a),transparent 34%),radial-gradient(ellipse at 100% 0,var(--event-b),transparent 34%),radial-gradient(ellipse at 50% 90%,var(--event-a),transparent 45%);opacity:.35;animation:p52halo 2.2s ease-out both}
+.p52event .p52eventBeams{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.p52event .p52eventBeams i{position:absolute;top:-8%;left:var(--x);height:125%;width:27%;background:linear-gradient(var(--event-b),transparent 74%);clip-path:polygon(49% 0,51% 0,100% 100%,0 100%);transform-origin:50% 0;opacity:.22;animation:p52eventSweep 2.3s ease-out both;animation-delay:var(--delay)}
+.p52event .p52frame{position:absolute;inset:7% 5%;border:1px solid color-mix(in srgb,var(--event-c) 70%,transparent);border-radius:26px;box-shadow:0 0 23px color-mix(in srgb,var(--event-a) 45%,transparent),inset 0 0 26px #fff0b516;animation:p52frameIn .75s ease-out both}
+.p52event .p52frame::after{content:"";position:absolute;inset:10px;border:1px solid color-mix(in srgb,var(--event-b) 55%,transparent);border-radius:18px}
+.p52event .p52eventCard{position:relative;display:grid;justify-items:center;align-content:center;gap:10px;text-align:center;max-width:min(82vw,1020px);padding:24px 32px;color:#fff1bc;animation:p52cardIn .6s cubic-bezier(.18,.87,.24,1) both}
+.p52event .p52eventIcon{width:clamp(90px,13vw,164px);height:clamp(90px,13vw,164px);display:grid;place-items:center;border:2px solid var(--event-c);border-radius:50%;background:radial-gradient(ellipse at 35% 30%,#6b365b,#24102d 72%);box-shadow:0 0 35px color-mix(in srgb,var(--event-a) 73%,transparent),inset 0 0 16px #ffd99c55;font-size:clamp(46px,7vw,90px);line-height:1;margin-bottom:5px;animation:p52iconIn .76s cubic-bezier(.18,.9,.2,1.12) both}
+.p52event .p52eventTitle{max-width:100%;overflow-wrap:anywhere;line-height:.99;font:1000 clamp(34px,8.5vw,110px)/1.03 'Arial Black',system-ui,sans-serif;letter-spacing:-.045em;text-transform:uppercase;color:var(--event-c);text-shadow:0 3px 0 #be7735,0 7px 0 #62314b,0 10px 17px #080310,0 0 28px color-mix(in srgb,var(--event-a) 75%,transparent)}
+.p52event .p52eventSubtitle{font:800 clamp(14px,2.8vw,27px)/1.3 system-ui;letter-spacing:.065em;text-transform:uppercase;color:#fff7de;text-shadow:0 2px 8px #12091e;max-width:100%;overflow-wrap:anywhere;animation:p52cardIn .55s .22s both}
+.p52event .p52particles{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.p52event .p52particles i{position:absolute;left:50%;top:50%;width:var(--size);height:var(--size);border-radius:2px;background:var(--color);box-shadow:0 0 12px var(--color);transform:translate(-50%,-50%);animation:p52burst 1.8s cubic-bezier(.15,.65,.3,1) both;animation-delay:var(--delay)}
+@keyframes p52eventFade{0%{opacity:0}4%,92%{opacity:1}100%{opacity:0}}
+@keyframes p52eventSweep{from{transform:rotate(-28deg);opacity:0}50%{opacity:.4}to{transform:rotate(38deg);opacity:.08}}
+@keyframes p52frameIn{from{scale:.91;opacity:0}to{scale:1;opacity:1}}
+@keyframes p52cardIn{from{transform:translateY(14px) scale(.92);opacity:0}to{transform:none;opacity:1}}
+@keyframes p52iconIn{from{scale:.4;opacity:0;rotate:-12deg}to{scale:1;opacity:1;rotate:0deg}}
+@keyframes p52burst{0%{transform:translate(-50%,-50%) scale(.4);opacity:.95}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(240deg) scale(.25);opacity:0}}
+.p52event[data-kind=wheel] .p52eventIcon{background:conic-gradient(#a33398,#1687b5,#c78b34,#7241b4,#a33398);animation:p52tvWheel 4.82s cubic-bezier(.12,.65,.15,1) both;box-shadow:0 0 30px #ffe1a0}
+@keyframes p52tvWheel{to{rotate:1080deg}}
+/* TV, registration, buzzer and other supporting screens share the same stage materials. */
+body.studio,body.show-side{isolation:isolate;position:relative}
+body.studio>header,body.studio>main,body.show-side>header,body.show-side>main{position:relative;z-index:4}
+body.studio>header{background:linear-gradient(180deg,#130725e8,#13072542);border-bottom:1px solid #ffdb8666}
+body.studio.tv>main{width:min(95vw,1500px);margin:auto;gap:clamp(8px,1.5vh,20px)}
+body.studio.tv .tvprompt{padding:clamp(12px,2vw,32px);max-width:min(100%,1400px);color:#fff0bb;text-shadow:0 5px 0 #a26736,0 9px 0 #4a2144,0 0 25px color-mix(in srgb,var(--show-a) 75%,transparent);line-height:1.08}
+body.studio.tv .tvprompt.p52changed{animation:p52word .6s ease both}
+body.studio.tv #timer:not(:empty){padding:6px 28px;border:1px solid var(--show-c);border-radius:16px;background:#130922de;box-shadow:0 0 20px var(--show-b)}
+body.studio.tv[data-urgent=true] #timer{color:#ffd2a3;box-shadow:0 0 18px #ff967c}
+body.studio.tv #mission:empty{display:none}
+body.studio.tv .tvscores article{border-color:#e9c781af;background:linear-gradient(145deg,#48205bed,#160d30ef);box-shadow:0 7px 18px #0802159c}
+body.studio.tv .tvscores article.active{border-color:var(--show-b);box-shadow:0 0 25px color-mix(in srgb,var(--show-b) 65%,transparent)}
+body.studio .floor{background:linear-gradient(90deg,transparent,var(--show-a),var(--show-b),var(--show-c),transparent);height:5px}
+body.show-side main{box-shadow:0 18px 50px #05010f99,inset 0 1px 0 #fff4bc55,0 0 22px #e758bc55}
+body.show-side button,body.studio button,body.studio a{transition:transform .16s ease,filter .16s ease,box-shadow .2s ease}
+body.show-side button:not(:disabled):active,body.studio button:not(:disabled):active{transform:scale(.98);filter:brightness(1.12)}
+body.show-side #buzz:not(:disabled){box-shadow:0 0 0 7px #ffda8855,0 0 34px #ff5dca,inset 0 0 18px #fff8cf;animation:p52buzzer 2.4s ease-in-out infinite}
+body.show-side #buzz[disabled]{animation:none;box-shadow:0 0 16px #b66adf44}
+body.show-side #game[data-buzz=won] #buzz{opacity:1;background:linear-gradient(#eaffcd,#4cbd83);color:#113421;box-shadow:0 0 22px #79ffc2}
+body.show-side #game[data-buzz=other] #buzz{opacity:.55}
+@keyframes p52buzzer{50%{box-shadow:0 0 0 11px #ffda8833,0 0 45px #ff5dca,inset 0 0 20px #fff8cf}}
+body.show-side #teams article{box-shadow:0 0 18px #ed65c34d,inset 0 1px 0 #fff5cb38}
+body.show-side #teams article img{box-shadow:none!important;filter:none!important;background:#fff}
+body.show-side #scores div{border:1px solid #a280bd70}
+body.studio .camera{box-shadow:0 0 34px #ff71d26e,0 10px 30px #13051788}
+@media(max-width:680px){.p52ambient .p52beam{width:40%;opacity:.12}.p52ambient .p52glint:nth-of-type(n+12){display:none}.p52event .p52eventCard{padding:12px;max-width:88vw}.p52event .p52frame{inset:5% 3%;border-radius:18px}.p52event .p52eventTitle{font-size:clamp(30px,9vw,70px)}body.studio.tv main{padding:12px}body.studio.tv .tvprompt{font-size:clamp(34px,10vw,80px)}}
+#p33App[data-visual=calm] .p52ambient *,.studio[data-visual=calm] .p52ambient *{animation:none!important}
+#p33App[data-visual=calm] .p52eventBeams,#p33App[data-visual=calm] .p52particles{display:none}
+#p33App[data-visual=calm] .p52event *,#p33App[data-visual=calm] .p33wrap,#p33App[data-visual=calm] .p40logo,#p33App[data-visual=calm] .p33mode,#p33App[data-visual=calm] .p33score,#p33App[data-visual=calm] .p46wheelFrame::before,#p33App[data-visual=calm] .p46wheelFrame::after{animation:none!important}
+@media(prefers-reduced-motion:reduce){.p52ambient *,.p52event,.p52event *,.p52changed,#p33App[data-enter=true] .p33wrap,#p33App[data-enter=true] .p40modes button,#p33App .p40logo,#p33App .p33score.p52earned,#p33App .p46wheelFrame::before,#p33App .p46wheelFrame::after,#p33App .p33word,body.show-side #buzz{animation:none!important}.p52event .p52particles,.p52event .p52eventBeams{display:none}.p52event{opacity:1}.p52ambient .p52wash{opacity:.09}.p52ambient .p52glint{opacity:.25}}
+
+.p52event[data-kind=wheel] .p52eventIcon{font-size:0;background:url("wheel-hub.png") center/35% no-repeat,url("wheel-rim.png") center/contain no-repeat,conic-gradient(#a33398,#1687b5,#c78b34,#7241b4,#a33398);animation-duration:var(--duration)}
+
+.studio[data-visual=calm] .p52eventBeams,.studio[data-visual=calm] .p52particles{display:none}.studio[data-visual=calm] .p52event *{animation:none!important}
+
+.p53hostCaption{display:flex;gap:13px;align-items:center;justify-content:center;margin:10px auto 14px;width:min(100%,880px);padding:12px 18px;border:1px solid #ffda8899;border-radius:16px;background:linear-gradient(125deg,#421b58f5,#180e32f5);box-shadow:0 0 18px #e667cb55;text-align:left;color:#fff3cd}
+.p53hostCaption[hidden]{display:none!important}.p53hostCaption>span{font-size:clamp(24px,4vw,38px);line-height:1;flex:0 0 auto}.p53hostCaption strong{color:#ffe1a1;font:800 12px/1.25 system-ui;text-transform:uppercase;letter-spacing:.08em}.p53hostCaption p{font:650 clamp(14px,2.2vw,19px)/1.35 system-ui;color:#fff6da;margin:4px 0!important}.studio .p53hostCaption p{font-size:clamp(16px,2vw,26px)}
+@media(max-width:660px){.p53hostCaption{padding:9px 12px;gap:8px;margin:6px auto}.p53hostCaption p{font-size:14px}}
+
+.p53hostCaption>div{flex:1;min-width:0}#p33App .p53skipHost{flex:0 0 auto;min-height:36px;font-size:12px;padding:7px 10px;background:#211035;border:1px solid #dbb677;color:#ffefc6}

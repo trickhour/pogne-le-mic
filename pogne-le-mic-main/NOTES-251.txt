@@ -1,0 +1,1 @@
+V25.1 : rotation manuelle 180 degrés lorsque la page tient dans la fenêtre, plein écran, maintien écran via Wake Lock si compatible, accent visuel changement équipe. Tests navigateur et tablette non effectués.

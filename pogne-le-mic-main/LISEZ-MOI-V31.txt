@@ -1,0 +1,1 @@
+Banque officielle Excel : 1000 chansons. Indice 5 : lecteur Spotify si lien direct disponible, sinon recherche externe. Lecture non testée en ligne. Ouvrir index.html après extraction.

@@ -1,0 +1,200 @@
+fr|Capoté|Watatatow~Générique original
+fr|Trippant|Watatatow~Générique original
+fr|Débile|Watatatow~Générique original
+fr|Vent|Watatatow~Générique original
+fr|Poche|Watatatow~Générique original
+fr|Sérieux|Watatatow~Générique original
+fr|Bain|Watatatow~Générique original
+fr|Lune|Watatatow~Générique original
+fr|Place|Watatatow~Générique original
+fr|Réveille|Watatatow~Générique original
+fr|Souci|Les Intrépides~Générique original
+fr|Besoin|Les Intrépides~Générique original
+fr|Avis|Les Intrépides~Générique original
+fr|Appel|Les Intrépides~Générique original
+fr|Limpide|Les Intrépides~Générique original
+en|Job|I'll Be There for You (Friends)~The Rembrandts
+en|Broke|I'll Be There for You (Friends)~The Rembrandts
+en|Love|I'll Be There for You (Friends)~The Rembrandts
+en|Rain|I'll Be There for You (Friends)~The Rembrandts
+en|Year|I'll Be There for You (Friends)~The Rembrandts
+en|Light|I'm Always Here (Baywatch)~Jimi Jamison
+en|Darkness|I'm Always Here (Baywatch)~Jimi Jamison
+en|Afraid|I'm Always Here (Baywatch)~Jimi Jamison
+en|Surrender|I'm Always Here (Baywatch)~Jimi Jamison
+en|Strong|I'm Always Here (Baywatch)~Jimi Jamison
+en|Ghost|Ghostbusters~Ray Parker Jr.
+en|Strange|Ghostbusters~Ray Parker Jr.
+en|Neighborhood|Ghostbusters~Ray Parker Jr.
+en|Invisible|Ghostbusters~Ray Parker Jr.
+en|Bed|Ghostbusters~Ray Parker Jr.
+en|Danger|Danger Zone (Top Gun)~Kenny Loggins
+en|Highway|Danger Zone (Top Gun)~Kenny Loggins
+en|Engine|Danger Zone (Top Gun)~Kenny Loggins
+en|Metal|Danger Zone (Top Gun)~Kenny Loggins
+en|Wings|Danger Zone (Top Gun)~Kenny Loggins
+en|Heart|My Heart Will Go On (Titanic)~Céline Dion
+en|Dreams|My Heart Will Go On (Titanic)~Céline Dion
+en|Door|My Heart Will Go On (Titanic)~Céline Dion
+en|Lifetime|My Heart Will Go On (Titanic)~Céline Dion
+en|Forever|My Heart Will Go On (Titanic)~Céline Dion
+en|Time|The Time of My Life (Dirty Dancing)~Bill Medley et Jennifer Warnes
+en|Truth|The Time of My Life (Dirty Dancing)~Bill Medley et Jennifer Warnes
+en|Soul|The Time of My Life (Dirty Dancing)~Bill Medley et Jennifer Warnes
+en|Hungry|The Time of My Life (Dirty Dancing)~Bill Medley et Jennifer Warnes
+en|Tonight|The Time of My Life (Dirty Dancing)~Bill Medley et Jennifer Warnes
+en|Tiger|Eye of the Tiger (Rocky III)~Survivor
+en|Street|Eye of the Tiger (Rocky III)~Survivor
+en|Glory|Eye of the Tiger (Rocky III)~Survivor
+en|Fight|Eye of the Tiger (Rocky III)~Survivor
+en|Rival|Eye of the Tiger (Rocky III)~Survivor
+fr|Espoir|Vois sur ton chemin (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Lumière|Vois sur ton chemin (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Nuit|Vois sur ton chemin (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Main|Vois sur ton chemin (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Vie|Vois sur ton chemin (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Mer|Cerf-volant (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Enfant|Cerf-volant (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Voyage|Cerf-volant (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Ailes|Cerf-volant (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+fr|Revenir|Cerf-volant (Les Choristes)~Les Petits Chanteurs de Saint-Marc
+en|Eyes|Reality (La Boum)~Richard Sanderson
+en|Fantasy|Reality (La Boum)~Richard Sanderson
+en|Real|Reality (La Boum)~Richard Sanderson
+en|Change|Reality (La Boum)~Richard Sanderson
+en|Wonder|Reality (La Boum)~Richard Sanderson
+en|Feeling|What a Feeling (Flashdance)~Irene Cara
+en|Music|What a Feeling (Flashdance)~Irene Cara
+en|Body|What a Feeling (Flashdance)~Irene Cara
+en|Passion|What a Feeling (Flashdance)~Irene Cara
+en|Fear|What a Feeling (Flashdance)~Irene Cara
+en|Shoes|Footloose~Kenny Loggins
+en|Working|Footloose~Kenny Loggins
+en|Hours|Footloose~Kenny Loggins
+en|Sunday|Footloose~Kenny Loggins
+en|Feet|Footloose~Kenny Loggins
+en|Summer|Summer Nights (Grease)~John Travolta et Olivia Newton-John
+en|Beach|Summer Nights (Grease)~John Travolta et Olivia Newton-John
+en|Swim|Summer Nights (Grease)~John Travolta et Olivia Newton-John
+en|Girl|Summer Nights (Grease)~John Travolta et Olivia Newton-John
+en|Boy|Summer Nights (Grease)~John Travolta et Olivia Newton-John
+en|Lonely|Oh Pretty Woman~Roy Orbison
+en|Smile|Oh Pretty Woman~Roy Orbison
+en|Mercy|Oh Pretty Woman~Roy Orbison
+en|Baby|Oh Pretty Woman~Roy Orbison
+en|Night|Oh Pretty Woman~Roy Orbison
+en|Memories|I Will Always Love You (The Bodyguard)~Whitney Houston
+en|Happiness|I Will Always Love You (The Bodyguard)~Whitney Houston
+en|Joy|I Will Always Love You (The Bodyguard)~Whitney Houston
+en|Bittersweet|I Will Always Love You (The Bodyguard)~Whitney Houston
+en|Goodbye|I Will Always Love You (The Bodyguard)~Whitney Houston
+en|Moon|Moon River (Breakfast at Tiffany's)~Audrey Hepburn
+en|River|Moon River (Breakfast at Tiffany's)~Audrey Hepburn
+en|Rainbow|Moon River (Breakfast at Tiffany's)~Audrey Hepburn
+en|World|Moon River (Breakfast at Tiffany's)~Audrey Hepburn
+en|Friend|Moon River (Breakfast at Tiffany's)~Audrey Hepburn
+en|Sky|Over the Rainbow (The Wizard of Oz)~Judy Garland
+en|Birds|Over the Rainbow (The Wizard of Oz)~Judy Garland
+en|Chimney|Over the Rainbow (The Wizard of Oz)~Judy Garland
+en|Clouds|Over the Rainbow (The Wizard of Oz)~Judy Garland
+en|Troubles|Over the Rainbow (The Wizard of Oz)~Judy Garland
+en|Story|The Fresh Prince of Bel-Air~Will Smith
+en|Basketball|The Fresh Prince of Bel-Air~Will Smith
+en|Mirror|The Fresh Prince of Bel-Air~Will Smith
+en|Throne|The Fresh Prince of Bel-Air~Will Smith
+en|Playground|The Fresh Prince of Bel-Air~Will Smith
+en|Milkman|Everywhere You Look (Full House)~Jesse Frederick
+en|Paperboy|Everywhere You Look (Full House)~Jesse Frederick
+en|Face|Everywhere You Look (Full House)~Jesse Frederick
+en|Home|Everywhere You Look (Full House)~Jesse Frederick
+en|Hand|Everywhere You Look (Full House)~Jesse Frederick
+en|Problems|Where Everybody Knows Your Name (Cheers)~Gary Portnoy
+en|Break|Where Everybody Knows Your Name (Cheers)~Gary Portnoy
+en|Name|Where Everybody Knows Your Name (Cheers)~Gary Portnoy
+en|Glad|Where Everybody Knows Your Name (Cheers)~Gary Portnoy
+en|Away|Where Everybody Knows Your Name (Cheers)~Gary Portnoy
+en|Creepy|The Addams Family~Vic Mizzy
+en|Spooky|The Addams Family~Vic Mizzy
+en|Museum|The Addams Family~Vic Mizzy
+en|House|The Addams Family~Vic Mizzy
+en|Shawl|The Addams Family~Vic Mizzy
+en|Travel|Thank You for Being a Friend (The Golden Girls)~Cynthia Fee
+en|Road|Thank You for Being a Friend (The Golden Girls)~Cynthia Fee
+en|Party|Thank You for Being a Friend (The Golden Girls)~Cynthia Fee
+en|Gift|Thank You for Being a Friend (The Golden Girls)~Cynthia Fee
+en|Card|Thank You for Being a Friend (The Golden Girls)~Cynthia Fee
+en|Flying|Believe It or Not (The Greatest American Hero)~Joey Scarbury
+en|Air|Believe It or Not (The Greatest American Hero)~Joey Scarbury
+en|Free|Believe It or Not (The Greatest American Hero)~Joey Scarbury
+en|Prayer|Believe It or Not (The Greatest American Hero)~Joey Scarbury
+en|Wing|Believe It or Not (The Greatest American Hero)~Joey Scarbury
+en|Power|The Power of Love (Back to the Future)~Huey Lewis and the News
+en|Diamond|The Power of Love (Back to the Future)~Huey Lewis and the News
+en|Cream|The Power of Love (Back to the Future)~Huey Lewis and the News
+en|Money|The Power of Love (Back to the Future)~Huey Lewis and the News
+en|Train|The Power of Love (Back to the Future)~Huey Lewis and the News
+en|Modern|Shallow (A Star Is Born)~Lady Gaga et Bradley Cooper
+en|Ground|Shallow (A Star Is Born)~Lady Gaga et Bradley Cooper
+en|Surface|Shallow (A Star Is Born)~Lady Gaga et Bradley Cooper
+en|Deep|Shallow (A Star Is Born)~Lady Gaga et Bradley Cooper
+en|Crash|Shallow (A Star Is Born)~Lady Gaga et Bradley Cooper
+en|Earth|Skyfall~Adele
+en|Stand|Skyfall~Adele
+en|Count|Skyfall~Adele
+en|Dark|Skyfall~Adele
+en|Together|Skyfall~Adele
+en|Mountain|Climb Ev'ry Mountain (The Sound of Music)~Peggy Wood
+en|Stream|Climb Ev'ry Mountain (The Sound of Music)~Peggy Wood
+en|Follow|Climb Ev'ry Mountain (The Sound of Music)~Peggy Wood
+en|Search|Climb Ev'ry Mountain (The Sound of Music)~Peggy Wood
+en|Ford|Climb Ev'ry Mountain (The Sound of Music)~Peggy Wood
+en|Lovers|Take My Breath Away (Top Gun)~Berlin
+en|Hourglass|Take My Breath Away (Top Gun)~Berlin
+en|Motion|Take My Breath Away (Top Gun)~Berlin
+en|Watching|Take My Breath Away (Top Gun)~Berlin
+en|Breath|Take My Breath Away (Top Gun)~Berlin
+en|Kitchen|9 to 5~Dolly Parton
+en|Cup|9 to 5~Dolly Parton
+en|Shower|9 to 5~Dolly Parton
+en|Boss|9 to 5~Dolly Parton
+en|Traffic|9 to 5~Dolly Parton
+en|Boat|9 to 5~Dolly Parton
+en|Ladder|9 to 5~Dolly Parton
+en|Black|Men in Black~Will Smith
+en|Cameras|Men in Black~Will Smith
+en|Galaxy|Men in Black~Will Smith
+en|Shadow|Men in Black~Will Smith
+en|Universe|Men in Black~Will Smith
+en|Freeze|Men in Black~Will Smith
+en|Slide|Men in Black~Will Smith
+en|Bounce|Men in Black~Will Smith
+en|Talk|Stayin' Alive (Saturday Night Fever)~Bee Gees
+en|Woman|Stayin' Alive (Saturday Night Fever)~Bee Gees
+en|Man|Stayin' Alive (Saturday Night Fever)~Bee Gees
+en|City|Stayin' Alive (Saturday Night Fever)~Bee Gees
+en|Brother|Stayin' Alive (Saturday Night Fever)~Bee Gees
+en|Crazy|Kiss from a Rose (Batman Forever)~Seal
+en|Rose|Kiss from a Rose (Batman Forever)~Seal
+en|Tower|Kiss from a Rose (Batman Forever)~Seal
+en|Grey|Kiss from a Rose (Batman Forever)~Seal
+en|Seal|Kiss from a Rose (Batman Forever)~Seal
+en|Hero|Hero (Spider-Man)~Chad Kroeger et Josey Scott
+en|Heaven|Hero (Spider-Man)~Chad Kroeger et Josey Scott
+en|Angels|Hero (Spider-Man)~Chad Kroeger et Josey Scott
+en|Eagles|Hero (Spider-Man)~Chad Kroeger et Josey Scott
+en|Save|Hero (Spider-Man)~Chad Kroeger et Josey Scott
+en|Magic|The NeverEnding Story~Limahl
+en|Rhymes|The NeverEnding Story~Limahl
+en|Screen|The NeverEnding Story~Limahl
+en|Answer|The NeverEnding Story~Limahl
+en|Reach|The NeverEnding Story~Limahl
+en|Believe|I Believe I Can Fly (Space Jam)~R. Kelly
+en|Touch|I Believe I Can Fly (Space Jam)~R. Kelly
+en|Spread|I Believe I Can Fly (Space Jam)~R. Kelly
+en|Silence|I Believe I Can Fly (Space Jam)~R. Kelly
+en|Miracles|I Believe I Can Fly (Space Jam)~R. Kelly
+en|Fame|Fame~Irene Cara
+en|Remember|Fame~Irene Cara
+en|Fly|Fame~Irene Cara
+en|Flame|Fame~Irene Cara
+en|Higher|Fame~Irene Cara

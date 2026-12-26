@@ -1,0 +1,19 @@
+POGNE LE MIC! V51 — RÉALISATION TÉLÉVISUELLE SANS VOIX
+
+SON
+- À la demande du joueur : aucune animatrice, aucune synthèse vocale ni phrase préenregistrée dans la version principale. L'arbitre vocal (micro) reste disponible.
+- Nouveau jeu de 9 signaux sonores instrumentaux originaux générés pour un plateau télé disco/funk, et une nouvelle boucle d'ambiance discrète. Les anciens fichiers audio et voix sont supprimés de ce ZIP.
+- La roue joue un roulement unique de 4,82 s, sans boucle. L'animation de rotation commence lorsque la lecture du roulement démarre; la révélation de la catégorie est déclenchée à la fin de la rotation. Un accent de révélation d'environ 2,25 s se joue, puis le défi s'affiche. Le chrono n'est pas consommé pendant la roue et la révélation. En mouvement réduit, pas de longue rotation.
+- Une seule intervention sonore à la fois. L'ambiance baisse progressivement jusqu'au silence pendant les jingles, puis revient doucement. Elle est coupée pendant le micro et la reconnaissance musicale.
+- Les bandeaux de bonne réponse, réplique, erreur, jackpot et victoire commencent avec leurs jingles, sous réserve des contraintes de lecture du navigateur. Pas de deux fanfares simultanées à la fin d'une partie.
+- Réglages > Essayer les sons du spectacle : roulement, révélation, réussite, jackpot, victoire. Les effets et la musique ont chacun un réglage de volume. Si le son ne se lance pas, clique sur un bouton de jeu ou d'essai (autorisation de lecture).
+- Les clips ont été générés et montés, décodés et vérifiés pour leur durée et les plages de silence. Leur appréciation musicale réelle et la synchronisation sur ton appareil restent à confirmer.
+
+INSTALLATION
+1. Extraire le ZIP dans le dépôt GitHub existant (index.html à la racine). Remplacer les anciens fichiers. Publier commit/push. Rafraîchir jusqu'à V51.
+2. Pour le buzzer QR, lancer LANCER-LE-PARTY-WIFI.bat sur le PC (Node.js LTS requis), puis ouvrir http://localhost:8787 sur ce même PC. Les téléphones doivent être sur le même Wi-Fi privé. Régie > Activer les buzzers > afficher les QR codes en grand. Voir LISEZ-MOI-V50.txt pour les détails QR (ses indications sonores sont obsolètes).
+3. Le lecteur YouTube privé reste séparé de l'écran joueurs. Les vidéos nécessitent Internet. GitHub Pages seul ne fournit pas le serveur de buzzers.
+
+CONTRÔLES
+- Simulation DOM des 9 modes, test de rotation non réduite : démarrage du fichier roue avec animation, 4820 ms, révélation, puis début du défi une fois le jingle terminé.
+- Banque et images originales inchangées par rapport à V50 : 1956 chansons, 91 catégories, 1956 entrées YouTube dont une recherche, 70 liens Spotify hérités. Les paroles et la disponibilité des liens ne sont pas revérifiées; voir les bilans CSV inclus.

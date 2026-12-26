@@ -1,0 +1,19 @@
+V31.32 — suivi uniquement, banque active inchangée. Liens et paroles non certifiés.
+christmas: 25 chansons, 25 liens renseignés
+qc: 25 chansons, 25 liens renseignés
+90: 25 chansons, 25 liens renseignés
+2000: 25 chansons, 25 liens renseignés
+2010: 25 chansons, 25 liens renseignés
+pop: 25 chansons, 25 liens renseignés
+cartoon: 25 chansons, 25 liens renseignés
+2020: 25 chansons, 25 liens renseignés
+oldies: 25 chansons, 25 liens renseignés
+kids: 25 chansons, 25 liens renseignés
+80: 25 chansons, 25 liens renseignés
+disney: 25 chansons, 25 liens renseignés
+rock: 25 chansons, 25 liens renseignés
+country: 25 chansons, 25 liens renseignés
+disco: 25 chansons, 25 liens renseignés
+Total: 375
+Doublons mots exacts: []
+Doublons titres exacts: []

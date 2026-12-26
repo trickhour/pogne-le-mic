@@ -1,0 +1,1 @@
+Disposition responsive : roue agrandie, largeur complète, deux colonnes seulement dès 1000 px. Aucun changement aux règles. Rendu navigateur non testé.

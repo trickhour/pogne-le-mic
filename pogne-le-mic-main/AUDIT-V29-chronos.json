@@ -1,0 +1,20 @@
+{
+  "scripts_syntaxe": 75,
+  "tests_isoles": [
+    "30 secondes",
+    "15 secondes",
+    "score 1",
+    "score 3"
+  ],
+  "limites": "Pas de test navigateur; cartes et sauvegarde à vérifier en situation réelle; paroles non revérifiées.",
+  "modifications": [
+    "<select id=\"time22\"><option>20</option><option>30</option><option>60</option><option value",
+    "if(['20','30','60','0'].includes(c.duration))duration=c.duration;",
+    "$('time22').value=duration;$('time22').onchange=e=>duration=e.target.value;",
+    "all21.combo=party==='wild';$('combo21').checked=all21.combo;for(let id of ['double','tripl",
+    "$('eventOn24').checked=party==='wild';",
+    "function challenge19(){if(localStorage.getItem('pogne22mode')!=='wild')return;",
+    "$('plus2222').onclick=()=>{if(!valid())return;",
+    "V29.0 ANTI-RÉPÉTITION • DÉCOR ORIGINAL • 40 CATÉGORIES"
+  ]
+}

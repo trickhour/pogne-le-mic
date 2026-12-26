@@ -1,0 +1,1 @@
+V22.46 : bouton TV masqué à l’accueil et en configuration, position non flottante sur mobile, focus clavier, mots longs et chiffres stables. Règles inchangées. Test navigateur HTTP bloqué par environnement.

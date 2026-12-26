@@ -1,0 +1,1 @@
+V23.9 : contrôle central des pouvoirs, temps supplémentaire conditionnel, changement de langue compatible avec le thème, protection des cartes fermées. Limite de cinq pouvoirs conservée. Tests syntaxiques seulement.

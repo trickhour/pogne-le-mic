@@ -1,0 +1,11 @@
+Associations candidates non vérifiées :
+('toujours', 'Inspecteur Gadget')
+('force', 'Les Tortues Ninja')
+('joie', 'Les Schtroumpfs')
+('force', 'Pokémon')
+('amitié', 'Pokémon')
+('danger', 'La Bande à Picsou')
+('histoire', 'La Bande à Picsou')
+('mer', 'Les Snorky')
+('ami', 'Les petits castors')
+('ville', 'Les Pierrafeu')

@@ -1,0 +1,19 @@
+AUDIT AUTOMATIQUE V38 — BANQUE POGNE LE MIC
+Date : 22 décembre 2026
+
+Entrées : 1956
+Catégories : 91
+Mots normalisés uniques : 1956
+Entrées YouTube valides : 1956
+Entrées Spotify valides : 70
+Sources de paroles valides recensées : 1956
+Répétitions titre/artiste après normalisation : 13
+Entrées avec anomalie structurelle : 0
+Français : 661
+Anglais : 1270
+Espagnol ou espagnol/portugais : 22
+Allemand : 2
+Roumain : 1
+
+PORTÉE DU CONTRÔLE
+Cet audit vérifie automatiquement la structure, l'unicité des mots, les années, les langues et le format des liens. La présence d'une source de paroles est recensée, mais le mot n'est pas déclaré confirmé sans comparaison humaine avec les paroles. Les liens ne sont pas certifiés comme lisibles dans tous les pays ou appareils.

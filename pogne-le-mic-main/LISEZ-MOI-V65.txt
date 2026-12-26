@@ -1,0 +1,27 @@
+POGNE LE MIC! — V65 • 600 ROASTS BON ENFANT
+
+Cette mise à jour ajoute 600 répliques de taquinerie humoristique,
+composées et sélectionnées pour rester légères. Une phrase aléatoire est
+affichée après chaque défi, avec un ton de spectacle télévisé.
+
+Les blagues visent la situation de jeu (la roue, le chrono, la réponse,
+le détour musical), jamais l'apparence, l'origine, l'âge, le handicap,
+la vie privée ou une caractéristique personnelle. Elles ne changent pas
+le pointage et ne révèlent pas le corrigé.
+
+Installation : remplace les fichiers du dossier GitHub avec ceux du ZIP,
+fais Commit to main puis Push origin, puis actualise avec Ctrl+F5.
+
+Conservés : les neuf modes, la roue, le pilote automatique, les surprises
+V64, les réponses cachées, le décor, les effets, les voix, le QR et les
+1 956 chansons. Aucune IA payante et aucun service externe ajouté.
+
+Limites : les 600 phrases sont textuelles; les fichiers audio existants
+ne contiennent pas nécessairement une version parlée de chacune. Le jeu
+affiche donc la taquinerie à l'écran avec les interventions existantes.
+Le code public contient toujours la banque de référence et n'est pas une
+protection anti-triche absolue.
+
+Tests réussis : 600 phrases générées, syntaxe JavaScript et neuf modes
+validés en simulation. Le déploiement GitHub réel n'a pas été effectué
+depuis cet espace.

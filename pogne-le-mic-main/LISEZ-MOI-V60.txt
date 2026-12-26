@@ -1,0 +1,8 @@
+POGNE LE MIC V60 — LA GRANDE FINALE
+Correctif de la V59 (ne pas installer comme une application indépendante).
+Décompressez dans le dépôt GitHub Desktop existant, remplacez les fichiers, puis Commit to main, Push origin. Attendez la publication et actualisez le jeu, le téléviseur et les téléphones.
+Aucune modification Firebase : les règles de la V59 restent exactement identiques.
+À la fin d’une partie compétitive, révélez progressivement les places disponibles du podium (troisième, deuxième, première selon le classement et les égalités). Le bouton Tout dévoiler permet de passer directement aux résultats. Les scores ne sont pas réaffichés sur les téléphones ou l’écran télé durant la révélation (ils étaient visibles auparavant pendant la partie). La régie pilote le dévoilement; l’écran télé relié à la salle et les téléphones reçoivent le résultat. Les égalités et les éliminations en tournoi sont respectées.
+Après le podium, remettez les prix automatiques et choisissez collectivement les six prix du public. La régie valide les choix, sans changer le score. En mode Tous ensemble, aucune compétition ni podium classé. Lancez la célébration collective et enregistrez la carte-souvenir.
+Le décor, les liaisons Firebase, les manettes, la roue, les 302 répliques, les neuf modes et la banque de 1956 entrées / 91 catégories sont conservés. Les jingles existants sont réutilisés. Pas de nouveau morceau généré ni de nouveaux liens musicaux.
+Vérifications : syntaxe, tests DOM des neuf modes (incluant fin de partie, égalité, prix et célébration), calcul des places distinctes et ex aequo, classement tournoi, roue/voix. Aucun test réel supplémentaire sur les téléphones ni validation visuelle du téléviseur.

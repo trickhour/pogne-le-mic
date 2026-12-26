@@ -1,0 +1,1 @@
+V27.7 : accueil responsive, boutons réels et sélection visuelle des modes. Règles inchangées. Tests visuels requis.

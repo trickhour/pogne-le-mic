@@ -1,0 +1,200 @@
+fr|Amour|D'amour ou d'amitié~Céline Dion
+fr|Amitié|D'amour ou d'amitié~Céline Dion
+fr|Nuit|D'amour ou d'amitié~Céline Dion
+fr|Garçon|D'amour ou d'amitié~Céline Dion
+fr|Visage|D'amour ou d'amitié~Céline Dion
+fr|Voyage|Voyage voyage~Desireless
+fr|Nuages|Voyage voyage~Desireless
+fr|Volcans|Voyage voyage~Desireless
+fr|Vent|Voyage voyage~Desireless
+fr|Capitales|Voyage voyage~Desireless
+fr|Musique|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Blues|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Guitares|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Mémoire|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Tabac|Quand la musique est bonne~Jean-Jacques Goldman
+fr|Monde|Un autre monde~Téléphone
+fr|Lune|Un autre monde~Téléphone
+fr|Sommeil|Un autre monde~Téléphone
+fr|Réalité|Un autre monde~Téléphone
+fr|Terre|Un autre monde~Téléphone
+fr|Minuit|Les démons de minuit~Images
+fr|Démons|Les démons de minuit~Images
+fr|Fantômes|Les démons de minuit~Images
+fr|Ennuis|Les démons de minuit~Images
+fr|Rue|Les démons de minuit~Images
+fr|Aventurier|L'Aventurier~Indochine
+fr|Jungle|L'Aventurier~Indochine
+fr|Mystère|L'Aventurier~Indochine
+fr|Crocodiles|L'Aventurier~Indochine
+fr|Vallée|L'Aventurier~Indochine
+fr|Différences|Je te donne~Jean-Jacques Goldman et Michael Jones
+fr|Défauts|Je te donne~Jean-Jacques Goldman et Michael Jones
+fr|Force|Je te donne~Jean-Jacques Goldman et Michael Jones
+fr|Accent|Je te donne~Jean-Jacques Goldman et Michael Jones
+fr|Chance|Je te donne~Jean-Jacques Goldman et Michael Jones
+fr|Bonbons|Mistral gagnant~Renaud
+fr|Banc|Mistral gagnant~Renaud
+fr|Pigeons|Mistral gagnant~Renaud
+fr|Rigoler|Mistral gagnant~Renaud
+fr|Enfant|Mistral gagnant~Renaud
+fr|Lacs|Les lacs du Connemara~Michel Sardou
+fr|Pierre|Les lacs du Connemara~Michel Sardou
+fr|Pluie|Les lacs du Connemara~Michel Sardou
+fr|Mariage|Les lacs du Connemara~Michel Sardou
+fr|Printemps|Les lacs du Connemara~Michel Sardou
+fr|Femme|Femme libérée~Cookie Dingler
+fr|Solitude|Femme libérée~Cookie Dingler
+fr|Magazines|Femme libérée~Cookie Dingler
+fr|Cigarette|Femme libérée~Cookie Dingler
+fr|Mince|Femme libérée~Cookie Dingler
+fr|Couleur|L'Aziza~Daniel Balavoine
+fr|Peau|L'Aziza~Daniel Balavoine
+fr|Jaune|L'Aziza~Daniel Balavoine
+fr|Étoile|L'Aziza~Daniel Balavoine
+fr|Regard|L'Aziza~Daniel Balavoine
+fr|Étoiles|Plus près des étoiles~Gold
+fr|Mer|Plus près des étoiles~Gold
+fr|Bateaux|Plus près des étoiles~Gold
+fr|Oiseaux|Plus près des étoiles~Gold
+fr|Soleil|Plus près des étoiles~Gold
+fr|Néant|Envole-moi~Jean-Jacques Goldman
+fr|École|Envole-moi~Jean-Jacques Goldman
+fr|Livres|Envole-moi~Jean-Jacques Goldman
+fr|Violence|Envole-moi~Jean-Jacques Goldman
+fr|Hasard|Envole-moi~Jean-Jacques Goldman
+fr|Piano|Il jouait du piano debout~France Gall
+fr|Debout|Il jouait du piano debout~France Gall
+fr|Liberté|Il jouait du piano debout~France Gall
+fr|Courage|Il jouait du piano debout~France Gall
+fr|Genoux|Il jouait du piano debout~France Gall
+fr|Voix|Ella elle l'a~France Gall
+fr|Joie|Ella elle l'a~France Gall
+fr|Doigts|Ella elle l'a~France Gall
+fr|Rire|Ella elle l'a~France Gall
+fr|Tristesse|Ella elle l'a~France Gall
+fr|Bonheur|Résiste~France Gall
+fr|Danse|Résiste~France Gall
+fr|Refuse|Résiste~France Gall
+fr|Existe|Résiste~France Gall
+fr|Paradis|Résiste~France Gall
+fr|Tropiques|Les sunlights des tropiques~Gilbert Montagné
+fr|Océan|Les sunlights des tropiques~Gilbert Montagné
+fr|Chanson|Les sunlights des tropiques~Gilbert Montagné
+fr|Passion|Les sunlights des tropiques~Gilbert Montagné
+fr|Été|Les sunlights des tropiques~Gilbert Montagné
+fr|Ville|Je marche seul~Jean-Jacques Goldman
+fr|Foule|Je marche seul~Jean-Jacques Goldman
+fr|Heures|Je marche seul~Jean-Jacques Goldman
+fr|Solitaire|Je marche seul~Jean-Jacques Goldman
+fr|Pianiste|La groupie du pianiste~Michel Berger
+fr|Groupie|La groupie du pianiste~Michel Berger
+fr|Carrière|La groupie du pianiste~Michel Berger
+fr|Vie|La groupie du pianiste~Michel Berger
+fr|Concert|La groupie du pianiste~Michel Berger
+fr|Blessure|Évidemment~France Gall
+fr|Souvenirs|Évidemment~France Gall
+fr|Temps|Évidemment~France Gall
+fr|Rit|Évidemment~France Gall
+fr|Avant|Évidemment~France Gall
+en|Street|Billie Jean~Michael Jackson
+en|Queen|Billie Jean~Michael Jackson
+en|Child|Billie Jean~Michael Jackson
+en|Floor|Billie Jean~Michael Jackson
+en|Dream|Billie Jean~Michael Jackson
+en|Girls|Girls Just Want to Have Fun~Cyndi Lauper
+en|Mother|Girls Just Want to Have Fun~Cyndi Lauper
+en|Father|Girls Just Want to Have Fun~Cyndi Lauper
+en|Phone|Girls Just Want to Have Fun~Cyndi Lauper
+en|Fun|Girls Just Want to Have Fun~Cyndi Lauper
+en|World|Everybody Wants to Rule the World~Tears for Fears
+en|Freedom|Everybody Wants to Rule the World~Tears for Fears
+en|Pleasure|Everybody Wants to Rule the World~Tears for Fears
+en|Walls|Everybody Wants to Rule the World~Tears for Fears
+en|Nature|Everybody Wants to Rule the World~Tears for Fears
+en|Prayer|Like a Prayer~Madonna
+en|Voice|Like a Prayer~Madonna
+en|Angel|Like a Prayer~Madonna
+en|Heaven|Like a Prayer~Madonna
+en|Power|Like a Prayer~Madonna
+en|Union|Livin' on a Prayer~Bon Jovi
+en|Money|Livin' on a Prayer~Bon Jovi
+en|Love|Livin' on a Prayer~Bon Jovi
+en|Luck|Livin' on a Prayer~Bon Jovi
+en|Working|Livin' on a Prayer~Bon Jovi
+en|Rain|Africa~Toto
+en|Moon|Africa~Toto
+en|Stars|Africa~Toto
+en|Mountain|Africa~Toto
+en|Wild|Africa~Toto
+en|Radio|Radio Ga Ga~Queen
+en|Light|Radio Ga Ga~Queen
+en|Sound|Radio Ga Ga~Queen
+en|Noise|Radio Ga Ga~Queen
+en|Boys|Radio Ga Ga~Queen
+en|Heart|Total Eclipse of the Heart~Bonnie Tyler
+en|Dark|Total Eclipse of the Heart~Bonnie Tyler
+en|Eyes|Total Eclipse of the Heart~Bonnie Tyler
+en|Shadow|Total Eclipse of the Heart~Bonnie Tyler
+en|Tonight|Total Eclipse of the Heart~Bonnie Tyler
+en|Sweet|Sweet Dreams~Eurythmics
+en|Travel|Sweet Dreams~Eurythmics
+en|Seven|Sweet Dreams~Eurythmics
+en|Seas|Sweet Dreams~Eurythmics
+en|Looking|Sweet Dreams~Eurythmics
+en|Paradise|Another Day in Paradise~Phil Collins
+en|Cold|Another Day in Paradise~Phil Collins
+en|Sleep|Another Day in Paradise~Phil Collins
+en|Walking|Another Day in Paradise~Phil Collins
+en|Blisters|Another Day in Paradise~Phil Collins
+en|Careless|Careless Whisper~George Michael
+en|Friend|Careless Whisper~George Michael
+en|Feet|Careless Whisper~George Michael
+en|Music|Careless Whisper~George Michael
+en|Crowd|Careless Whisper~George Michael
+en|Summer|Summer of '69~Bryan Adams
+en|Guitar|Summer of '69~Bryan Adams
+en|Band|Summer of '69~Bryan Adams
+en|School|Summer of '69~Bryan Adams
+en|Forever|Summer of '69~Bryan Adams
+en|Breath|Every Breath You Take~The Police
+en|Smile|Every Breath You Take~The Police
+en|Step|Every Breath You Take~The Police
+en|Move|Every Breath You Take~The Police
+en|Bond|Every Breath You Take~The Police
+en|Holiday|Holiday~Madonna
+en|Celebration|Holiday~Madonna
+en|Troubles|Holiday~Madonna
+en|Nation|Holiday~Madonna
+en|Together|Holiday~Madonna
+en|Kitchen|Money for Nothing~Dire Straits
+en|Refrigerators|Money for Nothing~Dire Straits
+en|Drums|Money for Nothing~Dire Straits
+en|Chicks|Money for Nothing~Dire Straits
+en|Microwave|Money for Nothing~Dire Straits
+en|Danger|Danger Zone~Kenny Loggins
+en|Highway|Danger Zone~Kenny Loggins
+en|Engine|Danger Zone~Kenny Loggins
+en|Metal|Danger Zone~Kenny Loggins
+en|Wings|Danger Zone~Kenny Loggins
+en|Tiger|Eye of the Tiger~Survivor
+en|Glory|Eye of the Tiger~Survivor
+en|Fight|Eye of the Tiger~Survivor
+en|Rival|Eye of the Tiger~Survivor
+en|Hunger|Eye of the Tiger~Survivor
+en|Cash|Material Girl~Madonna
+en|Kiss|Material Girl~Madonna
+en|Credit|Material Girl~Madonna
+en|Experience|Material Girl~Madonna
+en|Beggars|Material Girl~Madonna
+en|Clock|Time After Time~Cyndi Lauper
+en|Suitcase|Time After Time~Cyndi Lauper
+en|Picture|Time After Time~Cyndi Lauper
+en|Drum|Time After Time~Cyndi Lauper
+en|Time|Time After Time~Cyndi Lauper
+en|Train|Don't Stop Believin'~Journey
+en|City|Don't Stop Believin'~Journey
+en|Perfume|Don't Stop Believin'~Journey
+en|Strangers|Don't Stop Believin'~Journey
+en|Midnight|Don't Stop Believin'~Journey
+en|Talking|Take on Me~a-ha

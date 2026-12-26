@@ -1,0 +1,727 @@
+﻿mot_normalise,occurrences,categorie,id,mot,chanson
+bonheur,2,Noel,10,Bonheur,Nous vous souhaitons un joyeux Noël~Traditionnel
+city,3,Annees_90,135,City,California Love~2Pac
+whiskey,4,Annees_90,148,Whiskey,Bed of Roses~Bon Jovi
+shadow,3,Annees_2000,175,Shadow,Boulevard of Broken Dreams~Green Day
+room,2,Annees_2000,178,Room,Like a Stone~Audioslave
+eyes,9,Annees_2000,179,Eyes,Bring Me to Life~Evanescence
+pride,2,Annees_2000,182,Pride,Crazy in Love~Beyoncé
+music,5,Annees_2000,183,Music,Hips Don't Lie~Shakira
+mountains,3,Annees_2000,184,Mountains,"Whenever, Wherever~Shakira"
+club,2,Annees_2000,185,Club,Yeah!~Usher
+guitar,4,Annees_2000,191,Guitar,Hey There Delilah~Plain White T's
+langue,2,Annees_2000,193,Langue,Moi… Lolita~Alizée
+mensonges,2,Annees_2000,198,Mensonges,Le chemin~Kyo et Sita
+formes,2,Annees_2000,200,Formes,Ma philosophie~Amel Bent
+ice,2,Annees_2010,204,Ice,Uptown Funk~Mark Ronson et Bruno Mars
+paradise,2,Annees_2010,205,Paradise,Locked Out of Heaven~Bruno Mars
+sheets,2,Annees_2010,206,Sheets,That's What I Like~Bruno Mars
+celibataire,2,Annees_2010,208,Célibataire,Formidable~Stromae
+bar,2,Annees_2010,211,Bar,Shape of You~Ed Sheeran
+grass,2,Annees_2010,212,Grass,Perfect~Ed Sheeran
+pain,3,Annees_2010,225,Pain,Believer~Imagine Dragons
+star,2,Annees_2010,227,Star,A Sky Full of Stars~Coldplay
+darkness,3,Annees_2010,231,Darkness,Wake Me Up~Avicii
+father,3,Annees_2010,232,Father,The Nights~Avicii
+mind,3,Annees_2010,233,Mind,Don't Let Me Down~The Chainsmokers
+tattoo,3,Annees_2010,234,Tattoo,Closer~The Chainsmokers
+house,3,Annees_2010,239,House,Budapest~George Ezra
+pocket,2,Annees_2010,240,Pocket,Can't Stop the Feeling!~Justin Timberlake
+discotheque,2,Annees_2010,241,Discotheque,Shut Up and Dance~Walk the Moon
+curves,2,Annees_2010,243,Curves,All of Me~John Legend
+pierre,3,Annees_2010,245,Pierre,Tourner dans le vide~Indila
+visage,3,Annees_2010,247,Visage,Est-ce que tu m'aimes ?~Gims
+stranger,2,Annees_2020,251,Stranger,Bad Habits~Ed Sheeran
+galaxy,2,Annees_2020,254,Galaxy,Levitating~Dua Lipa
+bed,4,Annees_2020,255,Bed,Break My Heart~Dua Lipa
+river,7,Annees_2020,258,River,Easy on Me~Adele
+hotel,2,Annees_2020,263,Hotel,Late Night Talking~Harry Styles
+green,2,Annees_2020,264,Green,Music for a Sushi Restaurant~Harry Styles
+crazy,4,Annees_2020,266,Crazy,Used to Be Young~Miley Cyrus
+friend,5,Annees_2020,270,Friend,Bad Idea Right?~Olivia Rodrigo
+lips,2,Annees_2020,282,Lips,Taste~Sabrina Carpenter
+family,2,Annees_2020,283,Family,Beautiful Things~Benson Boone
+sad,2,Annees_2020,292,Sad,What Was I Made For?~Billie Eilish
+verres,2,Annees_2020,294,Verres,Santé~Stromae
+paris,2,Annees_2020,295,Paris,Mon amour~Slimane
+corps,2,Annees_2020,297,Corps,Respire encore~Clara Luciani
+avenue,2,Oldies_60_70,301,Avenue,Les Champs-Élysées~Joe Dassin
+robe,2,Oldies_60_70,302,Robe,L'été indien~Joe Dassin
+gold,2,Oldies_60_70,324,Gold,Brown Sugar~The Rolling Stones
+street,4,Oldies_60_70,339,Street,Le Freak~Chic
+miroir,3,Oldies_60_70,343,Miroir,Pour un instant~Harmonium
+village,3,Oldies_60_70,348,Village,Gigi l'amoroso~Dalida
+caramels,3,Oldies_60_70,349,Caramels,"Paroles, paroles~Dalida"
+traversins,2,Oldies_60_70,350,Traversins,"Il est cinq heures, Paris s'éveille~Jacques Dutronc"
+jungle,7,Annees_80,351,Jungle,L'Aventurier~Indochine
+hasard,2,Annees_80,354,Hasard,Encore un matin~Jean-Jacques Goldman
+blues,2,Annees_80,355,Blues,Quand la musique est bonne~Jean-Jacques Goldman
+rainbow,3,Annees_80,360,Rainbow,True Colors~Cyndi Lauper
+venus,3,Annees_80,361,Venus,The Final Countdown~Europe
+midnight,4,Annees_80,363,Midnight,Thriller~Michael Jackson
+wilderness,2,Annees_80,366,Wilderness,Like a Virgin~Madonna
+cowboy,2,Annees_80,369,Cowboy,Wanted Dead or Alive~Bon Jovi
+words,2,Annees_80,371,Words,Take On Me~a-ha
+baby,4,Annees_80,382,Baby,Heaven~Bryan Adams
+rules,2,Annees_80,386,Rules,Never Gonna Give You Up~Rick Astley
+morning,4,Annees_80,391,Morning,The Power of Love~Huey Lewis and the News
+ennui,2,Annees_80,393,Ennui,Les démons de minuit~Images
+gosses,2,Annees_80,394,Gosses,Mistral gagnant~Renaud
+cinema,2,Annees_80,395,Cinéma,Femme libérée~Cookie Dingler
+riviere,2,Chansons_enfants,405,Rivière,Bateau sur l'eau~Traditionnel
+amour,2,Chansons_enfants,426,Amour,"Un petit poisson, un petit oiseau~Traditionnel"
+canards,2,Chansons_enfants,429,Canards,Dans la ferme de Mathurin~Traditionnel
+souliers,2,Chansons_enfants,432,Souliers,Un kilomètre à pied~Traditionnel
+epee,2,Chansons_enfants,434,Épée,Le bon roi Dagobert~Traditionnel
+sabots,2,Chansons_enfants,435,Sabots,En passant par la Lorraine~Traditionnel
+cheval,4,Chansons_enfants,442,Cheval,À dada sur mon bidet~Traditionnel
+tondons,2,Chansons_enfants,447,Tondons,La laine des moutons~Traditionnel
+minuit,2,Chansons_enfants,448,Minuit,La chanson des squelettes~Traditionnel
+justice,2,Dessins_animes,457,Justice,Les chevaliers du Zodiaque~Générique français
+bonheur,2,Dessins_animes,461,Bonheur,Candy~Générique français
+ami,2,Dessins_animes,464,Ami,Rémi sans famille~Générique français
+famille,2,Dessins_animes,468,Famille,Babar~Générique français
+maison,2,Dessins_animes,469,Maison,Barbapapa~Générique français
+jungle,7,Dessins_animes,474,Jungle,"Denver, le dernier dinosaure~Générique français"
+ocean,5,Dessins_animes,478,Océan,Bibifoc~Générique français
+voyage,2,Dessins_animes,480,Voyage,Nils Holgersson~Générique français
+secret,2,Dessins_animes,481,Secret,Les mondes engloutis~Générique français
+bateau,3,Dessins_animes,482,Bateau,Vic le Viking~Générique français
+cheval,4,Dessins_animes,483,Cheval,Lucky Luke~Générique français
+epee,2,Dessins_animes,484,Épée,Zorro~Générique français
+sourire,2,Dessins_animes,485,Sourire,Princesse Sarah~Générique français
+reves,3,Dessins_animes,489,Rêves,Mon petit poney~Générique français
+miel,2,Dessins_animes,490,Miel,Winnie l'ourson~Générique français
+histoire,2,Dessins_animes,493,Histoire,Père Castor~Générique français
+world,3,Films_series,508,World,As Long as We've Got Each Other~B. J. Thomas (Quoi de neuf docteur ?)
+good,2,Films_series,509,Good,The Facts of Life~Gloria Loring (Drôle de vie)
+air,2,Films_series,511,Air,Believe It or Not~Joey Scarbury (The Greatest American Hero)
+beautiful,2,Films_series,513,Beautiful,Won't You Be My Neighbor?~Fred Rogers (Mister Rogers' Neighborhood)
+water,3,Films_series,519,Water,Teardrop~Massive Attack (Dr House)
+home,3,Films_series,523,Home,7th Heaven~Steve Plunkett (Sept à la maison)
+hands,2,Films_series,525,Hands,Save Me~Remy Zero (Smallville)
+gun,2,Films_series,528,Gun,Woke Up This Morning~Alabama 3 (Les Soprano)
+road,3,Films_series,536,Road,This Life~Curtis Stigers (Sons of Anarchy)
+ticket,2,Films_series,541,Ticket,My Life~Billy Joel (Bosom Buddies)
+sing,2,Films_series,547,Sing,With a Little Help from My Friends~Joe Cocker (Les années coup de cœur)
+sky,5,Films_series,548,Sky,The Ballad of Serenity~Sonny Rhodes (Firefly)
+sunday,2,Chansons_films,553,Sunday,Footloose~Kenny Loggins (Footloose)
+highway,3,Chansons_films,554,Highway,Danger Zone~Kenny Loggins (Top Gun)
+door,5,Chansons_films,558,Door,I Have Nothing~Whitney Houston (Le garde du corps)
+wings,3,Chansons_films,562,Wings,I Believe I Can Fly~R. Kelly (Space Jam)
+steel,2,Chansons_films,565,Steel,Maniac~Michael Sembello (Flashdance)
+truth,3,Chansons_films,566,Truth,(I've Had) The Time of My Life~Bill Medley et Jennifer Warnes (Danse lascive)
+blood,2,Chansons_films,569,Blood,Holding Out for a Hero~Bonnie Tyler (Footloose)
+girl,5,Chansons_films,575,Girl,Summer Nights~John Travolta et Olivia Newton-John (Grease)
+stars,4,Chansons_films,578,Stars,Come What May~Ewan McGregor et Nicole Kidman (Moulin Rouge)
+hills,2,Chansons_films,579,Hills,The Sound of Music~Julie Andrews (La mélodie du bonheur)
+lights,2,Chansons_films,586,Lights,The Greatest Show~Hugh Jackman (The Greatest Showman)
+fool,4,Chansons_films,589,Fool,No Time to Die~Billie Eilish (Mourir peut attendre)
+voix,3,Disney,606,Voix,Dans un autre monde~La Reine des neiges 2
+secret,2,Disney,607,Secret,La berceuse d’Ahtohallan~La Reine des neiges 2
+desert,2,Disney,616,Désert,Nuits d'Arabie~Aladdin
+couleurs,2,Disney,617,Couleurs,L'air du vent~Pocahontas
+regard,2,Disney,629,Regard,Je ne savais pas~La Belle et la Bête
+riviere,2,Disney,630,Rivière,Je ferai de vous des hommes avant tout~Mulan
+miroir,3,Disney,631,Miroir,Réflexion~Mulan
+cuisine,2,Disney,633,Cuisine,Une belle fille à aimer~Mulan
+nuit,4,Disney,638,Nuit,Ma belle Évangéline~La Princesse et la Grenouille
+famille,2,Disney,640,Famille,Entre deux mondes~Tarzan
+voyage,2,Disney,641,Voyage,Enfant de l'homme~Tarzan
+diamants,2,Disney,649,Diamants,Heigh-Ho~Blanche-Neige
+guitare,2,Comedies_musicales,667,Guitare,La complainte de la serveuse automate~Starmania
+sang,2,Comedies_musicales,668,Sang,Quand on arrive en ville~Starmania
+souvenirs,2,Comedies_musicales,674,Souvenirs,"Vivre à en crever~Mozart, l'opéra rock"
+reves,3,Comedies_musicales,675,Rêves,"Place, je passe~Mozart, l'opéra rock"
+peur,2,Comedies_musicales,681,Peur,Être à la hauteur~Le Roi Soleil
+jungle,7,Comedies_musicales,684,Jungle,Ça marche~Le Roi Soleil
+regard,2,Comedies_musicales,685,Regard,Un geste de vous~Le Roi Soleil
+yeux,2,Comedies_musicales,686,Yeux,Le dilemme~Les Dix Commandements
+chemin,2,Comedies_musicales,687,Chemin,L'envie d'aimer~Les Dix Commandements
+temps,2,Comedies_musicales,688,Temps,Mon frère~Les Dix Commandements
+desert,2,Comedies_musicales,689,Désert,La peine maximum~Les Dix Commandements
+wine,2,Comedies_musicales,693,Wine,Master of the House~Les Misérables
+flowers,4,Comedies_musicales,697,Flowers,Think of Me~Le Fantôme de l'Opéra
+shoes,7,Comedies_musicales,699,Shoes,Popular~Wicked
+dust,2,Rock,731,Dust,Where the Streets Have No Name~U2
+trust,2,Rock,739,Trust,Nothing Else Matters~Metallica
+innocent,2,Pop,761,Innocent,Oops!… I Did It Again~Britney Spears
+walk,3,Pop,783,Walk,Don't Start Now~Dua Lipa
+train,3,Country,806,Train,Folsom Prison Blues~Johnny Cash
+reason,2,Country,815,Reason,From This Moment On~Shania Twain
+flag,2,Country,826,Flag,"Courtesy of the Red, White and Blue~Toby Keith"
+woman,3,Disco,857,Woman,You Should Be Dancing~Bee Gees
+love,4,Disco,861,Love,That's the Way (I Like It)~KC and the Sunshine Band
+letter,3,Disco,870,Letter,On the Radio~Donna Summer
+town,5,Disco,873,Town,YMCA~Village People
+mirror,2,Disco,876,Mirror,"Boogie Wonderland~Earth, Wind & Fire"
+clouds,2,Disco,878,Clouds,"Let's Groove~Earth, Wind & Fire"
+russia,2,Disco,880,Russia,Rasputin~Boney M.
+night,4,Disco,887,Night,Ring My Bell~Anita Ward
+floor,3,Disco,888,Floor,You Make Me Feel (Mighty Real)~Sylvester
+soleil,3,Disco,897,Soleil,Laissez-moi danser~Dalida
+cheveux,2,Disco,898,Cheveux,Où sont les femmes ?~Patrick Juvet
+baby,4,Dance_Eurodance,908,Baby,Run Away~Real McCoy
+mountain,2,Dance_Eurodance,912,Mountain,No Limit~2 Unlimited
+party,4,Dance_Eurodance,913,Party,Get Ready for This~2 Unlimited
+dance,3,Dance_Eurodance,915,Dance,Get Up!~Technotronic
+brother,3,Dance_Eurodance,916,Brother,Everybody's Free~Rozalla
+mind,3,Dance_Eurodance,919,Mind,Free~Ultra Naté
+young,3,Dance_Eurodance,922,Young,Heaven~DJ Sammy
+clouds,2,Dance_Eurodance,926,Clouds,Castles in the Sky~Ian Van Dahl
+song,2,Dance_Eurodance,927,Song,Around the World (La La La La La)~ATC
+hill,2,Dance_Eurodance,936,Hill,Don't You Worry Child~Swedish House Mafia
+money,10,Dance_Eurodance,937,Money,Don't Stop the Party~Pitbull
+tonight,3,Dance_Eurodance,938,Tonight,Give Me Everything~Pitbull
+wind,2,Dance_Eurodance,941,Wind,Lean On~Major Lazer et DJ Snake
+sky,5,Dance_Eurodance,950,Sky,One and One~Robert Miles
+doctor,3,Rap_Hip_hop,953,Doctor,Without Me~Eminem
+galaxy,2,Rap_Hip_hop,961,Galaxy,Men in Black~Will Smith
+mother,4,Rap_Hip_hop,963,Mother,Dear Mama~2Pac
+tree,2,Rap_Hip_hop,972,Tree,The Next Episode~Dr. Dre et Snoop Dogg
+party,4,Rap_Hip_hop,974,Party,Gin and Juice~Snoop Dogg
+time,4,Rap_Hip_hop,978,Time,It's Tricky~Run-DMC
+feet,2,Rap_Hip_hop,983,Feet,The Way You Move~OutKast
+mazel,2,Rap_Hip_hop,985,Mazel,I Gotta Feeling~Black Eyed Peas
+radio,6,Rap_Hip_hop,986,Radio,Pump It~Black Eyed Peas
+bed,4,Rap_Hip_hop,992,Bed,God's Plan~Drake
+reves,3,Rap_Hip_hop,999,Rêves,L'école du micro d'argent~IAM
+heart,4,Party_karaoke,1016,Heart,What Is Love~Haddaway
+rhythm,3,Party_karaoke,1017,Rhythm,U Can't Touch This~MC Hammer
+skirts,2,Party_karaoke,1019,Skirts,Man! I Feel Like a Woman!~Shania Twain
+money,10,Party_karaoke,1022,Money,I Gotta Feeling~Black Eyed Peas
+music,5,Party_karaoke,1026,Music,Hips Don't Lie~Shakira
+rainbow,3,Party_karaoke,1029,Rainbow,True Colors~Cyndi Lauper
+policiers,2,Party_karaoke,1034,Policiers,La manifestation~Les Cowboys Fringants
+biere,2,Party_karaoke,1035,Bière,Le shack à Hector~Les Cowboys Fringants
+enfants,2,Party_karaoke,1036,Enfants,Dégénérations~Mes Aïeux
+jungle,7,Party_karaoke,1043,Jungle,L'Aventurier~Indochine
+pierre,3,Party_karaoke,1047,Pierre,Le temps des cathédrales~Bruno Pelletier
+voix,3,Francophone_internationale,1055,Voix,"Ella, elle l'a~France Gall"
+tours,2,Francophone_internationale,1056,Tours,Je l'aime à mourir~Francis Cabrel
+peur,2,Francophone_internationale,1060,Peur,Comme d'habitude~Claude François
+village,3,Francophone_internationale,1061,Village,Gigi l'amoroso~Dalida
+caramels,3,Francophone_internationale,1062,Caramels,"Paroles, paroles~Dalida et Alain Delon"
+blues,2,Francophone_internationale,1066,Blues,Quand la musique est bonne~Jean-Jacques Goldman
+hasard,2,Francophone_internationale,1067,Hasard,Encore un matin~Jean-Jacques Goldman
+gosses,2,Francophone_internationale,1069,Gosses,Mistral gagnant~Renaud
+bistrot,2,Francophone_internationale,1070,Bistrot,Dès que le vent soufflera~Renaud
+jungle,7,Francophone_internationale,1071,Jungle,L'Aventurier~Indochine
+ennui,2,Francophone_internationale,1075,Ennui,Les démons de minuit~Images
+cinema,2,Francophone_internationale,1076,Cinéma,Femme libérée~Cookie Dingler
+traversins,2,Francophone_internationale,1077,Traversins,"Il est cinq heures, Paris s'éveille~Jacques Dutronc"
+paris,2,Francophone_internationale,1080,Paris,La valse à mille temps~Jacques Brel
+souvenirs,2,Francophone_internationale,1082,Souvenirs,"Non, je ne regrette rien~Édith Piaf"
+celibataire,2,Francophone_internationale,1085,Célibataire,Formidable~Stromae
+verres,2,Francophone_internationale,1087,Verres,Santé~Stromae
+miel,2,Francophone_internationale,1088,Miel,Dernière danse~Indila
+langue,2,Francophone_internationale,1091,Langue,Moi… Lolita~Alizée
+formes,2,Francophone_internationale,1092,Formes,Ma philosophie~Amel Bent
+prison,2,Francophone_internationale,1093,Prison,Je t'aime~Lara Fabian
+bateau,3,Francophone_internationale,1094,Bateau,Je suis malade~Serge Lama
+couleurs,2,Francophone_internationale,1095,Couleurs,L'oiseau et l'enfant~Marie Myriam
+guitare,2,Francophone_internationale,1097,Guitare,Rockollection~Laurent Voulzy
+nuit,4,Francophone_internationale,1099,Nuit,Le chemin~Kyo et Sita
+visage,3,Francophone_internationale,1100,Visage,Est-ce que tu m'aimes ?~Gims
+histoire,2,Amour,1102,Histoire,Je t’aime encore (Lara Fabian)~Lara Fabian
+sculptor,2,Amour,1104,Sculptor,Your Song~Elton John
+river,7,Amour,1107,River,Can't Help Falling in Love~Elvis Presley
+grass,2,Amour,1108,Grass,Perfect~Ed Sheeran
+wings,3,Amour,1109,Wings,Because You Loved Me~Céline Dion
+eyes,9,Amour,1112,Eyes,Wonderful Tonight~Eric Clapton
+memories,4,Amour,1113,Memories,I Will Always Love You~Whitney Houston
+dreams,2,Amour,1115,Dreams,My Heart Will Go On~Céline Dion
+smile,7,Amour,1116,Smile,Thinking Out Loud~Ed Sheeran
+lips,2,Amour,1117,Lips,Just the Way You Are~Bruno Mars
+oceans,2,Amour,1118,Oceans,Right Here Waiting~Richard Marx
+moon,3,Amour,1119,Moon,Stand by Me~Ben E. King
+heart,4,Amour,1124,Heart,Amazed~Lonestar
+look,2,Amour,1125,Look,You're Still the One~Shania Twain
+road,3,Amour,1127,Road,Nothing's Gonna Change My Love for You~Glenn Medeiros
+mountain,2,Amour,1128,Mountain,Truly Madly Deeply~Savage Garden
+world,3,Amour,1129,World,When a Man Loves a Woman~Percy Sledge
+soul,2,Amour,1130,Soul,(Everything I Do) I Do It for You~Bryan Adams
+flowers,4,Amour,1131,Flowers,I Just Called to Say I Love You~Stevie Wonder
+morning,4,Amour,1132,Morning,The Power of Love~Céline Dion
+young,3,Amour,1133,Young,Heaven~Bryan Adams
+brave,2,Amour,1134,Brave,A Thousand Years~Christina Perri
+everything,2,Amour,1135,Everything,You Are So Beautiful~Joe Cocker
+forever,3,Amour,1136,Forever,Endless Love~Diana Ross et Lionel Richie
+sable,2,Amour,1137,Sable,Hélène~Roch Voisine
+blessures,2,Amour,1140,Blessures,Tu trouveras~Natasha St-Pier
+voler,2,Amour,1141,Voler,Aimer~Roméo et Juliette
+life,2,Amour,1144,Life,Love Me Tender~Elvis Presley
+monde,2,Amour,1145,Monde,Et si tu n'existais pas~Joe Dassin
+history,2,Amour,1146,History,Wonderful World~Sam Cooke
+prison,2,Amour,1150,Prison,Je t'aime~Lara Fabian
+pain,3,One Hit Wonders,1152,Pain,Tainted Love~Soft Cell
+weekend,2,One Hit Wonders,1154,Weekend,Walking on Sunshine~Katrina and the Waves
+boy,4,One Hit Wonders,1155,Boy,Play That Funky Music~Wild Cherry
+dress,2,One Hit Wonders,1157,Dress,Come On Eileen~Dexys Midnight Runners
+lightning,2,One Hit Wonders,1158,Lightning,Kung Fu Fighting~Carl Douglas
+friend,5,One Hit Wonders,1159,Friend,Spirit in the Sky~Norman Greenbaum
+hills,2,One Hit Wonders,1160,Hills,Seasons in the Sun~Terry Jacks
+night,4,One Hit Wonders,1161,Night,Ring My Bell~Anita Ward
+whiskey,4,One Hit Wonders,1162,Whiskey,Tubthumping~Chumbawamba
+fire,6,One Hit Wonders,1163,Fire,Save Tonight~Eagle-Eye Cherry
+boyfriend,2,One Hit Wonders,1164,Boyfriend,Teenage Dirtbag~Wheatus
+friends,4,One Hit Wonders,1165,Friends,The Safety Dance~Men Without Hats
+dreams,2,One Hit Wonders,1166,Dreams,99 Red Balloons~Nena
+rain,6,One Hit Wonders,1167,Rain,Escape (The Piña Colada Song)~Rupert Holmes
+brother,3,One Hit Wonders,1169,Brother,How Bizarre~OMC
+hill,2,One Hit Wonders,1170,Hill,What's Up?~4 Non Blondes
+lonely,2,One Hit Wonders,1171,Lonely,Somebody That I Used to Know~Gotye et Kimbra
+house,3,One Hit Wonders,1173,House,Blue (Da Ba Dee)~Eiffel 65
+sky,5,One Hit Wonders,1175,Sky,Torn~Natalie Imbruglia
+floor,3,One Hit Wonders,1176,Floor,Kiss Me~Sixpence None the Richer
+smile,7,One Hit Wonders,1177,Smile,Bad Day~Daniel Powter
+guitar,4,One Hit Wonders,1178,Guitar,Hey There Delilah~Plain White T's
+trumpet,3,One Hit Wonders,1179,Trumpet,Mambo No. 5~Lou Bega
+money,10,One Hit Wonders,1181,Money,Bitter Sweet Symphony~The Verve
+family,2,One Hit Wonders,1182,Family,Rude~MAGIC!
+gun,2,One Hit Wonders,1183,Gun,Pumped Up Kicks~Foster the People
+alegria,3,One Hit Wonders,1185,Alegría,Macarena~Los del Río
+song,2,One Hit Wonders,1186,Song,You Light Up My Life~Debby Boone
+walk,3,One Hit Wonders,1188,Walk,I'm Gonna Be (500 Miles)~The Proclaimers
+weather,3,One Hit Wonders,1190,Weather,In the Summertime~Mungo Jerry
+town,5,One Hit Wonders,1191,Town,Cotton Eye Joe~Rednex
+esquina,2,One Hit Wonders,1192,Esquina,Aserejé~Las Ketchup
+dream,4,One Hit Wonders,1196,Dream,You Get What You Give~New Radicals
+doctor,3,One Hit Wonders,1197,Doctor,Turning Japanese~The Vapors
+jungle,7,One Hit Wonders,1199,Jungle,The Lion Sleeps Tonight~The Tokens
+home,3,One Hit Wonders,1200,Home,Closing Time~Semisonic
+menton,2,Folklore québécois,1201,Menton,La ziguezon~La Bottine Souriante
+canards,2,Folklore québécois,1205,Canards,En roulant ma boule~Traditionnel
+ouvrage,2,Folklore québécois,1206,Ouvrage,"Ça va venir, découragez-vous pas~La Bolduc"
+yeux,2,Folklore québécois,1209,Yeux,Vive la Canadienne~Traditionnel
+sabots,2,Folklore québécois,1213,Sabots,En passant par la Lorraine~Traditionnel
+tondons,2,Folklore québécois,1214,Tondons,La laine des moutons~Traditionnel
+cheval,4,Folklore québécois,1223,Cheval,Le bon vin m'endort~La Famille Demers
+monde,2,Folklore québécois,1227,Monde,Le démon sort de l'enfer~La Bottine Souriante
+danser,3,Folklore québécois,1229,Danser,Trinque l'amourette~Traditionnel
+femme,2,Folklore québécois,1230,Femme,La banqueroute~La Bottine Souriante
+chemin,2,Folklore québécois,1231,Chemin,Les agents d'assurance~La Bolduc
+nuit,4,Folklore québécois,1232,Nuit,Les cinq jumelles~La Bolduc
+bouteilles,2,Folklore québécois,1244,Bouteilles,Chevaliers de la Table ronde~Traditionnel
+maison,2,Folklore québécois,1246,Maison,J'entends le moulin~Traditionnel
+robe,2,Folklore québécois,1247,Robe,La bastringue~Traditionnel
+diamants,2,Folklore québécois,1250,Diamants,V'là l'bon vent~Traditionnel
+weather,3,"Été, camping et vacances",1255,Weather,In the Summertime~Mungo Jerry
+tattoo,3,"Été, camping et vacances",1256,Tattoo,Margaritaville~Jimmy Buffett
+sand,2,"Été, camping et vacances",1257,Sand,Kokomo~The Beach Boys
+whiskey,4,"Été, camping et vacances",1258,Whiskey,All Summer Long~Kid Rock
+taxi,3,"Été, camping et vacances",1260,Taxi,Party in the U.S.A.~Miley Cyrus
+good,2,"Été, camping et vacances",1261,Good,Walking on Sunshine~Katrina and the Waves
+danser,3,"Été, camping et vacances",1262,Danser,Les sunlights des tropiques~Gilbert Montagné
+rain,6,"Été, camping et vacances",1263,Rain,Escape (The Piña Colada Song)~Rupert Holmes
+sand,2,"Été, camping et vacances",1266,Sand,Toes~Zac Brown Band
+shoes,7,"Été, camping et vacances",1269,Shoes,Footloose~Kenny Loggins
+cuello,2,"Été, camping et vacances",1270,Cuello,Despacito~Luis Fonsi et Daddy Yankee
+road,3,"Été, camping et vacances",1271,Road,Life Is a Highway~Tom Cochrane
+bouteilles,2,"Été, camping et vacances",1273,Bouteilles,Le shack à Hector~Les Cowboys Fringants
+phone,3,"Été, camping et vacances",1274,Phone,Good Time~Owl City et Carly Rae Jepsen
+laughter,4,"Été, camping et vacances",1276,Laughter,Celebration~Kool & the Gang
+father,3,"Été, camping et vacances",1278,Father,The Nights~Avicii
+money,10,"Été, camping et vacances",1279,Money,I Gotta Feeling~The Black Eyed Peas
+temps,2,"Été, camping et vacances",1281,Temps,Le Sud~Nino Ferrer
+cuerpo,4,"Été, camping et vacances",1285,Cuerpo,Bailando~Enrique Iglesias
+sun,2,"Été, camping et vacances",1286,Sun,Mr. Blue Sky~Electric Light Orchestra
+avion,3,"Été, camping et vacances",1288,Avion,On va s'aimer~Gilbert Montagné
+mano,3,"Été, camping et vacances",1289,Mano,Danza Kuduro~Don Omar et Lucenzo
+smile,7,"Été, camping et vacances",1291,Smile,Sunny~Boney M.
+doorstep,2,"Été, camping et vacances",1292,Doorstep,Three Little Birds~Bob Marley
+streets,2,"Été, camping et vacances",1294,Streets,Cruel Summer~Bananarama
+town,5,"Été, camping et vacances",1296,Town,I Get Around~The Beach Boys
+friend,5,"Été, camping et vacances",1298,Friend,Soak Up the Sun~Sheryl Crow
+foret,2,"Été, camping et vacances",1300,Forêt,Le lundi au soleil~Claude François
+cocotiers,3,Chansons humoristiques,1302,Cocotiers,Hawaïenne~Les Trois Accords
+moteur,2,Chansons humoristiques,1304,Moteur,J'aime ta grand-mère~Les Trois Accords
+ouvrage,2,Chansons humoristiques,1305,Ouvrage,"Ça va venir, découragez-vous pas~La Bolduc"
+cuisine,2,Chansons humoristiques,1308,Cuisine,Le Téléfon~Nino Ferrer
+dauphins,2,Chansons humoristiques,1309,Dauphins,Tout nu sur la plage~Les Trois Accords
+prairie,3,Chansons humoristiques,1311,Prairie,Saskatchewan~Les Trois Accords
+tree,2,Chansons humoristiques,1316,Tree,The Lumberjack Song~Monty Python
+nuit,4,Chansons humoristiques,1321,Nuit,Les cinq jumelles~La Bolduc
+village,3,Chansons humoristiques,1325,Village,Juanita Banana~Henri Salvador
+boy,4,Chansons humoristiques,1332,Boy,The Saga Begins~Weird Al Yankovic
+jungle,7,Chansons humoristiques,1333,Jungle,Le lion est mort ce soir~Henri Salvador
+chaussettes,2,Chansons humoristiques,1335,Chaussettes,La maman des poissons~Boby Lapointe
+cheval,4,Chansons humoristiques,1336,Cheval,Zorro est arrivé~Henri Salvador
+genoux,2,Chansons humoristiques,1337,Genoux,Je n'suis pas bien portant~Gaston Ouvrard
+roulotte,2,Chansons humoristiques,1342,Roulotte,Camping Ste-Germaine~Les Cowboys Fringants
+window,2,Chansons humoristiques,1345,Window,Another One Rides the Bus~Weird Al Yankovic
+cuello,2,"Latino, salsa et reggaeton",1351,Cuello,Despacito~Luis Fonsi et Daddy Yankee
+cuerpo,4,"Latino, salsa et reggaeton",1352,Cuerpo,Bailando~Enrique Iglesias
+lluvia,2,"Latino, salsa et reggaeton",1353,Lluvia,Vivir mi vida~Marc Anthony
+labios,2,"Latino, salsa et reggaeton",1354,Labios,Suavemente~Elvis Crespo
+pez,2,"Latino, salsa et reggaeton",1355,Pez,Burbujas de amor~Juan Luis Guerra
+alma,2,"Latino, salsa et reggaeton",1356,Alma,La camisa negra~Juanes
+madre,2,"Latino, salsa et reggaeton",1357,Madre,A Dios le pido~Juanes
+motores,2,"Latino, salsa et reggaeton",1362,Motores,Gasolina~Daddy Yankee
+mano,3,"Latino, salsa et reggaeton",1363,Mano,Danza Kuduro~Don Omar et Lucenzo
+vallenato,2,"Latino, salsa et reggaeton",1365,Vallenato,La bicicleta~Carlos Vives et Shakira
+alegria,3,"Latino, salsa et reggaeton",1367,Alegría,Macarena~Los del Río
+distancia,2,"Latino, salsa et reggaeton",1368,Distancia,Fotografía~Juanes et Nelly Furtado
+avion,3,"Latino, salsa et reggaeton",1371,Avión,Tití me preguntó~Bad Bunny
+noche,2,"Latino, salsa et reggaeton",1375,Noche,Dile~Don Omar
+esquina,2,"Latino, salsa et reggaeton",1377,Esquina,Pedro Navaja~Rubén Blades
+rumba,2,"Latino, salsa et reggaeton",1378,Rumba,Quimbara~Celia Cruz
+bendicion,2,"Latino, salsa et reggaeton",1381,Bendición,Valió la pena~Marc Anthony
+luna,2,"Latino, salsa et reggaeton",1388,Luna,Aserejé~Las Ketchup
+corazon,2,"Latino, salsa et reggaeton",1397,Corazón,Llorarás~Oscar D'León
+miroir,3,Rock québécois,1403,Miroir,Pour un instant~Harmonium
+cigarette,2,Rock québécois,1405,Cigarette,1990~Jean Leloup
+planete,2,Rock québécois,1407,Planète,Plus rien~Les Cowboys Fringants
+visage,3,Rock québécois,1408,Visage,Tassez-vous de d'là~Les Colocs
+minuit,2,Rock québécois,1409,Minuit,Les yeux du cœur~Gerry Boulet
+biere,2,Rock québécois,1417,Bière,Le shack à Hector~Les Cowboys Fringants
+genoux,2,Rock québécois,1418,Genoux,N'importe quoi~Éric Lapointe
+souliers,2,Rock québécois,1425,Souliers,Terre promise~Éric Lapointe
+barrieres,2,Rock québécois,1429,Barrières,Emmène-moi~Marie-Mai
+militaire,2,Rock québécois,1431,Militaire,I Lost My Baby~Jean Leloup
+prairie,3,Rock québécois,1432,Prairie,Saskatchewan~Les Trois Accords
+moteur,2,Rock québécois,1433,Moteur,J'aime ta grand-mère~Les Trois Accords
+roulotte,2,Rock québécois,1435,Roulotte,Camping Ste-Germaine~Les Cowboys Fringants
+dauphins,2,Rock québécois,1436,Dauphins,Tout nu sur la plage~Les Trois Accords
+foret,2,Rock québécois,1437,Forêt,Le dôme~Jean Leloup
+sang,2,Rock québécois,1439,Sang,"D'l'amour, j'en veux pus~Éric Lapointe"
+policiers,2,Rock québécois,1440,Policiers,La manifestation~Les Cowboys Fringants
+corps,2,Rock québécois,1442,Corps,L'amour existe encore~Éric Lapointe
+planete,2,Rock québécois,1443,Planète,Promenade sur Mars~Offenbach
+cheveux,2,Rock québécois,1444,Cheveux,La vie est laide~Jean Leloup
+pierre,3,Rock québécois,1445,Pierre,C'est moi~Marie-Mai
+radio,6,Rock québécois,1447,Radio,Je rêve à Rio~Robert Charlebois
+voix,3,Duos musicaux,1452,Voix,Je te donne~Jean-Jacques Goldman et Michael Jones
+caramels,3,Duos musicaux,1453,Caramels,"Paroles, paroles~Dalida et Alain Delon"
+honey,2,Duos musicaux,1455,Honey,Don't Go Breaking My Heart~Elton John et Kiki Dee
+eyes,9,Duos musicaux,1456,Eyes,Endless Love~Diana Ross et Lionel Richie
+mensonges,2,Duos musicaux,1457,Mensonges,Le chemin~Kyo et Sita
+mountains,3,Duos musicaux,1458,Mountains,Up Where We Belong~Joe Cocker et Jennifer Warnes
+river,7,Duos musicaux,1459,River,I Knew You Were Waiting (For Me)~Aretha Franklin et George Michael
+stars,4,Duos musicaux,1460,Stars,Just Give Me a Reason~Pink et Nate Ruess
+blessures,2,Duos musicaux,1461,Blessures,Tu trouveras~Natasha St-Pier et Pascal Obispo
+lover,2,Duos musicaux,1462,Lover,Islands in the Stream~Kenny Rogers et Dolly Parton
+ocean,5,Duos musicaux,1463,Ocean,Lucky~Jason Mraz et Colbie Caillat
+hands,2,Duos musicaux,1464,Hands,Rewrite the Stars~Zac Efron et Zendaya
+crazy,4,Duos musicaux,1471,Crazy,Dilemma~Nelly et Kelly Rowland
+window,2,Duos musicaux,1475,Window,Love the Way You Lie~Eminem et Rihanna
+whiskey,4,Duos musicaux,1476,Whiskey,Picture~Kid Rock et Sheryl Crow
+pride,2,Duos musicaux,1478,Pride,Say Something~A Great Big World et Christina Aguilera
+rain,6,Duos musicaux,1479,Rain,Umbrella~Rihanna et Jay-Z
+door,5,Duos musicaux,1480,Door,Stuck with U~Ariana Grande et Justin Bieber
+shoes,7,Duos musicaux,1481,Shoes,Crazy in Love~Beyoncé et Jay-Z
+voler,2,Duos musicaux,1483,Voler,Aimer~Damien Sargue et Cécilia Cara
+streets,2,Duos musicaux,1487,Streets,Under Pressure~Queen et David Bowie
+trees,2,Duos musicaux,1489,Trees,Don't Give Up~Peter Gabriel et Kate Bush
+soleil,3,Duos musicaux,1491,Soleil,Qu'est-ce que t'es belle~Marc Lavoine et Catherine Ringer
+lonely,2,Duos musicaux,1493,Lonely,We've Got Tonight~Kenny Rogers et Sheena Easton
+midnight,4,Duos musicaux,1496,Midnight,"Tonight, I Celebrate My Love~Peabo Bryson et Roberta Flack"
+hotel,2,Duos musicaux,1500,Hotel,Separate Lives~Phil Collins et Marilyn Martin
+band,2,Souvenirs d'école et d'adolescence,1501,Band,Summer of '69~Bryan Adams
+venus,3,Souvenirs d'école et d'adolescence,1503,Venus,The Final Countdown~Europe
+smile,7,Souvenirs d'école et d'adolescence,1504,Smile,Sweet Child o' Mine~Guns N' Roses
+midnight,4,Souvenirs d'école et d'adolescence,1506,Midnight,Thriller~Michael Jackson
+mother,4,Souvenirs d'école et d'adolescence,1507,Mother,Girls Just Want to Have Fun~Cyndi Lauper
+wilderness,2,Souvenirs d'école et d'adolescence,1508,Wilderness,Like a Virgin~Madonna
+body,2,Souvenirs d'école et d'adolescence,1510,Body,Everybody (Backstreet's Back)~Backstreet Boys
+friends,4,Souvenirs d'école et d'adolescence,1511,Friends,Wannabe~Spice Girls
+innocent,2,Souvenirs d'école et d'adolescence,1513,Innocent,Oops!... I Did It Again~Britney Spears
+ballet,2,Souvenirs d'école et d'adolescence,1515,Ballet,Sk8er Boi~Avril Lavigne
+fool,4,Souvenirs d'école et d'adolescence,1517,Fool,Bye Bye Bye~NSYNC
+clock,3,Souvenirs d'école et d'adolescence,1519,Clock,In the End~Linkin Park
+shadow,3,Souvenirs d'école et d'adolescence,1523,Shadow,Boulevard of Broken Dreams~Green Day
+flower,2,Souvenirs d'école et d'adolescence,1525,Flower,MMMBop~Hanson
+mazel,2,Souvenirs d'école et d'adolescence,1527,Mazel,I Gotta Feeling~The Black Eyed Peas
+taxi,3,Souvenirs d'école et d'adolescence,1528,Taxi,Party in the U.S.A.~Miley Cyrus
+barrieres,2,Souvenirs d'école et d'adolescence,1530,Barrières,Emmène-moi~Marie-Mai
+militaire,2,Souvenirs d'école et d'adolescence,1531,Militaire,I Lost My Baby~Jean Leloup
+sable,2,Souvenirs d'école et d'adolescence,1532,Sable,Hélène~Roch Voisine
+cocotiers,3,Souvenirs d'école et d'adolescence,1535,Cocotiers,Hawaïenne~Les Trois Accords
+prairie,3,Souvenirs d'école et d'adolescence,1536,Prairie,Saskatchewan~Les Trois Accords
+cigarette,2,Souvenirs d'école et d'adolescence,1538,Cigarette,1990~Jean Leloup
+flowers,4,Souvenirs d'école et d'adolescence,1539,Flowers,I Just Called to Say I Love You~Stevie Wonder
+morning,4,Souvenirs d'école et d'adolescence,1540,Morning,The Power of Love~Jennifer Rush
+freedom,4,Souvenirs d'école et d'adolescence,1544,Freedom,Everybody Wants to Rule the World~Tears for Fears
+music,5,Souvenirs d'école et d'adolescence,1546,Music,Into the Groove~Madonna
+shoes,7,Souvenirs d'école et d'adolescence,1547,Shoes,Footloose~Kenny Loggins
+girl,5,Souvenirs d'école et d'adolescence,1548,Girl,The Rock Show~Blink-182
+paranoid,2,Souvenirs d'école et d'adolescence,1549,Paranoid,Basket Case~Green Day
+candle,2,Souvenirs d'école et d'adolescence,1550,Candle,November Rain~Guns N' Roses
+dad,2,Mariage et piste de danse,1551,Dad,Perfect~Ed Sheeran
+curves,2,Mariage et piste de danse,1552,Curves,All of Me~John Legend
+river,7,Mariage et piste de danse,1553,River,Can't Help Falling in Love~Elvis Presley
+eyes,9,Mariage et piste de danse,1554,Eyes,Wonderful Tonight~Eric Clapton
+wings,3,Mariage et piste de danse,1558,Wings,Because You Loved Me~Céline Dion
+young,3,Mariage et piste de danse,1559,Young,YMCA~Village People
+reason,2,Mariage et piste de danse,1560,Reason,From This Moment On~Shania Twain et Bryan White
+shoes,7,Mariage et piste de danse,1561,Shoes,Footloose~Kenny Loggins
+dance,3,Mariage et piste de danse,1562,Dance,Le Freak~Chic
+walk,3,Mariage et piste de danse,1565,Walk,Stayin' Alive~Bee Gees
+laughter,4,Mariage et piste de danse,1567,Laughter,Celebration~Kool & the Gang
+dream,4,Mariage et piste de danse,1569,Dream,At Last~Etta James
+smile,7,Mariage et piste de danse,1570,Smile,Thinking Out Loud~Ed Sheeran
+dress,2,Mariage et piste de danse,1572,Dress,Shut Up and Dance~WALK THE MOON
+sculptor,2,Mariage et piste de danse,1574,Sculptor,Your Song~Elton John
+brave,2,Mariage et piste de danse,1575,Brave,A Thousand Years~Christina Perri
+terre,2,Mariage et piste de danse,1576,Terre,Dégénérations~Mes Aïeux
+danser,3,Mariage et piste de danse,1577,Danser,Les sunlights des tropiques~Gilbert Montagné
+trumpet,3,Mariage et piste de danse,1579,Trumpet,Mambo No. 5~Lou Bega
+money,10,Mariage et piste de danse,1580,Money,I Gotta Feeling~The Black Eyed Peas
+fool,4,Mariage et piste de danse,1581,Fool,"Signed, Sealed, Delivered (I'm Yours)~Stevie Wonder"
+back,2,Mariage et piste de danse,1582,Back,You Should Be Dancing~Bee Gees
+phone,3,Mariage et piste de danse,1584,Phone,Hot Stuff~Donna Summer
+cuerpo,4,Mariage et piste de danse,1585,Cuerpo,Macarena~Los del Río
+look,2,Mariage et piste de danse,1586,Look,You're Still the One~Shania Twain
+pocket,2,Mariage et piste de danse,1587,Pocket,Can't Stop the Feeling!~Justin Timberlake
+memories,4,Mariage et piste de danse,1588,Memories,I Will Always Love You~Whitney Houston
+oceans,2,Mariage et piste de danse,1589,Oceans,Right Here Waiting~Richard Marx
+moon,3,Mariage et piste de danse,1590,Moon,Stand by Me~Ben E. King
+truth,3,Mariage et piste de danse,1593,Truth,(I've Had) The Time of My Life~Bill Medley et Jennifer Warnes
+town,5,Mariage et piste de danse,1595,Town,Cotton Eye Joe~Rednex
+forever,3,Mariage et piste de danse,1599,Forever,Endless Love~Diana Ross et Lionel Richie
+tours,2,Mariage et piste de danse,1600,Tours,Je l'aime à mourir~Francis Cabrel
+friends,4,Voyage et road trip,1603,Friends,On the Road Again~Willie Nelson
+trees,2,Voyage et road trip,1605,Trees,"Take Me Home, Country Roads~John Denver"
+city,3,Voyage et road trip,1606,City,Fast Car~Tracy Chapman
+highway,3,Voyage et road trip,1608,Highway,Born to Be Wild~Steppenwolf
+baby,4,Voyage et road trip,1610,Baby,Drive My Car~The Beatles
+freedom,4,Voyage et road trip,1611,Freedom,Me and Bobby McGee~Janis Joplin
+paradise,2,Voyage et road trip,1612,Paradise,Life Is a Highway~Tom Cochrane
+ocean,5,Voyage et road trip,1616,Ocean,Surfin’ USA~The Beach Boys
+train,3,Voyage et road trip,1617,Train,Folsom Prison Blues~Johnny Cash
+people,2,Voyage et road trip,1618,People,Don't Stop Believin’~Journey
+river,7,Voyage et road trip,1619,River,Proud Mary~Creedence Clearwater Revival
+woman,3,Voyage et road trip,1620,Woman,Hit the Road Jack~Ray Charles
+bateau,3,Voyage et road trip,1623,Bateau,Partir~Julien Clerc
+sourire,2,Voyage et road trip,1626,Sourire,Les Champs-Élysées~Joe Dassin
+chaussettes,2,Voyage et road trip,1627,Chaussettes,La Valise~Dorothée
+taxi,3,Voyage et road trip,1680,Taxi,Party in the U.S.A.~Miley Cyrus
+bistrot,2,Voyage et road trip,1681,Bistrot,Dès que le vent soufflera~Renaud
+enfants,2,Voyage et road trip,1682,Enfants,Le Sud~Nino Ferrer
+sky,5,Voyage et road trip,1683,Sky,Fly Away~Lenny Kravitz
+shoes,7,Voyage et road trip,1684,Shoes,Walking in Memphis~Marc Cohn
+bus,2,Voyage et road trip,1687,Bus,Ramblin' Man~The Allman Brothers Band
+sunshine,2,Voyage et road trip,1689,Sunshine,Ventura Highway~America
+water,3,Voyage et road trip,1690,Water,Going Up the Country~Canned Heat
+dust,2,Voyage et road trip,1691,Dust,I've Been Everywhere~Johnny Cash
+dream,4,Voyage et road trip,1692,Dream,Born to Run~Bruce Springsteen
+home,3,Voyage et road trip,1693,Home,Jet Airliner~Steve Miller Band
+radio,6,Voyage et road trip,1694,Radio,Thunder Road~Bruce Springsteen
+fire,6,Voyage et road trip,1695,Fire,Rocky Mountain High~John Denver
+stranger,2,Voyage et road trip,1696,Stranger,Everyday Is a Winding Road~Sheryl Crow
+girl,5,Voyage et road trip,1697,Girl,Ticket to Ride~The Beatles
+door,5,Voyage et road trip,1698,Door,I'm Gonna Be (500 Miles)~The Proclaimers
+town,5,Voyage et road trip,1700,Town,King of the Road~Roger Miller
+sunshine,2,"Soul, funk et R&B",1630,Sunshine,My Girl~The Temptations
+moon,3,"Soul, funk et R&B",1631,Moon,Stand by Me~Ben E. King
+river,7,"Soul, funk et R&B",1634,River,A Change Is Gonna Come~Sam Cooke
+money,10,"Soul, funk et R&B",1635,Money,Respect~Aretha Franklin
+beautiful,2,"Soul, funk et R&B",1640,Beautiful,Just the Way You Are~Bruno Mars
+eyes,9,"Soul, funk et R&B",1642,Eyes,Thriller~Michael Jackson
+rain,6,"Soul, funk et R&B",1643,Rain,Umbrella~Rihanna
+sing,2,"Soul, funk et R&B",1644,Sing,We Are Family~Sister Sledge
+memories,4,"Soul, funk et R&B",1645,Memories,I Will Always Love You~Whitney Houston
+hollywood,2,"Soul, funk et R&B",1646,Hollywood,Uptown Funk~Mark Ronson et Bruno Mars
+sunday,2,"Soul, funk et R&B",1648,Sunday,Easy~Commodores
+brother,3,"Soul, funk et R&B",1649,Brother,What's Going On~Marvin Gaye
+club,2,"Soul, funk et R&B",1650,Club,Yeah!~Usher
+world,3,"Soul, funk et R&B",1652,World,All of Me~John Legend
+rainbow,3,"Soul, funk et R&B",1654,Rainbow,Waterfalls~TLC
+wind,2,"Soul, funk et R&B",1655,Wind,Ain't No Mountain High Enough~Marvin Gaye et Tammi Terrell
+stars,4,"Soul, funk et R&B",1657,Stars,Ain't Nobody~Chaka Khan
+love,4,"Soul, funk et R&B",1658,Love,Upside Down~Diana Ross
+fiesta,2,"Soul, funk et R&B",1659,Fiesta,All Night Long~Lionel Richie
+freedom,4,"Soul, funk et R&B",1660,Freedom,Think~Aretha Franklin
+fool,4,"Soul, funk et R&B",1662,Fool,"Signed, Sealed, Delivered~Stevie Wonder"
+school,3,"Soul, funk et R&B",1666,School,ABC~The Jackson 5
+fear,2,"Soul, funk et R&B",1667,Fear,I'm Coming Out~Diana Ross
+music,5,"Soul, funk et R&B",1668,Music,Sir Duke~Stevie Wonder
+clock,3,"Soul, funk et R&B",1670,Clock,I Wanna Dance with Somebody~Whitney Houston
+everything,2,"Soul, funk et R&B",1673,Everything,No One~Alicia Keys
+car,2,"Soul, funk et R&B",1674,Car,"Bills, Bills, Bills~Destiny's Child"
+midnight,4,"Soul, funk et R&B",1675,Midnight,"Boogie Wonderland~Earth, Wind & Fire"
+laughter,4,"Soul, funk et R&B",1676,Laughter,Celebration~Kool & the Gang
+friends,4,"Soul, funk et R&B",1677,Friends,Good Times~Chic
+heaven,2,"Soul, funk et R&B",1679,Heaven,One Sweet Day~Mariah Carey et Boyz II Men
+rain,6,Reggae et musique des îles,1701,Rain,I Can See Clearly Now~Jimmy Cliff
+eyes,9,Reggae et musique des îles,1702,Eyes,Sweat (A La La La La Long)~Inner Circle
+sad,2,Reggae et musique des îles,1703,Sad,Red Red Wine~UB40
+doorstep,2,Reggae et musique des îles,1706,Doorstep,Three Little Birds~Bob Marley
+children,2,Reggae et musique des îles,1707,Children,One Love~Bob Marley
+darkness,3,Reggae et musique des îles,1708,Darkness,Could You Be Loved~Bob Marley
+fire,6,Reggae et musique des îles,1710,Fire,Stir It Up~Bob Marley
+mother,4,Reggae et musique des îles,1711,Mother,Bad Boys~Inner Circle
+stars,4,Reggae et musique des îles,1712,Stars,Kingston Town~UB40
+sun,2,Reggae et musique des îles,1716,Sun,The Harder They Come~Jimmy Cliff
+river,7,Reggae et musique des îles,1718,River,Can't Help Falling in Love~UB40
+hand,2,Reggae et musique des îles,1721,Hand,Here I Am (Come and Take Me)~UB40
+party,4,Reggae et musique des îles,1722,Party,Who Let the Dogs Out~Baha Men
+girl,5,Reggae et musique des îles,1725,Girl,Jamaica Farewell~Harry Belafonte
+justice,2,Reggae et musique des îles,1728,Justice,Equal Rights~Peter Tosh
+street,4,Reggae et musique des îles,1729,Street,Electric Avenue~Eddy Grant
+trouble,2,Reggae et musique des îles,1730,Trouble,"Don't Worry, Be Happy~Bobby McFerrin"
+ocean,5,Reggae et musique des îles,1731,Ocean,007 (Shanty Town)~Desmond Dekker & The Aces
+flowers,4,Reggae et musique des îles,1732,Flowers,Games People Play~Inner Circle
+gold,2,Reggae et musique des îles,1734,Gold,Jamming~Bob Marley
+boy,4,Reggae et musique des îles,1736,Boy,"Wonderful World, Beautiful People~Jimmy Cliff"
+guitar,4,Reggae et musique des îles,1738,Guitar,Johnny B. Goode~Peter Tosh
+letter,3,Reggae et musique des îles,1739,Letter,Vietnam~Jimmy Cliff
+money,10,Reggae et musique des îles,1741,Money,Like Glue~Sean Paul
+smile,7,Reggae et musique des îles,1743,Smile,Wild World~Maxi Priest
+summer,2,Reggae et musique des îles,1744,Summer,Waiting in Vain~Bob Marley
+heaven,2,Reggae et musique des îles,1747,Heaven,"Get Up, Stand Up~Bob Marley"
+air,2,Reggae et musique des îles,1750,Air,Natural Mystic~Bob Marley
+paranoid,2,Punk et pop punk,1751,Paranoid,Basket Case~Green Day
+night,4,Punk et pop punk,1752,Night,I'm Just a Kid~Simple Plan
+ballet,2,Punk et pop punk,1753,Ballet,Sk8er Boi~Avril Lavigne
+trouble,2,Punk et pop punk,1754,Trouble,Should I Stay or Should I Go~The Clash
+shadow,3,Punk et pop punk,1756,Shadow,Boulevard of Broken Dreams~Green Day
+tattoo,3,Punk et pop punk,1757,Tattoo,Pretty Fly (For a White Guy)~The Offspring
+head,2,Punk et pop punk,1758,Head,In Too Deep~Sum 41
+radio,6,Punk et pop punk,1759,Radio,Welcome to My Life~Simple Plan
+dad,2,Punk et pop punk,1761,Dad,Perfect~Simple Plan
+school,3,Punk et pop punk,1762,School,Fat Lip~Sum 41
+flag,2,Punk et pop punk,1763,Flag,Holiday~Green Day
+street,4,Punk et pop punk,1764,Street,The Kids Aren't Alright~The Offspring
+money,10,Punk et pop punk,1766,Money,Why Don't You Get a Job?~The Offspring
+clock,3,Punk et pop punk,1771,Clock,Misery Business~Paramore
+back,2,Punk et pop punk,1772,Back,Blitzkrieg Bop~Ramones
+room,2,Punk et pop punk,1774,Room,Adam's Song~Blink-182
+ice,2,Punk et pop punk,1776,Ice,London Calling~The Clash
+memories,4,Punk et pop punk,1779,Memories,My Happy Ending~Avril Lavigne
+father,3,Punk et pop punk,1780,Father,Welcome to the Black Parade~My Chemical Romance
+door,5,Punk et pop punk,1782,Door,Self Esteem~The Offspring
+heart,4,Punk et pop punk,1783,Heart,That's What You Get~Paramore
+angel,2,Punk et pop punk,1784,Angel,I Miss You~Blink-182
+bus,2,Punk et pop punk,1785,Bus,Rockaway Beach~Ramones
+words,2,Punk et pop punk,1789,Words,Pieces~Sum 41
+eyes,9,Punk et pop punk,1790,Eyes,Crushcrushcrush~Paramore
+discotheque,2,Punk et pop punk,1791,Discotheque,Sheena Is a Punk Rocker~Ramones
+crazy,4,Punk et pop punk,1792,Crazy,What the Hell~Avril Lavigne
+time,4,Punk et pop punk,1793,Time,Motivation~Sum 41
+bed,4,Punk et pop punk,1794,Bed,"Dance, Dance~Fall Out Boy"
+truth,3,Punk et pop punk,1795,Truth,Decode~Paramore
+friend,5,Punk et pop punk,1797,Friend,Dammit~Blink-182
+letter,3,Punk et pop punk,1798,Letter,I'd Do Anything~Simple Plan
+mind,3,Punk et pop punk,1799,Mind,Want You Bad~The Offspring
+lights,2,Rock alternatif et grunge,1801,Lights,Smells Like Teen Spirit~Nirvana
+angel,2,Rock alternatif et grunge,1803,Angel,Creep~Radiohead
+sky,5,Rock alternatif et grunge,1805,Sky,Learn to Fly~Foo Fighters
+rain,6,Rock alternatif et grunge,1806,Rain,Black Hole Sun~Soundgarden
+friend,5,Rock alternatif et grunge,1807,Friend,Come as You Are~Nirvana
+forever,3,Rock alternatif et grunge,1810,Forever,Everlong~Foo Fighters
+radio,6,Rock alternatif et grunge,1811,Radio,Karma Police~Radiohead
+night,4,Rock alternatif et grunge,1812,Night,Everybody Hurts~R.E.M.
+hand,2,Rock alternatif et grunge,1813,Hand,Linger~The Cranberries
+street,4,Rock alternatif et grunge,1816,Street,1979~The Smashing Pumpkins
+city,3,Rock alternatif et grunge,1819,City,"Tonight, Tonight~The Smashing Pumpkins"
+pain,3,Rock alternatif et grunge,1820,Pain,Best of You~Foo Fighters
+life,2,Rock alternatif et grunge,1821,Life,Dreams~The Cranberries
+feet,2,Rock alternatif et grunge,1822,Feet,Where Is My Mind?~Pixies
+money,10,Rock alternatif et grunge,1825,Money,Bitter Sweet Symphony~The Verve
+head,2,Rock alternatif et grunge,1826,Head,High and Dry~Radiohead
+fear,2,Rock alternatif et grunge,1827,Fear,Glycerine~Bush
+love,4,Rock alternatif et grunge,1828,Love,Under the Bridge~Red Hot Chili Peppers
+mother,4,Rock alternatif et grunge,1830,Mother,Ode to My Family~The Cranberries
+house,3,Rock alternatif et grunge,1831,House,Like a Stone~Audioslave
+fire,6,Rock alternatif et grunge,1832,Fire,The One I Love~R.E.M.
+hollywood,2,Rock alternatif et grunge,1833,Hollywood,Californication~Red Hot Chili Peppers
+soul,2,Rock alternatif et grunge,1835,Soul,Don't Look Back in Anger~Oasis
+rhythm,3,Rock alternatif et grunge,1837,Rhythm,Spoonman~Soundgarden
+green,2,Rock alternatif et grunge,1838,Green,Fake Plastic Trees~Radiohead
+people,2,Rock alternatif et grunge,1841,People,Champagne Supernova~Oasis
+boyfriend,2,Rock alternatif et grunge,1843,Boyfriend,Somebody Told Me~The Killers
+floor,3,Rock alternatif et grunge,1846,Floor,Just~Radiohead
+sheets,2,Rock alternatif et grunge,1847,Sheets,Black~Pearl Jam
+weather,3,Rock alternatif et grunge,1848,Weather,In Bloom~Nirvana
+morning,4,hardmetal,1855,Morning,Rock You Like a Hurricane~Scorpions
+mirror,2,hardmetal,1856,Mirror,Dream On~Aerosmith
+ticket,2,hardmetal,1857,Ticket,Highway to Hell~AC/DC
+trust,2,hardmetal,1858,Trust,Nothing Else Matters~Metallica
+smile,7,hardmetal,1860,Smile,You Give Love a Bad Name~Bon Jovi
+children,2,hardmetal,1861,Children,Wind of Change~Scorpions
+school,3,hardmetal,1862,School,Walk This Way~Aerosmith
+highway,3,hardmetal,1867,Highway,It's My Life~Bon Jovi
+time,4,hardmetal,1868,Time,Still Loving You~Scorpions
+venus,3,hardmetal,1869,Venus,The Final Countdown~Europe
+steel,2,hardmetal,1870,Steel,Iron Man~Black Sabbath
+candle,2,hardmetal,1872,Candle,November Rain~Guns N' Roses
+cowboy,2,hardmetal,1873,Cowboy,Wanted Dead or Alive~Bon Jovi
+tonight,3,hardmetal,1875,Tonight,I Was Made for Lovin' You~Kiss
+fire,6,hardmetal,1876,Fire,Smoke on the Water~Deep Purple
+girl,5,hardmetal,1877,Girl,Crazy~Aerosmith
+love,4,hardmetal,1878,Love,Pour Some Sugar on Me~Def Leppard
+eyes,9,hardmetal,1880,Eyes,Ace of Spades~Motörhead
+darkness,3,hardmetal,1881,Darkness,One~Metallica
+blood,2,hardmetal,1884,Blood,Poison~Alice Cooper
+radio,6,hardmetal,1886,Radio,Detroit Rock City~Kiss
+boy,4,hardmetal,1888,Boy,The Unforgiven~Metallica
+lightning,2,hardmetal,1889,Lightning,Hells Bells~AC/DC
+woman,3,hardmetal,1891,Woman,Patience~Guns N' Roses
+doctor,3,hardmetal,1892,Doctor,Bad Medicine~Bon Jovi
+car,2,hardmetal,1894,Car,Highway Star~Deep Purple
+party,4,hardmetal,1896,Party,Rock and Roll All Nite~Kiss
+honey,2,hardmetal,1898,Honey,Whole Lotta Love~Led Zeppelin
+freedom,4,hardmetal,1899,Freedom,Run to the Hills~Iron Maiden
+cuerpo,4,Musique latine,1903,Cuerpo,Bailando~Enrique Iglesias
+motores,2,Musique latine,1904,Motores,Gasolina~Daddy Yankee
+lluvia,2,Musique latine,1905,Lluvia,Vivir Mi Vida~Marc Anthony
+dance,3,Musique latine,1906,Dance,Hips Don't Lie~Shakira et Wyclef Jean
+alegria,3,Musique latine,1908,Alegría,Macarena~Los del Río
+ocean,5,Musique latine,1909,Ocean,Smooth~Santana et Rob Thomas
+rhythm,3,Musique latine,1910,Rhythm,Conga~Miami Sound Machine
+music,5,Musique latine,1912,Music,Let's Get Loud~Jennifer Lopez
+fire,6,Musique latine,1913,Fire,Dai Dai~Shakira et Burna Boy
+flower,2,Musique latine,1914,Flower,She Bangs~Ricky Martin
+alma,2,Musique latine,1915,Alma,La Camisa Negra~Juanes
+madre,2,Musique latine,1916,Madre,A Dios le Pido~Juanes
+bendicion,2,Musique latine,1918,Bendición,Valió la Pena~Marc Anthony
+bed,4,Musique latine,1919,Bed,Rhythm Is Gonna Get You~Gloria Estefan
+guitar,4,Musique latine,1921,Guitar,Maria Maria~Santana
+mountains,3,Musique latine,1923,Mountains,"Whenever, Wherever~Shakira"
+mano,3,Musique latine,1925,Mano,Danza Kuduro~Don Omar et Lucenzo
+pez,2,Musique latine,1926,Pez,Burbujas de Amor~Juan Luis Guerra
+luna,2,Musique latine,1929,Luna,Aserejé~Las Ketchup
+corazon,2,Musique latine,1931,Corazón,Bidi Bidi Bom Bom~Selena
+labios,2,Musique latine,1933,Labios,Ahora Quién~Marc Anthony
+rumba,2,Musique latine,1937,Rumba,Quimbara~Celia Cruz
+avion,3,Musique latine,1938,Avión,Tití Me Preguntó~Bad Bunny
+noche,2,Musique latine,1939,Noche,Súbeme la Radio~Enrique Iglesias
+vallenato,2,Musique latine,1941,Vallenato,La Bicicleta~Carlos Vives et Shakira
+tonight,3,Musique latine,1942,Tonight,Give Me Everything~Pitbull
+distancia,2,Musique latine,1945,Distancia,Fotografía~Juanes et Nelly Furtado
+fiesta,2,Musique latine,1946,Fiesta,La Mordidita~Ricky Martin et Yotuel
+eyes,9,Musique latine,1947,Eyes,You Sang to Me~Marc Anthony
+terre,2,Succès incontournables des partys,1951,Terre,Les lacs du Connemara~Michel Sardou
+trumpet,3,Succès incontournables des partys,1953,Trumpet,Mambo No. 5~Lou Bega
+dream,4,Succès incontournables des partys,1954,Dream,Y.M.C.A.~Village People
+soleil,3,Succès incontournables des partys,1956,Soleil,Ça fait rire les oiseaux~La Compagnie Créole
+ami,2,Succès incontournables des partys,1957,Ami,Tassez-vous de d'là~Les Colocs
+summer,2,Succès incontournables des partys,1959,Summer,Sweet Caroline~Neil Diamond
+body,2,Succès incontournables des partys,1962,Body,Macho Man~Village People
+russia,2,Succès incontournables des partys,1963,Russia,Rasputin~Boney M.
+phone,3,Succès incontournables des partys,1964,Phone,Girls Just Want to Have Fun~Cyndi Lauper
+cocotiers,3,Succès incontournables des partys,1965,Cocotiers,Hawaïenne~Les Trois Accords
+time,4,Succès incontournables des partys,1968,Time,Born to Be Alive~Patrick Hernandez
+wine,2,Succès incontournables des partys,1969,Wine,Don't Stop Believin'~Journey
+door,5,Succès incontournables des partys,1970,Door,I'm Gonna Be (500 Miles)~The Proclaimers
+laughter,4,Succès incontournables des partys,1973,Laughter,Celebration~Kool & the Gang
+shoes,7,Succès incontournables des partys,1974,Shoes,Footloose~Kenny Loggins
+lover,2,Succès incontournables des partys,1975,Lover,Wannabe~Spice Girls
+avenue,2,Succès incontournables des partys,1977,Avenue,Les Champs-Élysées~Joe Dassin
+rules,2,Succès incontournables des partys,1979,Rules,Never Gonna Give You Up~Rick Astley
+weekend,2,Succès incontournables des partys,1982,Weekend,Walking on Sunshine~Katrina & The Waves
+water,3,Succès incontournables des partys,1983,Water,Give It Away~Red Hot Chili Peppers
+money,10,Succès incontournables des partys,1986,Money,I Gotta Feeling~Black Eyed Peas
+amour,2,Succès incontournables des partys,1987,Amour,J't'emmène au vent~Louise Attaque
+femme,2,Succès incontournables des partys,1988,Femme,Saskatchewan~Les Trois Accords
+crazy,4,Succès incontournables des partys,1989,Crazy,Daddy Cool~Boney M.
+bar,2,Succès incontournables des partys,1990,Bar,Piano Man~Billy Joel
+skirts,2,Succès incontournables des partys,1991,Skirts,Man! I Feel Like a Woman!~Shania Twain
+train,3,Succès incontournables des partys,1992,Train,The Gambler~Kenny Rogers
+menton,2,Succès incontournables des partys,1993,Menton,La Ziguezon~La Bottine Souriante
+band,2,Succès incontournables des partys,1995,Band,Summer of '69~Bryan Adams
+baby,4,Succès incontournables des partys,1996,Baby,Twist and Shout~The Beatles
+heart,4,Succès incontournables des partys,1998,Heart,Wake Me Up Before You Go-Go~Wham!
+star,2,Succès incontournables des partys,1999,Star,Don't Stop Me Now~Queen
+history,2,Succès incontournables des partys,2000,History,Waterloo~ABBA

@@ -1,0 +1,1 @@
+Reprise des répliques en pause, conservation des cartes ouvertes et en attente, conservation du verrou de pouvoir. Finale interrompue non corrigée. Tests de syntaxe uniquement.

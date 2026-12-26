@@ -1,0 +1,26 @@
+POGNE LE MIC! — V66 • VOIX GRATUITE DES 600 ROASTS
+
+Cette version fait parler les 600 répliques de roast avec la synthèse
+vocale intégrée au navigateur. Aucun compte OpenAI, aucune clé et aucun
+frais d'API ne sont nécessaires. Le navigateur choisit une voix fr-CA si
+elle est installée, sinon une voix française disponible.
+
+Installation : remplace les fichiers du dossier GitHub existant, fais
+Commit to main puis Push origin, puis actualise avec Ctrl+F5.
+
+Après chaque défi, le jeu affiche et prononce une taquinerie bon enfant.
+Les paroles ne ciblent jamais l'apparence, l'origine, l'âge, le handicap,
+la vie privée ou une caractéristique personnelle. La voix du navigateur
+peut varier selon l'ordinateur, la tablette et le navigateur; certains
+navigateurs peuvent la rendre plus robotique. Le bouton de sourdine du
+navigateur ou les réglages audio permettent de couper la voix au besoin.
+
+Conservés : décor, neuf modes, roue, réponses cachées, V64 Party
+Surprises, pilote automatique, voix préenregistrées, QR, télé et banque.
+
+Limite : ce n'est pas une conscience réelle et les 600 phrases sont
+prononcées par la synthèse locale, pas par un humoriste humain. La banque
+publique reste inspectable techniquement.
+
+Tests : syntaxe JavaScript et simulation des neuf modes réussies. La
+qualité de la voix dépend de l'appareil réel et n'a pas été vérifiée ici.

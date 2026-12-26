@@ -1,0 +1,4 @@
+POGNE LE MIC ! V28.5 — 32 catégories, 1 600 associations.
+Base V28.4 et médias originaux conservés. Catégories 26–32 ajoutées, langues espagnol et portugais disponibles.
+Les associations reprennent les révisions conversationnelles; aucune nouvelle vérification externe des paroles dans cette opération. Voir audit_structure_V28.5.json. Tests syntaxiques réalisés, essais interactifs non effectués.
+Extraire tous les fichiers et ouvrir index.html ou publier sur GitHub Pages.

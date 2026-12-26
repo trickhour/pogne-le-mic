@@ -1,0 +1,1 @@
+Copie cumulative V31.15 intacte. Ajout du suivi des 25 liens relevés en conversation et des mots candidats non vérifiés. Aucun candidat ajouté au jeu actif. Les autres catégories restent telles que dans V31.15; les nouveaux résultats externes non récupérés ne sont pas intégrés.

@@ -1,0 +1,1 @@
+Priorité aux mots courants associés à au moins trois chansons dans le thème actif. Repli progressif pour éviter les catégories bloquées. Les associations existantes ne sont pas vérifiées individuellement dans les paroles. Aucun ajout de chanson. Les niveaux intermédiaire et difficile restent inchangés.

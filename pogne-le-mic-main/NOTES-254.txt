@@ -1,0 +1,1 @@
+V25.4 : règles collectives au lancement et accessibles en jeu, recherche de paroles sans révéler ni modifier les points. Le chronomètre continue pendant la recherche. Tests interactifs non effectués.

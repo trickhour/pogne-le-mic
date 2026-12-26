@@ -1,0 +1,1 @@
+V24.8 : indications contextuelles et protection des commandes pendant les tirages, fenêtres et défis. Tests navigateur non effectués.

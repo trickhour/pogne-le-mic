@@ -1,0 +1,4 @@
+{'christmas': 25, 'qc': 25, '90': 25, '2000': 25, '2010': 25, 'pop': 1, 'cartoon': 25, '2020': 25, 'oldies': 25, 'kids': 25}
+Total lignes: 226
+Liens recensés, non certifiés. Banque active inchangée.
+Liens actifs par catégorie: {'christmas': 25, 'qc': 25, '90': 25, '2000': 25, '2010': 25, 'cartoon': 4, 'pop': 1}

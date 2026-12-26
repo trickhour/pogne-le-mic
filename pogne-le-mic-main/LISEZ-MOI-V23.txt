@@ -1,0 +1,6 @@
+V23 — Édition officielle
+Ouvrir index.html ou téléverser tous les fichiers sur GitHub Pages.
+TV : ouvrir depuis le jeu, sur le même ordinateur.
+Banque brute : 1497 entrées, 3891 associations. Filtre hors titre : 512 entrées et 688 associations avant filtrage par catégorie. Les paroles ne sont pas vérifiées individuellement.
+Corrections : cache V23, secours hors ligne TV, limitation des mises à jour texte identiques sur TV.
+30 scripts vérifiés syntaxiquement; aucun test complet en navigateur.

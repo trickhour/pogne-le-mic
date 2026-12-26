@@ -1,0 +1,24 @@
+POGNE LE MIC! — V56 GRAND SPECTACLE
+23 décembre 2026
+
+302 répliques actives : les 182 de V55 et 120 nouvelles interventions vocales humoristiques.
+54 situations de jeu couvertes : 11 accueils, 11 annonces de roue, 16 bonnes réponses,
+15 mauvaises réponses, 10 jackpots, 8 chronos écoulés, 6 défis du mot, et davantage de variantes
+pour chacun des neuf modes, les défis surprise, les cartes, la finale et le podium.
+Même animateur masculin québécois original, mélange de taquinerie, autodérision et humour de situation.
+Les répliques sont enregistrées à l'avance, non improvisées en direct. Les noms personnalisés
+restent affichés à l'écran. Les paquets mélangés sont mémorisés dans le navigateur et les
+nouvelles répliques rejoignent le paquet précédent lors de la mise à jour lorsque possible.
+Pas de répétition immédiate ni avant épuisement du paquet par situation.
+Les effets visuels synchronisés, les dix jingles, la roue, les neuf modes, le buzzer QR local,
+la régie YouTube et la banque (1 956 entrées musicales, 91 catégories) sont conservés.
+Les paroles et les liens musicaux n'ont pas été revérifiés dans cette révision sonore.
+
+Installation : extraire le ZIP et copier l'ensemble de son contenu dans le dépôt GitHub Desktop
+en remplaçant les fichiers existants. Commit, puis Push origin; actualiser le site après publication.
+Les fichiers host-script.js et host-rotation.js sont nécessaires. La version V56 s'affiche dans le jeu.
+
+Contrôles : 3 020 sélections simulées, vérification des 302 fichiers sonores et du cache,
+des 54 situations et des 9 modes. Vérification de la synchronisation roue, narration et chrono.
+Les durées et les niveaux audio ont été contrôlés, mais le naturel de la voix, les paroles
+effectivement prononcées et l'effet comique restent à valider à l'écoute en situation.

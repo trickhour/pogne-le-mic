@@ -1,0 +1,3 @@
+POGNE LE MIC ! V28.4 intermédiaire
+25 catégories, 50 associations chacune.
+Base V28.3 conservée. Les trois nouvelles catégories reprennent les révisions conversationnelles; présence exacte dans les paroles et classification à consolider. Partie réelle non testée.

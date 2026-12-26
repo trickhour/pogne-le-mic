@@ -1,0 +1,1 @@
+V25.0 : commandes tactiles agrandies, dialogues limités à la hauteur visible, historique des scores reconstruit seulement si son contenu change. Aucun changement aux règles. Tests sur tablette non effectués.

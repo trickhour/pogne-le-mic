@@ -1,0 +1,1 @@
+Chronomètres: 9 compteurs utilisent le temps écoulé. Alerte rouge corrigée pour les secondes. TV: focus et masquage du paragraphe de finale. Banque et règles inchangées. Tests statiques uniquement.

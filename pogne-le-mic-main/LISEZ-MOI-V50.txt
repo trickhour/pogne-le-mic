@@ -1,0 +1,26 @@
+POGNE LE MIC! V50 — STUDIO SONORE ET BUZZERS QR
+
+NOUVEAU SON
+- 14 répliques studio originales générées par IA, prononciation ciblée français québécois, animatrice fictive humoristique. Pas de synthèse vocale du navigateur dans les annonces du jeu principal.
+- Musique disco-funk originale de 24 s, en boucle. Niveaux indépendants dans Réglages, ambiance et effets atténués pendant la voix. La musique s'arrête pendant l'arbitrage vocal et les extraits mystère.
+- Dans les défis avec annonce de tirage, le chrono attend la fin de la voix, ou l'intervention du joueur. Le micro automatique attend la fin de la réplique. Réglages > Écouter la voix pour tester.
+- Les MP3 sont inclus. Aucun appel à un service vocal pendant le jeu. Les répliques sont préenregistrées, pas une conversation IA dynamique.
+
+BUZZERS QR — IMPORTANT : LE SERVEUR LOCAL EST NÉCESSAIRE
+1. Extrais le ZIP dans un dossier, installe Node.js LTS si nécessaire.
+2. Sur Windows, double-clique LANCER-LE-PARTY-WIFI.bat. Garde cette fenêtre ouverte.
+3. Sur le PC animateur, ouvre http://localhost:8787. Démarre une partie et ouvre Régie > Activer les buzzers.
+4. Clique Afficher les QR codes en grand pour ouvrir l'écran d'inscription. Montre-le sur le téléviseur, par exemple en partage d'écran, avant de revenir à l'écran joueurs.
+5. Les joueurs connectent leurs téléphones au même Wi-Fi privé, scannent le QR de leur équipe. Ils rejoignent automatiquement cette équipe; plusieurs téléphones peuvent rejoindre une équipe. Un lien et le code à 6 chiffres sont aussi disponibles si la caméra n'est pas utilisable.
+6. Le premier joueur qui buzze pendant une question ouverte est retenu par le serveur, et son équipe est affichée dans la régie. Réinitialiser le buzzer le rouvre si le défi est encore actif. Les inscriptions restent liées à cette partie et sont annulées à la nouvelle partie.
+7. Si plusieurs adresses réseau sont proposées, choisis la bonne dans l'écran des QR (le réseau Wi-Fi du PC), pas un VPN. Autorise Node.js sur le réseau privé si le pare-feu Windows le demande.
+- GitHub Pages ne peut pas faire fonctionner le serveur Node.js. Le jeu sur GitHub reste disponible, mais pour les buzzers il faut jouer à partir du serveur local.
+- Les inscriptions et les buzzers restent sur le réseau local; pas de service QR externe. Ne pas ouvrir ce serveur sur Internet.
+- La reconnaissance YouTube continue d'utiliser son lecteur officiel privé sur une fenêtre séparée, avec l'écran joueurs sur la télé. Internet requis pour YouTube.
+
+INSTALLATION GITHUB (version sans réseau buzzer)
+Extraire tout le ZIP dans le dépôt existant, remplacer les fichiers, commit, push. index.html à la racine. Recharger jusqu'à voir V50. Ne pas extraire simplement un dossier imbriqué.
+Les anciens fichiers du jeu et les notes V49 sont conservés comme référence; la présente notice fait foi pour le son et les buzzers.
+
+CONTRÔLES : simulation DOM des neuf modes, test HTTP local inscription QR et verrouillage du premier buzzer, QR décodé par lecteur de codes, 15 nouveaux MP3 décodés. Ambiance et voix générées : durée, données audio et silences vérifiés; écoute humaine de la prononciation et test sur téléphones/TV à faire.
+Banque identique à V49 : 1956 chansons et mots, 91 catégories, 1956 entrées YouTube dont une recherche, 70 liens Spotify hérités; contenus et liens non revérifiés individuellement. Voir BILAN-V38-banque.csv et BILAN-V33-categories.csv; les anciennes validations structurelles ne certifient pas les paroles.

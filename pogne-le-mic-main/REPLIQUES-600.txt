@@ -1,0 +1,600 @@
+001 : Cette réponse a demandé une pause syndicale au cerveau.
+002 : Cette réponse vient de prendre un raccourci qui n’existe pas sur la carte.
+003 : Cette réponse était tellement originale que même la roue n’avait pas prévu ça.
+004 : Cette réponse a fait rougir le bouton « recommencer » du jeu.
+005 : Cette réponse mérite un trophée pour l’audace, pas encore pour la précision.
+006 : Cette réponse vient de partir en tournée sans réserver la bonne salle.
+007 : Cette réponse a convaincu le micro de demander une deuxième opinion.
+008 : Cette réponse était proche… si on change la question et deux règles.
+009 : Cette réponse a fait rire le public avant même la punchline.
+010 : Cette réponse a pris le chemin panoramique vers la bonne réponse.
+011 : Cette réponse avait l’énergie d’une finale et la direction d’un GPS sans signal.
+012 : Cette réponse vient de prouver que le courage n’a pas besoin de justesse.
+013 : Cette réponse a tellement improvisé que le règlement a pris des notes.
+014 : Cette réponse a offert un remix inattendu à toute la salle.
+015 : Cette réponse a été livrée avec beaucoup de confiance et un petit retard de précision.
+016 : Cette réponse vient de faire une pirouette que personne n’avait demandée.
+017 : Cette réponse a placé la barre haut… juste pas au bon endroit.
+018 : Cette réponse a eu une belle carrière de trois secondes.
+019 : Cette réponse a donné au silence une présence incroyable.
+020 : Cette réponse a fait travailler notre imagination gratuitement.
+021 : Cette réponse est entrée par la grande porte et ressort par la fenêtre musicale.
+022 : Cette réponse a demandé un sous-titre, un rappel et peut-être une carte routière.
+023 : Cette réponse a presque obtenu une ovation; le presque est très courageux.
+024 : Cette réponse a rendu le suspense plus solide que la réponse.
+025 : Cette réponse a fait vibrer la pièce, pas nécessairement la bonne corde.
+026 : Cette réponse a créé un nouveau genre musical : le hasard convaincu.
+027 : Cette réponse a tellement défendu son idée que j’ai failli lui donner un avocat.
+028 : Cette réponse a donné au mot « surprise » un emploi à temps plein.
+029 : Cette réponse a gardé le party vivant, et c’est déjà une victoire.
+030 : Cette réponse a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+031 : Cette tentative a demandé une pause syndicale au cerveau.
+032 : Cette tentative vient de prendre un raccourci qui n’existe pas sur la carte.
+033 : Cette tentative était tellement originale que même la roue n’avait pas prévu ça.
+034 : Cette tentative a fait rougir le bouton « recommencer » du jeu.
+035 : Cette tentative mérite un trophée pour l’audace, pas encore pour la précision.
+036 : Cette tentative vient de partir en tournée sans réserver la bonne salle.
+037 : Cette tentative a convaincu le micro de demander une deuxième opinion.
+038 : Cette tentative était proche… si on change la question et deux règles.
+039 : Cette tentative a fait rire le public avant même la punchline.
+040 : Cette tentative a pris le chemin panoramique vers la bonne réponse.
+041 : Cette tentative avait l’énergie d’une finale et la direction d’un GPS sans signal.
+042 : Cette tentative vient de prouver que le courage n’a pas besoin de justesse.
+043 : Cette tentative a tellement improvisé que le règlement a pris des notes.
+044 : Cette tentative a offert un remix inattendu à toute la salle.
+045 : Cette tentative a été livrée avec beaucoup de confiance et un petit retard de précision.
+046 : Cette tentative vient de faire une pirouette que personne n’avait demandée.
+047 : Cette tentative a placé la barre haut… juste pas au bon endroit.
+048 : Cette tentative a eu une belle carrière de trois secondes.
+049 : Cette tentative a donné au silence une présence incroyable.
+050 : Cette tentative a fait travailler notre imagination gratuitement.
+051 : Cette tentative est entrée par la grande porte et ressort par la fenêtre musicale.
+052 : Cette tentative a demandé un sous-titre, un rappel et peut-être une carte routière.
+053 : Cette tentative a presque obtenu une ovation; le presque est très courageux.
+054 : Cette tentative a rendu le suspense plus solide que la réponse.
+055 : Cette tentative a fait vibrer la pièce, pas nécessairement la bonne corde.
+056 : Cette tentative a créé un nouveau genre musical : le hasard convaincu.
+057 : Cette tentative a tellement défendu son idée que j’ai failli lui donner un avocat.
+058 : Cette tentative a donné au mot « surprise » un emploi à temps plein.
+059 : Cette tentative a gardé le party vivant, et c’est déjà une victoire.
+060 : Cette tentative a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+061 : Ce détour musical a demandé une pause syndicale au cerveau.
+062 : Ce détour musical vient de prendre un raccourci qui n’existe pas sur la carte.
+063 : Ce détour musical était tellement originale que même la roue n’avait pas prévu ça.
+064 : Ce détour musical a fait rougir le bouton « recommencer » du jeu.
+065 : Ce détour musical mérite un trophée pour l’audace, pas encore pour la précision.
+066 : Ce détour musical vient de partir en tournée sans réserver la bonne salle.
+067 : Ce détour musical a convaincu le micro de demander une deuxième opinion.
+068 : Ce détour musical était proche… si on change la question et deux règles.
+069 : Ce détour musical a fait rire le public avant même la punchline.
+070 : Ce détour musical a pris le chemin panoramique vers la bonne réponse.
+071 : Ce détour musical avait l’énergie d’une finale et la direction d’un GPS sans signal.
+072 : Ce détour musical vient de prouver que le courage n’a pas besoin de justesse.
+073 : Ce détour musical a tellement improvisé que le règlement a pris des notes.
+074 : Ce détour musical a offert un remix inattendu à toute la salle.
+075 : Ce détour musical a été livrée avec beaucoup de confiance et un petit retard de précision.
+076 : Ce détour musical vient de faire une pirouette que personne n’avait demandée.
+077 : Ce détour musical a placé la barre haut… juste pas au bon endroit.
+078 : Ce détour musical a eu une belle carrière de trois secondes.
+079 : Ce détour musical a donné au silence une présence incroyable.
+080 : Ce détour musical a fait travailler notre imagination gratuitement.
+081 : Ce détour musical est entrée par la grande porte et ressort par la fenêtre musicale.
+082 : Ce détour musical a demandé un sous-titre, un rappel et peut-être une carte routière.
+083 : Ce détour musical a presque obtenu une ovation; le presque est très courageux.
+084 : Ce détour musical a rendu le suspense plus solide que la réponse.
+085 : Ce détour musical a fait vibrer la pièce, pas nécessairement la bonne corde.
+086 : Ce détour musical a créé un nouveau genre musical : le hasard convaincu.
+087 : Ce détour musical a tellement défendu son idée que j’ai failli lui donner un avocat.
+088 : Ce détour musical a donné au mot « surprise » un emploi à temps plein.
+089 : Ce détour musical a gardé le party vivant, et c’est déjà une victoire.
+090 : Ce détour musical a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+091 : Ce grand moment a demandé une pause syndicale au cerveau.
+092 : Ce grand moment vient de prendre un raccourci qui n’existe pas sur la carte.
+093 : Ce grand moment était tellement originale que même la roue n’avait pas prévu ça.
+094 : Ce grand moment a fait rougir le bouton « recommencer » du jeu.
+095 : Ce grand moment mérite un trophée pour l’audace, pas encore pour la précision.
+096 : Ce grand moment vient de partir en tournée sans réserver la bonne salle.
+097 : Ce grand moment a convaincu le micro de demander une deuxième opinion.
+098 : Ce grand moment était proche… si on change la question et deux règles.
+099 : Ce grand moment a fait rire le public avant même la punchline.
+100 : Ce grand moment a pris le chemin panoramique vers la bonne réponse.
+101 : Ce grand moment avait l’énergie d’une finale et la direction d’un GPS sans signal.
+102 : Ce grand moment vient de prouver que le courage n’a pas besoin de justesse.
+103 : Ce grand moment a tellement improvisé que le règlement a pris des notes.
+104 : Ce grand moment a offert un remix inattendu à toute la salle.
+105 : Ce grand moment a été livrée avec beaucoup de confiance et un petit retard de précision.
+106 : Ce grand moment vient de faire une pirouette que personne n’avait demandée.
+107 : Ce grand moment a placé la barre haut… juste pas au bon endroit.
+108 : Ce grand moment a eu une belle carrière de trois secondes.
+109 : Ce grand moment a donné au silence une présence incroyable.
+110 : Ce grand moment a fait travailler notre imagination gratuitement.
+111 : Ce grand moment est entrée par la grande porte et ressort par la fenêtre musicale.
+112 : Ce grand moment a demandé un sous-titre, un rappel et peut-être une carte routière.
+113 : Ce grand moment a presque obtenu une ovation; le presque est très courageux.
+114 : Ce grand moment a rendu le suspense plus solide que la réponse.
+115 : Ce grand moment a fait vibrer la pièce, pas nécessairement la bonne corde.
+116 : Ce grand moment a créé un nouveau genre musical : le hasard convaincu.
+117 : Ce grand moment a tellement défendu son idée que j’ai failli lui donner un avocat.
+118 : Ce grand moment a donné au mot « surprise » un emploi à temps plein.
+119 : Ce grand moment a gardé le party vivant, et c’est déjà une victoire.
+120 : Ce grand moment a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+121 : Cette confiance a demandé une pause syndicale au cerveau.
+122 : Cette confiance vient de prendre un raccourci qui n’existe pas sur la carte.
+123 : Cette confiance était tellement originale que même la roue n’avait pas prévu ça.
+124 : Cette confiance a fait rougir le bouton « recommencer » du jeu.
+125 : Cette confiance mérite un trophée pour l’audace, pas encore pour la précision.
+126 : Cette confiance vient de partir en tournée sans réserver la bonne salle.
+127 : Cette confiance a convaincu le micro de demander une deuxième opinion.
+128 : Cette confiance était proche… si on change la question et deux règles.
+129 : Cette confiance a fait rire le public avant même la punchline.
+130 : Cette confiance a pris le chemin panoramique vers la bonne réponse.
+131 : Cette confiance avait l’énergie d’une finale et la direction d’un GPS sans signal.
+132 : Cette confiance vient de prouver que le courage n’a pas besoin de justesse.
+133 : Cette confiance a tellement improvisé que le règlement a pris des notes.
+134 : Cette confiance a offert un remix inattendu à toute la salle.
+135 : Cette confiance a été livrée avec beaucoup de confiance et un petit retard de précision.
+136 : Cette confiance vient de faire une pirouette que personne n’avait demandée.
+137 : Cette confiance a placé la barre haut… juste pas au bon endroit.
+138 : Cette confiance a eu une belle carrière de trois secondes.
+139 : Cette confiance a donné au silence une présence incroyable.
+140 : Cette confiance a fait travailler notre imagination gratuitement.
+141 : Cette confiance est entrée par la grande porte et ressort par la fenêtre musicale.
+142 : Cette confiance a demandé un sous-titre, un rappel et peut-être une carte routière.
+143 : Cette confiance a presque obtenu une ovation; le presque est très courageux.
+144 : Cette confiance a rendu le suspense plus solide que la réponse.
+145 : Cette confiance a fait vibrer la pièce, pas nécessairement la bonne corde.
+146 : Cette confiance a créé un nouveau genre musical : le hasard convaincu.
+147 : Cette confiance a tellement défendu son idée que j’ai failli lui donner un avocat.
+148 : Cette confiance a donné au mot « surprise » un emploi à temps plein.
+149 : Cette confiance a gardé le party vivant, et c’est déjà une victoire.
+150 : Cette confiance a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+151 : Cette entrée en scène a demandé une pause syndicale au cerveau.
+152 : Cette entrée en scène vient de prendre un raccourci qui n’existe pas sur la carte.
+153 : Cette entrée en scène était tellement originale que même la roue n’avait pas prévu ça.
+154 : Cette entrée en scène a fait rougir le bouton « recommencer » du jeu.
+155 : Cette entrée en scène mérite un trophée pour l’audace, pas encore pour la précision.
+156 : Cette entrée en scène vient de partir en tournée sans réserver la bonne salle.
+157 : Cette entrée en scène a convaincu le micro de demander une deuxième opinion.
+158 : Cette entrée en scène était proche… si on change la question et deux règles.
+159 : Cette entrée en scène a fait rire le public avant même la punchline.
+160 : Cette entrée en scène a pris le chemin panoramique vers la bonne réponse.
+161 : Cette entrée en scène avait l’énergie d’une finale et la direction d’un GPS sans signal.
+162 : Cette entrée en scène vient de prouver que le courage n’a pas besoin de justesse.
+163 : Cette entrée en scène a tellement improvisé que le règlement a pris des notes.
+164 : Cette entrée en scène a offert un remix inattendu à toute la salle.
+165 : Cette entrée en scène a été livrée avec beaucoup de confiance et un petit retard de précision.
+166 : Cette entrée en scène vient de faire une pirouette que personne n’avait demandée.
+167 : Cette entrée en scène a placé la barre haut… juste pas au bon endroit.
+168 : Cette entrée en scène a eu une belle carrière de trois secondes.
+169 : Cette entrée en scène a donné au silence une présence incroyable.
+170 : Cette entrée en scène a fait travailler notre imagination gratuitement.
+171 : Cette entrée en scène est entrée par la grande porte et ressort par la fenêtre musicale.
+172 : Cette entrée en scène a demandé un sous-titre, un rappel et peut-être une carte routière.
+173 : Cette entrée en scène a presque obtenu une ovation; le presque est très courageux.
+174 : Cette entrée en scène a rendu le suspense plus solide que la réponse.
+175 : Cette entrée en scène a fait vibrer la pièce, pas nécessairement la bonne corde.
+176 : Cette entrée en scène a créé un nouveau genre musical : le hasard convaincu.
+177 : Cette entrée en scène a tellement défendu son idée que j’ai failli lui donner un avocat.
+178 : Cette entrée en scène a donné au mot « surprise » un emploi à temps plein.
+179 : Cette entrée en scène a gardé le party vivant, et c’est déjà une victoire.
+180 : Cette entrée en scène a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+181 : Ce choix de chanson a demandé une pause syndicale au cerveau.
+182 : Ce choix de chanson vient de prendre un raccourci qui n’existe pas sur la carte.
+183 : Ce choix de chanson était tellement originale que même la roue n’avait pas prévu ça.
+184 : Ce choix de chanson a fait rougir le bouton « recommencer » du jeu.
+185 : Ce choix de chanson mérite un trophée pour l’audace, pas encore pour la précision.
+186 : Ce choix de chanson vient de partir en tournée sans réserver la bonne salle.
+187 : Ce choix de chanson a convaincu le micro de demander une deuxième opinion.
+188 : Ce choix de chanson était proche… si on change la question et deux règles.
+189 : Ce choix de chanson a fait rire le public avant même la punchline.
+190 : Ce choix de chanson a pris le chemin panoramique vers la bonne réponse.
+191 : Ce choix de chanson avait l’énergie d’une finale et la direction d’un GPS sans signal.
+192 : Ce choix de chanson vient de prouver que le courage n’a pas besoin de justesse.
+193 : Ce choix de chanson a tellement improvisé que le règlement a pris des notes.
+194 : Ce choix de chanson a offert un remix inattendu à toute la salle.
+195 : Ce choix de chanson a été livrée avec beaucoup de confiance et un petit retard de précision.
+196 : Ce choix de chanson vient de faire une pirouette que personne n’avait demandée.
+197 : Ce choix de chanson a placé la barre haut… juste pas au bon endroit.
+198 : Ce choix de chanson a eu une belle carrière de trois secondes.
+199 : Ce choix de chanson a donné au silence une présence incroyable.
+200 : Ce choix de chanson a fait travailler notre imagination gratuitement.
+201 : Ce choix de chanson est entrée par la grande porte et ressort par la fenêtre musicale.
+202 : Ce choix de chanson a demandé un sous-titre, un rappel et peut-être une carte routière.
+203 : Ce choix de chanson a presque obtenu une ovation; le presque est très courageux.
+204 : Ce choix de chanson a rendu le suspense plus solide que la réponse.
+205 : Ce choix de chanson a fait vibrer la pièce, pas nécessairement la bonne corde.
+206 : Ce choix de chanson a créé un nouveau genre musical : le hasard convaincu.
+207 : Ce choix de chanson a tellement défendu son idée que j’ai failli lui donner un avocat.
+208 : Ce choix de chanson a donné au mot « surprise » un emploi à temps plein.
+209 : Ce choix de chanson a gardé le party vivant, et c’est déjà une victoire.
+210 : Ce choix de chanson a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+211 : Cette stratégie a demandé une pause syndicale au cerveau.
+212 : Cette stratégie vient de prendre un raccourci qui n’existe pas sur la carte.
+213 : Cette stratégie était tellement originale que même la roue n’avait pas prévu ça.
+214 : Cette stratégie a fait rougir le bouton « recommencer » du jeu.
+215 : Cette stratégie mérite un trophée pour l’audace, pas encore pour la précision.
+216 : Cette stratégie vient de partir en tournée sans réserver la bonne salle.
+217 : Cette stratégie a convaincu le micro de demander une deuxième opinion.
+218 : Cette stratégie était proche… si on change la question et deux règles.
+219 : Cette stratégie a fait rire le public avant même la punchline.
+220 : Cette stratégie a pris le chemin panoramique vers la bonne réponse.
+221 : Cette stratégie avait l’énergie d’une finale et la direction d’un GPS sans signal.
+222 : Cette stratégie vient de prouver que le courage n’a pas besoin de justesse.
+223 : Cette stratégie a tellement improvisé que le règlement a pris des notes.
+224 : Cette stratégie a offert un remix inattendu à toute la salle.
+225 : Cette stratégie a été livrée avec beaucoup de confiance et un petit retard de précision.
+226 : Cette stratégie vient de faire une pirouette que personne n’avait demandée.
+227 : Cette stratégie a placé la barre haut… juste pas au bon endroit.
+228 : Cette stratégie a eu une belle carrière de trois secondes.
+229 : Cette stratégie a donné au silence une présence incroyable.
+230 : Cette stratégie a fait travailler notre imagination gratuitement.
+231 : Cette stratégie est entrée par la grande porte et ressort par la fenêtre musicale.
+232 : Cette stratégie a demandé un sous-titre, un rappel et peut-être une carte routière.
+233 : Cette stratégie a presque obtenu une ovation; le presque est très courageux.
+234 : Cette stratégie a rendu le suspense plus solide que la réponse.
+235 : Cette stratégie a fait vibrer la pièce, pas nécessairement la bonne corde.
+236 : Cette stratégie a créé un nouveau genre musical : le hasard convaincu.
+237 : Cette stratégie a tellement défendu son idée que j’ai failli lui donner un avocat.
+238 : Cette stratégie a donné au mot « surprise » un emploi à temps plein.
+239 : Cette stratégie a gardé le party vivant, et c’est déjà une victoire.
+240 : Cette stratégie a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+241 : Ce virage a demandé une pause syndicale au cerveau.
+242 : Ce virage vient de prendre un raccourci qui n’existe pas sur la carte.
+243 : Ce virage était tellement originale que même la roue n’avait pas prévu ça.
+244 : Ce virage a fait rougir le bouton « recommencer » du jeu.
+245 : Ce virage mérite un trophée pour l’audace, pas encore pour la précision.
+246 : Ce virage vient de partir en tournée sans réserver la bonne salle.
+247 : Ce virage a convaincu le micro de demander une deuxième opinion.
+248 : Ce virage était proche… si on change la question et deux règles.
+249 : Ce virage a fait rire le public avant même la punchline.
+250 : Ce virage a pris le chemin panoramique vers la bonne réponse.
+251 : Ce virage avait l’énergie d’une finale et la direction d’un GPS sans signal.
+252 : Ce virage vient de prouver que le courage n’a pas besoin de justesse.
+253 : Ce virage a tellement improvisé que le règlement a pris des notes.
+254 : Ce virage a offert un remix inattendu à toute la salle.
+255 : Ce virage a été livrée avec beaucoup de confiance et un petit retard de précision.
+256 : Ce virage vient de faire une pirouette que personne n’avait demandée.
+257 : Ce virage a placé la barre haut… juste pas au bon endroit.
+258 : Ce virage a eu une belle carrière de trois secondes.
+259 : Ce virage a donné au silence une présence incroyable.
+260 : Ce virage a fait travailler notre imagination gratuitement.
+261 : Ce virage est entrée par la grande porte et ressort par la fenêtre musicale.
+262 : Ce virage a demandé un sous-titre, un rappel et peut-être une carte routière.
+263 : Ce virage a presque obtenu une ovation; le presque est très courageux.
+264 : Ce virage a rendu le suspense plus solide que la réponse.
+265 : Ce virage a fait vibrer la pièce, pas nécessairement la bonne corde.
+266 : Ce virage a créé un nouveau genre musical : le hasard convaincu.
+267 : Ce virage a tellement défendu son idée que j’ai failli lui donner un avocat.
+268 : Ce virage a donné au mot « surprise » un emploi à temps plein.
+269 : Ce virage a gardé le party vivant, et c’est déjà une victoire.
+270 : Ce virage a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+271 : Cette démonstration a demandé une pause syndicale au cerveau.
+272 : Cette démonstration vient de prendre un raccourci qui n’existe pas sur la carte.
+273 : Cette démonstration était tellement originale que même la roue n’avait pas prévu ça.
+274 : Cette démonstration a fait rougir le bouton « recommencer » du jeu.
+275 : Cette démonstration mérite un trophée pour l’audace, pas encore pour la précision.
+276 : Cette démonstration vient de partir en tournée sans réserver la bonne salle.
+277 : Cette démonstration a convaincu le micro de demander une deuxième opinion.
+278 : Cette démonstration était proche… si on change la question et deux règles.
+279 : Cette démonstration a fait rire le public avant même la punchline.
+280 : Cette démonstration a pris le chemin panoramique vers la bonne réponse.
+281 : Cette démonstration avait l’énergie d’une finale et la direction d’un GPS sans signal.
+282 : Cette démonstration vient de prouver que le courage n’a pas besoin de justesse.
+283 : Cette démonstration a tellement improvisé que le règlement a pris des notes.
+284 : Cette démonstration a offert un remix inattendu à toute la salle.
+285 : Cette démonstration a été livrée avec beaucoup de confiance et un petit retard de précision.
+286 : Cette démonstration vient de faire une pirouette que personne n’avait demandée.
+287 : Cette démonstration a placé la barre haut… juste pas au bon endroit.
+288 : Cette démonstration a eu une belle carrière de trois secondes.
+289 : Cette démonstration a donné au silence une présence incroyable.
+290 : Cette démonstration a fait travailler notre imagination gratuitement.
+291 : Cette démonstration est entrée par la grande porte et ressort par la fenêtre musicale.
+292 : Cette démonstration a demandé un sous-titre, un rappel et peut-être une carte routière.
+293 : Cette démonstration a presque obtenu une ovation; le presque est très courageux.
+294 : Cette démonstration a rendu le suspense plus solide que la réponse.
+295 : Cette démonstration a fait vibrer la pièce, pas nécessairement la bonne corde.
+296 : Cette démonstration a créé un nouveau genre musical : le hasard convaincu.
+297 : Cette démonstration a tellement défendu son idée que j’ai failli lui donner un avocat.
+298 : Cette démonstration a donné au mot « surprise » un emploi à temps plein.
+299 : Cette démonstration a gardé le party vivant, et c’est déjà une victoire.
+300 : Cette démonstration a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+301 : Ce tour de magie a demandé une pause syndicale au cerveau.
+302 : Ce tour de magie vient de prendre un raccourci qui n’existe pas sur la carte.
+303 : Ce tour de magie était tellement originale que même la roue n’avait pas prévu ça.
+304 : Ce tour de magie a fait rougir le bouton « recommencer » du jeu.
+305 : Ce tour de magie mérite un trophée pour l’audace, pas encore pour la précision.
+306 : Ce tour de magie vient de partir en tournée sans réserver la bonne salle.
+307 : Ce tour de magie a convaincu le micro de demander une deuxième opinion.
+308 : Ce tour de magie était proche… si on change la question et deux règles.
+309 : Ce tour de magie a fait rire le public avant même la punchline.
+310 : Ce tour de magie a pris le chemin panoramique vers la bonne réponse.
+311 : Ce tour de magie avait l’énergie d’une finale et la direction d’un GPS sans signal.
+312 : Ce tour de magie vient de prouver que le courage n’a pas besoin de justesse.
+313 : Ce tour de magie a tellement improvisé que le règlement a pris des notes.
+314 : Ce tour de magie a offert un remix inattendu à toute la salle.
+315 : Ce tour de magie a été livrée avec beaucoup de confiance et un petit retard de précision.
+316 : Ce tour de magie vient de faire une pirouette que personne n’avait demandée.
+317 : Ce tour de magie a placé la barre haut… juste pas au bon endroit.
+318 : Ce tour de magie a eu une belle carrière de trois secondes.
+319 : Ce tour de magie a donné au silence une présence incroyable.
+320 : Ce tour de magie a fait travailler notre imagination gratuitement.
+321 : Ce tour de magie est entrée par la grande porte et ressort par la fenêtre musicale.
+322 : Ce tour de magie a demandé un sous-titre, un rappel et peut-être une carte routière.
+323 : Ce tour de magie a presque obtenu une ovation; le presque est très courageux.
+324 : Ce tour de magie a rendu le suspense plus solide que la réponse.
+325 : Ce tour de magie a fait vibrer la pièce, pas nécessairement la bonne corde.
+326 : Ce tour de magie a créé un nouveau genre musical : le hasard convaincu.
+327 : Ce tour de magie a tellement défendu son idée que j’ai failli lui donner un avocat.
+328 : Ce tour de magie a donné au mot « surprise » un emploi à temps plein.
+329 : Ce tour de magie a gardé le party vivant, et c’est déjà une victoire.
+330 : Ce tour de magie a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+331 : Cette idée a demandé une pause syndicale au cerveau.
+332 : Cette idée vient de prendre un raccourci qui n’existe pas sur la carte.
+333 : Cette idée était tellement originale que même la roue n’avait pas prévu ça.
+334 : Cette idée a fait rougir le bouton « recommencer » du jeu.
+335 : Cette idée mérite un trophée pour l’audace, pas encore pour la précision.
+336 : Cette idée vient de partir en tournée sans réserver la bonne salle.
+337 : Cette idée a convaincu le micro de demander une deuxième opinion.
+338 : Cette idée était proche… si on change la question et deux règles.
+339 : Cette idée a fait rire le public avant même la punchline.
+340 : Cette idée a pris le chemin panoramique vers la bonne réponse.
+341 : Cette idée avait l’énergie d’une finale et la direction d’un GPS sans signal.
+342 : Cette idée vient de prouver que le courage n’a pas besoin de justesse.
+343 : Cette idée a tellement improvisé que le règlement a pris des notes.
+344 : Cette idée a offert un remix inattendu à toute la salle.
+345 : Cette idée a été livrée avec beaucoup de confiance et un petit retard de précision.
+346 : Cette idée vient de faire une pirouette que personne n’avait demandée.
+347 : Cette idée a placé la barre haut… juste pas au bon endroit.
+348 : Cette idée a eu une belle carrière de trois secondes.
+349 : Cette idée a donné au silence une présence incroyable.
+350 : Cette idée a fait travailler notre imagination gratuitement.
+351 : Cette idée est entrée par la grande porte et ressort par la fenêtre musicale.
+352 : Cette idée a demandé un sous-titre, un rappel et peut-être une carte routière.
+353 : Cette idée a presque obtenu une ovation; le presque est très courageux.
+354 : Cette idée a rendu le suspense plus solide que la réponse.
+355 : Cette idée a fait vibrer la pièce, pas nécessairement la bonne corde.
+356 : Cette idée a créé un nouveau genre musical : le hasard convaincu.
+357 : Cette idée a tellement défendu son idée que j’ai failli lui donner un avocat.
+358 : Cette idée a donné au mot « surprise » un emploi à temps plein.
+359 : Cette idée a gardé le party vivant, et c’est déjà une victoire.
+360 : Cette idée a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+361 : Ce réflexe a demandé une pause syndicale au cerveau.
+362 : Ce réflexe vient de prendre un raccourci qui n’existe pas sur la carte.
+363 : Ce réflexe était tellement originale que même la roue n’avait pas prévu ça.
+364 : Ce réflexe a fait rougir le bouton « recommencer » du jeu.
+365 : Ce réflexe mérite un trophée pour l’audace, pas encore pour la précision.
+366 : Ce réflexe vient de partir en tournée sans réserver la bonne salle.
+367 : Ce réflexe a convaincu le micro de demander une deuxième opinion.
+368 : Ce réflexe était proche… si on change la question et deux règles.
+369 : Ce réflexe a fait rire le public avant même la punchline.
+370 : Ce réflexe a pris le chemin panoramique vers la bonne réponse.
+371 : Ce réflexe avait l’énergie d’une finale et la direction d’un GPS sans signal.
+372 : Ce réflexe vient de prouver que le courage n’a pas besoin de justesse.
+373 : Ce réflexe a tellement improvisé que le règlement a pris des notes.
+374 : Ce réflexe a offert un remix inattendu à toute la salle.
+375 : Ce réflexe a été livrée avec beaucoup de confiance et un petit retard de précision.
+376 : Ce réflexe vient de faire une pirouette que personne n’avait demandée.
+377 : Ce réflexe a placé la barre haut… juste pas au bon endroit.
+378 : Ce réflexe a eu une belle carrière de trois secondes.
+379 : Ce réflexe a donné au silence une présence incroyable.
+380 : Ce réflexe a fait travailler notre imagination gratuitement.
+381 : Ce réflexe est entrée par la grande porte et ressort par la fenêtre musicale.
+382 : Ce réflexe a demandé un sous-titre, un rappel et peut-être une carte routière.
+383 : Ce réflexe a presque obtenu une ovation; le presque est très courageux.
+384 : Ce réflexe a rendu le suspense plus solide que la réponse.
+385 : Ce réflexe a fait vibrer la pièce, pas nécessairement la bonne corde.
+386 : Ce réflexe a créé un nouveau genre musical : le hasard convaincu.
+387 : Ce réflexe a tellement défendu son idée que j’ai failli lui donner un avocat.
+388 : Ce réflexe a donné au mot « surprise » un emploi à temps plein.
+389 : Ce réflexe a gardé le party vivant, et c’est déjà une victoire.
+390 : Ce réflexe a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+391 : Cette improvisation a demandé une pause syndicale au cerveau.
+392 : Cette improvisation vient de prendre un raccourci qui n’existe pas sur la carte.
+393 : Cette improvisation était tellement originale que même la roue n’avait pas prévu ça.
+394 : Cette improvisation a fait rougir le bouton « recommencer » du jeu.
+395 : Cette improvisation mérite un trophée pour l’audace, pas encore pour la précision.
+396 : Cette improvisation vient de partir en tournée sans réserver la bonne salle.
+397 : Cette improvisation a convaincu le micro de demander une deuxième opinion.
+398 : Cette improvisation était proche… si on change la question et deux règles.
+399 : Cette improvisation a fait rire le public avant même la punchline.
+400 : Cette improvisation a pris le chemin panoramique vers la bonne réponse.
+401 : Cette improvisation avait l’énergie d’une finale et la direction d’un GPS sans signal.
+402 : Cette improvisation vient de prouver que le courage n’a pas besoin de justesse.
+403 : Cette improvisation a tellement improvisé que le règlement a pris des notes.
+404 : Cette improvisation a offert un remix inattendu à toute la salle.
+405 : Cette improvisation a été livrée avec beaucoup de confiance et un petit retard de précision.
+406 : Cette improvisation vient de faire une pirouette que personne n’avait demandée.
+407 : Cette improvisation a placé la barre haut… juste pas au bon endroit.
+408 : Cette improvisation a eu une belle carrière de trois secondes.
+409 : Cette improvisation a donné au silence une présence incroyable.
+410 : Cette improvisation a fait travailler notre imagination gratuitement.
+411 : Cette improvisation est entrée par la grande porte et ressort par la fenêtre musicale.
+412 : Cette improvisation a demandé un sous-titre, un rappel et peut-être une carte routière.
+413 : Cette improvisation a presque obtenu une ovation; le presque est très courageux.
+414 : Cette improvisation a rendu le suspense plus solide que la réponse.
+415 : Cette improvisation a fait vibrer la pièce, pas nécessairement la bonne corde.
+416 : Cette improvisation a créé un nouveau genre musical : le hasard convaincu.
+417 : Cette improvisation a tellement défendu son idée que j’ai failli lui donner un avocat.
+418 : Cette improvisation a donné au mot « surprise » un emploi à temps plein.
+419 : Cette improvisation a gardé le party vivant, et c’est déjà une victoire.
+420 : Cette improvisation a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+421 : Ce petit spectacle a demandé une pause syndicale au cerveau.
+422 : Ce petit spectacle vient de prendre un raccourci qui n’existe pas sur la carte.
+423 : Ce petit spectacle était tellement originale que même la roue n’avait pas prévu ça.
+424 : Ce petit spectacle a fait rougir le bouton « recommencer » du jeu.
+425 : Ce petit spectacle mérite un trophée pour l’audace, pas encore pour la précision.
+426 : Ce petit spectacle vient de partir en tournée sans réserver la bonne salle.
+427 : Ce petit spectacle a convaincu le micro de demander une deuxième opinion.
+428 : Ce petit spectacle était proche… si on change la question et deux règles.
+429 : Ce petit spectacle a fait rire le public avant même la punchline.
+430 : Ce petit spectacle a pris le chemin panoramique vers la bonne réponse.
+431 : Ce petit spectacle avait l’énergie d’une finale et la direction d’un GPS sans signal.
+432 : Ce petit spectacle vient de prouver que le courage n’a pas besoin de justesse.
+433 : Ce petit spectacle a tellement improvisé que le règlement a pris des notes.
+434 : Ce petit spectacle a offert un remix inattendu à toute la salle.
+435 : Ce petit spectacle a été livrée avec beaucoup de confiance et un petit retard de précision.
+436 : Ce petit spectacle vient de faire une pirouette que personne n’avait demandée.
+437 : Ce petit spectacle a placé la barre haut… juste pas au bon endroit.
+438 : Ce petit spectacle a eu une belle carrière de trois secondes.
+439 : Ce petit spectacle a donné au silence une présence incroyable.
+440 : Ce petit spectacle a fait travailler notre imagination gratuitement.
+441 : Ce petit spectacle est entrée par la grande porte et ressort par la fenêtre musicale.
+442 : Ce petit spectacle a demandé un sous-titre, un rappel et peut-être une carte routière.
+443 : Ce petit spectacle a presque obtenu une ovation; le presque est très courageux.
+444 : Ce petit spectacle a rendu le suspense plus solide que la réponse.
+445 : Ce petit spectacle a fait vibrer la pièce, pas nécessairement la bonne corde.
+446 : Ce petit spectacle a créé un nouveau genre musical : le hasard convaincu.
+447 : Ce petit spectacle a tellement défendu son idée que j’ai failli lui donner un avocat.
+448 : Ce petit spectacle a donné au mot « surprise » un emploi à temps plein.
+449 : Ce petit spectacle a gardé le party vivant, et c’est déjà une victoire.
+450 : Ce petit spectacle a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+451 : Cette performance a demandé une pause syndicale au cerveau.
+452 : Cette performance vient de prendre un raccourci qui n’existe pas sur la carte.
+453 : Cette performance était tellement originale que même la roue n’avait pas prévu ça.
+454 : Cette performance a fait rougir le bouton « recommencer » du jeu.
+455 : Cette performance mérite un trophée pour l’audace, pas encore pour la précision.
+456 : Cette performance vient de partir en tournée sans réserver la bonne salle.
+457 : Cette performance a convaincu le micro de demander une deuxième opinion.
+458 : Cette performance était proche… si on change la question et deux règles.
+459 : Cette performance a fait rire le public avant même la punchline.
+460 : Cette performance a pris le chemin panoramique vers la bonne réponse.
+461 : Cette performance avait l’énergie d’une finale et la direction d’un GPS sans signal.
+462 : Cette performance vient de prouver que le courage n’a pas besoin de justesse.
+463 : Cette performance a tellement improvisé que le règlement a pris des notes.
+464 : Cette performance a offert un remix inattendu à toute la salle.
+465 : Cette performance a été livrée avec beaucoup de confiance et un petit retard de précision.
+466 : Cette performance vient de faire une pirouette que personne n’avait demandée.
+467 : Cette performance a placé la barre haut… juste pas au bon endroit.
+468 : Cette performance a eu une belle carrière de trois secondes.
+469 : Cette performance a donné au silence une présence incroyable.
+470 : Cette performance a fait travailler notre imagination gratuitement.
+471 : Cette performance est entrée par la grande porte et ressort par la fenêtre musicale.
+472 : Cette performance a demandé un sous-titre, un rappel et peut-être une carte routière.
+473 : Cette performance a presque obtenu une ovation; le presque est très courageux.
+474 : Cette performance a rendu le suspense plus solide que la réponse.
+475 : Cette performance a fait vibrer la pièce, pas nécessairement la bonne corde.
+476 : Cette performance a créé un nouveau genre musical : le hasard convaincu.
+477 : Cette performance a tellement défendu son idée que j’ai failli lui donner un avocat.
+478 : Cette performance a donné au mot « surprise » un emploi à temps plein.
+479 : Cette performance a gardé le party vivant, et c’est déjà une victoire.
+480 : Cette performance a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+481 : Ce sprint de mémoire a demandé une pause syndicale au cerveau.
+482 : Ce sprint de mémoire vient de prendre un raccourci qui n’existe pas sur la carte.
+483 : Ce sprint de mémoire était tellement originale que même la roue n’avait pas prévu ça.
+484 : Ce sprint de mémoire a fait rougir le bouton « recommencer » du jeu.
+485 : Ce sprint de mémoire mérite un trophée pour l’audace, pas encore pour la précision.
+486 : Ce sprint de mémoire vient de partir en tournée sans réserver la bonne salle.
+487 : Ce sprint de mémoire a convaincu le micro de demander une deuxième opinion.
+488 : Ce sprint de mémoire était proche… si on change la question et deux règles.
+489 : Ce sprint de mémoire a fait rire le public avant même la punchline.
+490 : Ce sprint de mémoire a pris le chemin panoramique vers la bonne réponse.
+491 : Ce sprint de mémoire avait l’énergie d’une finale et la direction d’un GPS sans signal.
+492 : Ce sprint de mémoire vient de prouver que le courage n’a pas besoin de justesse.
+493 : Ce sprint de mémoire a tellement improvisé que le règlement a pris des notes.
+494 : Ce sprint de mémoire a offert un remix inattendu à toute la salle.
+495 : Ce sprint de mémoire a été livrée avec beaucoup de confiance et un petit retard de précision.
+496 : Ce sprint de mémoire vient de faire une pirouette que personne n’avait demandée.
+497 : Ce sprint de mémoire a placé la barre haut… juste pas au bon endroit.
+498 : Ce sprint de mémoire a eu une belle carrière de trois secondes.
+499 : Ce sprint de mémoire a donné au silence une présence incroyable.
+500 : Ce sprint de mémoire a fait travailler notre imagination gratuitement.
+501 : Ce sprint de mémoire est entrée par la grande porte et ressort par la fenêtre musicale.
+502 : Ce sprint de mémoire a demandé un sous-titre, un rappel et peut-être une carte routière.
+503 : Ce sprint de mémoire a presque obtenu une ovation; le presque est très courageux.
+504 : Ce sprint de mémoire a rendu le suspense plus solide que la réponse.
+505 : Ce sprint de mémoire a fait vibrer la pièce, pas nécessairement la bonne corde.
+506 : Ce sprint de mémoire a créé un nouveau genre musical : le hasard convaincu.
+507 : Ce sprint de mémoire a tellement défendu son idée que j’ai failli lui donner un avocat.
+508 : Ce sprint de mémoire a donné au mot « surprise » un emploi à temps plein.
+509 : Ce sprint de mémoire a gardé le party vivant, et c’est déjà une victoire.
+510 : Ce sprint de mémoire a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+511 : Cette aventure a demandé une pause syndicale au cerveau.
+512 : Cette aventure vient de prendre un raccourci qui n’existe pas sur la carte.
+513 : Cette aventure était tellement originale que même la roue n’avait pas prévu ça.
+514 : Cette aventure a fait rougir le bouton « recommencer » du jeu.
+515 : Cette aventure mérite un trophée pour l’audace, pas encore pour la précision.
+516 : Cette aventure vient de partir en tournée sans réserver la bonne salle.
+517 : Cette aventure a convaincu le micro de demander une deuxième opinion.
+518 : Cette aventure était proche… si on change la question et deux règles.
+519 : Cette aventure a fait rire le public avant même la punchline.
+520 : Cette aventure a pris le chemin panoramique vers la bonne réponse.
+521 : Cette aventure avait l’énergie d’une finale et la direction d’un GPS sans signal.
+522 : Cette aventure vient de prouver que le courage n’a pas besoin de justesse.
+523 : Cette aventure a tellement improvisé que le règlement a pris des notes.
+524 : Cette aventure a offert un remix inattendu à toute la salle.
+525 : Cette aventure a été livrée avec beaucoup de confiance et un petit retard de précision.
+526 : Cette aventure vient de faire une pirouette que personne n’avait demandée.
+527 : Cette aventure a placé la barre haut… juste pas au bon endroit.
+528 : Cette aventure a eu une belle carrière de trois secondes.
+529 : Cette aventure a donné au silence une présence incroyable.
+530 : Cette aventure a fait travailler notre imagination gratuitement.
+531 : Cette aventure est entrée par la grande porte et ressort par la fenêtre musicale.
+532 : Cette aventure a demandé un sous-titre, un rappel et peut-être une carte routière.
+533 : Cette aventure a presque obtenu une ovation; le presque est très courageux.
+534 : Cette aventure a rendu le suspense plus solide que la réponse.
+535 : Cette aventure a fait vibrer la pièce, pas nécessairement la bonne corde.
+536 : Cette aventure a créé un nouveau genre musical : le hasard convaincu.
+537 : Cette aventure a tellement défendu son idée que j’ai failli lui donner un avocat.
+538 : Cette aventure a donné au mot « surprise » un emploi à temps plein.
+539 : Cette aventure a gardé le party vivant, et c’est déjà une victoire.
+540 : Cette aventure a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+541 : Ce lancer de micro a demandé une pause syndicale au cerveau.
+542 : Ce lancer de micro vient de prendre un raccourci qui n’existe pas sur la carte.
+543 : Ce lancer de micro était tellement originale que même la roue n’avait pas prévu ça.
+544 : Ce lancer de micro a fait rougir le bouton « recommencer » du jeu.
+545 : Ce lancer de micro mérite un trophée pour l’audace, pas encore pour la précision.
+546 : Ce lancer de micro vient de partir en tournée sans réserver la bonne salle.
+547 : Ce lancer de micro a convaincu le micro de demander une deuxième opinion.
+548 : Ce lancer de micro était proche… si on change la question et deux règles.
+549 : Ce lancer de micro a fait rire le public avant même la punchline.
+550 : Ce lancer de micro a pris le chemin panoramique vers la bonne réponse.
+551 : Ce lancer de micro avait l’énergie d’une finale et la direction d’un GPS sans signal.
+552 : Ce lancer de micro vient de prouver que le courage n’a pas besoin de justesse.
+553 : Ce lancer de micro a tellement improvisé que le règlement a pris des notes.
+554 : Ce lancer de micro a offert un remix inattendu à toute la salle.
+555 : Ce lancer de micro a été livrée avec beaucoup de confiance et un petit retard de précision.
+556 : Ce lancer de micro vient de faire une pirouette que personne n’avait demandée.
+557 : Ce lancer de micro a placé la barre haut… juste pas au bon endroit.
+558 : Ce lancer de micro a eu une belle carrière de trois secondes.
+559 : Ce lancer de micro a donné au silence une présence incroyable.
+560 : Ce lancer de micro a fait travailler notre imagination gratuitement.
+561 : Ce lancer de micro est entrée par la grande porte et ressort par la fenêtre musicale.
+562 : Ce lancer de micro a demandé un sous-titre, un rappel et peut-être une carte routière.
+563 : Ce lancer de micro a presque obtenu une ovation; le presque est très courageux.
+564 : Ce lancer de micro a rendu le suspense plus solide que la réponse.
+565 : Ce lancer de micro a fait vibrer la pièce, pas nécessairement la bonne corde.
+566 : Ce lancer de micro a créé un nouveau genre musical : le hasard convaincu.
+567 : Ce lancer de micro a tellement défendu son idée que j’ai failli lui donner un avocat.
+568 : Ce lancer de micro a donné au mot « surprise » un emploi à temps plein.
+569 : Ce lancer de micro a gardé le party vivant, et c’est déjà une victoire.
+570 : Ce lancer de micro a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.
+571 : Cette créativité a demandé une pause syndicale au cerveau.
+572 : Cette créativité vient de prendre un raccourci qui n’existe pas sur la carte.
+573 : Cette créativité était tellement originale que même la roue n’avait pas prévu ça.
+574 : Cette créativité a fait rougir le bouton « recommencer » du jeu.
+575 : Cette créativité mérite un trophée pour l’audace, pas encore pour la précision.
+576 : Cette créativité vient de partir en tournée sans réserver la bonne salle.
+577 : Cette créativité a convaincu le micro de demander une deuxième opinion.
+578 : Cette créativité était proche… si on change la question et deux règles.
+579 : Cette créativité a fait rire le public avant même la punchline.
+580 : Cette créativité a pris le chemin panoramique vers la bonne réponse.
+581 : Cette créativité avait l’énergie d’une finale et la direction d’un GPS sans signal.
+582 : Cette créativité vient de prouver que le courage n’a pas besoin de justesse.
+583 : Cette créativité a tellement improvisé que le règlement a pris des notes.
+584 : Cette créativité a offert un remix inattendu à toute la salle.
+585 : Cette créativité a été livrée avec beaucoup de confiance et un petit retard de précision.
+586 : Cette créativité vient de faire une pirouette que personne n’avait demandée.
+587 : Cette créativité a placé la barre haut… juste pas au bon endroit.
+588 : Cette créativité a eu une belle carrière de trois secondes.
+589 : Cette créativité a donné au silence une présence incroyable.
+590 : Cette créativité a fait travailler notre imagination gratuitement.
+591 : Cette créativité est entrée par la grande porte et ressort par la fenêtre musicale.
+592 : Cette créativité a demandé un sous-titre, un rappel et peut-être une carte routière.
+593 : Cette créativité a presque obtenu une ovation; le presque est très courageux.
+594 : Cette créativité a rendu le suspense plus solide que la réponse.
+595 : Cette créativité a fait vibrer la pièce, pas nécessairement la bonne corde.
+596 : Cette créativité a créé un nouveau genre musical : le hasard convaincu.
+597 : Cette créativité a tellement défendu son idée que j’ai failli lui donner un avocat.
+598 : Cette créativité a donné au mot « surprise » un emploi à temps plein.
+599 : Cette créativité a gardé le party vivant, et c’est déjà une victoire.
+600 : Cette créativité a prouvé qu’une réponse peut être fausse avec beaucoup de charisme.

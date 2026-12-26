@@ -1,0 +1,2 @@
+Contrôle structurel : 15 banques de 50 entrées.
+Aucune validation exhaustive des paroles.

@@ -1,0 +1,1 @@
+SMART SAVE : sauvegarde du chronomètre normal, reprise en pause, points de sauvegarde après clic et changement, et lors de la fermeture. Les sauvegardes existantes des inventaires sont conservées. Les cartes ouvertes, la réplique et la finale en cours ne sont pas restaurées intégralement.

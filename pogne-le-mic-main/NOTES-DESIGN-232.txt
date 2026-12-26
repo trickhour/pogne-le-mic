@@ -1,0 +1,1 @@
+V23.2 : finition CSS métallique, relief des commandes, roue, chrono, scores, cartes, finale, podium et TV. Banque, règles et médias conservés. Pas de test navigateur.

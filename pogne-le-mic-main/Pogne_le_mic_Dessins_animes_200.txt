@@ -1,0 +1,200 @@
+fr|Meilleur|Pokémon~Jean-Marc Anthony Kabeya
+fr|Combat|Pokémon~Jean-Marc Anthony Kabeya
+fr|Dresseur|Pokémon~Jean-Marc Anthony Kabeya
+fr|Pouvoir|Pokémon~Jean-Marc Anthony Kabeya
+fr|Courage|Pokémon~Jean-Marc Anthony Kabeya
+fr|Destin|Pokémon~Jean-Marc Anthony Kabeya
+fr|Terre|Pokémon~Jean-Marc Anthony Kabeya
+fr|Victoire|Pokémon~Jean-Marc Anthony Kabeya
+fr|Ensemble|Pokémon~Jean-Marc Anthony Kabeya
+fr|Vainqueur|Pokémon~Jean-Marc Anthony Kabeya
+fr|Ciel|Les Mystérieuses Cités d'or~Générique français
+fr|Enfant|Les Mystérieuses Cités d'or~Générique français
+fr|Chemin|Les Mystérieuses Cités d'or~Générique français
+fr|Jour|Les Mystérieuses Cités d'or~Générique français
+fr|Bord|Les Mystérieuses Cités d'or~Générique français
+fr|Grand|Les Mystérieuses Cités d'or~Générique français
+fr|Parcours|Les Mystérieuses Cités d'or~Générique français
+fr|Recherches|Les Mystérieuses Cités d'or~Générique français
+fr|Pareil|Les Mystérieuses Cités d'or~Générique français
+fr|Cours|Les Mystérieuses Cités d'or~Générique français
+fr|Pays|Candy~Dominique Poulain
+fr|Méchants|Candy~Dominique Poulain
+fr|Gentils|Candy~Dominique Poulain
+fr|Pleure|Candy~Dominique Poulain
+fr|Amuse|Candy~Dominique Poulain
+fr|Rit|Candy~Dominique Poulain
+fr|Montagne|Heidi~Générique québécois
+fr|Bonheur|Heidi~Générique québécois
+fr|Sapins|Heidi~Générique québécois
+fr|Prés|Heidi~Générique québécois
+fr|Villes|Heidi~Générique québécois
+fr|Loin|Heidi~Générique québécois
+fr|Vite|Heidi~Générique québécois
+fr|Neige|Bouba~Chantal Goya
+fr|Ourson|Bouba~Chantal Goya
+fr|Petit|Bouba~Chantal Goya
+fr|Garçon|Bouba~Chantal Goya
+fr|Maman|Bouba~Chantal Goya
+fr|Papa|Bouba~Chantal Goya
+fr|Bois|Bouba~Chantal Goya
+fr|Joie|Bouba~Chantal Goya
+fr|Champs|Bouba~Chantal Goya
+fr|Attention|Bouba~Chantal Goya
+fr|Planète|Goldorak~Enriqué
+fr|Danger|Goldorak~Enriqué
+fr|Ennemi|Goldorak~Enriqué
+fr|Prince|Goldorak~Enriqué
+fr|Avenir|Goldorak~Enriqué
+fr|Mains|Goldorak~Enriqué
+fr|Fort|Goldorak~Enriqué
+fr|Robot|Goldorak~Noam
+fr|Jupiter|Goldorak~Noam
+fr|Infini|Goldorak~Noam
+fr|Formidable|Goldorak~Noam
+fr|Traverse|Goldorak~Noam
+fr|Nouveaux|Goldorak~Noam
+fr|Abeille|Maya l'abeille~Générique français
+fr|Espiègle|Maya l'abeille~Générique français
+fr|Malicieuse|Maya l'abeille~Générique français
+fr|Belle|Maya l'abeille~Générique français
+fr|Longtemps|Maya l'abeille~Générique français
+fr|Envoler|Maya l'abeille~Générique français
+fr|Découvrir|Maya l'abeille~Générique français
+fr|Petite|Maya l'abeille~Générique français
+fr|Liberté|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Horizon|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Devoir|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Passion|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Chanson|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Refrain|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Noir|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Gloire|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Guerre|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Attaque|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Triomphe|Les Chevaliers du Zodiaque~Bernard Minet
+fr|Inspecteur|Inspecteur Gadget~Jacques Cardona
+fr|Chapeau|Inspecteur Gadget~Jacques Cardona
+fr|Poing|Inspecteur Gadget~Jacques Cardona
+fr|Loi|Inspecteur Gadget~Jacques Cardona
+fr|Bandits|Inspecteur Gadget~Jacques Cardona
+fr|Chef|Inspecteur Gadget~Jacques Cardona
+fr|Salut|Inspecteur Gadget~Jacques Cardona
+fr|Gaffe|Inspecteur Gadget~Jacques Cardona
+fr|Main|Inspecteur Gadget~Jacques Cardona
+fr|Patatrac|Inspecteur Gadget~Jacques Cardona
+fr|Ballon|Olive et Tom~Jean-Claude Corbel
+fr|Gagner|Olive et Tom~Jean-Claude Corbel
+fr|Forme|Olive et Tom~Jean-Claude Corbel
+fr|Maillot|Olive et Tom~Jean-Claude Corbel
+fr|Numéro|Olive et Tom~Jean-Claude Corbel
+fr|Jouer|Olive et Tom~Jean-Claude Corbel
+fr|Crochet|Olive et Tom~Jean-Claude Corbel
+fr|Minutes|Olive et Tom~Jean-Claude Corbel
+fr|Banc|Olive et Tom~Jean-Claude Corbel
+fr|Marqué|Olive et Tom~Jean-Claude Corbel
+fr|Foncer|Olive et Tom~Jean-Claude Corbel
+fr|But|Olive et Tom~Jean-Claude Corbel
+fr|Pied|Olive et Tom~Jean-Claude Corbel
+fr|Héros|Dragon Ball Z~Ariane
+fr|Force|Dragon Ball Z~Ariane
+fr|Cœur|Dragon Ball Z~Ariane
+fr|Père|Dragon Ball Z~Ariane
+fr|Esprit|Dragon Ball Z~Ariane
+fr|Homme|Dragon Ball Z~Ariane
+fr|Adversaire|Dragon Ball Z~Ariane
+fr|Rusé|Dragon Ball Z~Ariane
+fr|Vaillant|Dragon Ball Z~Ariane
+fr|Combattant|Dragon Ball Z~Ariane
+fr|Éponge|Bob l'éponge~Générique français
+fr|Carré|Bob l'éponge~Générique français
+fr|Ananas|Bob l'éponge~Générique français
+fr|Mer|Bob l'éponge~Générique français
+fr|Enquêtes|Caliméro~Générique français
+fr|Vérité|Caliméro~Générique français
+fr|Ambiance|Caliméro~Générique français
+fr|Chiots|Pat' Patrouille~Générique français
+fr|Souci|Pat' Patrouille~Générique français
+fr|Vadrouille|Pat' Patrouille~Générique français
+fr|Débrouille|Pat' Patrouille~Générique français
+fr|Dinosaure|Denver~Générique français
+fr|Ami|Denver~Générique français
+fr|Vie|Denver~Générique français
+fr|Rire|Les Animaniacs~Générique français
+fr|Studio|Les Animaniacs~Générique français
+fr|Folies|Les Animaniacs~Générique français
+fr|Vacances|Phinéas et Ferb~Générique français
+fr|Été|Phinéas et Ferb~Générique français
+fr|Fusée|Phinéas et Ferb~Générique français
+fr|Momies|Phinéas et Ferb~Générique français
+fr|Singe|Phinéas et Ferb~Générique français
+fr|Bricolage|Phinéas et Ferb~Générique français
+fr|Foudre|Jeanne et Serge~Générique français
+fr|Match|Jeanne et Serge~Générique français
+fr|Regard|Jeanne et Serge~Générique français
+fr|Premier|Jeanne et Serge~Générique français
+fr|Volley-ball|Jeanne et Serge~Générique français
+fr|Jolie|Princesse Sarah~Générique français
+fr|Aide|Princesse Sarah~Générique français
+fr|Amis|Princesse Sarah~Générique français
+fr|Volonté|Barbapapa~Générique français
+fr|Courts|Barbapapa~Générique français
+fr|Longs|Barbapapa~Générique français
+fr|Carrés|Barbapapa~Générique français
+fr|Filles|Signé Cat's Eyes~Générique français
+fr|Aujourd'hui|Signé Cat's Eyes~Générique français
+fr|Danser|Signé Cat's Eyes~Générique français
+fr|Aimons|Signé Cat's Eyes~Générique français
+fr|Affection|Rémi sans famille~Générique français
+fr|Balade|Rémi sans famille~Générique français
+fr|Besoin|Rémi sans famille~Générique français
+fr|Choisie|Rémi sans famille~Générique français
+fr|Dure|Rémi sans famille~Générique français
+fr|Paysages|Rémi sans famille~Générique français
+fr|Villages|Rémi sans famille~Générique français
+fr|Venez|Rémi sans famille~Générique français
+fr|Jolis|Rémi sans famille~Générique français
+fr|Défilent|Rémi sans famille~Générique français
+fr|Bagages|Nils Holgersson~Générique français
+fr|Hamster|Nils Holgersson~Générique français
+fr|Oies|Nils Holgersson~Générique français
+fr|Sauvages|Nils Holgersson~Générique français
+fr|Compagnon|Nils Holgersson~Générique français
+fr|Corbeau|Nils Holgersson~Générique français
+fr|Sage|Nils Holgersson~Générique français
+fr|Troupeau|Nils Holgersson~Générique français
+fr|Promène|Nils Holgersson~Générique français
+fr|Choisi|Nils Holgersson~Générique français
+fr|Galaxie|Capitaine Flam~Générique français
+fr|Nuit|Capitaine Flam~Générique français
+fr|Univers|Capitaine Flam~Générique français
+fr|Lumière|Capitaine Flam~Générique français
+fr|Mystère|Scooby-Doo~Générique français
+fr|Fantôme|Scooby-Doo~Générique français
+fr|Peur|Scooby-Doo~Générique français
+fr|École|Les Schtroumpfs~Générique français
+fr|Bleu|Les Schtroumpfs~Générique français
+fr|Village|Les Schtroumpfs~Générique français
+fr|Tortues|Les Tortues Ninja~Générique français
+fr|Masque|Les Tortues Ninja~Générique français
+fr|Équipe|Les Tortues Ninja~Générique français
+fr|Super|Les Tortues Ninja~Générique français
+fr|Tendresse|Les Bisounours~Générique français
+fr|Nuages|Les Bisounours~Générique français
+fr|Amour|Les Bisounours~Générique français
+fr|Couleurs|Les Bisounours~Générique français
+fr|Carte|Dora l'exploratrice~Générique français
+fr|Sac|Dora l'exploratrice~Générique français
+fr|Exploratrice|Dora l'exploratrice~Générique français
+fr|Allons|Dora l'exploratrice~Générique français
+fr|Argent|La Bande à Picsou~Générique français
+fr|Trésor|La Bande à Picsou~Générique français
+fr|Canards|La Bande à Picsou~Générique français
+fr|Chance|La Bande à Picsou~Générique français
+fr|Histoire|La Bande à Picsou~Générique français
+fr|Pirate|Albator~Générique français
+fr|Corsaire|Albator~Générique français
+fr|Espace|Albator~Générique français
+fr|Vaisseau|Albator~Générique français
+fr|Cowboy|Lucky Luke~Générique français
+fr|Ouest|Lucky Luke~Générique français

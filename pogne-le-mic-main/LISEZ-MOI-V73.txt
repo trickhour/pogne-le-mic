@@ -1,0 +1,71 @@
+POGNE LE MIC! — V73 : RECONNAISSANCE AVEC EXTRAITS DIRECTS
+
+Ce ZIP est un correctif pour le dépôt du jeu existant (V66–V70),
+et non une installation autonome. Ne supprime pas les anciens fichiers.
+
+INSTALLATION
+1. Décompresse le ZIP dans le dossier du jeu. Remplace les fichiers du même nom.
+2. Conserve les autres images, scripts Firebase, sons et ressources du dépôt.
+3. Commit et Push dans GitHub. Recharge la page du jeu (Ctrl+F5).
+4. Commence une nouvelle partie. Les anciennes parties et les extraits
+   mis en cache sous les anciens identifiants ne sont pas repris automatiquement.
+
+BANQUE
+2 000 chansons de ton Excel, 92 catégories après regroupement des décennies.
+1 969 années renseignées, 31 à confirmer (exclues des défis chronologiques).
+54 mots marqués vérifiés dans le classeur ; les autres restent à valider.
+11 instrumentaux exclus des défis de mots.
+Les mots et les chansons ne reviennent pas dans une même partie.
+Les dates de sortie sont reprises du classeur, sans nouvelle vérification
+individuelle. Les années inconnues ne sont pas inventées.
+
+RÉGIE PRIVÉE
+Dans le mode reconnaissance musicale, clique directement sur Spotify
+ou YouTube Music dans la zone EXTRAIT MYSTÈRE. Le chrono reste en pause.
+Tu peux également ouvrir la régie privée.
+La régie ne montre aucun titre, artiste, année, mot-réponse ou catalogue.
+Après validation, une réponse facultative est accessible dans le jeu,
+mais jamais dans la régie. Les onglets des plateformes peuvent révéler
+le titre : ne les partage pas sur la télévision.
+Choisis Spotify ou YouTube Music et ouvre le lien dans son onglet.
+Arrête toi-même la lecture puis utilise « Démarrer le chrono ».
+N'affiche pas la fenêtre de régie ni la plateforme sur la télévision.
+La lecture est externe, manuelle, selon les conditions de la plateforme.
+Aucune API payante, aucune lecture automatique ou extraction musicale.
+L'option d'extraits locaux conserve son fonctionnement avec des fichiers
+audio que tu es autorisé à utiliser.
+
+LIENS
+Spotify : 69 liens directs repris de la banque, 1 931 liens de recherche.
+YouTube Music : 1 935 anciens identifiants YouTube convertis, 65 recherches.
+La disponibilité et la correspondance de chaque lien restent à vérifier.
+Les liens de recherche nécessitent de sélectionner la bonne chanson.
+
+VOIX
+Le correctif conserve l'extrait de référence Marius et les 600 textes
+existants. Il ne contient pas 600 enregistrements de la voix Marius.
+
+CONTRÔLES
+Syntaxe JavaScript, banque de 2 000 lignes, et 900 tirages simulés sur les
+neuf modes : aucune répétition de mots ni de chansons. V70 : 4 000 destinations et les deux actions testées par simulation,
+sans accéder aux plateformes. Le test visuel en navigateur reste à faire.
+Le correctif n'a pas été déployé sur GitHub ni testé avec ta télévision.
+
+V71 : contrôles simulés de la régie aveugle, du chrono et de la fermeture.
+Les liens s’ouvrent à part ; aucun test de lecture en ligne.
+
+V72 ajoute 1 947 URLs de préécoute trouvées automatiquement (1 692 Deezer,
+251 Apple/iTunes fortes et 4 Apple/iTunes à vérifier).
+Le jeu les lit en streaming sans afficher le titre. Les lignes sans préécoute
+conservent les boutons Spotify/YouTube Music de secours.
+Le rapport itunes-preview-report.json indique les correspondances.
+53 chansons n’ont pas encore d’aperçu.
+
+Pour reprendre la recherche après une limite temporaire, exécute :
+node collect-itunes-previews.js v72
+Le script ne télécharge aucune chanson; il enregistre uniquement des URLs.
+
+V73 branche le bouton « Écouter l’extrait mystère » directement dans le mode
+Reconnaissance musicale. Les 1 947 URLs de préécoute disponibles sont lues
+par le jeu sans afficher le titre. Les 53 chansons sans URL gardent la régie
+de secours.

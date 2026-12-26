@@ -1,0 +1,5 @@
+V23.14 — version candidate de test
+Base V23.13, règles et banque inchangées.
+46 scripts intégrés : syntaxe Node vérifiée.
+Chromium : délai dépassé, tests interactifs non validés.
+À tester : configuration, roue, cartes, chronomètre, scores, pouvoirs, sauvegarde, finale, audio et plein écran.
