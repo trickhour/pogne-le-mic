@@ -50,6 +50,10 @@
     .p33modeicon{display:none!important}
     .p33modeart{position:absolute;inset:0;z-index:0;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:.72;transform:scale(1.03);transition:transform .35s ease,opacity .35s ease;filter:saturate(1.2) contrast(1.08)}
     .p33mode:hover .p33modeart{opacity:.95;transform:scale(1.1)}
+    /* Retour à la présentation originale : titres toujours horizontaux. */
+    #p33App.p33hub .p40modes button.p33mode{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:1fr!important;align-items:end!important;writing-mode:horizontal-tb!important}
+    #p33App.p33hub .p40modes .p33modecopy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-end!important;width:100%!important;min-width:0!important;writing-mode:horizontal-tb!important;white-space:normal!important}
+    #p33App.p33hub .p40modes .p33modecopy strong,#p33App.p33hub .p40modes .p33modecopy span{display:block!important;width:100%!important;min-width:0!important;writing-mode:horizontal-tb!important;white-space:normal!important;word-break:normal!important;overflow-wrap:normal!important}
     .p33modecopy{position:relative!important;z-index:2;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;min-height:148px!important;padding:18px!important;text-shadow:0 2px 6px #000!important}
     .p33modecopy strong{font-size:clamp(18px,2vw,27px)!important;letter-spacing:.02em!important;color:#fff1ac!important}
     .p33modecopy span{font-size:15px!important;color:#fff!important;max-width:88%!important}
