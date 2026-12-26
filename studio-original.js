@@ -54,6 +54,18 @@
     #p33App.p33hub .p40modes button.p33mode{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:1fr!important;align-items:end!important;writing-mode:horizontal-tb!important}
     #p33App.p33hub .p40modes .p33modecopy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-end!important;width:100%!important;min-width:0!important;writing-mode:horizontal-tb!important;white-space:normal!important}
     #p33App.p33hub .p40modes .p33modecopy strong,#p33App.p33hub .p40modes .p33modecopy span{display:block!important;width:100%!important;min-width:0!important;writing-mode:horizontal-tb!important;white-space:normal!important;word-break:normal!important;overflow-wrap:normal!important}
+    /* Présentation demandée : cartes compactes style ancien écran du jeu. */
+    #p33App.p33hub .p40modes{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px 16px!important}
+    #p33App.p33hub .p40modes button.p33mode{display:grid!important;grid-template-columns:58px minmax(0,1fr) 16px!important;grid-template-rows:none!important;align-items:center!important;min-height:126px!important;padding:13px!important;border-radius:18px!important;background:linear-gradient(145deg,#2b1248f2,#130b28f5)!important;box-shadow:0 5px 0 #5e2d72,0 0 22px #ff2aa833,inset 0 0 20px #ff2aa814!important}
+    #p33App.p33hub .p40modes .p33modeart{display:none!important}
+    #p33App.p33hub .p40modes .p33modeicon{display:grid!important;place-items:center!important;width:52px!important;height:52px!important;border-radius:50%!important;font-size:0!important;background:radial-gradient(circle at 35% 25%,#ffffff22,#281342 52%,#120a25 80%)!important;border:2px solid var(--light,#ff68d4)!important;box-shadow:0 0 18px var(--light,#ff68d4),inset 0 0 14px #ffffff24!important}
+    #p33App.p33hub .p40modes button[data-id="classic"] .p33modeicon{background:url('wheel-hub.png') center/cover!important;border-color:#ff68d4!important}
+    #p33App.p33hub .p40modes .p33modecopy{display:flex!important;gap:5px!important;justify-content:center!important;padding:0!important;background:none!important;min-height:0!important}
+    #p33App.p33hub .p40modes .p33modecopy strong{font:900 clamp(13px,1.7vw,20px)/1.12 system-ui,sans-serif!important;color:#fff4cb!important;letter-spacing:.005em!important;text-transform:uppercase!important}
+    #p33App.p33hub .p40modes .p33modecopy span{font:550 clamp(11px,1.35vw,13px)/1.25 system-ui,sans-serif!important;color:#f3e3f6!important}
+    #p33App.p33hub .p40modes .p33modearrow{display:block!important;font:900 28px/1 system-ui!important;color:var(--light,#ffe19a)!important;text-shadow:0 0 12px var(--light,#ffe19a)!important}
+    @media(max-width:680px){#p33App.p33hub .p40modes{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}#p33App.p33hub .p40modes button.p33mode{grid-template-columns:40px minmax(0,1fr)!important;min-height:104px!important;padding:9px!important;gap:8px!important}#p33App.p33hub .p40modes .p33modeicon{width:38px!important;height:38px!important}#p33App.p33hub .p40modes .p33modearrow{display:none!important}}
+    @media(max-width:380px){#p33App.p33hub .p40modes{grid-template-columns:1fr!important}}
     .p33modecopy{position:relative!important;z-index:2;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;min-height:148px!important;padding:18px!important;text-shadow:0 2px 6px #000!important}
     .p33modecopy strong{font-size:clamp(18px,2vw,27px)!important;letter-spacing:.02em!important;color:#fff1ac!important}
     .p33modecopy span{font-size:15px!important;color:#fff!important;max-width:88%!important}
