@@ -1,2 +1,1 @@
-Dépose ici les fichiers audio extraits des archives de chansons.
-Le jeu les chargera avec le bouton de choix du dossier audio.
+Dépose ici les fichiers audio des chansons.
